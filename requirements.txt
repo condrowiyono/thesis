@@ -1,0 +1,13 @@
+# Notebooks (ipykernel lets VS Code use .venv directly; no kernelspec install)
+ipykernel
+ipywidgets
+
+# Analysis / figures for the thesis
+numpy
+pandas
+matplotlib
+
+# Document -> Markdown (see .claude/skills/doc-to-markdown)
+docling>=2.30
+markitdown[all]
+ocrmac; sys_platform == "darwin"  # Apple Vision OCR, Docling's preferred engine on macOS

@@ -1,0 +1,27 @@
+{
+  // Python: use the project venv (created from .python-version via pyenv)
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+
+  // Notebooks: .venv has ipykernel, so VS Code lists it as a kernel directly
+  // (no `python -m ipykernel install` needed). Run cells from the repo root so
+  // paths like documents/... work from any notebook.
+  "jupyter.notebookFileRoot": "${workspaceFolder}",
+  "jupyter.askForKernelRestart": false,
+  "jupyter.interactiveWindow.textEditor.executeSelection": true,
+  "notebook.lineNumbers": "on",
+  "notebook.output.scrolling": true,
+  "notebook.formatOnSave.enabled": true,
+  "notebook.diff.ignoreMetadata": true,
+  "notebook.diff.ignoreOutputs": true,
+
+  "files.exclude": {
+    "**/.ipynb_checkpoints": true,
+    "**/__pycache__": true
+  },
+  "search.exclude": {
+    "**/.venv": true,
+    "**/.ipynb_checkpoints": true,
+    "documents/md/*_artifacts": true
+  }
+}
