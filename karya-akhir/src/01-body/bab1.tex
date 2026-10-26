@@ -43,7 +43,7 @@ Metode estimasi konvensional umumnya mengasumsikan tim yang homogen dan kolabora
 \textcite{khan2021} mengonfirmasi bahwa faktor kontekstual GSD memengaruhi akurasi estimasi biaya pengembangan perangkat lunak secara signifikan, tetapi belum tersedia panduan praktis yang mengintegrasikan faktor tersebut ke dalam proses estimasi.
 Akibatnya, angka estimasi yang dihasilkan cenderung optimis dan tidak mencerminkan beban kerja nyata tim GSD, sebagaimana tergambar pada data internal perusahaan XYZ.
 
-Berdasarkan uraian di atas, diperlukan kajian empiris pada data historis organisasi mengenai bagaimana komposisi tim lintas situs, yaitu keterlibatan \f{assignee} di lebih dari satu situs pada satu pekerjaan, berkaitan dengan kemunculan kebutuhan effort tambahan yang tidak terestimasi.
+Berdasarkan uraian di atas, diperlukan kajian empiris pada data historis organisasi mengenai bagaimana komposisi tim lintas situs, yaitu keterlibatan \f{assignee} di lebih dari satu situs pada satu pekerjaan, berkaitan dengan kemunculan kebutuhan effort tambahan di luar estimasi awal.
 Kajian tersebut menjadi dasar bagi perbaikan praktik estimasi kapasitas tim di lingkungan GSD, khususnya di perusahaan XYZ.
 
 
@@ -100,7 +100,7 @@ Berikut pembahasan masing-masing akar masalah.
 	Manajemen proyek menangani kompleksitas GSD yang diakibatkan perbedaan geografis, keragaman budaya, dan perbedaan zona waktu.
 	Akar masalah pada dimensi ini meliputi kelemahan fase perencanaan dan metode estimasi yang tidak memperhitungkan konteks GSD.
 	Kelemahan perencanaan terlihat dari kinerja rilis: dari target laju rilis di atas 80\% per siklus, realisasi pada triwulan kedua tahun 2025 hanya mencapai 50\% (Lampiran~\ref{appendix:wawancara}, N1-17), sehingga fitur yang tersisa menjadi \f{carry-over} dan \f{backlog} semakin menumpuk (Lampiran~\ref{appendix:wawancara}, N1-18).
-	Kondisi tersebut diperburuk oleh metode estimasi yang tidak mengonversi tantangan GSD, seperti budaya, zona waktu, dan komunikasi, menjadi pertimbangan dalam angka estimasi.
+	Kondisi tersebut diperburuk oleh metode estimasi yang tidak mengonversi tantangan GSD, seperti budaya, zona waktu, dan komunikasi, menjadi pertimbangan dalam angka estimasi \parencite{ali2021}.
 	Narasumber secara eksplisit berharap faktor-faktor hambatan tersebut dapat diperhitungkan sejak awal sehingga alokasi tenaga kerja yang dikunci pada saat perencanaan merupakan angka yang matang, bukan angka optimis yang kembali meleset (Lampiran~\ref{appendix:wawancara}, N1-22).
 	\textcite{khan2021} dan \textcite{shameem2018} menunjukkan bahwa ketiadaan kakas yang sesuai untuk perencanaan tim GSD menimbulkan persoalan manajemen proyek, sedangkan \textcite{kamal2020} menambahkan bahwa kurangnya dukungan manajemen atas mengganggu keberlanjutan tim GSD.
 
@@ -125,7 +125,7 @@ Gambar~\ref{fig:akarMasalah} menunjukkan hasil analisis akar masalah dengan diag
 Dari kelima dimensi di atas dapat disimpulkan bahwa dampak setiap dimensi, berupa hambatan komunikasi, misalokasi tugas, kesenjangan sumber daya manusia, dan keterbatasan teknologi, bermuara pada satu titik kritis yang sama: ketidakakuratan estimasi pada fase perencanaan proyek.
 Dimensi manajemen proyek, khususnya kelemahan metode estimasi, menjadi titik intervensi yang paling strategis karena merupakan akumulasi dari seluruh tantangan GSD yang tidak terkuantifikasi dalam angka perencanaan.
 Data internal perusahaan XYZ mendukung simpulan tersebut: \f{overrun} tenaga kerja lebih dari 6\% dan laju rilis 50\% dari target (Tabel~\ref{tab:perumusanMasalah}) merupakan manifestasi dari estimasi yang belum memperhitungkan variabel GSD.
-Oleh karena itu, langkah yang paling tepat adalah menganalisis secara empiris bagaimana komposisi tim lintas situs berkaitan dengan kemunculan kebutuhan \f{effort} tambahan yang tidak terestimasi, sebagai dasar untuk mempertimbangkan faktor tantangan GSD sejak tahap perencanaan awal.
+Oleh karena itu, langkah yang paling tepat adalah menganalisis secara empiris bagaimana komposisi tim lintas situs berkaitan dengan kemunculan kebutuhan \f{effort} tambahan di luar estimasi awal, sebagai dasar untuk mempertimbangkan faktor tantangan GSD sejak tahap perencanaan awal.
 
 % Catatan konversi: di naskah asli (DOCX), caption "Gambar 1.1 Analisis Akar Masalah" muncul
 % setelah daftar Tujuan Penelitian (artefak pengambangan gambar). Gambar diletakkan di sini,
@@ -150,9 +150,8 @@ Berdasarkan rumusan masalah yang telah diuraikan, pertanyaan penelitian yang dia
 % (dicoret di naskah asli) Bagaimana rancangan metode estimasi tugas pengembangan perangkat lunak yang mengintegrasikan faktor-faktor tantangan \f{Global Software Development} (GSD) sebagai variabel penyesuai pada perusahaan XYZ?
 
 \begin{enumerate}
-	\item Bagaimana hubungan antara komposisi tim lintas situs dan kemunculan serta besaran \f{effort} tambahan yang tidak terestimasi pada pengembangan perangkat lunak di perusahaan XYZ?
-	% TODO (konversi): pertanyaan berikut diakhiri tanda tanya ganda ("??") di naskah asli; ditranskripsikan apa adanya.
-	\item Bagaimana hubungan antara komposisi tim lintas situs dan \f{effort} tambahan yang tidak terestimasi dapat dimanfaatkan untuk memperbaiki praktik \f{effort estimation} pada perencanaan kapasitas tim di perusahaan XYZ??
+	\item Bagaimana hubungan antara komposisi tim lintas situs dan kemunculan serta besaran \f{effort} tambahan di luar estimasi awal pada pengembangan perangkat lunak di perusahaan XYZ?
+	\item Bagaimana hubungan antara komposisi tim lintas situs dan \f{effort} tambahan di luar estimasi awal dapat dimanfaatkan untuk memperbaiki praktik \f{effort estimation} pada perencanaan kapasitas tim di perusahaan XYZ?
 \end{enumerate}
 
 
@@ -162,7 +161,7 @@ Berdasarkan rumusan masalah yang telah diuraikan, pertanyaan penelitian yang dia
 %-----------------------------------------------------------------------------%
 Berdasarkan pertanyaan penelitian yang telah dirumuskan, tujuan penelitian ini adalah:
 \begin{enumerate}
-	\item Menganalisis keterkaitan antara komposisi tim lintas situs dan kemunculan \f{effort} tambahan yang tidak terestimasi pada proyek pengembangan perangkat lunak di perusahaan XYZ berdasarkan data historis tiket Jira.
+	\item Menganalisis keterkaitan antara komposisi tim lintas situs dan kemunculan \f{effort} tambahan di luar estimasi awal pada proyek pengembangan perangkat lunak di perusahaan XYZ berdasarkan data historis tiket Jira.
 	\item Merumuskan rekomendasi perbaikan praktik \f{effort estimation} pada perencanaan kapasitas tim di perusahaan XYZ berdasarkan hubungan yang ditemukan, dengan validasi melalui data wawancara.
 \end{enumerate}
 % Catatan konversi: di naskah asli, baris "Gambar 1.1 Analisis Akar Masalah" berada di posisi ini;
@@ -177,7 +176,7 @@ Adapun manfaat dari penelitian ini adalah sebagai berikut:
 \begin{enumerate}
 	\item Manfaat Teoretis (bagi akademisi)
 	\begin{enumerate}[label=\alph*.]
-		\item Memberikan kontribusi pada literatur manajemen proyek perangkat lunak, khususnya pemahaman empiris mengenai keterkaitan antara komposisi tim lintas situs dan kemunculan \f{effort} tambahan yang tidak terestimasi pada proyek GSD, dengan konteks Asia Tenggara yang masih jarang dikaji.
+		\item Memberikan kontribusi pada literatur manajemen proyek perangkat lunak, khususnya pemahaman empiris mengenai keterkaitan antara komposisi tim lintas situs dan kemunculan \f{effort} tambahan di luar estimasi awal pada proyek GSD, dengan konteks Asia Tenggara yang masih jarang dikaji.
 		\item Menjadi rujukan bagi penelitian selanjutnya mengenai penyelarasan perencanaan kapasitas dan alokasi tugas pada tim GSD.
 	\end{enumerate}
 	\item Manfaat Praktis (bagi perusahaan XYZ)
