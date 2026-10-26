@@ -1,0 +1,85 @@
+% !BIB program = biber
+%
+% Karya Akhir, Magister Teknologi Informasi, Fakultas Ilmu Komputer UI.
+% Kompilasi: latexmk -pdf -interaction=nonstopmode thesis.tex
+% (latexmkrc sudah menyetel biber dan makeglossaries-lite).
+%
+% Kelas dokumen: uithesis v3.0.0 (https://gitlab.com/ichlaffterlalu/latex-ta-ui).
+% Opsi kelas (case-sensitive):
+% format=monograph|journal, type=Skripsi|Tesis|Disertasi|..., jenjang=Sarjana|Magister|Doktor,
+% lang=indonesian|english, print=twoside|oneside, citation=apa|ieee|..., spacing=calibrated|semantic.
+%
+% print=oneside dipakai selama tahap proposal (PDF). Ganti ke print=twoside untuk versi cetak final.
+\documentclass[monograph, print=oneside, type=Tesis, jenjang=Magister, lang=indonesian, citation=apa]{uithesis}
+% Catatan: \UseRawInputEncoding dari template sengaja TIDAK dipakai, karena biber menulis nama
+% penulis beraksen (Börstler, Šmite, Ågren) sebagai UTF-8 ke .bbl dan perlu didekode oleh inputenc.
+
+% Metadata dan konfigurasi dokumen (judul, penulis, pembimbing, nama bab, dll.).
+\input{config/settings}
+
+% Entri glossary/akronim (opsional; saat ini kosong).
+\input{config/glossary}
+
+% Berkas .bib (tanpa ekstensi).
+\bibliography{config/references}
+
+
+\begin{document}
+
+% Abstrak Bahasa Indonesia (wajib).
+\begin{abstrakID}
+\todo{Abstrak belum ditulis. Terdiri dari tiga bagian: permasalahan; teori, metode, atau data untuk menyelesaikan masalah tersebut; hasil yang diperoleh.}
+\end{abstrakID}
+\katakunci{\f{effort estimation}, \f{global software development}, komposisi tim lintas situs, studi kasus, metode campuran}
+
+
+% Abstract in English (wajib).
+\begin{abstractEN}
+\todo{Abstract not written yet. An abstract consists of three parts: problem definition; theories, methods, or data employed to solve the problem(s); findings or results.}
+\end{abstractEN}
+\keywords{effort estimation, global software development, cross-site team composition, case study, mixed methods}
+
+
+% Kata pengantar.
+\begin{kataPengantar}
+Segala puji bagi Allah Subhaanahu wata'ala karena berkat rahmat-Nya kepada penulis sehingga berhasil menyelesaikan Karya Akhir dengan judul ``\judul''.
+Adapun penulisan karya akhir ini disusun untuk melengkapi salah satu syarat untuk memperoleh gelar Magister Teknologi Informasi pada Universitas Indonesia.
+
+Peneliti menyadari bahwa penelitian ini tidak akan berjalan dengan lancar tanpa bantuan dan bimbingan dari berbagai pihak, untuk itu peneliti mengucapkan terima kasih sebesar-besarnya kepada:
+\begin{enumerate}[topsep=0pt,itemsep=-1ex,partopsep=1ex,parsep=1ex]
+	\item Ibu Betty yang telah membimbing selama penelitian dengan penuh kesabaran.
+	\item Orang tua yang telah selalu tulus memberikan doa dan selalu sabar dalam memberikan dorongan untuk menyelesaikan penyusunan Karya Akhir ini.
+	\item Istri yang selalu mendukung dan memahami kesibukan peneliti dan selalu mendoakan untuk kelancaran selama penelitian Karya Akhir ini.
+	\item Seluruh teman-teman selama perkuliahan di Program Studi Magister Teknologi Informasi di Universitas Indonesia yang memberi dukungan dalam penyelesaian Karya Akhir ini.
+\end{enumerate}
+
+Akhir kata semoga Karya Akhir ini dapat bermanfaat bagi peneliti dan bagi pengembangan ilmu pengetahuan.
+\end{kataPengantar}
+
+% Halaman pernyataan penggunaan AI (opsional; isi default dari kelas dipakai jika blok ini dikomentari).
+% \begin{pernyataanAI}
+% ...
+% \end{pernyataanAI}
+
+
+% Halaman depan otomatis: sampul, halaman judul, orisinalitas, pengesahan, abstrak, daftar isi/gambar/tabel.
+\makefrontmatter
+
+
+% Isi bab.
+\include{src/01-body/bab1}
+\include{src/01-body/bab2}
+\include{src/01-body/bab3}
+\include{src/01-body/bab4}
+\include{src/01-body/bab5}
+
+
+% Daftar pustaka.
+\makebibliography
+
+
+% Lampiran.
+\appendix
+\include{src/99-backMatter/lampiran}
+
+\end{document}

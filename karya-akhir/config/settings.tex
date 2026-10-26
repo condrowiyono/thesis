@@ -1,0 +1,74 @@
+% Konfigurasi utama dokumen.
+% Semua perintah di sini diletakkan di preamble (sebelum \begin{document}).
+
+%==============================================================================%
+%  INFORMASI KARYA TULIS
+%==============================================================================%
+
+% Judul (wajib).
+\judul{Rancangan Metode \textit{Effort Estimation} pada Pengembangan Perangkat Lunak Global: Studi Kasus Perusahaan Dompet Digital XYZ}
+% TODO: konfirmasi terjemahan judul (naskah DOCX belum memuat judul bahasa Inggris).
+\judulInggris{Designing an Effort Estimation Method for Global Software Development: A Case Study of Digital Wallet Company XYZ}
+\kampusMerdekaType{}                             % Khusus Kampus Merdeka (kosongkan jika tidak dipakai).
+
+% Deklarasi penggunaan AI (kosongkan jika tidak dipakai).
+% Kelas menyediakan halaman "Pernyataan Penggunaan Kecerdasan Artifisial" jika diisi.
+\aiplatform{}   % contoh: ChatGPT, GitHub Copilot, Claude
+\tujuanai{}     % contoh: membantu penyuntingan bahasa dan konversi format naskah
+
+%==============================================================================%
+%  INFORMASI PIHAK TERKAIT DAN BIODATA LAIN
+%==============================================================================%
+
+% Penulis (wajib).
+\penulis{Condro Wiyono}
+\npm{0000000000}                                  % TODO: isi NPM.
+\programStudi{Magister Teknologi Informasi}{Master of Information Technology}
+
+% Penanggung jawab mitra (hanya untuk Kampus Merdeka).
+\mitra{}{}
+
+% Dosen pembimbing (wajib).
+\pembimbing{Nama Pembimbing}                      % TODO: nama lengkap dan gelar Ibu Betty.
+
+% Dosen penguji (minimal sesuai ketentuan prodi).
+\penguji{Nama Penguji Pertama}                    % TODO: isi setelah dewan penguji ditetapkan.
+\penguji{Nama Penguji Kedua}
+%\penguji{Nama Penguji Ketiga}
+
+\fakultas{Fakultas Ilmu Komputer}{Faculty of Computer Science}
+\gelar{Magister Teknologi Informasi (M.T.I.)}
+
+\bulanTahun{Oktober 2026}                         % Bulan dan tahun pengajuan proposal; ganti saat final.
+\tahunAkademik{2026/2027}
+\tanggalSiapSidang{Tanggal Bulan Tahun}           % TODO: tanggal laporan diserahkan ke penguji/sekretariat.
+\tanggalLulus{Tanggal Bulan Tahun}                % TODO: tanggal kelulusan dari sidang.
+\kota{Jakarta}
+
+%==============================================================================%
+%  KONFIGURASI TEKNIS DOKUMEN
+%==============================================================================%
+
+% Nama tipe karya tulis pada sampul dan halaman depan (MTI Fasilkom UI: "Karya Akhir").
+\namaTipeTesis{Karya Akhir}{Final Project}
+
+% Konfigurasi BibLaTeX lanjutan (opsional); preset citation=apa sudah dipakai di thesis.tex.
+%\setuibiblatexoptions{sorting=nyt}
+
+% Istilah sitasi dalam bahasa Indonesia ("dkk." dan "dan").
+\DefineBibliographyStrings{british}{%
+  andothers = {dkk\adddot},%
+  and       = {dan},%
+}
+
+% Batas minimum entri agar halaman daftar (gambar, tabel, kode program, dll.) tidak muncul
+% jika kosong atau terlalu sedikit (0 = selalu tampil).
+\minimumListEntries{1}
+
+
+% Judul bab (dipakai oleh \chapter{\babSatu} dst. di src/01-body/).
+\Var{\babSatu}{Pendahuluan}
+\Var{\babDua}{Studi Literatur}
+\Var{\babTiga}{Metodologi Penelitian}
+\Var{\babEmpat}{Hasil dan Pembahasan}
+\Var{\babLima}{Kesimpulan dan Saran}

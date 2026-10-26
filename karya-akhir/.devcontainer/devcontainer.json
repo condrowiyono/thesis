@@ -1,0 +1,98 @@
+// Dev container for thesis writing using the uithesis template.
+// This environment is for students working on thesis content, not for
+// developing or modifying uithesis.cls itself.
+//
+// Based on: https://github.com/sanjib-sen/WebLaTex
+{
+	"name": "uithesis — Thesis Writing",
+	"image": "qmcgaw/latexdevcontainer:latest-full",
+	"remoteUser": "root",
+	"features": {},
+	// Generate uithesis.cls on container start if it is not already present.
+	// Students who download the release ZIP already have uithesis.cls; this
+	// step is a no-op for them.
+	"postCreateCommand": "[ -f uithesis.cls ] || (echo 'uithesis.cls not found. Run: tex uithesis.ins from the repo root, then copy uithesis.cls here.' && exit 0)",
+	"customizations": {
+		"vscode": {
+			"settings": {
+				"latex-workshop.latex.clean.fileTypes": [
+					"*.aux",
+					"*.acn",
+					"*.acr",
+					"*.alg",
+					"*.bbl",
+					"*.bcf",
+					"*.blg",
+					"*.dvi",
+					"*.err",
+					"*.fdb_latexmk",
+					"*.fls",
+					"*.glg",
+					"*.glo",
+					"*.gls",
+					"*.gz",
+					"*.idx",
+					"*.ind",
+					"*.ist",
+					"*.loe",
+					"*.lof",
+					"*.log",
+					"*.lol",
+					"*.lot",
+					"*.lotr",
+					"*.lox",
+					"*.nav",
+					"*.nlo",
+					"*.out",
+					"*.run.xml",
+					"*.slg",
+					"*.slo",
+					"*.sls",
+					"*.snm",
+					"*.toc",
+					"*.synctex.gz",
+					"*.synctex(busy)",
+					"*.synctex.gz(busy)",
+					"*.vrb",
+					"*.*-SAVE-ERROR",
+					"build-*.txt"
+				],
+				// Compile thesis.tex from the workspace root (which is example/
+				// in the maintainer repo, or the student's repo root).
+				"latex-workshop.latex.rootFile.useSubFile": false,
+				"latex-workshop.latex.outDir": "%DIR%/PDF",
+				"latex-workshop.latex.autoClean.run": "onBuilt",
+				"latex-workshop.latex.build.forceRecipeUsage": false,
+				"latex-workshop.synctex.afterBuild.enabled": true,
+				"latex-workshop.view.pdf.viewer": "tab",
+				"latex-workshop.latex.clean.subfolder.enabled": true,
+				"editor.formatOnSave": true,
+				"latex-workshop.latex.pdfWatch.delay": 500,
+				"latex-workshop.latex.watch.delay": 500,
+				"latex-workshop.codespaces.portforwarding.openDelay": 20000,
+				"grammarly.files.include": [
+					"**/*.tex"
+				],
+				"grammarly.files.exclude": [
+					"**/*.md"
+				],
+				"grammarly.selectors": [
+					{
+						"language": "latex",
+						"scheme": "file"
+					}
+				]
+			},
+			"extensions": [
+				"James-Yu.latex-workshop",
+				"eamodio.gitlens",
+				// Remove the following line if you do not want Live-Collaboration Feature
+				"ms-vsliveshare.vsliveshare",
+				// Remove the following line if you do not want Grammarly
+				"znck.grammarly",
+				// Remove the following line if you do not want integration with Zotero Reference Manager
+				"bnavetta.zoterolatex"
+			]
+		}
+	}
+}

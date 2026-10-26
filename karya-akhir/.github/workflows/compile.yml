@@ -1,0 +1,34 @@
+name: Compile thesis
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  compile:
+    name: LaTeX → PDF
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Compile thesis
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: thesis.tex
+          work_in_root_file_dir: true
+          latexmk_shell_escape: false
+          extra_fonts: ""
+          pre_compile: |
+            if [ ! -f uithesis.cls ] && ! kpsewhich uithesis.cls > /dev/null 2>&1; then
+              tlmgr install uithesis
+            fi
+          args: -bibtex -pdf -interaction=nonstopmode -time
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: thesis-${{ github.sha }}
+          path: thesis.pdf
+          retention-days: 30

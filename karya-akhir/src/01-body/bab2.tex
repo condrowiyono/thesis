@@ -1,0 +1,412 @@
+%-----------------------------------------------------------------------------%
+\chapter{\babDua}
+\label{bab:2}
+%-----------------------------------------------------------------------------%
+Bab ini memaparkan teori-teori yang mendasari penelitian, metodologi pemilihan literatur melalui \f{Systematic Literature Review} (SLR), penelitian-penelitian sebelumnya yang relevan, serta kerangka teoretis yang menjadi pijakan rancangan penelitian pada Bab~\ref{bab:3}.
+
+
+%-----------------------------------------------------------------------------%
+\section{Teori Terkait}
+\label{sec:teoriTerkait}
+%-----------------------------------------------------------------------------%
+
+%-----------------------------------------------------------------------------%
+\subsection{Effort Estimation pada Pengembangan Perangkat Lunak}
+\label{sec:effortEstimation}
+%-----------------------------------------------------------------------------%
+\f{Software effort estimation} (SEE) merupakan proses memperkirakan jumlah usaha, lazim dinyatakan dalam satuan orang-bulan (\f{person-month}), orang-hari (\f{person-day}), atau orang-jam (\f{person-hour}), yang diperlukan untuk menyelesaikan suatu proyek perangkat lunak. \textcite{boehm1981} mendefinisikan estimasi sebagai komponen inti dari ekonomi rekayasa perangkat lunak yang menghubungkan ukuran produk dengan sumber daya yang dibutuhkan melalui fungsi matematis. Estimasi yang akurat merupakan prasyarat perencanaan kapasitas tim, penetapan anggaran, dan penjadwalan yang realistis.
+
+\textcite{jorgensen2007}, melalui tinjauan sistematis terhadap 304 studi, mengklasifikasikan metode SEE ke dalam lima kategori utama. Pertama, model algoritmik atau parametrik yang membangun persamaan matematis antara ukuran perangkat lunak dan \f{effort} berdasarkan data historis; contoh utamanya adalah COCOMO II \parencite{boehm2009} dan \f{Function Point Analysis} \parencite{albrecht1979}. Kedua, \f{expert judgment}, yaitu estimasi yang dihasilkan melalui penilaian pakar berdasarkan pengalaman dan wawasan domain; \textcite{jorgensen2004} menunjukkan bahwa metode ini tetap paling banyak digunakan di industri dan tidak ada bukti konklusif bahwa model formal secara konsisten mengungguli pakar yang terlatih. Ketiga, metode berbasis analogi (\f{case-based reasoning}) yang mengestimasi proyek baru dengan mengacu pada proyek historis yang paling mirip. Keempat, model berbasis \f{machine learning} seperti \f{artificial neural networks} dan \f{support vector machines}. Kelima, pendekatan \f{hybrid} yang menggabungkan dua atau lebih teknik. Tabel~\ref{tab:taksonomiEstimasi} merangkum taksonomi metode tersebut.
+
+% (konversi) Sumber tabel di naskah asli berbentuk kurung "(Eduardo Carbonera dkk., 2020; Jorgensen & Shepperd, 2007)"; ditulis dengan \textcite sesuai spesifikasi.
+\begin{table}[htbp]
+	\centering
+	\caption{Taksonomi Metode Estimasi Upaya Perangkat Lunak}
+	\label{tab:taksonomiEstimasi}
+	\begin{tabular}{|P{0.21\linewidth}|P{0.19\linewidth}|P{0.22\linewidth}|P{0.24\linewidth}|}
+		\hline
+		\bo{Kategori} & \bo{Metode} & \bo{Keunggulan} & \bo{Keterbatasan} \\
+		\hline
+		Algoritmik/\allowbreak{}Parametrik & COCOMO II, Function Points, COSMIC & \f{Repeatable}, terdokumentasi, dapat dikalibrasi & Membutuhkan data historis; asumsi konstan tidak selalu berlaku di GSD \\
+		\hline
+		\f{Expert Judgment} & Wideband Delphi, Planning Poker & Fleksibel, menangkap konteks lokal & Subjektif, bergantung pada ketersediaan pakar \\
+		\hline
+		Berbasis Analogi & \f{Case-Based Reasoning} (CBR) & Baik jika tersedia proyek historis yang mirip & Perlu basis data kasus yang kaya dan terstandar \\
+		\hline
+		\f{Machine Learning} & ANN, SVM, Random Forest & Menangkap pola non-linear, skalabel & Membutuhkan volume data besar; interpretabilitas rendah \\
+		\hline
+		\f{Hybrid} & COCOMO-II Amplified, COCOMO-ANN & Menggabungkan kekuatan model struktural dan adaptif & Kompleksitas desain dan validasi lebih tinggi \\
+		\hline
+	\end{tabular}
+	\par\noindent\small Sumber: Diadaptasi dari \textcite{carbonera2020} dan \textcite{jorgensen2007}.
+\end{table}
+
+Tantangan mendasar dalam SEE adalah ketidakakuratan estimasi. \textcite{jorgensen2004} mendokumentasikan bahwa \f{overrun} sebesar 30 sampai 40\% dari estimasi awal merupakan hal yang umum di industri. Faktor penyebabnya mencakup ketidakpastian kebutuhan di awal proyek, perubahan lingkup di tengah pengembangan, kurangnya data historis yang relevan, serta kegagalan model dalam menangkap variabel kontekstual. Keterbatasan terakhir menjadi motivasi utama penelitian ini: model estimasi yang ada umumnya dirancang untuk konteks tim satu lokasi sehingga belum secara memadai mengakomodasi faktor yang khas pada lingkungan GSD.
+
+%-----------------------------------------------------------------------------%
+\subsection{Global Software Development dan Tantangannya}
+\label{sec:gsdTantangan}
+%-----------------------------------------------------------------------------%
+\f{Global Software Development} (GSD) merujuk pada praktik pengembangan perangkat lunak yang melibatkan tim yang tersebar secara geografis di dua atau lebih lokasi, sering kali lintas batas negara dan zona waktu. \textcite{herbslebmoitra2001}, dalam salah satu definisi yang paling banyak diacu, menggambarkan GSD sebagai aktivitas pengembangan yang bersifat multi-situs, multikultural, dan terdistribusi secara global. \textcite{carmel1999} lebih awal mengidentifikasi tiga motif utama GSD, yaitu pengurangan biaya tenaga kerja, akses ke talenta global, dan pemanfaatan perbedaan zona waktu untuk pengembangan 24 jam (\f{follow-the-sun}).
+
+\textcite{smite2014} memberikan taksonomi yang lebih presisi: GSD mencakup semua skenario ketika tim pengembang berlokasi pada setidaknya dua situs yang terpisah. Terminologi yang umum digunakan mencakup \f{offshore} (situs di negara dengan zona waktu yang berbeda signifikan), \f{nearshore} (situs di negara tetangga atau zona waktu berdekatan), \f{onshore} (situs di negara yang sama), \f{outsourcing} (pengembangan oleh pihak eksternal), dan \f{insourcing} (pengembangan oleh entitas internal).
+
+Meskipun menawarkan sejumlah keuntungan strategis, GSD membawa serangkaian tantangan yang berdampak pada produktivitas dan akurasi estimasi. \textcite{herbsleb2001} membuktikan secara empiris bahwa pekerjaan yang terdistribusi membutuhkan waktu sekitar 2,5 kali lebih lama dibandingkan pekerjaan sejenis yang dikerjakan tim satu lokasi, meskipun tim telah menggunakan kakas kolaborasi terbaik yang tersedia. Temuan ini menunjukkan bahwa jarak fisik bukan sekadar ketidaknyamanan logistik, melainkan pengganda \f{overhead} yang nyata dan terukur. Studi yang sama mengklasifikasikan tantangan GSD ke dalam tiga dimensi fundamental: komunikasi (pertukaran informasi informal, hilangnya konteks non-verbal, hambatan bahasa), koordinasi (pengelolaan ketergantungan antar tugas lintas situs, sinkronisasi jadwal, alokasi pekerjaan), dan kontrol (keseragaman proses, standar kualitas, dan akuntabilitas). \textcite{agren2022} serta \textcite{calefato2021} menegaskan bahwa tantangan tersebut tetap relevan pada era pascapandemi COVID-19; perbedaan bahasa tubuh, hilangnya informasi melalui media digital, dan sulitnya koordinasi informal masih menjadi hambatan yang berarti meskipun kakas kolaborasi modern telah diadopsi.
+
+Dalam konteks organisasi yang mengadopsi metodologi campuran antara pendekatan berbasis proyek dan \f{Scrum}, tantangan GSD semakin kompleks. \textcite{britto2015} menemukan bahwa meskipun teknik estimasi \f{agile} seperti \f{Planning Poker} dan \f{story points} tetap digunakan pada tim terdistribusi, faktor \f{overhead} GSD seperti keterlambatan komunikasi, perbedaan zona waktu, dan hambatan budaya harus diperhitungkan sebagai faktor tambahan untuk menghindari \f{underestimation} yang signifikan. \textcite{usman2016} mengonfirmasi bahwa distribusi tim merupakan pendorong biaya (\f{cost driver}) yang nyata karena meningkatkan \f{effort} komunikasi antar anggota tim, baik dalam perencanaan \f{sprint} maupun perencanaan kapasitas triwulanan. Tabel~\ref{tab:dimensiTantanganGsd} merangkum dimensi tantangan GSD beserta contoh manifestasinya pada studi kasus.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Dimensi Tantangan dalam Global Software Development}
+	\label{tab:dimensiTantanganGsd}
+	\begin{tabular}{|P{0.25\linewidth}|P{0.67\linewidth}|}
+		\hline
+		\bo{Dimensi} & \bo{Dampak pada Estimasi} \\
+		\hline
+		Komunikasi & Klarifikasi kebutuhan membutuhkan iterasi tambahan; asumsi yang keliru tidak segera terdeteksi \\
+		\hline
+		Koordinasi & \f{Overhead} pengerjaan ulang akibat ketergantungan tugas yang tidak terdefinisi \\
+		\hline
+		Zona Waktu & Keterlambatan keputusan menambah waktu pengerjaan per tugas \\
+		\hline
+		Budaya & Perbedaan ekspektasi dan gaya kerja memengaruhi kecepatan dan produktivitas \\
+		\hline
+		Pengetahuan dan Kepercayaan & Ketergantungan pada individu kunci dan risiko \f{single point of failure} \\
+		\hline
+	\end{tabular}
+	\par\noindent\small Sumber: Diadaptasi dari \textcite{mockus2001} dan \textcite{alqahtani2024}.
+\end{table}
+
+%-----------------------------------------------------------------------------%
+\subsection{Faktor Keberhasilan Manajemen Proyek GSD}
+\label{sec:faktorKeberhasilanGsd}
+%-----------------------------------------------------------------------------%
+Manajemen proyek perangkat lunak dalam konteks GSD menghadapi tantangan yang berbeda secara kualitatif maupun kuantitatif dari proyek satu lokasi. \textcite{ebert2001}, berdasarkan pengalaman Philips pada lebih dari 200 proyek terdistribusi selama satu dekade, mengidentifikasi empat area kritis manajemen GSD: koordinasi tim dan komunikasi, pengelolaan kebutuhan dan arsitektur, integrasi kode lintas situs, serta manajemen konfigurasi. Setiap area membawa \f{overhead} yang tidak tertangkap oleh model estimasi konvensional.
+
+\textcite{saleem2019} menginventarisasi \f{critical success factors} (CSF) manajemen proyek GSD dan menemukan bahwa faktor terkait manusia, seperti komunikasi, kepercayaan, dan pemahaman budaya, secara konsisten menempati prioritas tertinggi dibandingkan faktor proses atau teknologi. Temuan ini mengindikasikan bahwa sebagian besar \f{overhead} GSD bersumber dari dinamika sosial yang sulit dikuantifikasi secara langsung tetapi berdampak nyata pada produktivitas dan akurasi estimasi.
+
+Studi yang paling komprehensif dalam konteks penelitian ini adalah \textcite{alqahtani2024}, yang mengidentifikasi dan memprioritaskan faktor keberhasilan manajemen proyek perangkat lunak dalam GSD menggunakan \f{Fuzzy Analytic Hierarchy Process} (FAHP). Studi tersebut merumuskan 20 CSF yang terorganisasi dalam lima dimensi utama beserta bobot kepentingan relatifnya. Kerangka lima dimensi ini digunakan dalam penelitian ini sebagai kandidat mekanisme yang menghubungkan komposisi tim lintas situs dengan kemunculan \f{effort} tambahan (lihat Subbab~\ref{sec:modelAnalisis}). Dimensi manajemen proyek relevan secara khusus karena studi tersebut mengonfirmasi bahwa kelemahan metode estimasi merupakan salah satu faktor kegagalan yang berarti dalam proyek GSD, dan model estimasi yang ada belum dirancang untuk mengakomodasi variabilitas \f{overhead} lintas dimensi komunikasi, koordinasi, budaya, zona waktu, dan pengetahuan. \textcite{souidi2024} memperkuat temuan tersebut melalui pemetaan sistematis praktik perencanaan dan pengelolaan tenggat dalam GSD; sebagian besar metode perencanaan yang ada tidak secara eksplisit mengintegrasikan variabilitas \f{overhead} GSD ke dalam kalkulasi kapasitas, sehingga target yang ditetapkan secara sistematis tidak mencerminkan waktu dan usaha nyata yang diperlukan. Tabel~\ref{tab:limaDimensiCsf} merangkum kelima dimensi tersebut beserta implikasinya pada \f{effort estimation}.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Lima Dimensi Faktor Keberhasilan PM-GSD}
+	\label{tab:limaDimensiCsf}
+	\begin{tabular}{|P{0.16\linewidth}|P{0.24\linewidth}|P{0.11\linewidth}|P{0.35\linewidth}|}
+		\hline
+		\bo{Dimensi} & \bo{CSF Utama} & \bo{Prioritas (FAHP)} & \bo{Implikasi pada Estimasi Upaya} \\
+		\hline
+		1. Komunikasi & Efektivitas komunikasi lintas budaya, kakas, bahasa & Tertinggi & Hambatan komunikasi menambah waktu klarifikasi dan iterasi \\
+		\hline
+		2. Koordinasi & Manajemen interdependensi tugas, alokasi tim & Tinggi & Misalokasi dan ketergantungan yang tidak terdefinisi mengakibatkan \f{carry-over} \\
+		\hline
+		3. SDM & Manajemen tim virtual, pelatihan lintas budaya & Sedang & Kapabilitas tim yang tidak merata antar situs memengaruhi \f{effort} aktual \\
+		\hline
+		4. Teknologi & Kesesuaian kakas kolaborasi, standardisasi platform & Sedang & Ketidaksesuaian kakas menambah \f{overhead} teknis pada interaksi lintas situs \\
+		\hline
+		5. Manajemen Proyek & Metode estimasi, perencanaan kapasitas, target rilis & Tinggi & Metode estimasi yang tidak memasukkan variabel GSD menghasilkan estimasi sistematis di bawah aktual \\
+		\hline
+	\end{tabular}
+	\par\noindent\small Sumber: \textcite{alqahtani2024}, dirangkum dan disesuaikan untuk konteks penelitian.
+\end{table}
+
+%-----------------------------------------------------------------------------%
+\subsection{Estimasi Berbasis Penilaian Pakar: Delphi, Wideband Delphi, dan Planning Poker}
+\label{sec:estimasiPakar}
+%-----------------------------------------------------------------------------%
+Metode Delphi dikembangkan oleh \textcite{dalkey1963} di RAND Corporation sebagai alternatif terstruktur atas diskusi kelompok tatap muka yang rentan terhadap dominasi individu vokal, gangguan komunikasi non-substantif, dan tekanan konformitas prematur. Karakteristik kuncinya mencakup anonimitas respons, umpan balik iteratif yang dirangkum koordinator, dan agregasi statistik respons kelompok sebagai representasi konsensus. \textcite{boehm1981} bersama John A. Farquhar kemudian mengadaptasinya menjadi Wideband Delphi untuk konteks estimasi biaya perangkat lunak, dengan menambahkan fase diskusi terbuka agar asumsi dan perspektif teknis di balik setiap estimasi dapat tersampaikan. \textcite{mcconnell2006} mendokumentasikan bahwa Wideband Delphi mengurangi kesalahan estimasi pada sekitar dua pertiga kasus dibandingkan estimasi individual. \textcite{grenning2002} memodernisasi pendekatan ini menjadi \f{Planning Poker} dalam konteks \f{agile} menggunakan deret Fibonacci dan mekanisme kartu agar proses estimasi lebih interaktif dan efisien; \textcite{mateen2023} membandingkan keduanya dan menemukan Wideband Delphi menghasilkan akurasi yang lebih baik untuk aplikasi web dan \f{mobile}, meskipun membutuhkan waktu proses lebih panjang.
+
+Dua prinsip dari keluarga metode ini relevan bagi penelitian ini. Pertama, penggabungan estimasi berbasis data historis dengan penilaian pakar meningkatkan akurasi; \textcite{arnuphaptrairong2021} menunjukkan bahwa penyediaan estimasi algoritmik sebagai referensi awal dalam proses Delphi meningkatkan akurasi hasil akhir secara statistik. Kedua, mekanisme konfirmasi terstruktur dengan pakar mengurangi bias interpretasi individual. Kedua prinsip tersebut diadopsi dalam penelitian ini dalam bentuk yang lebih ringan, yaitu triangulasi temuan kuantitatif dengan data wawancara dan konfirmasi ringkas bersama narasumber terkait, bukan panel Wideband Delphi tiga putaran secara penuh, dengan pertimbangan keterbatasan waktu penelitian dan kesulitan menyelaraskan panel pakar lintas tiga negara (lihat Bab~\ref{bab:3}).
+
+%-----------------------------------------------------------------------------%
+\subsection{Koordinasi Lintas Situs: Kongruensi Sosio-Teknis dan Bukti Empiris Terkini}
+\label{sec:koordinasiLintasSitus}
+%-----------------------------------------------------------------------------%
+\textcite{cataldo2008} mengembangkan konsep kongruensi sosio-teknis (\f{socio-technical congruence}), yaitu kesesuaian antara kebutuhan koordinasi yang muncul dari ketergantungan teknis antar komponen perangkat lunak, misalnya modul \f{backend} yang harus terintegrasi dengan modul \f{frontend}, dengan struktur koordinasi aktual yang dimiliki tim pengembang. Studi tersebut menemukan bahwa semakin besar kesenjangan antara kebutuhan koordinasi teknis dan koordinasi aktual, semakin lama waktu penyelesaian tugas, dengan peningkatan waktu penyelesaian hingga 32\%. Teori ini relevan bagi konteks GSD karena tim yang tersebar lintas situs secara struktural lebih rentan mengalami kesenjangan tersebut dibandingkan tim satu lokasi, khususnya pada titik integrasi antar komponen yang dikerjakan oleh situs berbeda.
+
+Teori ini tetap menjadi arus penelitian yang aktif pada satu dekade terakhir. \textcite{sierra2018} memetakan penelitian kongruensi sosio-teknis secara sistematis dan menempatkannya sebagai teknik untuk mengukur dan mengendalikan tingkat koordinasi organisasi, khususnya ketika tim terdistribusi secara geografis; pemetaan tersebut sekaligus mencatat bahwa dari 40 studi yang ditelaah, baru satu yang berfokus pada konteks GSD, sehingga pengujian pada konteks tersebut masih merupakan celah terbuka. Meskipun demikian, bukti empirisnya tidak seragam. \textcite{mauerer2022}, melalui studi longitudinal berskala besar pada 25 proyek sumber terbuka, tidak menemukan hubungan antara kongruensi dan metrik kualitas perangkat lunak berupa cacat dan \f{churn}. Sebaliknya, pada konteks industri, \textcite{kula2022} menemukan melalui studi kasus 185 tim \f{agile} berskala besar di sebuah institusi keuangan multinasional bahwa ketergantungan antar tugas, penghalusan kebutuhan, dan keselarasan organisasi merupakan faktor yang paling dirasakan memengaruhi ketepatan waktu penyampaian, serta jumlah dependensi terbukti membantu menjelaskan deviasi jadwal. Kontras kedua temuan tersebut mengindikasikan bahwa mekanisme koordinasi paling relevan diuji pada konteks industri dengan luaran usaha dan jadwal, bukan pada metrik kualitas kode semata; konteks itulah yang menjadi ranah penelitian ini.
+
+Terkait ukuran dispersi, \textcite{lamersdorf2010} melalui survei praktik alokasi tugas terdistribusi menemukan bahwa jumlah situs semata merupakan pendorong overhead yang relatif lemah dibandingkan faktor kematangan proses dan formalitas deskripsi tugas. Pada arah yang sama, tinjauan sistematis \textcite{nguyenduc2015} terhadap 46 studi empiris menemukan bahwa setiap dimensi dispersi terkait dengan tantangan koordinasi yang berbeda: dispersi geografis cenderung berdampak negatif pada kinerja tim dan kualitas perangkat lunak, sedangkan dampak dispersi temporal tidak konsisten dan bergantung pada jenis kinerja yang diukur. Kedua temuan tersebut memberikan dasar bagi ekspektasi bahwa komposisi tim lintas situs secara umum, bukan semata jumlah situs atau pasangan peran tertentu, lebih relevan sebagai variabel penjelas dibandingkan ukuran dispersi geografis yang sederhana.
+
+
+%-----------------------------------------------------------------------------%
+% TODO (konversi): judul subbab ini di naskah asli tertulis "3.2 Teori Terkait" (duplikat judul 3.1), sedangkan isinya adalah metode SLR; judul diambil dari daftar isi naskah asli: "Tinjauan Penelitian Sebelumnya".
+\section{Tinjauan Penelitian Sebelumnya}
+\label{sec:slr}
+%-----------------------------------------------------------------------------%
+Untuk memastikan kajian pustaka yang komprehensif, sistematis, dan dapat direplikasi, penelitian ini menggunakan Systematic Literature Review (SLR) yang mengacu pada panduan \textcite{kitchenham2007}. SLR merupakan metode berbasis bukti untuk mengidentifikasi, mengevaluasi, dan menafsirkan seluruh penelitian yang tersedia dan relevan terhadap pertanyaan penelitian tertentu \parencite{kitchenham2007}. Pendekatan ini dipilih karena literatur tentang effort estimation dalam konteks GSD tersebar di berbagai basis data dan jurnal ilmiah, sehingga diperlukan protokol yang terstruktur untuk menghindari bias seleksi. Pelaksanaan SLR mencakup tiga tahap, yaitu perencanaan, pelaksanaan, dan pelaporan hasil, yang diuraikan berikut ini.
+
+%-----------------------------------------------------------------------------%
+\subsection{Perencanaan SLR}
+\label{sec:perencanaanSlr}
+%-----------------------------------------------------------------------------%
+Perumusan pertanyaan penelitian SLR menggunakan kerangka PICOC (\f{Population, Intervention, Comparison, Outcome, Context}) sebagaimana direkomendasikan \textcite{kitchenham2007}. Tabel~\ref{tab:picoc} merangkum definisi setiap elemen PICOC yang digunakan.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Kerangka PICOC}
+	\label{tab:picoc}
+	\begin{tabular}{|P{0.18\linewidth}|P{0.74\linewidth}|}
+		\hline
+		\bo{Elemen} & \bo{Definisi} \\
+		\hline
+		Population & Proyek pengembangan perangkat lunak yang dilaksanakan dalam lingkungan global/terdistribusi/multi-situs, termasuk \f{offshore}, \f{nearshore}, \f{distributed agile}, dan \f{distributed virtual teams}. \\
+		\hline
+		Intervention & Pendekatan estimasi \f{effort}/biaya dan/atau praktik manajemen proyek yang bertujuan memperbaiki estimasi, seperti proses estimasi, perencanaan, manajemen kebutuhan, dan mekanisme koordinasi. \\
+		\hline
+		Comparison & Perbandingan antara: (i) konteks kolokasi dan terdistribusi; (ii) teknik estimasi yang berbeda; atau (iii) dengan/tanpa intervensi manajemen proyek tertentu (bersifat opsional). \\
+		\hline
+		Outcome & Kinerja estimasi (akurasi/kesalahan, bias/\f{overrun}), kegunaan keputusan (keandalan perencanaan, penganggaran), dan faktor-faktor yang memengaruhi hasil. \\
+		\hline
+		Context & Lingkungan GSD/GSE lintas industri dan metodologi (\f{agile}, \f{hybrid}, \f{plan-driven}), termasuk manajemen kebutuhan terdistribusi, tata kelola proyek terdistribusi, dan koordinasi multi-situs. \\
+		\hline
+	\end{tabular}
+\end{table}
+
+Berdasarkan kerangka PICOC tersebut, dirumuskan empat pertanyaan penelitian SLR yang bergerak dari deskriptif menuju evaluatif:
+\begin{enumerate}
+	\item RQ1 (deskriptif/pemetaan): Apa saja pendekatan \f{effort estimation} yang digunakan dalam konteks GSD, mencakup metode, titik integrasi dalam proses, serta artefak atau metrik yang digunakan?
+	\item RQ2 (eksplanatori): Faktor pendorong biaya (\f{cost driver}) atau \f{overhead} apa saja yang khas GSD, seperti dispersi geografis serta \f{overhead} koordinasi dan komunikasi, yang dipertimbangkan dalam pendekatan estimasi dan studi empiris yang ada, serta bagaimana faktor tersebut dioperasionalisasikan?
+	\item RQ3 (keterkaitan manajemen proyek): Praktik manajemen proyek apa saja, seperti manajemen perubahan kebutuhan, mekanisme koordinasi, tata kelola, dan alat bantu, yang dilaporkan memengaruhi akurasi atau kegunaan estimasi dalam GSD?
+	\item RQ4 (kekuatan bukti): Bagaimana kualitas dan kekuatan bukti empiris yang mendukung klaim tentang kinerja estimasi dan dampak praktik manajemen proyek terhadap estimasi dalam GSD?
+\end{enumerate}
+
+% TODO (konversi): di naskah asli kalimat berikut diakhiri ":." (titik setelah titik dua); ditranskripsi apa adanya.
+Pencarian literatur dilakukan pada lima basis data akademik yang memiliki cakupan luas di bidang rekayasa perangkat lunak dan sistem informasi, yaitu ACM Digital Library, AIS eLibrary, IEEE Xplore, ScienceDirect, dan Scopus. Pemilihan kelima basis data ini mengikuti rekomendasi \textcite{kitchenham2007} untuk SLR di bidang rekayasa perangkat lunak. Kata kunci disusun berdasarkan elemen \f{Population} dan \f{Intervention} dari kerangka PICOC. Dua kelompok kata kunci dikombinasikan dengan operator Boolean AND untuk membatasi hasil pada studi yang secara eksplisit menghubungkan konteks GSD dengan topik estimasi, sedangkan sinonim di dalam setiap kelompok dihubungkan dengan operator OR. String pencarian yang digunakan adalah sebagai berikut:.
+
+\begin{quote}
+(``coordination'' OR ``collaboration'' OR ``communication'' OR ``distributed software development'' OR ``global software development'' OR ``GSD'' OR ``GSE'' OR ``global software engineering'' OR ``planning'' OR ``monitoring'' OR ``project management'' OR ``software project management'') AND (``cost estimation'' OR ``project cost estimation'' OR ``software cost estimation'' OR ``effort estimation'' OR ``development effort estimation'' OR ``software effort estimation'')
+\end{quote}
+
+String pencarian tersebut diterapkan pada kolom judul, abstrak, dan kata kunci masing-masing basis data, dengan rentang tahun publikasi 2015 hingga 2026 sesuai kriteria inklusi yang ditetapkan pada Subbab~\ref{sec:kriteriaSeleksi}.
+
+%-----------------------------------------------------------------------------%
+\subsection{Kriteria Seleksi dan Penilaian Kualitas}
+\label{sec:kriteriaSeleksi}
+%-----------------------------------------------------------------------------%
+Seleksi dilakukan dalam dua tahap. Tahap pertama adalah penyaringan awal berdasarkan kriteria inklusi dan eksklusi yang diterapkan pada judul dan abstrak. Tahap kedua adalah pembacaan teks lengkap disertai penilaian kualitas (quality assessment) untuk memastikan kecukupan metodologis studi yang diterima.
+
+Artikel diterima apabila memenuhi seluruh kriteria inklusi berikut:
+\begin{enumerate}
+	\item Studi primer berbahasa Inggris yang telah melalui proses \f{peer-review} dan diterbitkan pada jurnal ilmiah atau prosiding konferensi.
+	\item Tahun publikasi dalam rentang 2015 hingga 2026.
+	\item Studi secara eksplisit membahas \f{effort estimation} atau estimasi biaya (\f{cost estimation}) sebagai topik utama, mencakup metode, proses, model, \f{cost drivers}, akurasi, atau manajemen estimasi.
+	\item Konteks studi secara eksplisit berada dalam lingkungan GSD, GSE, \f{distributed}, \f{offshore}, atau \f{multi-site software development}, bukan sekadar ``tim'' secara umum tanpa spesifikasi distribusi geografis.
+	\item Studi melaporkan setidaknya satu dari: metode/proses estimasi, faktor pendorong biaya/\f{overhead}, praktik manajemen proyek yang terkait dengan hasil estimasi, atau metrik evaluasi yang relevan.
+\end{enumerate}
+
+Artikel dikeluarkan apabila memenuhi salah satu kriteria eksklusi berikut:
+\begin{enumerate}
+	\item Informasi tidak mencukupi untuk ekstraksi data, misalnya konteks, metode, atau teks lengkap tidak dapat diakses setelah upaya yang wajar.
+	\item Artikel bukan berbahasa Inggris.
+	\item Literatur abu-abu (\f{gray literature}) yang tidak melalui proses \f{peer-review}, kecuali secara eksplisit dikategorikan sebagai referensi latar belakang.
+	\item Konteks studi bukan GSD/terdistribusi/\f{offshore}, yaitu hanya mencakup tim kolokasi tanpa perbandingan dengan konteks terdistribusi.
+	\item \f{Effort estimation}/biaya hanya disebut secara selintas dan bukan fokus utama penelitian.
+	\item Bukan studi pengembangan perangkat lunak, misalnya estimasi konstruksi generik tanpa relevansi dengan perangkat lunak.
+\end{enumerate}
+
+% TODO (konversi): kalimat berikut di naskah asli tidak diakhiri tanda titik; ditranskripsi apa adanya.
+Studi yang lolos penyaringan kriteria inklusi/eksklusi selanjutnya dinilai kualitasnya menggunakan daftar periksa sepuluh pertanyaan. Setiap pertanyaan dinilai dengan skor 2 (terpenuhi secara jelas dengan bukti), 1 (terpenuhi sebagian), atau 0 (tidak terpenuhi/tidak jelas), sehingga skor maksimum per studi adalah 20. Tabel~\ref{tab:qaChecklist} menyajikan daftar pertanyaan penilaian kualitas beserta dimensi yang dievaluasi
+
+\UIlongtablecaption{Daftar Pertanyaan Penilaian Kualitas}
+\UIlongtablelabel{tab:qaChecklist}
+\UIlongtablecols{3}
+\UIlongtablefirsthead{%
+	\hline
+	\bo{No.} & \bo{Pertanyaan Penilaian Kualitas} & \bo{Dimensi} \\
+	\hline}
+\UIlongtablehead{%
+	\hline
+	\bo{No.} & \bo{Pertanyaan Penilaian Kualitas} & \bo{Dimensi} \\
+	\hline}
+\UIlongtabletail{\hline}
+\UIlongtablelasttail{\hline}
+\begin{UIlongtable}{|P{0.08\linewidth}|P{0.60\linewidth}|P{0.22\linewidth}|}
+	QA1 & Apakah kesimpulan studi konsisten dengan hasil yang dilaporkan (tidak ada klaim berlebihan)? & Validitas internal \\ \hline
+	QA2 & Apakah studi cukup dapat direproduksi (tersedia instrumen, item survei, parameter model, kode/data)? & Reprodusibilitas \\ \hline
+	QA3 & Apakah hasil dilaporkan dengan cara yang mendukung sintesis (metrik, arah efek, tema kualitatif beserta bukti)? & Kelengkapan pelaporan \\ \hline
+	QA4 & Apakah sampel sesuai (ukuran, seleksi, unit analisis) dan dibenarkan? & Kualitas sampel \\ \hline
+	QA5 & Apakah ancaman terhadap validitas dibahas (\f{construct/internal/external/reliability}) beserta mitigasinya? & Validitas \\ \hline
+	QA6 & Apakah sumber data dan metode analisis transparan (sampel, pengumpulan, pengodean/statistik)? & Transparansi metode \\ \hline
+	QA7 & Apakah \f{cost drivers}/\f{overhead factors} didefinisikan dan dioperasionalisasikan (diukur atau dikodekan secara sistematis)? & Operasionalisasi \\ \hline
+	QA8 & Apakah konteks GSD dijelaskan secara jelas (jumlah situs, tipe distribusi, zona waktu/budaya jika relevan)? & Konteks GSD \\ \hline
+	QA9 & Apakah tujuan/pertanyaan penelitian dinyatakan dengan jelas dan selaras dengan metode yang digunakan? & Keselarasan tujuan \\ \hline
+	QA10 & Apakah metode/proses estimasi dijelaskan secara jelas (input, output, langkah, artefak)? & Kejelasan metode \\
+\end{UIlongtable}
+
+%-----------------------------------------------------------------------------%
+\subsection{Hasil Pelaksanaan SLR}
+\label{sec:hasilSlr}
+%-----------------------------------------------------------------------------%
+Pencarian awal pada lima basis data menghasilkan 398 studi yang diimpor ke dalam alat manajemen tinjauan Parsifal. Tabel~\ref{tab:jumlahStudi} merinci jumlah studi yang diimpor dari setiap basis data.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Jumlah Studi yang Diimpor dari Setiap Basis Data}
+	\label{tab:jumlahStudi}
+	\begin{tabular}{|P{0.40\linewidth}|E{0.30\linewidth}|}
+		\hline
+		\bo{Basis Data} & \bo{Jumlah Studi Diimpor} \\
+		\hline
+		ACM Digital Library & 105 \\
+		\hline
+		AIS eLibrary & 176 \\
+		\hline
+		IEEE Xplore & 14 \\
+		\hline
+		ScienceDirect & 80 \\
+		\hline
+		Scopus & 23 \\
+		\hline
+		\bo{Total} & \bo{398} \\
+		\hline
+	\end{tabular}
+\end{table}
+
+Selanjutnya dilakukan penghapusan duplikat, penyaringan judul dan abstrak berdasarkan kriteria inklusi/eksklusi, pembacaan teks lengkap, serta penilaian kualitas. Tabel~\ref{tab:alurSeleksi} merangkum alur seleksi studi secara keseluruhan.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Alur Seleksi Literatur}
+	\label{tab:alurSeleksi}
+	\begin{tabular}{|P{0.42\linewidth}|E{0.15\linewidth}|P{0.33\linewidth}|}
+		\hline
+		\bo{Tahap Seleksi} & \bo{Jumlah Studi} & \bo{Keterangan} \\
+		\hline
+		Total studi diimpor dari 5 basis data & 398 & Sebelum deduplikasi \\
+		\hline
+		Studi duplikat dihapus & 5 & Diidentifikasi manual \\
+		\hline
+		Studi setelah deduplikasi & 393 & Masuk penyaringan awal \\
+		\hline
+		Dikecualikan berdasarkan judul dan abstrak & 363 & Kriteria inklusi/eksklusi \\
+		\hline
+		Studi masuk penilaian teks lengkap & 30 & Pembacaan penuh \\
+		\hline
+		Dikecualikan pada tahap teks lengkap & 25 & Tidak relevan/tidak memadai \\
+		\hline
+		\bo{Studi diterima untuk sintesis} & \bo{5} & Skor QA $\geq$ 10/20 \\
+		\hline
+	\end{tabular}
+\end{table}
+
+% TODO (konversi): kalimat terakhir paragraf berikut di naskah asli tidak diakhiri tanda titik; ditranskripsi apa adanya.
+Lima studi primer yang diterima untuk sintesis dibahas satu per satu pada Subbab~\ref{sec:penelitianSebelumnya}. Selain kelima studi tersebut, sejumlah studi yang tersaring pada tahap teks lengkap tetap digunakan sebagai referensi latar belakang teori pada Subbab~\ref{sec:teoriTerkait} karena relevan terhadap konstruk penelitian meskipun tidak memenuhi seluruh kriteria sintesis
+
+
+%-----------------------------------------------------------------------------%
+\section{Penelitian Sebelumnya}
+\label{sec:penelitianSebelumnya}
+%-----------------------------------------------------------------------------%
+Subbab ini membahas lima penelitian sebelumnya yang diterima melalui proses SLR, masing-masing ditutup dengan pernyataan relevansinya terhadap penelitian ini.
+
+% TODO (konversi): di naskah asli hanya judul PS1 dan PS3 yang diawali awalan "PSn - "; judul PS2, PS4, dan PS5 tidak. Ditranskripsi apa adanya.
+%-----------------------------------------------------------------------------%
+\subsection{PS1 - On the Accuracy of Effort Estimations based on COSMIC Functional Size Measurement: A Case Study (Ersoy dkk., 2024)}
+\label{sec:ps1}
+%-----------------------------------------------------------------------------%
+Penelitian ini merupakan studi kasus industri di perusahaan FinTech Paycell (bagian dari Turkcell Group, Turki) untuk mengevaluasi akurasi effort estimation yang didasarkan pada pengukuran COSMIC Function Point (CFP). CFP dihitung dari fase desain arsitektur, jauh sebelum implementasi dimulai, menggunakan empat jenis pergerakan data: Entry, Exit, Read, dan Write. Data dikumpulkan selama 12 bulan dari sistem manajemen tugas Jira, mencakup 330 tugas yang dikerjakan 26 pengembang pada tiga platform: backend (Java), Android (Kotlin/Java), dan iOS (Objective-C/Swift).
+
+Studi ini merumuskan tiga pertanyaan penelitian: apakah CFP merupakan proksi yang andal untuk \f{effort estimation}; bagaimana tingkat senioritas pengembang memengaruhi \f{effort}; dan bagaimana platform target memengaruhi \f{effort}. Korelasi Pearson digunakan untuk mengukur hubungan antara CFP dan \f{effort} aktual, sedangkan uji Kruskal-Wallis diterapkan untuk menguji signifikansi perbedaan antar platform. Hasilnya menunjukkan korelasi yang kuat dan signifikan antara CFP dan \f{effort} aktual pada ketiga platform (\f{backend}: $r = 0{,}82$; Android: $r = 0{,}76$; iOS: $r = 0{,}75$; $p < 0{,}00001$). \f{Effort} per unit CFP berbeda signifikan antar platform, dan terdapat kecenderungan penurunan \f{effort} seiring meningkatnya senioritas meskipun signifikansi statistiknya tidak dapat dikonfirmasi karena keterbatasan sampel. Relevansi bagi penelitian ini: studi tersebut membuktikan bahwa data historis tiket Jira merupakan sumber empiris yang andal untuk menganalisis hubungan antara karakteristik tugas dan \f{effort} aktual, sekaligus menunjukkan bahwa faktor kontekstual di luar ukuran fungsional perlu dikuantifikasi.
+
+%-----------------------------------------------------------------------------%
+\subsection{Systematic Literature Review of Software Estimation in Global Software Development (Kasastra dkk., 2024)}
+\label{sec:ps2}
+%-----------------------------------------------------------------------------%
+Penelitian ini melakukan SLR terhadap studi-studi estimasi perangkat lunak dalam konteks GSD untuk memetakan pendekatan estimasi yang telah digunakan, mengidentifikasi faktor \f{overhead} yang khas GSD, serta menentukan celah penelitian yang masih terbuka. Temuan utamanya mengonfirmasi bahwa sebagian besar penelitian estimasi GSD masih mengadaptasi model yang dirancang untuk pengembangan kolokasi, khususnya COCOMO II dan Function Points, tanpa memasukkan faktor \f{overhead} GSD secara eksplisit; hanya sedikit studi yang menawarkan solusi metodologis yang dapat langsung diterapkan praktisi. \textcite{kasastra2024} mengidentifikasi empat celah utama: kurangnya model yang mengintegrasikan faktor komunikasi dan koordinasi lintas situs; minimnya kalibrasi model menggunakan data historis organisasi spesifik; ketiadaan mekanisme validasi berbasis konsensus pakar lintas negara; dan kebutuhan studi empiris di perusahaan Asia Tenggara. Relevansi bagi penelitian ini: dua celah pertama dan celah keempat menjadi justifikasi langsung bagi penelitian ini, yang menguji faktor lintas situs pada data historis organisasi di Asia Tenggara.
+
+%-----------------------------------------------------------------------------%
+\subsection{PS3 - Empirical Investigation About the Factors Affecting the Cost Estimation in Global Software Development Context (Khan dkk., 2021)}
+\label{sec:ps3}
+%-----------------------------------------------------------------------------%
+Penelitian ini melakukan investigasi empiris terstruktur untuk mengidentifikasi dan mengklasifikasikan faktor-faktor yang memengaruhi akurasi estimasi biaya dalam proyek GSD. Metodenya mencakup SLR untuk mengidentifikasi kandidat faktor, diikuti survei terhadap sekitar 100 organisasi GSD dari berbagai negara untuk memvalidasi dan memprioritaskan faktor tersebut. Hasilnya mengidentifikasi 41 faktor biaya GSD yang diklasifikasikan menjadi 8 faktor kritikal (di antaranya hambatan komunikasi, perbedaan zona waktu, jarak budaya, \f{overhead} koordinasi, dan kesenjangan berbagi pengetahuan), 16 faktor kepentingan moderat, serta 24 faktor kepentingan rendah. Temuan penting lainnya adalah mayoritas perusahaan GSD masih mengandalkan \f{expert judgment} dan teknik non-formal dalam estimasi; belum ada model formal yang diterima secara luas untuk GSD. \textcite{khan2021} juga menegaskan bahwa \f{driver} SITE pada COCOMO II tidak memadai untuk menangkap kompleksitas \f{overhead} GSD yang multidimensi. Relevansi bagi penelitian ini: daftar faktor yang tervalidasi tersebut menjadi rujukan dalam memilih kandidat mekanisme yang menghubungkan komposisi tim lintas situs dengan \f{effort} tambahan, sekaligus menegaskan celah antara identifikasi faktor secara generik dan pengujiannya pada data historis organisasi nyata.
+
+%-----------------------------------------------------------------------------%
+\subsection{Effort Estimation in Large-Scale Software Development: An Industrial Case Study (Usman dkk., 2018)}
+\label{sec:ps4}
+%-----------------------------------------------------------------------------%
+Penelitian ini menyajikan studi kasus industri di Ericsson (Swedia) yang mengkaji praktik \f{effort estimation} pada pengembangan perangkat lunak berskala besar dengan tim yang tersebar di beberapa lokasi. Penelitian bersifat longitudinal dan menggunakan kombinasi observasi, wawancara, dan analisis data proyek historis, dengan konteks pengembangan campuran antara \f{agile} (Scrum) dan \f{plan-driven}. Temuan utamanya adalah tidak ada satu teknik estimasi tunggal yang konsisten efektif di semua konteks; akurasi terbaik dicapai melalui kombinasi \f{expert judgment} berbasis data historis dengan penyesuaian kontekstual. Penelitian tersebut juga menemukan bahwa faktor di luar ukuran produk, termasuk kompleksitas dependensi antar tim, tingkat komunikasi informal, dan pengalaman tim terhadap domain teknis, memengaruhi akurasi estimasi secara berarti. Relevansi bagi penelitian ini: studi tersebut menjadi preseden metodologis bahwa data historis dari sistem pelacakan proyek seperti Jira merupakan masukan empiris yang berharga, dan bahwa studi kasus organisasi tunggal merupakan desain yang tepat untuk memahami praktik estimasi dalam konteksnya.
+
+%-----------------------------------------------------------------------------%
+\subsection{An Empirical Investigation on Effort Estimation in Agile Global Software Development (Britto dkk., 2015)}
+\label{sec:ps5}
+%-----------------------------------------------------------------------------%
+Penelitian ini menginvestigasi secara empiris praktik \f{effort estimation} dalam konteks yang menggabungkan \f{Agile Software Development} (ASD) dengan GSD. Survei dilakukan terhadap praktisi berpengalaman di bidang \f{agile} GSD dari berbagai negara, dengan fokus pada teknik estimasi yang digunakan, tingkat akurasinya, serta tantangan spesifik yang dihadapi dibandingkan pengembangan \f{agile} kolokasi. Temuan kuncinya menunjukkan bahwa \f{Planning Poker} tetap menjadi teknik estimasi yang paling banyak digunakan pada tim terdistribusi dan \f{story points} adalah metrik ukuran yang paling umum. Namun, responden secara konsisten melaporkan bahwa faktor \f{overhead} GSD menyebabkan \f{underestimation} yang tidak tertangkap oleh teknik estimasi standar. \textcite{britto2015} menekankan bahwa teknik estimasi dalam \f{agile} GSD perlu diadaptasi dengan menambahkan mekanisme penyesuaian yang mengeksplisitkan variabel GSD. Relevansi bagi penelitian ini: rekomendasi tersebut menjadi landasan langsung bagi pertanyaan penelitian kedua, yaitu bagaimana hubungan komposisi tim lintas situs dengan \f{effort} tambahan dapat dimanfaatkan untuk memperbaiki praktik estimasi.
+
+%-----------------------------------------------------------------------------%
+\subsection{Sintesis Penelitian Sebelumnya}
+\label{sec:sintesis3c2s}
+%-----------------------------------------------------------------------------%
+Berdasarkan kelima penelitian sebelumnya, peneliti melakukan analisis 3C2S (\f{Compare, Contrast, Criticize, Synthesize, Summarize}) untuk memetakan relevansi setiap studi terhadap penelitian ini, sebagaimana disajikan pada Tabel~\ref{tab:3c2s}.
+
+% (konversi) Di naskah asli Tabel 2.8 dipecah menjadi lima tabel "sambungan" (satu per PS); digabung menjadi satu UIlongtable landscape sesuai spesifikasi.
+\begin{UIlandscape}
+\UIlongtablecaption{Analisa 3C2S}
+\UIlongtablelabel{tab:3c2s}
+\UIlongtablecols{6}
+\UIlongtablefirsthead{%
+	\hline
+	\bo{Judul} & \bo{Compare} & \bo{Contrast} & \bo{Criticize} & \bo{Synthesis} & \bo{Summarize} \\
+	\hline}
+\UIlongtablehead{%
+	\hline
+	\bo{Judul} & \bo{Compare} & \bo{Contrast} & \bo{Criticize} & \bo{Synthesis} & \bo{Summarize} \\
+	\hline}
+\UIlongtabletail{\hline}
+\UIlongtablelasttail{\hline}
+\begin{UIlongtable}{|P{0.08\linewidth}|P{0.16\linewidth}|P{0.18\linewidth}|P{0.15\linewidth}|P{0.17\linewidth}|P{0.13\linewidth}|}
+	PS1 \parencite{ersoy2024} &
+	Sama-sama menggunakan data aktual dari Jira untuk mengukur effort pengembangan pada lingkungan industri nyata. &
+	Ersoy dkk. menggunakan COSMIC Function Point dari desain arsitektur pada tim kolokasi di satu negara; penelitian ini menggunakan estimasi effort (man-hour) yang tercatat pada tiket Jira/PMP dan berfokus pada tim terdistribusi lintas tiga negara, sehingga menambahkan dimensi komposisi situs yang tidak dikaji Ersoy dkk. &
+	Hanya melibatkan satu organisasi dalam satu domain sehingga generalisasi terbatas; faktor non-teknis seperti hambatan komunikasi budaya, perbedaan zona waktu, dan distribusi pengetahuan tidak dipertimbangkan. &
+	Memberikan kerangka empiris yang diadopsi penelitian ini: data tiket Jira sebagai sumber effort aktual dengan analisis statistik formal; variasi effort antar platform memperkuat argumen bahwa faktor kontekstual perlu dikuantifikasi. &
+	Studi industri yang membuktikan korelasi kuat ($r = 0{,}75$--$0{,}82$) antara ukuran CFP dan effort aktual pada tiga platform, dengan effort yang bervariasi antar platform dan senioritas. \\ \hline
+	PS2 \parencite{kasastra2024} &
+	Sama-sama mengkaji estimasi perangkat lunak dalam konteks GSD dan menggunakan SLR sebagai dasar identifikasi celah penelitian. &
+	Kasastra dkk. memetakan state-of-the-art metode estimasi GSD secara luas, sementara penelitian ini menguji secara empiris satu keterkaitan spesifik pada data historis satu organisasi. &
+	Bersifat deskriptif dan tidak menghasilkan pengujian empiris; cakupan basis data pencarian dan kriteria inklusi/eksklusi tidak dirinci secara transparan. &
+	Mengonfirmasi bahwa celah utama literatur estimasi GSD adalah minimnya studi yang mengintegrasikan faktor khas GSD ke dalam analisis estimasi berbasis data organisasi, khususnya di Asia Tenggara; celah inilah yang diisi penelitian ini. &
+	SLR yang memetakan metode estimasi GSD dan mengidentifikasi kurangnya pendekatan yang mengintegrasikan faktor overhead GSD secara eksplisit ke dalam kalkulasi effort. \\ \hline
+	PS3 \parencite{khan2021} &
+	Sama-sama menyelidiki faktor yang memengaruhi akurasi estimasi biaya/effort dalam konteks GSD, dengan komunikasi, koordinasi, budaya, dan zona waktu sebagai variabel yang berpengaruh. &
+	Khan dkk. menggunakan survei lintas organisasi untuk mengidentifikasi faktor secara generik, sedangkan penelitian ini menguji keterkaitan faktor lintas situs secara langsung pada data historis satu perusahaan. &
+	Temuan berbasis survei rentan bias respons dan tidak dapat langsung dioperasionalisasikan ke dalam praktik estimasi tanpa data historis organisasi. &
+	Menyediakan daftar faktor GSD yang tervalidasi secara empiris sebagai dasar pemilihan kandidat mekanisme (lima dimensi GSD pada Tabel~\ref{tab:dimensiGsdMekanisme}) yang menghubungkan komposisi situs dengan effort tambahan. &
+	Investigasi empiris pada sekitar 100 perusahaan GSD yang mengidentifikasi 41 faktor biaya (8 kritikal) dan membuktikan dominasi expert judgment tanpa model formal yang diadopsi luas. \\ \hline
+	PS4 \parencite{usman2018} &
+	Sama-sama menggunakan studi kasus industri dengan data proyek nyata untuk memahami praktik effort estimation pada organisasi berskala besar. &
+	Usman dkk. berfokus pada pengembangan skala besar di satu perusahaan Eropa tanpa mengkaji faktor GSD seperti zona waktu dan jarak budaya secara eksplisit; penelitian ini menempatkan komposisi tim lintas situs sebagai variabel penjelas utama. &
+	Terbatas pada konteks Ericsson dan tidak menghasilkan mekanisme kuantifikasi overhead GSD; karakteristik tim Asia tidak terwakili. &
+	Memvalidasi bahwa estimasi pada lingkungan berskala besar dengan tim terdistribusi memerlukan pertimbangan faktor kontekstual di luar ukuran produk, serta mendukung desain penelitian ini yang menggabungkan analisis data historis Jira/PMP dengan triangulasi wawancara. &
+	Studi kasus di Ericsson yang menemukan kombinasi expert judgment dan data historis lebih akurat dibanding pendekatan tunggal, dengan faktor kontekstual tim yang berdampak nyata pada akurasi. \\ \hline
+	PS5 \parencite{britto2015} &
+	Sama-sama meneliti effort estimation pada konteks gabungan agile dan GSD, dengan pengakuan bahwa teknik estimasi yang ada tidak dirancang untuk overhead khas GSD. &
+	Britto dkk. memetakan praktik melalui survei praktisi, sedangkan penelitian ini menganalisis data historis satu perusahaan untuk menguji keterkaitan komposisi situs dengan kemunculan effort tambahan dan merumuskan implikasi praktisnya. &
+	Jumlah responden relatif kecil dan tidak seimbang secara geografis; tidak ada data kuantitatif tentang besaran overhead GSD aktual. &
+	Mengonfirmasi bahwa cost driver terkait distribusi tim harus dipertimbangkan untuk mencegah underestimation; rekomendasi adaptasi teknik estimasi menjadi justifikasi langsung bagi pertanyaan penelitian kedua. &
+	Survei praktisi agile GSD yang menemukan Planning Poker tetap dominan, tetapi faktor overhead GSD perlu ditambahkan sebagai penyesuai untuk menghindari underestimation. \\
+\end{UIlongtable}
+\end{UIlandscape}
+
+Berdasarkan analisis 3C2S terhadap kelima penelitian sebelumnya, terdapat tiga pola yang membentuk posisi penelitian ini dalam lanskap literatur. Pertama, belum ada studi yang menggabungkan analisis empiris berbasis data tiket Jira aktual dengan faktor lintas situs GSD dalam satu konteks organisasi terdistribusi lintas negara di Asia; \textcite{ersoy2024}, yang paling dekat secara metodologis, hanya meneliti tim kolokasi di satu negara. Kedua, studi yang mengidentifikasi faktor GSD secara generik, seperti \textcite{khan2021} dan \textcite{britto2015}, tidak menguji faktor tersebut pada data historis organisasi nyata, sehingga terdapat kesenjangan antara pengetahuan tentang faktor yang berpengaruh dan buktinya pada praktik estimasi sesungguhnya; penelitian ini mengisi kesenjangan tersebut melalui pengujian empiris keterkaitan komposisi tim lintas situs dengan effort tambahan menggunakan data historis Jira/PMP. Ketiga, studi kasus industri yang ada, termasuk \textcite{usman2018}, berfokus pada perusahaan Eropa dan Amerika Utara; konteks tim Asia Tenggara hampir tidak terwakili, sehingga penelitian ini menyumbangkan perspektif GSD dari konteks Indonesia, Singapura, dan Tiongkok yang belum dikaji secara empiris dalam literatur estimasi GSD.
+
+
+%-----------------------------------------------------------------------------%
+\section{Kerangka Konseptual}
+\label{sec:kerangkaTeoretis}
+%-----------------------------------------------------------------------------%
+Kerangka teoretis penelitian ini menggambarkan bagaimana fondasi teori dan studi empiris sebelumnya saling berhubungan dalam menjelaskan hubungan antara komposisi tim lintas situs dan kemunculan serta besaran effort tambahan yang tidak terestimasi, sekaligus merumuskan rekomendasi praktisnya. Kerangka ini disusun dalam tiga aspek yang saling terkait, yaitu aspek konseptual, aspek empiris, dan aspek metodologis, sebagaimana ditunjukkan pada Gambar~\ref{fig:kerangkaTeoretis}.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\linewidth]{assets/pics/gambar-2-1-kerangka-teoretis.png}
+	\caption{Kerangka Teoretis Penelitian}
+	\label{fig:kerangkaTeoretis}
+\end{figure}
+
+Aspek konseptual menjelaskan mengapa komposisi tim lintas situs relevan sebagai variabel penjelas. \textcite{herbslebmoitra2001} serta \textcite{alqahtani2024} mendefinisikan GSD sebagai pengembangan perangkat lunak multi-situs, multikultural, dan terdistribusi secara global, dengan lima dimensi \f{critical success factors} (komunikasi, koordinasi, manajemen SDM, teknologi, dan manajemen proyek) sebagai kandidat mekanisme di balik keterkaitan yang diteliti. Mekanisme tersebut dijelaskan lebih spesifik oleh teori kongruensi sosio-teknis \parencite{cataldo2008}, yang menunjukkan bahwa kesenjangan antara kebutuhan koordinasi teknis dan struktur koordinasi aktual tim memperlambat penyelesaian tugas, serta oleh \textcite{lamersdorf2010}, yang menemukan bahwa dispersi tim secara umum lebih relevan sebagai pendorong \f{overhead} dibandingkan jumlah situs semata. Bukti industri terkini memperkuat mekanisme tersebut: ketergantungan antar tugas dan keselarasan organisasi termasuk faktor utama deviasi jadwal pada pengembangan \f{agile} berskala besar \parencite{kula2022}.
+
+Aspek empiris menjelaskan dari mana bukti keterkaitan tersebut akan diperoleh. \textcite{jorgensen2007} mengonfirmasi melalui tinjauan sistematis terhadap 304 studi bahwa tidak ada metode estimasi tunggal yang optimal secara universal, sehingga pendekatan berbasis data historis organisasi merupakan pilihan yang beralasan dibandingkan model parametrik generik. \textcite{ersoy2024} memperkuat pilihan tersebut dengan membuktikan bahwa data tiket Jira dapat menjadi sumber empiris yang andal bagi analisis effort. Empat penelitian sebelumnya lainnya, yaitu \textcite{khan2021}, \textcite{kasastra2024}, \textcite{britto2015}, dan \textcite{usman2018}, secara kolektif menunjukkan celah yang sama: faktor GSD telah banyak diidentifikasi secara generik, tetapi jarang diuji langsung pada data historis riil suatu organisasi, khususnya di Asia Tenggara. Celah inilah yang menjadi justifikasi penelitian ini.
+
+Aspek metodologis menjelaskan bagaimana interpretasi temuan akan divalidasi. \textcite{dalkey1963} serta \textcite{boehm1981} mendasari prinsip triangulasi dengan pakar sebagai mekanisme validasi yang mengurangi bias interpretasi individual. Prinsip ini diterapkan dalam bentuk yang lebih ringan melalui triangulasi temuan kuantitatif dengan data wawancara dan konfirmasi ringkas bersama narasumber terkait, bukan panel Wideband Delphi penuh, dengan pertimbangan keterbatasan waktu penelitian (lihat Subbab~\ref{sec:tahapTriangulasi}).
+
+Secara keseluruhan, aspek konseptual menjelaskan mengapa komposisi tim lintas situs relevan sebagai variabel penjelas, aspek empiris menjelaskan dari mana bukti keterkaitan tersebut diperoleh, dan aspek metodologis menjelaskan bagaimana interpretasi temuan divalidasi.
