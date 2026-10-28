@@ -1,0 +1,147 @@
+# Kerangka teoretis (Gambar 2.x, Subbab 2.4) -- source of assets/diagrams/kerangka-teoretis.tex.
+# Edit this file, then run (from the repo root):
+#   .venv/bin/python karya-akhir/diagrams/build_diagrams.py kerangka-teoretis --preview
+# and rebuild the thesis. Lengths in cm, y grows upwards; the text block is 15 cm wide.
+# Text is LaTeX (\f{}, \textcite{} work). Every citation must also be argued in Bab 2; the claim each key
+# supports is recorded in notes/traceability/telusur-literatur-pertanyaan-wawancara.xlsx.
+#
+# Reading order: variabel penjelas (left) -> proposisi P1/P2 (arrows) -> variabel terikat, two parts (right);
+# kontrol (top); mekanisme kandidat (bottom row, faktor antara dari literatur);
+# Bab 2 is literature only: no method row, no interview codes, no case-specific terms (gates/consistency.yaml).
+
+width: 15
+font: \scriptsize
+
+styles:
+  construct: {fill: RoyalBlue!8, draw: RoyalBlue!70!black, line width: 0.8pt}
+  outcome:   {fill: RoyalBlue!8, draw: RoyalBlue!70!black, line width: 0.8pt}
+  mechanism: {fill: white, draw: black!55}
+  control:   {fill: black!4, draw: black!50, dashed: true}
+  strand:    {fill: Goldenrod!12, draw: Goldenrod!70!black}
+  aim:       {fill: ForestGreen!8, draw: ForestGreen!70!black}
+
+edge_styles:
+  tested:    {line width: 1.1pt, draw: RoyalBlue!70!black}
+  mechanism: {dashed: true}
+  control:   {densely dotted: true, line width: 0.8pt}
+  method:    {draw: Goldenrod!70!black, line width: 0.8pt}
+
+nodes:
+  # --- variabel penjelas dan variabel terikat ---------------------------------------------------------
+  - id: komposisi
+    at: [1.5, 2.05]
+    width: 2.7
+    style: construct
+    title: Komposisi tim lintas situs
+    text: |
+      (variabel penjelas)
+      keterlibatan dan sebaran anggota antarsitus
+    cite: [herbslebmoitra2001, nguyenduc2015]
+
+  - id: kemunculan
+    at: [13.4, 2.75]
+    width: 2.7
+    style: outcome
+    title: "Bagian 1: kemunculan"
+    text: realisasi melebihi estimasi awal
+  - id: besaran
+    at: [13.4, 1.0]
+    width: 2.7
+    style: outcome
+    title: "Bagian 2: besaran"
+    text: besar selisihnya, bila muncul
+
+  - id: kontrol
+    at: [7.45, 4.9]
+    width: 5.6
+    style: control
+    title: Variabel kontrol
+    text: ukuran tugas; jumlah orang yang terlibat; perbedaan antartim dan antarperiode
+    cite: [usman2018]
+
+  # --- mekanisme kandidat (faktor antara dari literatur) ----------------------------------------------
+  - id: komunikasi
+    at: [1.5, -1.85]
+    width: 2.5
+    style: mechanism
+    title: Komunikasi
+    text: hambatan bahasa; perubahan kebutuhan tidak tersampaikan
+    cite: [alqahtani2024, khan2021, usman2018]
+  - id: koordinasi
+    at: [4.5, -1.85]
+    width: 2.5
+    style: mechanism
+    title: Koordinasi dan integrasi
+    text: ketergantungan teknis antarkomponen
+    cite: [cataldo2008, kula2022, usman2018]
+  - id: pengetahuan
+    at: [7.5, -1.85]
+    width: 2.5
+    style: mechanism
+    title: Pengetahuan
+    text: \f{tribal knowledge}; biaya berbagi pengetahuan
+    cite: [zahedi2016]
+  - id: zonawaktu
+    at: [10.5, -1.85]
+    width: 2.5
+    style: mechanism
+    title: Zona waktu
+    text: penjadwalan rapat; keputusan tertunda
+    cite: [nguyenduc2015, britto2015, khan2021]
+  - id: jumlahorang
+    at: [13.5, -1.85]
+    width: 2.5
+    style: mechanism
+    title: Jumlah orang yang terlibat
+    text: kerja lintas situs melibatkan lebih banyak orang
+    cite: [herbsleb2001]
+
+
+groups:
+  - id: terikat
+    members: [kemunculan, besaran]
+    title: "Variabel terikat: \\f{effort} tambahan\\\\ \\mdseries\\textcolor{black!65}{\\textcite{kula2021}}"
+    title_width: 3.0
+    style: {draw: RoyalBlue!60!black, fill: RoyalBlue!3}
+    pad: 0.08
+  - id: mekanisme
+    members: [komunikasi, koordinasi, pengetahuan, zonawaktu, jumlahorang]
+    title: "Mekanisme kandidat (faktor antara; \\textcite{lamersdorf2010})"
+    style: {draw: black!45, dashed: true, fill: black!2}
+    pad: 0.08
+
+edges:
+  - from: "[yshift=3mm]komposisi.east"
+    to: kemunculan.west
+    style: tested
+    label: "P1: berasosiasi positif\\\\ \\textcolor{black!65}{\\textcite{britto2015}}"
+    label_at: "pos=0.5, yshift=1.2mm"
+  - from: "[yshift=-3mm]komposisi.east"
+    to: besaran.west
+    style: tested
+    label: "P2: berasosiasi positif\\\\ \\textcolor{black!65}{\\textcite{usman2018}}"
+    label_pos: below
+    label_at: "pos=0.5, yshift=-1.2mm"
+  - from: kontrol.east
+    to: terikat.north
+    style: control
+    path: "-|"
+  - from: komposisi.south
+    to: mekanisme.north -| komposisi.south
+    style: mechanism
+    label: memunculkan
+    label_pos: right
+  - from: mekanisme.north -| besaran.south
+    to: terikat.south
+    style: mechanism
+    label: menambah \f{effort}
+    label_pos: left
+
+legend:
+  at: [0.1, -3.55]
+  step: 3.75
+  per_row: 4
+  items:
+    - {edge: tested, text: proposisi yang diuji}
+    - {edge: mechanism, text: jalur mekanisme}
+    - {edge: control, text: dikendalikan}

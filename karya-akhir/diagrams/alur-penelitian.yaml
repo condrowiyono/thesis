@@ -1,0 +1,193 @@
+# Alur penelitian (Gambar 3.1, Subbab 3.3) -- source of assets/diagrams/alur-penelitian.tex.
+# Replaces assets/pics/gambar-3-1-alur-penelitian.png. Edit, then run (repo root):
+#   .venv/bin/python karya-akhir/diagrams/build_diagrams.py alur-penelitian --preview
+# Row texts must match the stage tables (Tabel tahap 1-9) in bab3.tex; stage titles match the \subsection titles.
+
+width: 15
+font: \scriptsize
+
+styles:
+  header:  {draw: none, fill: none, font: \footnotesize\bfseries}
+  io:      {fill: white, draw: black!55, minimum height: 1.55cm}
+  process: {fill: RoyalBlue!7, draw: RoyalBlue!70!black, line width: 0.8pt, minimum height: 1.55cm}
+
+edge_styles:
+  flow: {draw: black!70}
+
+nodes:
+  - {id: hin, at: [2.0, 1.25], width: 3.45, style: header, title: Masukan}
+  - {id: hpr, at: [7.4, 1.25], width: 4.75, style: header, title: Proses}
+  - {id: hout, at: [12.85, 1.25], width: 3.3, style: header, title: Luaran}
+  - id: in1
+    at: [2.0, 0.0]
+    width: 3.45
+    style: io
+    text: "Literatur GSD dan \\f{effort estimation}; data PMP proyek OKR; akses narasumber"
+  - id: p1
+    at: [7.4, 0.0]
+    width: 4.75
+    style: process
+    title: "1. Identifikasi Masalah"
+    text: "wawancara N1; analisis akar masalah berdasarkan lima dimensi faktor keberhasilan GSD"
+  - id: out1
+    at: [12.85, 0.0]
+    width: 3.3
+    style: io
+    text: "Rumusan masalah dan pertanyaan penelitian (Bab 1)"
+  - id: in2
+    at: [2.0, -2.3]
+    width: 3.45
+    style: io
+    text: "Kata kunci dari kerangka PICOC; lima basis data akademik"
+  - id: p2
+    at: [7.4, -2.3]
+    width: 4.75
+    style: process
+    title: "2. Studi Literatur (SLR)"
+    text: "protokol Kitchenham dan Charters: seleksi dan penilaian kualitas"
+  - id: out2
+    at: [12.85, -2.3]
+    width: 3.3
+    style: io
+    text: "Lima studi primer; teori pendukung; celah penelitian"
+  - id: in3
+    at: [2.0, -4.6]
+    width: 3.45
+    style: io
+    text: "Hasil SLR; teori GSD, kongruensi sosio-teknis, dan faktor antara"
+  - id: p3
+    at: [7.4, -4.6]
+    width: 4.75
+    style: process
+    title: "3. Penyusunan Kerangka Teoretis"
+    text: "sintesis konstruk, proposisi P1--P2, dan mekanisme kandidat"
+  - id: out3
+    at: [12.85, -4.6]
+    width: 3.3
+    style: io
+    text: "Kerangka teoretis (Gambar 2.1)"
+  - id: in4
+    at: [2.0, -6.9]
+    width: 3.45
+    style: io
+    text: "Kerangka teoretis; struktur pencatatan \\f{effort} pada PMP"
+  - id: p4
+    at: [7.4, -6.9]
+    width: 4.75
+    style: process
+    title: "4. Perancangan Model Analisis"
+    text: "operasionalisasi variabel penjelas, terikat, dan kontrol"
+  - id: out4
+    at: [12.85, -6.9]
+    width: 3.3
+    style: io
+    text: "Spesifikasi model dua-bagian (Subbab 3.4)"
+  - id: in5
+    at: [2.0, -9.2]
+    width: 3.45
+    style: io
+    text: "Spesifikasi model; mekanisme kandidat (Subbab 2.4)"
+  - id: p5
+    at: [7.4, -9.2]
+    width: 4.75
+    style: process
+    title: "5. Penyusunan Instrumen Penelitian"
+    text: "panduan wawancara konfirmasi dan skrip pengolahan data"
+  - id: out5
+    at: [12.85, -9.2]
+    width: 3.3
+    style: io
+    text: "Panduan wawancara; skrip pengolahan data terdokumentasi"
+  - id: in6
+    at: [2.0, -11.5]
+    width: 3.45
+    style: io
+    text: "Ekspor proyek OKR PMP/Jira (triwulan ketiga 2024 hingga triwulan ketiga 2026, 19 tim); data keanggotaan tim"
+  - id: p6
+    at: [7.4, -11.5]
+    width: 4.75
+    style: process
+    title: "6. Penggabungan dan Pembersihan Data PMP/Jira"
+    text: "penyelarasan ekspor; pencocokan \\f{assignee}; kriteria inklusi I1--I10; pembentukan variabel"
+  - id: out6
+    at: [12.85, -11.5]
+    width: 3.3
+    style: io
+    text: "Dataset proyek OKR tersamar; alur seleksi; laporan kualitas pencocokan"
+  - id: in7
+    at: [2.0, -13.8]
+    width: 3.45
+    style: io
+    text: "Dataset proyek OKR; spesifikasi model"
+  - id: p7
+    at: [7.4, -13.8]
+    width: 4.75
+    style: process
+    title: "7. Analisis Statistik dan Uji Ketahanan"
+    text: "estimasi S1--S5; uji permutasi, \\f{wild cluster bootstrap}, \\f{leave-one-team-out}, sampel sensitivitas, uji spesifisitas"
+  - id: out7
+    at: [12.85, -13.8]
+    width: 3.3
+    style: io
+    text: "Koefisien model dan hasil uji ketahanan"
+  - id: in8
+    at: [2.0, -16.1]
+    width: 3.45
+    style: io
+    text: "Hasil analisis statistik; kodebuku wawancara"
+  - id: p8
+    at: [7.4, -16.1]
+    width: 4.75
+    style: process
+    title: "8. Triangulasi Kualitatif dan Konfirmasi Temuan"
+    text: "pencocokan tema kodebuku; wawancara konfirmasi narasumber"
+  - id: out8
+    at: [12.85, -16.1]
+    width: 3.3
+    style: io
+    text: "Interpretasi temuan tervalidasi"
+  - id: in9
+    at: [2.0, -18.4]
+    width: 3.45
+    style: io
+    text: "Temuan tervalidasi; pertanyaan penelitian"
+  - id: p9
+    at: [7.4, -18.4]
+    width: 4.75
+    style: process
+    title: "9. Analisis Data dan Pembuatan Kesimpulan"
+    text: "merumuskan jawaban pertanyaan penelitian, implikasi praktis, keterbatasan, dan saran"
+  - id: out9
+    at: [12.85, -18.4]
+    width: 3.3
+    style: io
+    text: "Bab 4 dan Bab 5 Karya Akhir"
+
+
+edges:
+  - {from: in1.east, to: p1.west, style: flow}
+  - {from: p1.east, to: out1.west, style: flow}
+  - {from: p1.south, to: p2.north, style: flow}
+  - {from: in2.east, to: p2.west, style: flow}
+  - {from: p2.east, to: out2.west, style: flow}
+  - {from: p2.south, to: p3.north, style: flow}
+  - {from: in3.east, to: p3.west, style: flow}
+  - {from: p3.east, to: out3.west, style: flow}
+  - {from: p3.south, to: p4.north, style: flow}
+  - {from: in4.east, to: p4.west, style: flow}
+  - {from: p4.east, to: out4.west, style: flow}
+  - {from: p4.south, to: p5.north, style: flow}
+  - {from: in5.east, to: p5.west, style: flow}
+  - {from: p5.east, to: out5.west, style: flow}
+  - {from: p5.south, to: p6.north, style: flow}
+  - {from: in6.east, to: p6.west, style: flow}
+  - {from: p6.east, to: out6.west, style: flow}
+  - {from: p6.south, to: p7.north, style: flow}
+  - {from: in7.east, to: p7.west, style: flow}
+  - {from: p7.east, to: out7.west, style: flow}
+  - {from: p7.south, to: p8.north, style: flow}
+  - {from: in8.east, to: p8.west, style: flow}
+  - {from: p8.east, to: out8.west, style: flow}
+  - {from: p8.south, to: p9.north, style: flow}
+  - {from: in9.east, to: p9.west, style: flow}
+  - {from: p9.east, to: out9.west, style: flow}

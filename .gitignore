@@ -20,3 +20,6 @@ __pycache__/
 # names and Jira keys. Only data/derived/ (pseudonymised) and the manifest are committed.
 /data/raw/
 /data/interim/
+
+# Standalone previews from karya-akhir/diagrams/build_diagrams.py --preview
+/karya-akhir/diagrams/preview/
