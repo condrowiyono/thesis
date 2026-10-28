@@ -6,6 +6,9 @@ ipywidgets
 numpy
 pandas
 matplotlib
+pyarrow       # parquet for data/interim and data/derived
+statsmodels   # two-part model (logit + log-linear) and robustness checks
+nbconvert     # execute notebooks headless: jupyter nbconvert --to notebook --execute --inplace
 
 # Document -> Markdown (see .claude/skills/doc-to-markdown)
 docling>=2.30

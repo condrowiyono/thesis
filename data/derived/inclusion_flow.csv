@@ -1,0 +1,12 @@
+step,excluded,remaining,remaining_%
+all OKR projects,0,7462,100.0
+I1 complete quarter,17,7445,99.8
+I2 usable export,187,7258,97.3
+I3 valid record,3,7255,97.2
+I4 development and QA finished,5212,2043,27.4
+I5 baseline estimate recorded,127,1916,25.7
+I6 actual effort recorded,99,1817,24.4
+I7 actual reconciles with Epics,81,1736,23.3
+I8 no shared Epic,22,1714,23.0
+I9 assignee sites known,154,1560,20.9
+I10 plausible ratio,24,1536,20.6

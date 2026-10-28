@@ -1,0 +1,5 @@
+proposition,measure,"direction positive (S2–S4, LOTO)",S2–S4 p < 0.05,LOTO p < 0.05 in ≥ 15 of 17,wild bootstrap (LPM) p < 0.05,LOTO significant,verdict
+P1,cross_site,True,False,False,False,2,indikasi
+P1,site_entropy,True,False,True,False,15,indikasi
+P2,cross_site,True,False,False,,0,indikasi
+P2,site_entropy,True,False,False,,0,indikasi

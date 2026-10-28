@@ -1,0 +1,5 @@
+,,observed log-odds,permutation p,permutations used
+cross_site,team × quarter,0.5200050934991965,0.006993006993006993,1000.0
+cross_site,team × quarter × assignee band,0.5200050934991965,0.015984015984015984,1000.0
+site_entropy,team × quarter,0.8775016585905902,0.003996003996003996,1000.0
+site_entropy,team × quarter × assignee band,0.8775016585905902,0.011988011988011988,1000.0
