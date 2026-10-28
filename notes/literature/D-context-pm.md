@@ -2,7 +2,7 @@
 
 Thesis lens: plan-vs-actual effort discrepancy (tasks and epics) at ShopeePay. The engineering teams are spread across Indonesia, Singapore and Shenzhen and work under a hybrid, non-Scrum method. The design is a mixed-methods case study: an estimate-vs-actual export plus interviews with TLs, senior engineers, PMs and product managers.
 
-Source directory: `/Users/condro/Personal/School/thesis/references/md/unclassified/`
+Source directory: `/Users/condro/Personal/School/thesis/references/md/classified/`
 
 ---
 

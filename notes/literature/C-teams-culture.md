@@ -2,7 +2,7 @@
 
 Thesis lens: a mixed-methods case study at ShopeePay on the gap between estimated and actual effort per task and epic. The engineering teams sit in Indonesia, Singapore and Shenzhen, and the methodology is a hybrid (neither Scrum nor full waterfall). The data are an export of estimated vs actual effort plus interviews with Tech Leads, Senior Engineers, PMs and Product Managers.
 
-Source folder: `/Users/condro/Personal/School/thesis/references/md/unclassified/`. All files were read in full. Page numbers are given only where the converted text prints them. "DOI not in converted text" means that no DOI for the paper itself appears in the Markdown. DOIs in the reference lists were ignored.
+Source folder: `/Users/condro/Personal/School/thesis/references/md/classified/`. All files were read in full. Page numbers are given only where the converted text prints them. "DOI not in converted text" means that no DOI for the paper itself appears in the Markdown. DOIs in the reference lists were ignored.
 
 Papers are ordered from most to least relevant.
 

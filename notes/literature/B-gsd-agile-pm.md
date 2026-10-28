@@ -2,7 +2,7 @@
 
 Thesis lens: plan-vs-actual effort discrepancy on tasks and epics at ShopeePay (GSD across Indonesia, Singapore and Shenzhen; hybrid, non-Scrum process; mixed methods: effort export plus interviews with TLs, Senior Engineers, PMs and Product Managers).
 
-Source files: `/Users/condro/Personal/School/thesis/references/md/unclassified/`. Section names below are the headings in the converted Markdown. Unicode note: several IEEE files show `�` in place of the "fi"/"fl" ligatures; quotes below restore the ligature and change nothing else.
+Source files: `/Users/condro/Personal/School/thesis/references/md/classified/`. Section names below are the headings in the converted Markdown. Unicode note: several IEEE files show `�` in place of the "fi"/"fl" ligatures; quotes below restore the ligature and change nothing else.
 
 ---
 
