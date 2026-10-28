@@ -97,30 +97,32 @@
 
 
 %-----------------------------------------------------------------------------%
-\begin{lampiranBab}{Laporan Effort Estimation vs Actual Effort}
+\begin{lampiranBab}{Ringkasan Estimasi dan Realisasi Effort Proyek OKR per Triwulan}
 \label{appendix:laporanEffort}
 %-----------------------------------------------------------------------------%
-\UIlongtablecaption{Laporan Effort Estimation vs Actual Effort (satuan: orang-hari)}
+Tabel~\ref{tab:laporanEffort} merangkum estimasi awal dan realisasi \f{effort} proyek OKR per triwulan dari ekspor PMP/Jira, dalam satuan orang-hari.
+Data berasal dari sampel utama, yaitu setelah penerapan kriteria inklusi (Subbab~\ref{sec:tahapPembersihanData}), menurut definisi A (Subbab~\ref{sec:dataTiket}); T3 berarti triwulan ketiga, dan seterusnya.
+Selisih agregat dihitung sebagai jumlah realisasi dibagi jumlah estimasi dikurangi satu, sedangkan kedua kolom median dihitung hanya atas proyek yang memiliki \f{effort} tambahan.
+
+\begin{UIlandscape}
+\UIlongtablecaption{Ringkasan Estimasi dan Realisasi Effort Proyek OKR per Triwulan (satuan: orang-hari)}
 \UIlongtablelabel{tab:laporanEffort}
-\UIlongtablecols{7}
-\UIlongtablefirsthead{\hline \bo{Type} & \bo{OKR} & \bo{Priority} & \bo{Required Budget} & \bo{Actual Head Count} & \bo{Occupied} & \bo{Diff} \\ \hline}
-\UIlongtablehead{\hline \bo{Type} & \bo{OKR} & \bo{Priority} & \bo{Required Budget} & \bo{Actual Head Count} & \bo{Occupied} & \bo{Diff} \\ \hline}
+\UIlongtablecols{8}
+\UIlongtablefirsthead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi awal} & \bo{Realisasi} & \bo{Selisih agregat (\%)} & \bo{Proyek dengan \f{effort} tambahan (\%)} & \bo{Median \f{effort} tambahan} & \bo{Median terhadap estimasi (\%)} \\ \hline}
+\UIlongtablehead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi awal} & \bo{Realisasi} & \bo{Selisih agregat (\%)} & \bo{Proyek dengan \f{effort} tambahan (\%)} & \bo{Median \f{effort} tambahan} & \bo{Median terhadap estimasi (\%)} \\ \hline}
 \UIlongtabletail{\hline}
 \UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.165\linewidth}|P{0.085\linewidth}|P{0.10\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.115\linewidth}|E{0.10\linewidth}|}
-	ALL & ALL & ALL & 1729.5 & 1760 & 1834.22 & -104.72 \\ \hline
-	Product & ALL & ALL & 482 & / & 572.88 & -90.88 \\ \hline
-	Product & OKR & P0 & 244 & / & 418.01 & -174.01 \\ \hline
-	Product & OKR & P1 & 112 & / & 18.7 & 93.3 \\ \hline
-	Product & OKR & P2/P3 & 1 & / & 0 & 1 \\ \hline
-	Product & Non-OKR & BUF & 125 & / & 136.17 & -11.17 \\ \hline
-	Tech & ALL & ALL & 1067.5 & / & 1052.2 & 15.3 \\ \hline
-	Tech & OKR & P0 & 872.5 & / & 569.65 & 302.85 \\ \hline
-	Tech & OKR & P1 & 30 & / & 5 & 25 \\ \hline
-	Tech & OKR & P2/P3 & 0 & / & 0 & 0 \\ \hline
-	Tech & Non-OKR & BUF & 165 & / & 477.55 & -312.55 \\ \hline
-	Maintain & ALL & ALL & 180 & / & 209.14 & -29.14 \\ \hline
-	Leave/Holiday & ALL & ALL & 320 & / & 96.5 & 223.5 \\ \hline
+\begin{UIlongtable}{|P{0.10\linewidth}|E{0.08\linewidth}|E{0.105\linewidth}|E{0.105\linewidth}|E{0.10\linewidth}|E{0.12\linewidth}|E{0.11\linewidth}|E{0.105\linewidth}|}
+	2024 T3 & 130 & 2.796,5 & 2.397,5 & $-$14,3 & 36,2 & 6,5 & 60,0 \\ \hline
+	2024 T4 & 216 & 3.811,5 & 3.860,9 & 1,3 & 44,0 & 6,0 & 75,0 \\ \hline
+	2025 T1 & 73 & 1.330,0 & 1.110,0 & $-$16,5 & 43,8 & 5,8 & 57,1 \\ \hline
+	2025 T2 & 213 & 3.042,2 & 2.969,7 & $-$2,4 & 44,6 & 4,0 & 70,0 \\ \hline
+	2025 T3 & 202 & 2.566,0 & 3.042,0 & 18,6 & 51,0 & 5,5 & 62,5 \\ \hline
+	2025 T4 & 273 & 2.852,8 & 3.292,6 & 15,4 & 48,0 & 4,0 & 60,0 \\ \hline
+	2026 T1 & 237 & 2.912,1 & 3.149,8 & 8,2 & 43,0 & 5,1 & 71,8 \\ \hline
+	2026 T2 & 192 & 2.184,5 & 2.136,8 & $-$2,2 & 35,4 & 5,8 & 70,7 \\ \hline
+	\bo{Seluruh periode} & \bo{1.536} & \bo{21.495,6} & \bo{21.959,5} & \bo{2,2} & \bo{43,8} & \bo{5,0} & \bo{66,7} \\ \hline
 \end{UIlongtable}
+\end{UIlandscape}
 
 \end{lampiranBab}

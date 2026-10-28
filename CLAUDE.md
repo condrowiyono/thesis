@@ -13,7 +13,7 @@ Research framing (confirmed by the author, 2026-10-26): a mixed-methods case stu
 digital-wallet company, anonymised as **XYZ** in the manuscript (keep it anonymised). Teams are
 spread over Indonesia, Singapore and Shenzhen (one-hour time-zone gap) under a hybrid,
 non-Scrum process. Quantitative strand: Jira/PMP ticket export of estimated vs actual effort,
-analysed with a two-part model (occurrence and size of *effort tambahan di luar estimasi awal*,
+analysed with a two-part model (occurrence and size of *effort tambahan*,
 explained by cross-site team composition). Qualitative strand: confirmation interviews with a
 Tech Lead, Senior Engineer, Project Manager and Product Manager. Proposal submitted end of
 October 2026; sidang targeted for December 2026.
@@ -35,7 +35,7 @@ There are no tests or linters.
 ```sh
 S=.claude/skills/doc-to-markdown/scripts/convert.py
 .venv/bin/python $S references/candidates --out references/md/candidates --no-formulas
-.venv/bin/python $S --refresh references/md/unclassified   # re-apply cleanup only, seconds
+.venv/bin/python $S --refresh references/md/classified   # re-apply cleanup only, seconds
 ```
 
 Use `--no-formulas` for papers that are not equation-heavy (12 s/page with formulas vs 0.7 s/page
@@ -55,6 +55,25 @@ grep -iE 'WARN|ERROR' thesis.blg      # biber (bibliography) problems
 A build takes about a minute. Run it in the background or with a long timeout, then read
 `thesis.log` rather than streaming output.
 
+**Run the quality gates** before a revision goes to the pembimbing (both cover the whole document; details in
+`karya-akhir/gates/README.md`):
+
+```sh
+.venv/bin/python karya-akhir/gates/check_traceability.py   # Gate 1 telusur: every claim traceable to a read source
+.venv/bin/python karya-akhir/gates/check_consistency.py    # Gate 2 konsistensi: same object, terms, facts, codes everywhere
+```
+
+When the author settles a term or fact, add it to `karya-akhir/gates/consistency.yaml` with the reason.
+
+**Edit a manuscript diagram** (Gambar 1.1 mindmap, Gambar 2.1 kerangka teoretis and Gambar 3.1 alur penelitian
+are TikZ generated from YAML; never edit the generated `.tex` or swap in an image):
+
+```sh
+.venv/bin/python karya-akhir/diagrams/build_diagrams.py kerangka-teoretis --preview   # ~10 s, PNG in diagrams/preview/
+```
+
+Spec format and rules: `karya-akhir/diagrams/README.md` and the docstring of `build_diagrams.py`.
+
 **Verify a reference** before adding it to the bibliography: query Crossref
 (`https://api.crossref.org/works?query.bibliographic=…`) with a plain User-Agent, or the
 Consensus/alphaXiv MCP tools from the `naskah-id` plugin. Never write bibliographic data from
@@ -64,15 +83,18 @@ memory; entries in `karya-akhir/config/references.bib` were all Crossref-checked
 
 | Path | Role |
 |---|---|
-| `references/unclassified/` + `references/md/unclassified/` | The 26 curated papers (PDF, git-ignored) and their Markdown (committed, with `_artifacts/` figure folders) |
+| `references/classified/` + `references/md/classified/` | The curated papers (66 as of 2026-10-28; PDF git-ignored) and their Markdown (committed, with `_artifacts/` figure folders) |
 | `references/candidates/` + `references/md/candidates/` | Papers found later and not yet vetted by the author; keep separate until promoted |
 | `guide/` + `guide/md/` | Writing guideline, course slides and five example Karya Akhir ("other-works"); use these for house-style questions |
 | `notes/literature/` | Per-paper notes by cluster (A task allocation, B GSD/PM, C teams/culture, D context, E candidate estimation papers), each ending in a group synthesis |
 | `notes/comparison/` | Proposal vs example theses |
+| `notes/traceability/` | Literature traceability workbook for the interview guide (Tabel 3.15): question → reference → claim → quoted evidence with page |
+| `notes/gates/` | Dated reports of the two quality gates (telusur, konsistensi) |
 | `karya-akhir/` | The LaTeX manuscript (copied from `latex-ta-ui/example/`) |
 | `latex-ta-ui/` | Git submodule of the upstream `uithesis` class. Never edit it; copy from it |
 | `documents/` | Default drop folder and conversion target for ad-hoc documents |
-| `notebooks/` | Analysis notebooks; `00-sample-workspace.ipynb` is a template |
+| `data/` | Case-study exports: `raw/` and `interim/` git-ignored (personal data), `derived/` pseudonymised; see `data/README.md` |
+| `notebooks/` | Analysis notebooks; `00-sample-workspace.ipynb` is a template, `01-ingest` onward is the quantitative pipeline |
 
 PDFs and other source documents are git-ignored everywhere; the converted Markdown is what gets
 committed.
@@ -96,11 +118,18 @@ committed.
   names as UTF-8 and the class's inputenc must decode them.
 - Markers: `\todo{…}` is unfilled content that renders in the PDF; `% TODO (konversi): …` notes
   an oddity carried over from the original DOCX; `% TODO (isi): …` is a decision the author
-  still has to make. Grep for them before claiming a chapter is finished.
-- Terminology already decided with the author: "*effort* tambahan di luar estimasi awal" (not
-  "tidak terestimasi"); effort unit is orang-hari, glossed once as *man-day* in Subbab 3.2.2;
+  still has to make; `% TODO (revisi): …` is a decision already made whose prose has not been
+  rewritten yet (each names the decision and the notebook to cite). Grep for them before claiming
+  a chapter is finished.
+- Terminology already decided with the author: "*effort* tambahan" (not "tidak terestimasi";
+  the longer "di luar estimasi awal" was dropped everywhere, title included, on 2026-10-28; its meaning, the part
+  of actual effort above the initial estimate, is stated in the definitions in Bab 1, Subbab 2.4 and 3.2.2); effort unit is orang-hari, glossed once as *man-day* in Subbab 3.2.2;
   "lintas situs" for cross-site; keep *effort* / *effort estimation* as italic English terms;
   Global Software Development is rendered "pengembangan perangkat lunak global".
+- **Bab 2 is literature only** (author, 2026-10-28): theory, SLR, previous studies, synthesis and a literature-only
+  Kerangka Teoretis (constructs, propositions P1/P2, candidate mechanisms). Case and method material (PMP/Jira, OKR,
+  XYZ, assignee, interview codes, model and tests, references to Bab 3–5) belongs in Bab 3 onward; the consistency
+  gate enforces it.
 - **Always invoke the `naskah-id` skill before writing or editing any manuscript prose** in
   `karya-akhir/` (new paragraphs, rewrites, titles, captions, interview questions), not only when
   asked to proofread. It enforces EYD V and KBBI, must not change numbers, results or citations,
