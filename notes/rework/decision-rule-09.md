@@ -7,7 +7,13 @@ author approves it; then it is committed to git and notebook 09 prints the commi
 **What is already known (disclosed).** The earlier regression design (notebooks 06-08) was estimated and its
 verdict ("indikasi" for both former propositions) is known. While planning, one planning agent printed the
 pooled Spearman ρ per group (not per team, no test). No per-team correlation, paired difference, group test
-or size-class result has been computed. The design below was chosen after the regression results and after
+or size-class result has been computed.
+
+**Addendum (2026-11-03, before running).** The pooled share of projects with actual > estimate and the
+pooled median actual/estimate per group (cross-site vs single-site) were already reported by notebook 05.
+The project-level P2 comparison is therefore not blind for those two summaries; only its test statistics
+(Welch, two-proportion test, CIs), the within-team check and the size-class check are new. Bab 3 states
+this, and the P2 verdict leans on the within-team and size-class conditions for exactly that reason. The design below was chosen after the regression results and after
 the SLR; Bab 3 says so.
 
 ## 1. Sample, unit, groups
