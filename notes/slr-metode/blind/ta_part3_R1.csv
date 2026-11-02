@@ -1,0 +1,170 @@
+# reviewer=R1 model=claude-fable guide_version=2 date=2026-11-02
+# stage=title_abstract batch=part3/4
+id,decision,code,reason
+maria2025bayesian,unsure,I3-A,"Game-theoretic model of effort estimation in agile GSD; no error/overrun data in abstract, GSD plus estimation warrants full text"
+md2023comparat,exclude,E2,Compares five regression models for SEE on R2/MSE/MAE only
+oriekhov2025five,exclude,E2,Nonlinear regression for Java KLOC size estimation judged by MMRE/PRED(0.25)
+jaiswal2024hybrid,exclude,E2,Fuzzy-ML cost model on Desharnais/Kitchenham/Maxwell judged by R2/RMSE
+montaser2026neural,exclude,E2,"ANN effort model on COCOMO/Desharnais datasets, reports R2 only"
+parise2025novel,exclude,E2,"ANN with Use Case Points, judged by MMER improvement"
+khan2023novel,exclude,E2,"Architecture combining expert judgment and ML, judged by RMSE/MAE/MMRE/Pred(25)"
+jobin2025study,exclude,E3,BIM cost estimating in Nigerian quantity surveying; construction
+arora2021state,exclude,E2,Six regressors for agile effort compared on RMSE
+silva2025tertiary,exclude,E5,Tertiary study of systematic reviews on ML effort estimation
+mensah2022classifi,exclude,E2,Bellwether moving windows to improve SEE prediction accuracy on Maxwell/ISBSG
+gorji2021hybrid,exclude,E3,Current transformer saturation compensation; power systems
+chaari2026meta,exclude,E2,Reptile-ACO meta-learning SEE model judged against regression/AutoML baselines
+xu2024novel,exclude,E3,Dynamic average consensus control algorithm; control theory
+kadu2024thorough,exclude,E2,Surveys SEE works then proposes SVM-ANN-LSTM hybrid for accuracy
+chupryna2026based,exclude,E3,AI decision support for construction enterprise management
+sun2023acoustic,exclude,E3,"Acoustic indoor drone localization; sensing, not software development"
+vikraman2026apci,exclude,I3,"Estimates computational (compute-resource) effort of ML IDS development, not human effort estimate vs actual"
+sappa2025adaptive,unsure,I3-A,Adaptive ML effort estimation on agile teams across time zones; RMSE-only evaluation (E2 likely) but distributed setting
+sam2022advanced,exclude,E2,"NASA ASCoT flight software cost tool, Bayesian/kNN methods judged by model performance"
+piyakawanich2024based,exclude,E3,UAV altitude estimation with deep learning; aerial vehicles
+khan2021amplifie,include,I3-A,"COCOMO-II amplified with GSD cost drivers, validated by case studies and MRE; edge case GSD cost drivers"
+maruf2024early,exclude,E3,CNC machining time estimation for make-to-order manufacturing
+manisha2021enhanced,exclude,E2,"Cuckoo search on COCOMO II size/effort, judged by MSE/MAE"
+stephens2023integrat,exclude,E3,Aerial robot sensor placement; robotics
+schurhoff2023empirica,include,I3-B,"338 adesso projects: original estimate vs actual cost, 12.6% underestimation tested, significant in largest 20%"
+plewnia2021integrat,exclude,I3,PhD plan for cloud service selection and cloud cost estimation tool; no effort estimate vs actual
+sheng2022analysis,exclude,E3,Milk protein/fat NIR analysis; instrumentation
+jorgensen2025analyzin,include,I3-B,Models elements affecting observed cost estimation error and how to analyse it; how gaps should be measured
+alhagri2024applicat,exclude,E3,Kalman smoother for structural health monitoring
+pal2024appropri,exclude,E2,Analogy-based SEE: number of analogues and dataset quality for accuracy
+ali2026artifici,exclude,E5,Systematic literature review of AI/ML in software project management
+s2021autogeno,exclude,E3,"Grinding mill process control; mining, venue missing"
+guo2024axis,exclude,E3,ISAR radar axis estimation of space targets
+comfort2025implemen,exclude,E3,BIM cost management by quantity surveyors; construction
+s2021bayesian,exclude,I1,"Annotated bibliography on Bayesian methods in psychology, not a primary study"
+solomon2026budgetin,exclude,E3,Budgeting and mega dam project performance in Kenya
+o2025context,exclude,I3,Context-aware reliability assessment of IoT nodes; no effort estimation
+hai2021calibrat,exclude,E2,"Regression-calibrated FPA complexity weights on ISBSG, judged by accuracy"
+palma2026characte,exclude,I3,Gender communication patterns in agile estimation sessions; no estimation error data
+simmons2021collapsi,exclude,E3,Phylogenomic gene-tree branch collapsing; biology
+jawa2023comparat,exclude,E2,Ensemble SEE models with tuned base learners judged by MMRE/PRED(25)
+hosni2024comparat,exclude,E2,"Single vs ensemble SVR for SDEE on six datasets, accuracy criteria"
+girdhar2024comparat,exclude,E3,Forensic gonial angle gender estimation
+hill2024comparin,exclude,I3,Numerical accuracy of Python and R statistical libraries; not effort estimation
+marco2022conditio,exclude,E2,CVAE synthetic data augmentation to improve SEE predictor MAE/RMSE
+guastella2023cooperat,exclude,E3,Traffic density estimation with edge devices; smart city
+nurhayati2025cost,exclude,E3,Landfill construction cost regression
+pareta2024critical,exclude,E2,"ML techniques (KNN, CNN, SVM, MLP) for cost prediction on open datasets"
+torkanfar2025decentra,exclude,E3,Blockchain-ontology contract administration system for construction
+shahid2026data,exclude,E3,XGBoost-SHAP construction cost forecasting
+mazzola2025data,exclude,I3,Runtime power estimation of embedded systems via performance counters
+tri2025dental,exclude,E3,Dental morphometric sex/age estimation; forensics
+sadikshya2026design,exclude,E3,Design documentation in Nepal irrigation projects; construction
+berawi2025determin,exclude,E3,High-speed train demand determinants; transport
+marcos2025devmetri,exclude,E2,"Jira-integrated similarity/regression tool for maintenance effort, judged by MMRE/PRED(0.25) and perception survey"
+m2025device,exclude,E3,Device-free localization with distributed antennas; wireless
+henrique2026digital,exclude,E3,Cost/schedule overruns of 13 school construction projects in Amazonas; construction
+zhu2022distribu,exclude,E3,Distributed ADMM with communication delay; control/optimisation
+zhang2026distribu,exclude,E3,Pseudolinear Kalman filtering for heterogeneous sensor networks
+xu2026doubly,exclude,E3,Matrix-variate regression statistics with EEG application
+a2026effect,exclude,E3,Risk factors and cost overruns in electrical installation projects; construction
+liu2021early,unsure,I3-B,"Investigates why High-level FPA underestimates software size vs measured; size not effort, full text to decide"
+goyal2022effectiv,exclude,E2,"Heterogeneous stacked ensemble SEE on PROMISE, judged by MAR/MMRE"
+linyun2024efficien,exclude,E3,Simulation input uncertainty for ratio estimators; operations research statistics
+sandeep2022effort,unsure,I3-A,"Survey of 53 agile practitioners on estimation techniques, distributed development keyword, perceived accuracy factors; practice-survey edge case"
+lenhart2025effort,exclude,E2,ML algorithms for manufacturing-sector software effort compared on RMSE/MAE/R2
+frans2023empirica,exclude,E3,Empirical priors in clinical computerized adaptive tests; psychometrics
+hussain2021enhanced,exclude,E2,Enhanced SVR plus random forest SEE framework judged by MBRE/MMRE
+shoran2023enhancin,exclude,E2,Battle Royale Optimisation and quantum ensemble meta-regression on COCOMO cost drivers for accuracy
+javdani2024enhancin,exclude,E2,Analogy-based SEE combined with regression methods for accuracy
+yadav2023enhancin,exclude,I3,Software maintainability prediction from OO metrics; no effort estimate vs actual
+devadas2025enhancin,unsure,I3-A,Neuro-fuzzy deep learning effort model for global software development judged by MRE/BRE; E2 likely but GSD-specific
+de2021ensemble,exclude,E2,Dynamic ensemble selection of regressors for SEE accuracy
+lavazza2023estimati,exclude,E2,"ML (RF, SVR, NN) to estimate functional size, compared with High-level FPA on accuracy"
+gupta2021estimati,exclude,E2,Linear regression and ANOVA to estimate effort; technique comparison only
+roy2026estimati,exclude,E3,Borehole shear strength estimation; geotechnical
+huang2025estimati,exclude,E3,Pear leaf chlorophyll estimation by spectrometry; agriculture
+abnane2023evaluati,exclude,E2,"Ensemble missing-data imputation evaluated by SDEE accuracy (SA, Pred, MBRE)"
+lowry2021evaluati,exclude,E3,Body fat prediction equations; exercise science
+liu2026evaluati,exclude,E3,Anthropometric muscle mass equation vs DXA; clinical
+li2026explaina-1,exclude,E2,GA-BP neural network for medical software cost estimation judged by MAE against baselines
+g2026explorin,exclude,I3,"Sensor-free power estimation for HPC/edge nodes; computing resources, not effort"
+de2021extreme,exclude,E2,Extreme Learning Machine SEE compared with literature models on MAR
+chai2026shot,exclude,E3,Few-shot food image recognition; computer vision
+ali2024framewor,exclude,E2,"Imputation, feature selection and ensemble framework to reduce SEE MAE/RMSE"
+upreti2022fuzzy,exclude,E2,Fuzzy logic SVR with COCOMO-II for cost estimation accuracy
+alam2025genetic,exclude,E3,Genetic correlation in Holstein cattle; animal science
+yousef2026goal,exclude,E3,Semantic communication over fluid antenna systems; wireless
+siti2026green,exclude,E3,Green disclosure and financial performance; accounting
+abnane2021heteroge,exclude,E2,Heterogeneous ensemble imputation improving SDEE standardized accuracy
+simianer2023economic,exclude,E3,Economic weights in cattle breeding programs; genetics
+l2021hyper,exclude,E2,"Genetic-algorithm hyper-parameter tuning for SEE on ISBSG, standardized accuracy"
+j2026image,exclude,E3,Image-based turbidity estimation for water treatment
+ghatak2025impact,include,I3-A,Team composition and project characteristics of onsite-offshore GSD teams linked to time/cost overruns; five project cases
+marco2023improvin,exclude,E2,"CVAE with resampling for synthetic SEE data, judged by MAE/RMSE"
+durgesh2023improvin,exclude,E2,Stacked ELM+SVR ensemble with SMOTER for SEE accuracy
+shi2023improvin,exclude,E3,Alpine grassland biomass mapping; remote sensing
+rankovic2022influenc,exclude,E2,Taguchi-based ANN to reduce MRE; input influence on model error only
+wang2022integrat,exclude,E3,Electric vehicle state estimation and MPC control
+s2026intellig,exclude,E2,ML models predicting GitHub issue resolution time compared on MAE/RMSE
+mohsin2021investig,exclude,E2,ANFIS on COCOMO dataset judged by MMRE and R
+hang2024kssdtree,exclude,E3,Python package for phylogenetic analysis; bioinformatics
+permana2024large,exclude,E2,BERT-MLP story point regression on TAWOS judged by MAE/RMSE
+tran2023leveragi,exclude,E2,Compares ML techniques for SEE and proposes AI framework; accuracy only
+gordani2026lineariz,exclude,E3,Truck-drone delivery optimisation; logistics
+michalak2022location,exclude,E3,Radio signal source location accuracy; telecommunications
+srikanth2026machine,exclude,E2,"ML-Scrumban effort model judged by accuracy, MAE, RMSE, PRED(25)"
+pereira2026machine,exclude,E3,ML cost estimation for furniture manufacturing
+miloudi2022maintena,exclude,E5,Systematic mapping study of OSS maintenance effort estimation models
+c2025memo,exclude,I3,CPU performance estimation via micro-model signatures; computer architecture
+brahma2026memory,exclude,I3,Memory capacity estimation model for AI systems; hardware resources
+melo2022microgri,exclude,E3,Microgrid state and frequency estimation; power systems
+r2026mitigati,exclude,E2,PSO-SVR feature selection on NASA93 judged by MMRE/Pred(25)/RMSE
+looney2022modeling,exclude,E3,Metabolic cost equation for military backpacking; physiology
+rappl2022more,exclude,E3,Joint longitudinal and survival model software comparison; biostatistics
+wu2023multista,exclude,E3,Forest volume inventory sampling; forestry
+du2026nested,exclude,E3,Wideband direction-of-arrival estimation; signal processing
+miloudi2022open,exclude,E5,Systematic mapping study of OSS maintenance effort estimation
+tawosi2022relation,include,I3-B,"Story points vs issue development time across 37,440 user stories; correlation and misestimation in 78% of cases"
+azzeh2022value,exclude,E2,Productivity prediction models for UCP effort estimation accuracy
+nicholas2026opal,exclude,E3,Julia data assimilation framework for physics models; venue missing
+yeung2023optimal,exclude,E3,Motor unit selection for EMG decoding; biomedical
+ika2025optimiza,exclude,E2,CFPR-LSSVM hybrid on COCOMO/NASA judged by MMRE/RMSE
+rekha2026optimizi,exclude,E2,"Feature standardization for cost prediction, MMRE 0.38 to 0.21"
+ghribi2026outliers,exclude,E3,GNSS outlier exclusion for orbit determination; aerospace
+bourree2026p2nia,exclude,I3,Privacy-preserving fairness auditing of AI systems; no effort estimation
+campi2021parametr,exclude,E3,Parametric cost models for turbomachine components; mechanical engineering
+getahun2026performa,exclude,E3,Water supply construction project performance; construction
+rankovic2024power,exclude,E2,LSTM/GRU vs XGBoost on UCP benchmark with SHAP; prediction only
+vyas2021predicti,exclude,E2,Linear/ridge/logistic regression for agile effort prediction accuracy
+qassem2025predicti,exclude,E2,Stacking ensemble on ISBSG judged by MAE/RMSE/R2/MMRE
+silva2025predicti,exclude,E2,"Seven regression techniques on eight PROMISE datasets, metrics only"
+doyle2026proximal,exclude,E3,Mobile LiDAR crop sensing; agriculture
+chatziparasc2023real,exclude,E3,UAV surveying coordinate estimation; geomatics
+y2026reinforc,exclude,E3,RL observer formation control of multi-agent systems; control
+dallasega2023requirem,exclude,E3,Smart mobile factory for infrastructure construction
+rahman2024review,exclude,E2,Review plus five ML methods compared on seven benchmark datasets by MSE/MMRE
+ahmad2021role,exclude,E5,SLR of success factors in offshore requirement change management; secondary study
+smirnova2024scalar,exclude,E3,Scalar-on-function regression under survey designs; biostatistics
+struck2026separati,exclude,I3,Test oracle for aircraft design tool input validity; not effort estimation error
+wu2026simplifi,exclude,E3,Simplified PET thermal comfort formula; climate
+anita2024software,exclude,E2,Stacking ensemble cost estimation on Desharnais/Maxwell judged by R2/RMSE/MAE
+sahoo2024software-0,exclude,E2,Regression on UML activity model features for effort accuracy
+ravi2025software,exclude,E2,Concept of AI plus user interface for effort estimation; no estimate-actual analysis
+jawa2022software,exclude,E2,SMOTER with ML regressors on China/Maxwell/COCOMO81 judged by MMRE/PRED(25)
+kruti2024software,exclude,E2,Compares regression algorithms for effort on one dataset
+sanchezgarci2024software,exclude,E2,Design-stage effort/time models on 37 projects validated by LOOCV accuracy
+khan2026software,exclude,I3,ELM for design-phase risk estimation; not effort estimate vs actual
+m2025software,exclude,E3,Dataset tooling for labor cost estimation in manufacturing
+silhavy2021spectral,exclude,E2,Spectral clustering with stepwise regression for FPA effort accuracy
+yang2024state,exclude,E3,Bus vehicle state estimation with DNN and UKF; automotive
+samudrala2022study,exclude,E3,Tendering factors for construction project completion
+seif2026survival,exclude,E3,Survival estimators under censoring for actuarial reserving
+sharma2022combined,exclude,E2,Polynomial regression combined effort model judged by R2/MMRE
+n2021product,exclude,E4,"Conference keynote abstract on productivity, effort estimation and distributed development"
+nesan2022agile,exclude,E3,FEL-agile hybrid for oil and gas project selection
+eva2024implemen,exclude,E5,Literature review of 40 articles on ML for software effort estimation
+zhai2022impact,exclude,E3,Left truncation bias in environmental epidemiology
+quan2023tire,exclude,E3,Tire-road friction coefficient estimation; automotive sensors
+jadhav2024towards,exclude,E2,Feature selection with ML on China/Maxwell for effort prediction accuracy
+q2021traffic,exclude,I3,Traffic matrix estimation in wireless sensor networks; not effort estimation
+mohamed2021using,exclude,E3,SVM time and cost overrun models for construction projects in Egypt
+banotra2023using,exclude,E3,Multilinear regression for EPC oil and gas quantity/cost estimation
+theint2025utilizin,exclude,E3,Pitch estimation of bone-conducted speech; signal processing
+yang2023visual,exclude,I3,Visual cues and human estimation error in immersive scatterplots; not effort estimation
+brenne2026wisdom,exclude,I3,LLM swarm aggregation on general estimation tasks (MAPE); not software effort estimate vs actual

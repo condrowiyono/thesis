@@ -140,11 +140,11 @@ def claim(label, key):
 _, a, b = section_range("tab:panduanKonfirmasi")
 Q = {}
 for ln in TEX["bab3"][a:b + 1]:
-    m = re.match(r"\s*(K\d) & (.*?) & (.*?) & (.*?) \\\\ \\hline", ln)
+    m = re.match(r"\s*(K\d+) & (.*?) & (.*?) & (.*?) \\\\ \\hline", ln)
     if m:
         Q[m.group(1)] = dict(q=plain(m.group(2)), dim=plain(m.group(3)), ref=plain(m.group(4)),
                              keys=re.findall(r"\\textcite\{([^}]*)\}", m.group(4)))
-assert len(Q) == 9, sorted(Q)
+assert len(Q) == 10, sorted(Q)  # K1–K10; update when Tabel 3.15 gains or loses a question
 
 LANGSUNG, SEBAGIAN, TIDAK, BELUM, TANPA = ("Mendukung langsung", "Mendukung sebagian", "Tidak ditemukan",
                                            "Belum dapat diperiksa", "Tanpa rujukan literatur")
@@ -290,6 +290,14 @@ EV = {
         lsum="Abstrak (hlm. 277); §4.1 (hlm. 284)",
         kutip="Different dispersion dimensions are associated with a distinct set of coordination challenges. [hlm. 277]\n\nInterestingly, many studies use a dichotomous variable to distinguish collocated tasks and distributed ones. This measure is a proxy for all other dispersion dimensions … [hlm. 284]",
         nilai=LANGSUNG, catatan="—", lanjut="—"),
+    ("K10", "jorgensen2004"): dict(
+        where="sec:rumusanMasalah", kait="Kuat", bahan=FULL,
+        alasan="K10 menguji akar masalah yang ditetapkan penulis (2026-10-28), yaitu tidak adanya umpan balik estimasi–realisasi per proyek; Jørgensen menyatakan keterampilan estimasi sulit membaik tanpa umpan balik dan menganjurkan umpan balik tentang keterkaitan variabel dengan effort aktual.",
+        lsum="§6 (hlm. 53); §6.1 (hlm. 54)",
+        kutip="It is hard to improve estimation skills without feedback and training. Lack of estimation feedback and training may, however, be a common situation in software organizations … [hlm. 53]\n\nTo improve the estimation accuracy, several studies from various domains suggest that ''task relation oriented feedback'', i.e., feedback on how different events and variables were related to the actual use of effort, are required … [hlm. 54]",
+        nilai=LANGSUNG,
+        catatan="Akar masalah baru (umpan balik estimasi–realisasi) menggantikan 'faktor GSD tidak dikonversi menjadi angka estimasi', yang kini menjadi akibatnya.",
+        lanjut="—"),
 }
 
 # --- styles -------------------------------------------------------------------------------------------
@@ -386,7 +394,7 @@ headers = ["No", "Kode", "Pertanyaan Wawancara", "Dimensi / Tujuan", "Kunci Bib"
            "Penilaian Claude", "Catatan Pemeriksaan", "Tindak Lanjut",
            "Catatan Peneliti", "Status Uji", "Diperiksa oleh", "Tanggal Periksa"]
 rows, missing = [], []
-for k in sorted(Q):
+for k in sorted(Q, key=lambda k: int(k[1:])):
     for key in Q[k]["keys"]:
         e = EV.get((k, key))
         if e is None:
@@ -423,7 +431,7 @@ M = "'Matriks Telusur'"
 hdr = ["Kode", "Pertanyaan Wawancara", "Dimensi / Tujuan", "Isi Kolom Referensi (Tabel 3.15)", "Jumlah Rujukan Literatur",
        "Mendukung Langsung", "Mendukung Sebagian", "Tidak Ditemukan", "Belum Dapat Diperiksa", "Lolos Uji", "Perlu Revisi"]
 prow = []
-for i, k in enumerate(sorted(Q), 2):
+for i, k in enumerate(sorted(Q, key=lambda k: int(k[1:])), 2):
     cnt = lambda col, val: f'=COUNTIFS({M}!$B:$B,$A{i},{M}!${col}:${col},"{val}")'
     prow.append([k, Q[k]["q"], Q[k]["dim"], Q[k]["ref"], f'=COUNTIFS({M}!$B:$B,$A{i},{M}!$E:$E,"<>—")',
                  cnt("O", LANGSUNG), cnt("O", SEBAGIAN), cnt("O", TIDAK), cnt("O", BELUM),
@@ -490,7 +498,7 @@ for i in range(2, len(rrows) + 2):
 # --- Kode Wawancara N1 --------------------------------------------------------------------------------------
 ws = wb.create_sheet("Kode Wawancara N1")
 USE = {}
-for k in sorted(Q):
+for k in sorted(Q, key=lambda k: int(k[1:])):
     ref = Q[k]["ref"]
     for a_, b_ in re.findall(r"N1-(\d\d)(?:–N1-(\d\d))?", ref):
         for x in range(int(a_), int(b_ or a_) + 1):

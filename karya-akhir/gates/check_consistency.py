@@ -183,7 +183,7 @@ def check_alignment():
     # codes cited anywhere must exist where they are defined
     lamp = tex_of("lampiran")
     n1_defined = set(re.findall(r"\(N1-(\d\d)\)", lamp))
-    k_defined = set(re.findall(r"^\s*(K\d)\s*&", tex_of("bab3"), re.M))
+    k_defined = set(re.findall(r"^\s*(K\d+)\s*&", tex_of("bab3"), re.M))
     p_defined = set(re.findall(r"\\bo\{(P\d)\b", tex_of("bab2")))
     for key, rel, n, t in lines("all"):
         if key == "lampiran":
@@ -192,7 +192,7 @@ def check_alignment():
             for x in range(int(a_), int(b_ or a_) + 1):
                 if f"{x:02d}" not in n1_defined:
                     add("error", "kode-N1", f"{rel}:{n}", f"N1-{x:02d} dikutip tetapi tidak ada di transkrip Lampiran", plain(t))
-        for a_, b_ in re.findall(r"\bK(\d)(?:\s*(?:–|--)\s*K(\d))?\b", t):
+        for a_, b_ in re.findall(r"\bK(\d+)(?:\s*(?:–|--)\s*K(\d+))?\b", t):
             for x in range(int(a_), int(b_ or a_) + 1):
                 if f"K{x}" not in k_defined:
                     add("error", "kode-K", f"{rel}:{n}", f"K{x} dikutip tetapi tidak ada di Tabel panduan wawancara", plain(t))

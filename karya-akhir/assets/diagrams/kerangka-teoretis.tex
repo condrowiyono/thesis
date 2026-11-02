@@ -34,7 +34,7 @@
 \begin{scope}[on background layer]
 \node[fit=(mekanismein)(mekanismetitle), inner sep=0pt, rectangle, rounded corners=3pt, draw=black!45, dashed, fill=black!2] (mekanisme) {};
 \end{scope}
-\draw[e-tested] ([yshift=3mm]komposisi.east) -- node[lbl, pos=0.5, yshift=1.2mm, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {P1: berasosiasi positif\\ \textcolor{black!65}{\textcite{britto2015}}} (kemunculan.west);
+\draw[e-tested] ([yshift=3mm]komposisi.east) -- node[lbl, pos=0.5, yshift=1.2mm, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {P1: berasosiasi positif\\ \textcolor{black!65}{\textcite{britto2015};}\\ \textcolor{black!65}{\textcite{herbsleb2001}}} (kemunculan.west);
 \draw[e-tested] ([yshift=-3mm]komposisi.east) -- node[lbl, pos=0.5, yshift=-1.2mm, below, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {P2: berasosiasi positif\\ \textcolor{black!65}{\textcite{usman2018}}} (besaran.west);
 \draw[e-control] (kontrol.east) -| (terikat.north);
 \draw[e-mechanism] (komposisi.south) -- node[lbl, midway, right, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {memunculkan} (mekanisme.north -| komposisi.south);

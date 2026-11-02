@@ -1,0 +1,171 @@
+# reviewer=AI model=claude-sonnet guide_version=2 date=2026-11-02
+# stage=title_abstract batch=part1/4
+id,decision,code,reason
+jihong2021model,exclude,E3,"Item response theory simulation; statistics, not software or IS."
+kaur2022cosmic,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+tariq2021data,exclude,E3,Natural gas density prediction; energy engineering.
+masroor2021fuzzy,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+c2023metrics,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+m2026novel,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+s2026novel,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+da2026predicti,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+shimange2023south,exclude,I3,IS paper on ERP implementation success factors; not estimation error or overrun.
+gill2025study,exclude,E5,Review study of metaheuristics in effort estimation; secondary study.
+s2024shaped,exclude,E3,Signal positioning with drone-borne radios; not software engineering.
+liu2021data,exclude,E3,Power systems oscillatory stability; not software.
+osama2025kurtosis,exclude,E3,Power systems oscillatory stability; not software.
+zaghloul2021framewor,exclude,I3,Database query performance prediction; not estimation gap.
+mustafa2024random,exclude,E2,Random forest estimation model on SEERA dataset; accuracy-focused benchmark.
+debanjan2026adrl,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+muhammad2024enhanced,exclude,E3,"General or AI-enabled project management, no software projects specified."
+l2025analysis,unsure,I3-B,"Banking projects, 482 real durations/efforts, single vs multi-team, COCOMO/ISBSG errors and schedule deviation causes; may analyse gap."
+zhao2026adaboost,exclude,E3,Construction cost overrun; not software projects.
+susu2026adaptive,exclude,E3,Tire adhesion estimation for electric vehicles; automotive control.
+sisay2025agile,exclude,I1,"arXiv preprint, not a peer-reviewed journal or conference paper."
+doughman2026enhanced,exclude,I3,AI enterprise project management framework; not analysis of estimate-actual gap.
+hoc2021approach,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+islam2023efficien,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+g2025ergodic,exclude,E3,"Electronics, energy or medical imaging estimation; not software engineering."
+sharma2023optimize,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+li2026explaina-0,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+pathik2021analysis,exclude,I3,Test effort estimation via control flow graph and metrics; no estimate-vs-actual gap analysed.
+damar2026analysis,exclude,E3,Construction cost overrun; not software projects.
+wang2025applicat,exclude,E3,"Electronics, energy or medical imaging estimation; not software engineering."
+sousa2023applying,exclude,E2,ML models predict task effort and duration from PM tool data; accuracy-only evaluation (borderline).
+lazic2021artifici,exclude,E4,"Plenary talk overview of ANN effort estimation; keynote-type, not a full paper."
+m2025assessin,include,I3-B,Experiment relating team homogeneity and experience to MMRE of estimates against actual project effort; team composition effect.
+ragothaman2021autonomo,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+hussain2024capabili,exclude,E3,Construction cost overrun; not software projects.
+peter2022noise,exclude,E3,"Health, biology or medical imaging study; not software."
+finnegan2023breathle,exclude,E3,"Health, biology or medical imaging study; not software."
+canchariprec2026canchari,exclude,I3,PLS-SEM statistical software tool; not estimation.
+alghamdi2025cumulati,unsure,I3-B,Delay duration equation on four projects with regression and COCOMO/EVM comparison; measures delays and cost overruns.
+berihu2023causes,exclude,E3,Construction cost overrun; not software projects.
+rohan2026designin,exclude,I1,"arXiv preprint, not a peer-reviewed journal or conference paper."
+fahim2025comparat,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+ritu2022comparat,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+olcay2026comparat,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+hoc2022comparin,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+hidayat2023comparis,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+xuanqi2024controll,exclude,I3,"Statistical inference with ML-generated variables; method paper, not estimation error in projects."
+qiao2025correcti,exclude,I3,"Statistical inference with ML-generated variables; method paper, not estimation error in projects."
+chatterton2026cost,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+yousaf2024customiz,exclude,E2,"ERP customization effort model from survey-weighted factors, validated by accuracy (borderline)."
+sakhrawi2024data,exclude,E2,"Regression test effort estimation, ISBSG data quality; accuracy-focused, no estimate-actual gap (borderline)."
+s2025data,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+n2026deep,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+w2026design,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+hongkun2026design,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+a2025determin,exclude,E3,"Health, biology or medical imaging study; not software."
+rizky2026developm,exclude,E3,Construction cost overrun; not software projects.
+malafeyev2021digital,exclude,I3,ISBSG defect density versus cost drivers; not estimate-actual gap.
+patel2026digitall,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+khaled2022distribu,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+hanna2023distribu,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+tao2023dynamica,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+daud2025evaluati,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+christian2024editoria,exclude,I1,"Journal editorial, not a peer-reviewed primary study."
+xia2021effects,exclude,E3,"Health, biology or medical imaging study; not software."
+nhung2025efficien,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+sahoo2022effort,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+argatu2025embedded,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+zarai2023enhanced,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+tarun2025enhancin,exclude,I1,"arXiv preprint, not a peer-reviewed journal or conference paper."
+ali2025enhancin,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+atoum2024enhancin,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+citra2025enhancin,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+ritu2025enhancin,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+gordon2023ensemble,exclude,I3,"Statistical inference with ML-generated variables; method paper, not estimation error in projects."
+gulci2021estimati,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+chitrak2021estimati,exclude,E5,Review of ML estimation approaches in Scrum; secondary study.
+rout2025estimati,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+silhavy2023evaluati,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+lin2022evaluati,exclude,E3,"Health, biology or medical imaging study; not software."
+alsamarraie2023evaluati,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+kawaguchi2026experime,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+jayadi2025explanat,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+saito2024extended,exclude,I3,Association rule mining method for SE datasets; not estimation error analysis.
+o2026fast,exclude,E3,"Electronics, energy or medical imaging estimation; not software engineering."
+ge2023forecast,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+alaswad2026from,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+y2026game,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+machireddy2025geospati,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+c2026granular,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+jiang2025hardware,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+evan2024highdimm,exclude,E3,"Health, biology or medical imaging study; not software."
+nunes2026hybrid,exclude,E2,Thesis plan proposing hybrid GA regression ensemble; prediction metrics only.
+zhao2026identifi,unsure,I3-A,SLR plus 150 questionnaires on cost drivers of agile estimation across 12 countries; link to team distribution unclear.
+meedeniya2021impact,unsure,I3-A,"Survey of factors (communication, exploration) affecting DevOps effort estimation; cross-team collaboration, no error data stated."
+terlapu2024improved,exclude,E5,Systematic literature review of ML effort estimation models; secondary study.
+tilahun2025improvin,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+sahoo2022improvin,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+nhung2024incorpor,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+phannachitta2026input,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+svetlana2025integrat,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+oge2021intracer,exclude,E3,"Health, biology or medical imaging study; not software."
+zahrin2022issues,exclude,I3,Requirements specification quality in Malaysian public sector; not estimation error.
+lu2025based,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+quader2025learnedw,exclude,I3,Database query performance prediction; not estimation gap.
+h2023linear,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+y2026localiza,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+kambhampati2026joint,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+priya2022machine,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+chepkonga2025machine,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+ashraf2022malaria,exclude,E3,"Health, biology or medical imaging study; not software."
+yenel2026measurin,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+wu2026method,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+silhavy2025minimum,exclude,I3,"Model-selection method (MDL-MCDA); effort estimation only one dataset, no gap analysis."
+zohourian2026modeling,exclude,E3,Construction cost overrun; not software projects.
+rejab2021modified,exclude,I3,Evaluation of test effort tool via nominal group technique; no estimate-actual gap.
+li2024multi,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+srivastava2024nemaep,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+oriekhov2024nonlinea,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+ersoy2024accuracy,unsure,I3-B,CFP-based size estimates vs 12 months actual effort at FinTech; variance by developer experience and platform.
+hosni2021value,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+khangura2021online,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+najm2022optimal,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+zakaria2021optimiza,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+abnane2024optimize,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+ardiansyah2022optimizi-1,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+t2025overcomi,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+anastasiadis2026pahis,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+puguh2024particle,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+cabarat2024pictures,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+shukla2025predictp,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+s2026predicti,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+tita2024predicti,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+wenqi2026privacy,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+a2023retracte,exclude,E2,"Retracted effort estimation stacking paper; only retraction notice, no usable content."
+daraghmeh2023regressi,exclude,I3,Cloud cost prediction from resource modelling; not project effort estimate-actual.
+li2026reliabil,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+ji2023research,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+singal2025risk,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+kaushik2025sense,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+hu2021securing,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+xia2022sequenti,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+ramaekers2023software,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+kethireddy2023software,exclude,I3,Defect prediction models; not estimation.
+ramya2023software,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+kiran2022software,exclude,E2,"Regression-based effort estimation for small projects; accuracy via RMSE, no gap analysis."
+sanchez2022software,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+marapelli2021software,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+hosni2024software,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+moharram2025software,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+rauber2024software,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+chandrasekar2022state,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+byun2022statisti,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+venkatesh2022study,exclude,E3,Construction cost overrun; not software projects.
+souidi2024systemat,exclude,E5,"Systematic mapping study of deadlines planning in GSD; secondary study, snowballing seed."
+roy2022taxing,unsure,I3-B,"Federal IT programs: drivers of baseline (budget, schedule) changes via regression; plan-vs-actual in IS programs."
+rukadi2025efficien,exclude,E3,"Environmental, energy, geoscience or industrial process study; not software."
+d2025impact,exclude,E3,Construction cost overrun; not software projects.
+khattab2026model,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+s2025theoreti,exclude,E3,"Electronics, signal processing or power hardware estimation; not software engineering."
+raouf2026toward,exclude,I3,Cloud cost prediction from resource modelling; not project effort estimate-actual.
+shukla2023towards-1,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+benala2022tuning,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+thiessen2022unified,exclude,E3,"Health, biology or medical imaging study; not software."
+silhavy2021using,exclude,E2,Proposes effort or cost estimation technique judged by prediction accuracy; no analysis of gap causes.
+madadizadeh2026variable,exclude,E3,Statistics tutorial on regression variable selection; not software.
+jrgensen2022when,include,I3-B,Examines proper use of MMRE as estimate-actual error measure; evaluates how gaps should be measured.
+keisuke2026novel,exclude,E3,"Health, biology or medical imaging study; not software."

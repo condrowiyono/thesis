@@ -114,7 +114,7 @@ edges:
   - from: "[yshift=3mm]komposisi.east"
     to: kemunculan.west
     style: tested
-    label: "P1: berasosiasi positif\\\\ \\textcolor{black!65}{\\textcite{britto2015}}"
+    label: "P1: berasosiasi positif\\\\ \\textcolor{black!65}{\\textcite{britto2015};}\\\\ \\textcolor{black!65}{\\textcite{herbsleb2001}}"
     label_at: "pos=0.5, yshift=1.2mm"
   - from: "[yshift=-3mm]komposisi.east"
     to: besaran.west

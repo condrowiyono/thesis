@@ -92,7 +92,7 @@ def main():
     # Tabel 3.15 references vs the workbook
     bab3 = (KA / "src/01-body/bab3.tex").read_text()
     pairs = set()
-    for m in re.finditer(r"^\s*(K\d) & .*? & .*? & (.*?) \\\\ \\hline", bab3, re.M):
+    for m in re.finditer(r"^\s*(K\d+) & .*? & .*? & (.*?) \\\\ \\hline", bab3, re.M):
         for g in re.findall(r"\\textcite\{([^}]*)\}", m.group(2)):
             for k in g.split(","):
                 pairs.add((m.group(1), k.strip()))

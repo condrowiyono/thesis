@@ -1,0 +1,68 @@
+Emtinan I. Mustafa, Rasha Osman,
+A random forest model for early-stage software effort estimation for the SEERA dataset,
+Information and Software Technology,
+Volume 169,
+2024,
+107413,
+ISSN 0950-5849,
+https://doi.org/10.1016/j.infsof.2024.107413.
+(https://www.sciencedirect.com/science/article/pii/S0950584924000181)
+Abstract: Context
+Publicly available software cost estimation datasets are outdated and may not represent current industrial environments. Thus most research has concentrated on the development and evaluation of estimation models with limited evidence of their applicability to industrial practice. Moreover, these datasets and models may not be applicable in (under-represented) technically and economically constrained environments such as the software development environment in Sudan.
+Objective
+This paper aims to develop a machine learning model that is suitable for the Sudanese software industry. To demonstrate the suitability of our approach, we evaluate our model using the publicly available SEERA (Software enginEERing in SudAn) dataset, which is a software cost estimation dataset from organizations in Sudan.
+Method
+We demonstrated the suitability of the SEERA dataset for effort estimation by comparing the attributes that had a high correlation with actual effort and actual duration to the cost factors identified by (Sudanese) experts. In addition, we developed an early-stage Random Forest model to estimate project effort and duration from the SEERA dataset. Early-stage estimation is in-line with current Sudanese industrial practice. We investigated the impact of oversampling, feature selection, heterogeneity and local environmental factors on model accuracy.
+Results
+Our experimental results showed that the Random Forest model with oversampling and feature selection provided accurate estimates that were better than random guessing (standardized accuracy > 70 %). Our results were similar to accuracies reported in the literature. In addition, we demonstrated that our random forest model provided estimations that were more accurate than (Sudanese) expert judgement.
+Conclusion
+This study has demonstrated the feasibility of our random forest model for early-stage effort and duration estimation for Sudanese software projects. The results demonstrate the importance of representative models and datasets for non-traditional technical environments. Further research is required to investigate the impact of local environmental factors on software cost estimation.
+Keywords: Software effort and duration estimation; Random forest; Early-stage; The SEERA dataset; Technically constrained environments; SMOGN
+
+Susmita Haldar, Luiz Fernando Capretz,
+Toward causally-inspired explanations of maintenance effort: Integrating SHAP and LLM-based heuristic reasoning,
+Knowledge-Based Systems,
+Volume 349,
+2026,
+116452,
+ISSN 0950-7051,
+https://doi.org/10.1016/j.knosys.2026.116452.
+(https://www.sciencedirect.com/science/article/pii/S0950705126011780)
+Abstract: Realistic estimation of maintenance effort is essential for effective resource planning and managerial decision-making. Predictive models use historical data but primarily capture correlations among software attributes and effort, which limits interpretability for project managers. While Shapley Additive Explanations (SHAP) quantify feature influence, they do not provide human-understandable explanations to support decision-making. This study proposes an interpretability-focused framework that integrates SHAP-based feature attributions with Large Language Models (LLMs). The goal is to facilitate a deeper understanding of project-level maintenance effort through causally-inspired, heuristic reasoning derived from model behavior. Using the International Software Benchmarking Standards Group (ISBSG) dataset, several tree-based models were evaluated. CatBoost achieved the best performance. SHAP values identified key feature attributions, which were subsequently interpreted by GPT-4.0, Gemini 2.5 Pro, and Llama 3.3 to generate contextual explanations. Alignment between SHAP and LLM-derived rankings was measured using Mean Absolute Difference (MAD). Local explanations were evaluated through automated scoring and expert review. Gemini 2.5 Pro showed the closest alignment with SHAP rankings, while GPT-4.0 produced the most exact matches. All models generated consistent and contextually relevant explanations. The proposed framework combines quantitative attribution with qualitative heuristic reasoning, improving interpretability and supporting transparent maintenance effort estimation.
+Keywords: Maintenance effort prediction; Explainable artificial intelligence; Shapley additive explanations; Large language models; Heuristic reasoning; Knowledge-driven interpretability; CatBoost
+
+Syed Sarmad Ali, Jian Ren, Ji Wu,
+Framework to improve software effort estimation accuracy using novel ensemble rule,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 36, Issue 9,
+2024,
+102189,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2024.102189.
+(https://www.sciencedirect.com/science/article/pii/S1319157824002787)
+Abstract: This investigation focuses on refining software effort estimation (SEE) to enhance project outcomes amidst the rapid evolution of the software industry. Accurate estimation is a cornerstone of project success, crucial for avoiding budget overruns and minimizing the risk of project failures. The framework proposed in this article addresses three significant issues that are critical for accurate estimation: dealing with missing or inadequate data, selecting key features, and improving the software effort model. Our proposed framework incorporates three methods: the Novel Incomplete Value Imputation Model (NIVIM), a hybrid model using Correlation-based Feature Selection with a meta-heuristic algorithm (CFS-Meta), and the Heterogeneous Ensemble Model (HEM). The combined framework synergistically enhances the robustness and accuracy of SEE by effectively handling missing data, optimizing feature selection, and integrating diverse predictive models for superior performance across varying project scenarios. The framework significantly reduces imputation and feature selection overhead, while the ensemble approach optimizes model performance through dynamic weighting and meta-learning. This results in lower mean absolute error (MAE) and reduced computational complexity, making it more effective for diverse software datasets. NIVIM is engineered to address incomplete datasets prevalent in SEE. By integrating a synthetic data methodology through a Variational Auto-Encoder (VAE), the model incorporates both contextual relevance and intrinsic project features, significantly enhancing estimation precision. Comparative analyses reveal that NIVIM surpasses existing models such as VAE, GAIN, K-NN, and MICE, achieving statistically significant improvements across six benchmark datasets, with average RMSE improvements ranging from 11.05% to 17.72% and MAE improvements from 9.62% to 21.96%. Our proposed method, CFS-Meta, balances global optimization with local search techniques, substantially enhancing predictive capabilities. The proposed CFS-Meta model was compared to single and hybrid feature selection models to assess its efficiency, demonstrating up to a 25.61% reduction in MSE. Additionally, the proposed CFS-Meta achieves a 10% (MAE) improvement against the hybrid PSO-SA model, an 11.38% (MAE) improvement compared to the Hybrid ABC-SA model, and 12.42% and 12.703% (MAE) improvements compared to the hybrid Tabu-GA and hybrid ACO-COA models, respectively. Our third method proposes an ensemble effort estimation (EEE) model that amalgamates diverse standalone models through a Dynamic Weight Adjustment-stacked combination (DWSC) rule. Tested against international benchmarks and industry datasets, the HEM method has improved the standalone model by an average of 21.8% (Pred()) and the homogeneous ensemble model by 15% (Pred()). This comprehensive methodology underscores our model’s contributions to advancing software project management (SPM) through advanced predictive modeling, setting a new benchmark for software engineering effort estimation.
+Keywords: Software effort estimation (SEE); Data augmentation; Feature selection; Machine learning (ML); Deep learning (DL); Neural network (NN); Ensemble Model
+
+Chaudhry Hamza Rashid, Imran Shafi, Bilal Hassan Ahmed Khattak, Mejdl Safran, Sultan Alfarhood, Imran Ashraf,
+ANN-based software cost estimation with input from COCOMO: CANN model,
+Alexandria Engineering Journal,
+Volume 113,
+2025,
+Pages 681-694,
+ISSN 1110-0168,
+https://doi.org/10.1016/j.aej.2024.11.042.
+(https://www.sciencedirect.com/science/article/pii/S111001682401500X)
+Abstract: Different project management processes have been used in software engineering to support managers in keeping project costs manageable. One of the essential processes in software engineering is to accurately and reliably estimate the required effort and cost to complete the projects. The domain of software cost estimation has witnessed a prominent surge in research activities in recent years and being an evolving process, it keeps opening new avenues, each with advantages and disadvantages, making it important to work out better options. This research aims to identify the factors that influence the software effort estimation using the constructive cost model (COCOMO), and artificial neural networks (ANN) model by introducing a novel cost estimation approach, COCOMO-ANN (CANN), utilizing a partially connected neural network (PCNN) with inputs derived from calibrated values of the COCOMO model. A publicly available dataset (COCOMONASA 2), various combinations of activation functions, and layer densities have been systematically explored, employing multiple evaluation metrics such as MAE, MRE, and MMRE. In the PCNN model, the ReLU activation function and a 1000-dense layer have demonstrated better performance. While layer density generally correlates with better outcomes, this correlation is not universally applicable for all activation functions and outcomes vary across different combinations. The use of the relationships between 26 key parameters of COCOMO in PCNN produced better results than FCNN by 0.59%, achieving an MRE of 6.55 and an MMRE of 7.04. The results indicated that the CANN model (COCOMO & ANN) presented better results than existing models.
+Keywords: Software cost estimation; Predictive analytics; AI in project management; Machine learning for cost prediction; Project cost forecasting; Predictive models for software costs; Cost estimation in software engineering; ML-driven project forecasting; AI for software project estimates
+
+Somya Singh Pundir, Sunil Kumar,
+Improving cost estimation for compressors: Evaluating existing and proposing new comprehensive correlations,
+Chemical Engineering Research and Design,
+Volume 224,
+2025,
+Pages 79-90,
+ISSN 0263-8762,
+https://doi.org/10.1016/j.cherd.2025.10.050.
+(https://www.sciencedirect.com/science/article/pii/S0263876225005878)
+Abstract: Conventional capital cost correlations for compressors are typically based solely on compressor power, which limits their accuracy under varying process conditions. This study compares existing correlations with capital cost estimates generated by the Aspen Process Economic Analyser (APEA) software. Moreover, new correlations incorporating compressor power, suction pressure, relevant gas properties, and the Chemical Engineering Plant Cost Index (CEPCI) were developed using extensive cost data generated for compressors via APEA. These models cover a suction pressure range of 20–1500 kPa and apply to commonly used industrial gases. The developed correlations demonstrate high accuracy, with R² values ranging from 0.974 to 0.989 for centrifugal compressors and from 0.984 to 0.991 for reciprocating compressors. APEA data highlight a strong sensitivity of capital cost to suction pressure. For hydrogen, the cost ratio at 35 kPa vs. 500 kPa suction pressure is 9.0 for centrifugal compressors and 3.4 for reciprocating types. At a suction pressure of 20 kPa, APEA estimates for hydrogen compression using a centrifugal compressor are 11.2 and 8.3 times higher than those predicted by the Douglas and Ulrich correlations, respectively. The proposed correlations more effectively capture key cost-driving parameters, addressing limitations of conventional correlations. These new correlations offer improved reliability and realism in estimating the costs of compressors and compression-intensive processes, particularly for early-stage design and evaluation. They will be especially valuable for researchers and engineers, enabling more informed decisions in process design and techno-economic analysis, particularly when access to proprietary APEA software is unavailable.
+Keywords: Compressor cost; Process design and costing; Improved cost correlation; Centrifugal compressor; Reciprocating compressor

@@ -1,0 +1,303 @@
+Han Yan, Jianhua Wang, Chenyu Zhang, Ruihuang Liu, Xiaodong Yuan, Jianfeng Zhao,
+Cost-estimation-based restoration of active distribution networks considering differentiated customer reliability demands,
+International Journal of Electrical Power & Energy Systems,
+Volume 175,
+2026,
+111570,
+ISSN 0142-0615,
+https://doi.org/10.1016/j.ijepes.2026.111570.
+(https://www.sciencedirect.com/science/article/pii/S0142061526000128)
+Abstract: During the power restoration process in distribution networks, costs and economics are often used as guiding factors for the restoration outcomes. However, the diversity and reliability demands of different customers are also crucial considerations. This paper proposes a cost-estimation-based restoration model with considering the differentiated reliability demands of power customers. The precise estimation of interruption costs across various industrial segments of power customers, as well as the calculation of grid interruption costs and power restoration costs form the cost-estimation-based objective together. Furthermore, an improved radial topology constraint is proposed to achieve the dynamic optimization of micro-grid island numbers in the reconfiguration process. Specially, the reliability demand constraints are proposed in this paper to satisfy the differentiated reliability requirements of power customers, based on the demand analysis of loads according to the sensitivity to reliability indices. The effectiveness and superiority of the proposed model are verified by numerical results of case studies on a modified IEEE-33 node distribution system.
+Keywords: Distribution network; Power restoration; Cost estimation; Customer reliability demands; Distributed resources
+
+Sunghun Hong, Jade McMorland, Houxiang Zhang, Maurizio Collu, Karl Henning Halse,
+Floating offshore wind farm installation, challenges and opportunities: A comprehensive survey,
+Ocean Engineering,
+Volume 304,
+2024,
+117793,
+ISSN 0029-8018,
+https://doi.org/10.1016/j.oceaneng.2024.117793.
+(https://www.sciencedirect.com/science/article/pii/S0029801824011314)
+Abstract: The deployment of floating offshore wind farms marks a pivotal step in unlocking the vast potential of offshore wind energy and propelling the world towards sustainable energy solutions. Despite the compelling prospects of floating wind technology, its implementation is challenging. Complex installation procedures, associated high costs, and evolving regulations can hinder widespread adoption. However, these challenges present opportunities for innovation and cost reduction. This paper delves into the technical, operational, and economic aspects of floating offshore wind farm installation, providing a comprehensive overview of the current state-of-the-art. The analysis goes beyond simply describing the current landscape by critically examining the complexities involved in floating offshore wind farm installation. It identifies critical research areas for advancing floating wind technology towards broader adoption and greater efficiency. The findings underscore the critical need for standardised foundation designs, advanced installation methods, and robust collaboration between academia and industry. By fostering such collaboration, for example, by creating research consortiums or knowledge-sharing platforms, the floating wind industry can accelerate advancements and unlock its full potential as a clean and sustainable energy source.
+Keywords: Floating offshore wind (FOW); Installation methods; State-of-the-art research; Challenges and opportunities; Foundation design; Installation vessels
+
+Feng Liang, Francis C.M. Lau, Heming Cui, Yupeng Li, Bing Lin, Chengming Li, Xiping Hu,
+RelJoin: Relative-cost-based selection of distributed join methods for query plan optimization,
+Information Sciences,
+Volume 658,
+2024,
+120022,
+ISSN 0020-0255,
+https://doi.org/10.1016/j.ins.2023.120022.
+(https://www.sciencedirect.com/science/article/pii/S0020025523016079)
+Abstract: Selecting appropriate distributed join methods for logical join operations in a query plan is crucial for the performance of data-intensive scalable computing (DISC). Different network communication patterns in the data exchange phase generate varying network communication workloads and significantly affect the distributed join performance. However, most cost-based query optimizers focus on the local computing cost and do not precisely model the network communication cost. We propose a cost model for various distributed join methods to optimize join queries in DISC platforms. Our method precisely measures the network and local computing workloads in different execution phases, using information on the size and cardinality statistics of datasets and cluster join parallelism. Our cost model reveals the importance of the relative size of the joining datasets. We implement an efficient distributed join selection strategy, known as RelJoin in SparkSQL, which is an industry-prevalent distributed data processing framework. RelJoin uses runtime adaptive statistics for accurate cost estimation and selects optimal distributed join methods for logical joins to optimize the physical query plan. The evaluation results on the TPC-DS benchmark show that RelJoin performs best in 62 of the 97 queries and can reduce the average query time by 21% compared with other strategies.1
+Keywords: Distributed join; Query plan optimization; Cost-based; Adaptive statistics
+
+Xukai Zhang, Jian Tao, Arash Noshadravan,
+Probabilistic digital twin for reliability-based maintenance optimization of offshore wind turbines,
+Renewable Energy,
+Volume 256, Part A,
+2026,
+123777,
+ISSN 0960-1481,
+https://doi.org/10.1016/j.renene.2025.123777.
+(https://www.sciencedirect.com/science/article/pii/S0960148125014399)
+Abstract: This paper introduces a novel digital twin framework for Offshore Wind Turbine (OWT) operations that enhances risk-based structural integrity assessments and optimizes maintenance strategies to improve cost efficiency. The key contribution of this framework lies in its integration of real-time environmental and operational data, which enables probabilistic failure prediction and facilitates proactive maintenance planning. Further, the framework automates data collection, forecasts OWT conditions, and incorporates a comprehensive decision-support system to facilitate risk-informed decision-making. It incorporates probabilistic condition prediction and maintenance cost estimation, effectively accounting for uncertainties in weather conditions, labor costs, and electricity market fluctuations. The efficacy of the framework is demonstrated through two case studies, focusing on optimizing OWT construction site selection and maintenance strategies under extreme weather conditions. The demonstrated case studies validate the robustness and adaptability of the proposed digital twin framework and underscore its potential to enhance decision-making in the context of lifecycle management within renewable energy sectors.
+Keywords: Offshore wind turbines; Digital twin; Reliability analysis; Uncertainty; Maintenance optimization; Probability risk assessment
+
+Sakthivel Sundaresan, Suresh Sundaramurthy,
+Chapter 4 - Green ammonia: Pioneering the transition to carbon-neutral energy systems,
+Editor(s): Suresh Sundaramurthy, Sakthivel Sundaresan, Sarat Kumar Swain,
+Industrial Decarbonization and the Energy Transition,
+Elsevier,
+2026,
+Pages 93-112,
+ISBN 9780443219290,
+https://doi.org/10.1016/B978-0-443-21929-0.00004-2.
+(https://www.sciencedirect.com/science/article/pii/B9780443219290000042)
+Abstract: Ammonia is an essential substance for agricultural purposes. However, the current ammonia production methods have a significant environmental impact due to their substantial CO2 emissions, contributing to global warming. Presently the global average emission rate stands at approximately 2.4 tons of CO2 per ton of ammonia production, surpassing the emissions from crude steel production by almost double (i.e., approximately 1.4 tons per ton of steel) and those from cement production by fourfold (i.e., approximately 0.6 tons per ton of cement) when considering direct CO2 emissions. In this context, a sustainable, environmentally friendly approach to ammonia production, often referred to as the “green approach,” becomes imperative. This paper is dedicated to examining decarbonization strategies within the fertilizer industry, offering an extensive analysis of hydrogen cost estimation across various scenarios. These scenarios include various variables such as fluctuating utilization rates, different hydrogen production technologies, and fluctuations in electricity pricing. The levelized cost of hydrogen plays a vital role in the overall expense of ammonia production and is the effective utilization of an electrolyzer. It becomes evident that the fluctuations in electricity prices employ a notable influence on the cost dynamics of hydrogen production, highlighting the necessity for ongoing reductions in renewable energy prices. These reductions are particularly critical to facilitate the electrification of industrial processes. In this perspective, the optimization of electrolyzer usage, coupled with the quest for more competitive renewable energy prices, stands as the basis for achieving cost-effective and sustainable hydrogen production. Additionally, this study conducts a comprehensive techno-economic analysis, comparing the costs and benefits associated with green ammonia production versus natural gas-based ammonia production, taking into account various natural gas pricing scenarios. Furthermore, the paper examines the intricacies and potential solutions concerning the challenges inherent in producing, storing, transporting, and distributing green ammonia. The insights and strategies derived from this analysis significantly contribute to advancing the cause of a more sustainable future for ammonia production, especially within the context of agriculture.
+Keywords: Electrolyzers; Energy storage; Green ammonia; Hydrogen production; Hydrogen infrastructure; Renewable energy
+
+Callum Milne, Shahin Jalili, Alireza Maheri,
+Decommissioning cost modelling for offshore wind farms: A bottom-up approach,
+Sustainable Energy Technologies and Assessments,
+Volume 48,
+2021,
+101628,
+ISSN 2213-1388,
+https://doi.org/10.1016/j.seta.2021.101628.
+(https://www.sciencedirect.com/science/article/pii/S2213138821006421)
+Abstract: The lifespan for offshore wind farms (OWFs) is between 20 and 25 years, and with a growing demand for renewable energy, the number of OWFs approaching decommissioning phase will dramatically increase in the coming years. This paper presents a new cost model by adopting a bottom-up approach for the removal and transportation phases of OWF decommissioning projects. Based on the experience in Oil and Gas industry, a project percentage breakdown analysis is also performed to expand the model further and estimate the overall decommissioning costs. To test the efficiency of the proposed cost modelling approach, the cost estimations for four OWF decommissioning case studies with different levels of public information and data are investigated. The numerical results revealed that in addition to the proposed cost model efficiently estimating the removal and transportation costs, it can also be adapted to estimate the overall decommissioning costs, by applying percentage weightages obtained from the percentage breakdown analysis.
+Keywords: Offshore wind farm; Offshore decommissioning; Cost modelling; Bottom-up approach
+
+Gizem Korkmaz, J. Bayoán Santiago Calderón, Brandon L. Kramer, Ledia Guci, Carol A. Robbins,
+From GitHub to GDP: A framework for measuring open source software innovation,
+Research Policy,
+Volume 53, Issue 3,
+2024,
+104954,
+ISSN 0048-7333,
+https://doi.org/10.1016/j.respol.2024.104954.
+(https://www.sciencedirect.com/science/article/pii/S0048733324000039)
+Abstract: Open source software (OSS) is software that anyone can review, modify, and distribute freely, usually with only minor restrictions such as giving credit to the creator of the work. The use of OSS is growing rapidly, due to its value in increasing firm and economy-wide productivity. Despite its widespread use, there is no standardized methodology for measuring the scope and impact of this fundamental intangible asset. This study presents a framework to measure the value of OSS using data collected from GitHub, the largest platform in the world with over 100 million developers. The data include over 7.6 million repositories where software is developed, stored, and managed. We collect information about contributors and development activity such as code changes and license detail. By adopting a cost estimation model from software engineering, we develop a methodology to generate estimates of investment in OSS that are consistent with the U.S. national accounting methods used for measuring software investment. We generate annual estimates of current and inflation-adjusted investment as well as the net stock of OSS for the 2009–2019 period. Our estimates show that the U.S. investment in 2019 was $37.8 billion with a current-cost net stock of $74.3 billion.
+Keywords: Open source software; Cost measurement; GitHub; Innovation; Gross domestic product; Software investment; National accounts
+
+Hifsa Khurshid, Bashar S. Mohammed, Ahmad Mahamad Al-Yacouby, M.S. Liew, Noor Amila Wan Abdullah Zawawi,
+Analysis of hybrid offshore renewable energy sources for power generation: A literature review of hybrid solar, wind, and waves energy systems,
+Developments in the Built Environment,
+Volume 19,
+2024,
+100497,
+ISSN 2666-1659,
+https://doi.org/10.1016/j.dibe.2024.100497.
+(https://www.sciencedirect.com/science/article/pii/S2666165924001789)
+Abstract: The overuse of conventional fuels (coal, petroleum products, and gas) for energy generation causes natural resource depletion and global warming. Therefore, the utilization of Renewable Energy Sources (RES) in power systems is seeing rapid growth on a global level, particularly in offshore locations. This work aims to review the progress in developing hybrid RES power systems in offshore environments and optimization methods used for power generation using solar, wind, and wave energy systems. The papers published in peer-reviewed journals were collected from 2000 to 2023. A total of 143 articles were obtained and analyzed. The results demonstrated a rising trend in annual publications about the use of hybrid RES in electricity generation since 2007. The hybrid solar-wind and wind-wave energy systems have received a lot of attention due to technical advancements already developed for the wind energy system. Machine learning techniques, such as genetic algorithms (GA) and particle swarm optimization (PSO), have been extensively utilized in the field of renewable energy systems for tasks such as optimizing unit sizes, determining appropriate unit placements, minimizing costs, and maximizing power output. The methods are preferred due to their less complex structure. However, the practical application, true cost estimation and installation and maintenance studies at offshore locations are poorly developed. Also, the hybrid solar-wave and solar-wind-wave RES systems need further investigations for optimal mixing at the feasibility stage. The current review is the first of its kind, focusing on offshore renewable energy systems only.
+Keywords: Offshore hybrid renewable energy systems; Solar energy; Wind energy; Wave energy; Optimum energy hybrid systems
+
+Gang Lu, Bo Yuan, Shibo Zhou, Lanyi Wei, Zhaoyuan Wu,
+Assessing the effectiveness of time-of-use pricing design: Provincial evidence from China,
+Energy Strategy Reviews,
+Volume 60,
+2025,
+101780,
+ISSN 2211-467X,
+https://doi.org/10.1016/j.esr.2025.101780.
+(https://www.sciencedirect.com/science/article/pii/S2211467X25001439)
+Abstract: With the expansion of renewable energy and evolving electricity consumption patterns, time-of-use (TOU) pricing has become a crucial mechanism for cost transmission and demand-side management. However, the effectiveness of TOU pricing in accurately reflecting system costs across different industries remains unclear. This study constructs a system cost estimation model to evaluate how TOU pricing influences cost pass-through efficiency and user electricity consumption behavior. Empirical analysis using provincial actual data before and after TOU pricing adjustments reveals that the revised TOU scheme significantly improves cost transmission. Sectors such as public services and commercial users demonstrate more pronounced peak-valley load patterns and stronger alignment with price signals, indicating relatively higher electricity consumption flexibility. The new pricing mechanism enhances the correlation between electricity prices and load curves, reducing the discrepancy (F-value) by 14.2 % on average across all industries, with the industrial and financial sectors showing the highest sensitivity to price changes. The study also finds that TOU pricing leads to a re-distribution of electricity costs, with the industrial and financial sectors experiencing a 19.74 % and 41.56 % reduction in total electricity expenditures, respectively, while the transportation sector sees a 13.82 % increase due to electric vehicle charging behaviors. Seasonal differences in TOU effectiveness are also observed, with the most significant cost pass-through improvements occurring in autumn and winter, where industry demand responsiveness is highest. These findings validate the role of TOU pricing in improving cost transmission efficiency and highlight the need for sector-specific adjustments to optimize economic outcomes.
+Keywords: Cost pass through effect; Correlation analysis; Time-of-use pricing mechanism; Mechanism design effectiveness; Variable renewable energy integration
+
+Mehmood Ahmed, Noraini B. Ibrahim, Wasif Nisar, Adeel Ahmed, Muhammad Junaid, Emmanuel Soriano Flores, Divya Anand,
+A Hybrid Model for Improving Software Cost Estimation in Global Software Development,
+Computers, Materials and Continua,
+Volume 78, Issue 1,
+2024,
+Pages 1399-1422,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2023.046648.
+(https://www.sciencedirect.com/science/article/pii/S1546221824001784)
+Abstract: Accurate software cost estimation in Global Software Development (GSD) remains challenging due to reliance on historical data and expert judgments. Traditional models, such as the Constructive Cost Model (COCOMO II), rely heavily on historical and accurate data. In addition, expert judgment is required to set many input parameters, which can introduce subjectivity and variability in the estimation process. Consequently, there is a need to improve the current GSD models to mitigate reliance on historical data, subjectivity in expert judgment, inadequate consideration of GSD-based cost drivers and limited integration of modern technologies with cost overruns. This study introduces a novel hybrid model that synergizes the COCOMO II with Artificial Neural Networks (ANN) to address these challenges. The proposed hybrid model integrates additional GSD-based cost drivers identified through a systematic literature review and further vetted by industry experts. This article compares the effectiveness of the proposed model with state-of-the-art machine learning-based models for software cost estimation. Evaluating the NASA 93 dataset by adopting twenty-six GSD-based cost drivers reveals that our hybrid model achieves superior accuracy, outperforming existing state-of-the-art models. The findings indicate the potential of combining COCOMO II, ANN, and additional GSD-based cost drivers to transform cost estimation in GSD.
+Keywords: Artificial neural networks; COCOMO II; cost drivers; global software development; linear regression; software cost estimation
+
+Diego Di D. Pinto, Juliette M. Limpach, Hanna K. Knuutila,
+Simulation-based assessment of the potential of offshore blue hydrogen production with high CO2 capture rates with optimised heat recovery,
+Gas Science and Engineering,
+Volume 121,
+2024,
+205177,
+ISSN 2949-9089,
+https://doi.org/10.1016/j.jgsce.2023.205177.
+(https://www.sciencedirect.com/science/article/pii/S2949908923003059)
+Abstract: Hydrogen is a versatile component and is acknowledged to play an important role in the energy transition. However, hydrogen is predominantly produced from fossil fuels, with natural gas being the most used source. The steam-methane reforming (SMR) is the process used to produce hydrogen from natural gas. Although this process can produce hydrogen relatively cheaply, it is carbon-intensive. If carbon capture and storage (CCS) is applied to the SMR process, clean hydrogen (in this case, labelled as blue hydrogen) is produced. Nevertheless, CCS will add costs to the production process. Despite the capture costs, transport and storage contribute to the overall costs of CCS. Hydrogen could be produced offshore close to a storage site to minimise the overall costs of CCS. This work investigates the production of blue hydrogen with high capture rates (98, 99 and 99.5%). Heat recovery is optimised to provide the required energy for the SMR and capture processes. The cost estimation shows that it is possible to produce blue hydrogen at costs around 2.7 $/kgH2 and a carbon footprint below 0.2 kgCO2/kgH2.
+Keywords: Blue hydrogen; CO2 capture; SMR; CESAR1; Amine solvent; ProTreat
+
+Huiwen Xue, Jiwei Wen, Ruichao Li, Xiaoli Luan,
+Distributed filtering with time-varying topology: A temporal-difference learning approach in dual games,
+Signal Processing,
+Volume 229,
+2025,
+109772,
+ISSN 0165-1684,
+https://doi.org/10.1016/j.sigpro.2024.109772.
+(https://www.sciencedirect.com/science/article/pii/S016516842400392X)
+Abstract: This study aims to develop a dual games (DGs) mechanism and implement a temporal difference learning (TDL) approach to address distributed filter design while considering network-induced time-varying topology from individual optimality and global equilibrium perspectives. In a detailed analysis, each filtering node (FN) treats its individual filtering action and exogenous disturbance as opposing elements, striving to determine the optimal policy while accounting for the worst-case scenario. This competition between FN and the disturbance culminates in a zero-sum game. Simultaneously, FN collaborates effectively with its neighbors to achieve consensus estimation, giving rise to a non-zero-sum game. Notably, an error-based filtering action is built to solve challenges posed by DGs. Ultimately, each FN attains its estimation at a minimum cost, and the entire distributed filtering network achieves the consensus estimation at a Nash equilibrium. Moreover, the transition probability correlation matrices (TPCMs) of the time-varying topology are obtained through direct observation of multi-episodes of topological transition trajectories. It has been proved that with a sufficiently ample number of episodes, TPCMs converge to their optimal values when TPs are known as apriori. Finally, a numerical example and an aero-engine system are presented to illustrate the effectiveness and practical potential of the proposed method.
+Keywords: Dual game; Distributed filtering; Temporal difference learning; Time-varying topology
+
+Mohamed A. El-Reedy,
+Chapter 3 - Offshore project economic analysis, cost estimating, and cost control,
+Offshore Projects and Engineering Management,
+Gulf Professional Publishing,
+2021,
+Pages 57-97,
+ISBN 9780323857956,
+https://doi.org/10.1016/B978-0-323-85795-6.00012-2.
+(https://www.sciencedirect.com/science/article/pii/B9780323857956000122)
+Abstract: Offshore structures have special economic and technical characteristics. The installation phase involves many uncertainties due to the types of contracts and weather change impacts. Therefore the cost estimation and budget preparation are critical in these types of projects. Economic analysis and concepts for offshore projects in the oil and gas industry are discussed in detail in this chapter. Cost estimation methodology with some guideline data for different projects is provided. Cost control and its tools for monitoring the project cost and cash flow during the project implementation are discussed, along with different cost control approaches used in oil and gas projects.
+Keywords: Offshore project economic analysis; Offshore structure cost control; Cost estimate; Offshore construction budgeting; Value of money; Monte Carlo simulation
+
+Linhe Wang, Jiguang Wang, Jiazhu Bao, Lunxiang Zhang, Yongchen Song,
+Optimal angle design and techno-economic evaluation methods of deep-sea pipelines within gas and oil transportation,
+Journal of Ocean Engineering and Science,
+Volume 11, Issue 3,
+2026,
+Pages 913-926,
+ISSN 2468-0133,
+https://doi.org/10.1016/j.joes.2025.12.004.
+(https://www.sciencedirect.com/science/article/pii/S2468013325001044)
+Abstract: As global energy demand climbs, the scope and depth of exploitation of submarine oil and gas resources continue to expand. The conditions for constructing deep-sea oil and gas pipelines have become increasingly complex. During long-distance transportation, the undulating terrain of the seabed increases both the technical challenges of pipeline installation and the associated safety and economic concerns. This paper systematically analyzes the risk of pipeline transportation at various inclination angles while comparing energy loss and laying costs. The analysis results indicate that the pipeline has the highest risk of blockage, energy loss, and laying cost at 3°, the lowest risk of blockage and energy loss at 12°, and the lowest laying cost at 15° Compared to the 3° pipeline, the 12° pipeline reduces energy loss by 63.1 %, and the 15° pipeline reduces laying costs by 79.8 %. Based on experimental results, this study integrates hydrate blockage risk, energy loss, and cost estimation to propose a comprehensive analytical model for evaluating inclined laying schemes of subsea oil and gas transportation pipelines. The findings can guide offshore engineering teams in selecting pipeline inclinations that reduce operational risks and optimize costs under varying seabed conditions.
+Keywords: Flow assurance; Energy evaluation; Cost analysis; Gas Hydrate; Inclination Angle
+
+Themistoklis Kontos, Loukas Katikas, Marinos Kavouras,
+A least-cost path algorithm utilizing directional graphs and shape optimization techniques for offshore wind farm cost modelling in the North and Central Aegean Sea, Greece,
+Information Geography,
+Volume 1, Issue 2,
+2025,
+100021,
+ISSN 3050-5208,
+https://doi.org/10.1016/j.infgeo.2025.100021.
+(https://www.sciencedirect.com/science/article/pii/S3050520825000211)
+Abstract: Least-cost paths (LCPs) delineation is an important function of raster-based Geographic Information Systems (GIS). However, the integration of multiple criteria, straightness and smoothness for an optimal path is not always fully controlled, guaranteed, and assessed. As a result, GIS-based LCP algorithms need to be further improved to consider a more accurate demonstration of real-world problems. This study focuses on different LCP implementations for Offshore Wind Farm (OWF) cost estimation and assessment, considering subsea export cables (Transmission lines) and Operation and Maintenance (O&M) path delineation and cost approximation. During the first stage, a dual-graph Dijkstra algorithm using multiple cost surfaces and controlling the straightness optimality of a path upon raster surfaces was applied. Next, line smoothing and obstacle avoidance techniques were employed using Chaikin's corner-cutting algorithm and the Bézier curves to achieve smoother path trajectories. Finally, the lengths of the optimal paths were assessed in terms of straightness control using a novel straightness metric (Sinuosity Index). Results indicated optimized paths with mean sinuosity values ranging from 1.08 to 1.11 and a mean cost reduction of approximately 0.3%–1.13% for the transmission paths and 0.1%–0.44% for the O&M paths, respectively, when smoothing techniques were applied, compared to the initial Dijkstra paths. These cost reductions highlight the potential for considerable savings, making the deployment of OWFs more financially attractive by lowering both upfront investment and long-term O&M costs in preliminary studies. Finally, the resulting cost surfaces can be utilized in multiple-criteria decision-making approaches for OWF site-prospecting studies in the Aegean Sea, and the methodology itself can be replicated in various marine regions worldwide.
+Keywords: Geographic Information Systems (GIS); Least-Cost Path (LCP); Straightness control; Path smoothing techniques; Offshore Wind Farms (OWFs)
+
+Yu Xiao, Kai Li, Hongqiao Huang, Haibo Tan, Hua Li,
+Energy Loss Analysis of Distributed Rooftop Photovoltaics in Industrial Parks,
+Energy Engineering,
+Volume 120, Issue 2,
+2022,
+Pages 511-527,
+ISSN 0199-8595,
+https://doi.org/10.32604/ee.2023.022750.
+(https://www.sciencedirect.com/science/article/pii/S0199859522000938)
+Abstract: The analysis of the loss of distributed photovoltaic power generation systems involves the interests of energy users, energy-saving service companies, and power grid companies, so it has always been the focus of the industry and society in some manner or another. However, the related analysis for an actual case that considers different cooperative corporations’ benefits is lacking in the presently available literature. This paper takes the distributed rooftop photovoltaic power generation project in an industrial park as the object, studies the analysis and calculation methods of line loss and transformer loss, analyzes the change of transformer loss under different temperatures and different load rates, and compares the data and trend of electricity consumption and power generation in industrial parks before and after the photovoltaic operation. This paper explores and practices the analysis method of the operating loss of distributed photovoltaic power generation and provides an essential reference for the benefit analysis and investment cost estimation of distributed photovoltaic power generation systems in industrial parks. The analyzed results reveal that the change loss is stable after the photovoltaic is connected, and there is no additional transformer loss. And before and after the photovoltaic system installation, there was no significant change in the total monthly data difference between the total meter and the sub-meter.
+Keywords: Distributed photovoltaic generation; line loss; transformer loss; power generation
+
+Cecília Santiago Santos, Mariangela Garcia Praça Leite, Hernani Mota de Lima,
+Integrated mine closure planning adherence Index: a new approach for evaluating mine closure plans,
+Resources Policy,
+Volume 105,
+2025,
+105604,
+ISSN 0301-4207,
+https://doi.org/10.1016/j.resourpol.2025.105604.
+(https://www.sciencedirect.com/science/article/pii/S0301420725001461)
+Abstract: The evaluation of adherence to Integrated Mine Closure Planning (IMCP) contributes to improved closure risk management and strategy development, facilitating the achievement of desired closure outcomes and intended post-mining land use. IMCP should provide mining companies with an early identification of risks, build a positive legacy to affected communities, encompassing physical and chemical stability, socio-economic transition, and financial considerations. Based on international best practices and legal requirements for mine closure, an Integrated Mine Closure Planning Adherence Index (IMCPAI) was developed and applied to 8 closure plans from iron mines located in Brazil. The IMCPAI is a weighted checklist comprising 21 requirements, distributed across four categories: (i) knowledge base, (ii) integrated mine closure planning, (iii) stakeholder engagement and economic and social transition, and (iv) execution of closure actions. The performance of each category was evaluated, and the respective adherence level was calculated. The majority of the mines demonstrated a moderate adherence to IMCP evaluated. The integrated closure planning category achieved the best overall performance, suggesting a significant gap between theoretical principles and practical application of mine closure on the other analyzed categories. The IMCPAI proposed in the present study has the potential to enhance the quality of mine closure plans. It enables mining companies and interested parties to assess the efficacy of their IMCP strategies at the outset of a mine's operations, allowing adjustments and improvements in time to ensure the achievement of closure objectives.
+Keywords: Iron mine; Mine closure cost estimation; Stakeholder engagement; Sustainable mining operations; Mining enviromental and social impacts; Closure governance
+
+Handong Lu, Ming Fang, Yuanliang Zhang, Xin Li,
+BayesShrink threshold estimation-based multi-metric space clustering algorithm for power grid project cost data,
+Results in Engineering,
+Volume 29,
+2026,
+109134,
+ISSN 2590-1230,
+https://doi.org/10.1016/j.rineng.2026.109134.
+(https://www.sciencedirect.com/science/article/pii/S2590123026001775)
+Abstract: Accurate analysis of power grid project cost data is crucial for project investment control and resource allocation optimization. However, such data often contain substantial noise due to measurement errors, design changes, and market fluctuations. Their high-dimensional, multi-source, and heterogeneous characteristics can trigger the “curse of dimensionality,” which reduces the accuracy and robustness of traditional clustering methods. Existing approaches predominantly rely on single-distance metrics and the assumption of spherical-like distributions, rendering them ineffective for processing real-world cost data that are multimodal, noisy, and non-uniformly distributed. In highly noisy environments, these methods often suffer from over-smoothing or insufficient denoising, leading to clustering results that are susceptible to noise interference and exhibit limited cluster structure recognition. To address these challenges, this paper proposes a multi-metric space clustering algorithm for power grid project cost data based on BayesShrink threshold estimation. First, a cost data system covering five dimensions - including standards, specifications, and pricing information - is constructed. Subsequently, an innovative method is introduced: sliding-window dynamic noise variance estimation combined with generalized Gaussian distribution prior optimization. This enhances the BayesShrink threshold selection mechanism and enables adaptive suppression of high-frequency noise. Finally, by integrating L1/L2 distances, edit distances, and word-vector cosine distances within a multi-metric space, a multi-metric clustering framework is established. This approach overcomes the limitations of traditional methods regarding data distribution patterns and allows simultaneous processing of multimodal cost data containing numerical, textual, and geographic information. Experimental results demonstrate that across four datasets - equipment, labor, geographic, and synthetic - the proposed algorithm maintains an effective data retention rate exceeding 97.38% even under strong noise interference. It effectively preserves genuine signals while avoiding the “over-cleaning” that would cause the loss of authentic cost features. The clustering results achieve a BSS/WSS ratio as high as 9.74 and a maximum silhouette coefficient of 0.83. These metrics significantly outperform those of advanced benchmark algorithms, indicating superior inter-cluster separation and intra-cluster compactness. The algorithm prioritizes flagging anomaly clusters or outliers for manual review, enabling rapid identification of “suspected anomaly records.” This supports more accurate and interpretable cost estimation for power grid projects, supplier evaluations, and regional cost optimization.
+Keywords: BayesShrink threshold; Power grid project; Cost data; Multi-metric space; Clustering algorithm; Wavelet decomposition
+
+Amanda Vinhoza, André F.P. Lucena, Pedro R.R. Rochedo, Roberto Schaeffer,
+Brazil’s offshore wind cost potential and supply curve,
+Sustainable Energy Technologies and Assessments,
+Volume 57,
+2023,
+103151,
+ISSN 2213-1388,
+https://doi.org/10.1016/j.seta.2023.103151.
+(https://www.sciencedirect.com/science/article/pii/S2213138823001443)
+Abstract: In face of the growing interest in offshore wind in Brazil, the objective of this paper is to assess the Brazilian offshore wind cost potential. A methodological approach is proposed, which combines a spatial suitability analysis with a cost estimation model, building on existing research. First, the available area for development is mapped through the application of spatial constraints. Then, the resulting areas are classified in terms of their Levelized Cost of Energy (LCOE), generating a cost potential map and a cost-supply curve. Results show an available potential concentrated in three hotspots along the Northeast, Southeast, and South coasts, reaching 875.7 GW of installable capacity, an annual yield of 489.3 TWh and with capacity factors ranging from 32% to 65%. From total installable capacity, 294.7 GW require fixed-bottom foundations, while 581.0 GW use floating technology. Estimated LCOE range from 86.5 to 243.4 USD/MWh, with an average of 136.3 USD/MWh. The proposed cost estimation model proved to be an accurate tool and the methodological framework is replicable and adjustable to future cost reductions. Moreover, this paper shows that Brazil is a promising market for offshore wind energy, with a large untapped potential that could be deployed at internationally competitive costs.
+Keywords: Offshore wind energy; Cost potential; LCOE; Cost-supply curve; Spatial suitability analysis; Brazil
+
+Luiz Filipe de Assis Tavares, Milad Shadman, Luiz Paulo de Freitas Assad, Segen F. Estefen,
+Influence of the WRF model and atmospheric reanalysis on the offshore wind resource potential and cost estimation: A case study for Rio de Janeiro State,
+Energy,
+Volume 240,
+2022,
+122767,
+ISSN 0360-5442,
+https://doi.org/10.1016/j.energy.2021.122767.
+(https://www.sciencedirect.com/science/article/pii/S0360544221030164)
+Abstract: The growing increase of offshore wind implementations has been made this modality subject to many resource assessment works. However, the variety of available wind datasets and the difficulty of the validation process over the ocean still leave uncertainty about the most relevant data for offshore wind resource assessment and how much they affect the energy estimation. This study investigates the influence of ERA5, CFSv2, MERRA2 atmospheric reanalyses, and the WRF model on the offshore wind resource potential and cost estimation of offshore wind projects. The coastline of the Rio de Janeiro state of Brazil is considered as the focus of the study region. Wind results are validated with in-situ measurements from three meteo-oceanographic buoys by the SIMCosta and PNBOIA programs, an anemometer placed on a floating vessel for production storage and offloading (FPSO), and seven weather stations positioned inland near the coastline from the National Meteorological Institute of Brazil (INMET). Then, energy production and cost estimation are calculated employing the IEA-15 MW wind turbine, and the differences between the models are analyzed. The comparative analysis reveals significant differences in the annual energy production, mainly near to the coastline, impacting the cost estimation of the projects in the planning phase.
+Keywords: Wind energy; Offshore wind turbine; LCOE; Spectral nudging; WRF model; Reanalysis
+
+Hua Xuan, Qian-Qian Zheng, Lin Lv, Bing Li,
+Q-learning based estimation of distribution algorithm for scheduling distributed heterogeneous flexible flow-shop with mixed buffering limitation,
+Engineering Applications of Artificial Intelligence,
+Volume 149,
+2025,
+110537,
+ISSN 0952-1976,
+https://doi.org/10.1016/j.engappai.2025.110537.
+(https://www.sciencedirect.com/science/article/pii/S0952197625005378)
+Abstract: There are growing interests in the distributed shop scheduling research owing to the diversification of market demand. However, most prevailing studies disregard the synergistic influence of mixed buffering and due window on production efficiency. To reduce cost loss caused by delay in due window, this paper studies a distributed heterogeneous flexible flow-shop scheduling with mixed buffering limitation, i.e., finite buffers and no-wait requirements. The motivation of this work is to fill in void and offer practical insights for exploring how to intelligently implement, optimize and deploy a distributed production system. A mathematical model is established, aiming to minimize total weighted earliness and tardiness cost. An innovative Q-learning based estimation of distribution algorithm (QLEDA) is well-designed to address this problem. The QLEDA proposes well-tailored three-stage dynamic decoding and opposition-based learning to decode and promote the job sequence group. To balance global and local searchability of QLEDA, we introduce problem-specific Q-learning and Chebyshev chaotic mapping. To build a probability model of self-adaptation and self-selection, the job sequence group implements discrete actions by interacting with distributed environment and state space through Q-learning. Numerous experiments demonstrate that the QLEDA can generate more satisfactory results over other three well-performing rivals. The finding corroborates the applicability and effectiveness of presented QLEDA in solving the considered problem.
+Keywords: Distributed heterogeneous flexible flow-shop; Finite buffers and no-wait limitations; Total weighted earliness and tardiness cost; Estimation of distribution algorithm; Q-learning
+
+Shujun Li, Wen Li, Jian Zuo, Jiashuo Li, Chen Li, Bernardo Mendonca Severiano, Dalin Jiang, Nivedita Biyani, Peng Wang,
+Large decommissioning cost burdens of offshore wind turbines across China’s ocean,
+Chem Circularity,
+Volume 1, Issue 3,
+2026,
+100017,
+ISSN 3051-2948,
+https://doi.org/10.1016/j.checir.2026.100017.
+(https://www.sciencedirect.com/science/article/pii/S3051294826000137)
+Abstract: Summary
+While the cost competitiveness of wind farms is critical for large-scale deployment, their end-of-life decommissioning costs are often overlooked. This is mainly due to a lack of methodology to capture their distribution and turbine-specific factors. Here, we develop an integrated approach that combines satellite images, machine learning, and a cost estimation model to capture essential features of each offshore wind turbine and quantify their potential decommissioning cost. We found that around 5,921 offshore wind turbines were installed by 2022, the decommissioning cost of which could reach as high as 11.1–32.5 billion RMB. Notably, supposing all embedded materials are recycled from turbines to offset decommissioning cost, an around 30% cost gap still persists, with 11%–86% disparities at a per-unit turbine level. Therefore, it is recommended to adopt proactive, tailored decommissioning strategies that consider the heterogeneity of wind turbines to avoid financial deficits following offshore wind retirement.
+摘要
+随着技术的进步以及发电成本持续下降，海上风电正持续向着规模更大、离岸更远的路径发展。随着大批机组步入服役后期，如何科学、高效地管理这些庞大的基础设施资产已成为迫切需要攻克的难题。本文中，研究团队构建了一种集成卫星图像、机器学习和拆解成本估算的综合评估方法，精细提取了每台海上风机的地理位置与部件、物质存量等关键特征，并量化了其潜在的拆解成本。研究识别了截至2022年中国海域共约5921台海上风机，其拆解总成本可高达325亿人民币。通过情景分析发现，即使回收风机中全部材料用于抵消拆解支出，仍存在约30%的资金缺口，不同风机成本差异最高达86%。研究建议要提前布局，强化精细监测，通过设置报废预备金、新技术研发和区域布局优化等举措，有效应对即将到来的海上风机报废拆解潮与高昂的成本负担。
+Keywords: offshore wind turbine; decommissioning cost; material revenues; high-resolution mapping; material stock
+
+Øystein Døskeland, Svein Sævik, Zhen Gao, Petter Moen,
+Assessing the need for artificial data in offshore operability calculations,
+Applied Ocean Research,
+Volume 158,
+2025,
+104499,
+ISSN 0141-1187,
+https://doi.org/10.1016/j.apor.2025.104499.
+(https://www.sciencedirect.com/science/article/pii/S0141118725000872)
+Abstract: Offshore operations are frequently delayed by weather conditions that exceed operational limits. While such delays are expected, it is challenging to estimate them at an early point in a project. Accurate estimates are beneficial for bidding contracts, planning vessel schedules, optimizing operation sequences, and reducing commercial risk and costs. Models that generate artificial but representative time series data have previously been proposed to increase the statistical confidence in weather waiting estimates. In this study, two existing methods that rely on artificially generated data, a Markov Chain model and a VAR (Vector Auto-Regressive) model, were studied and compared against a method that directly relies on 48 years of NORA3 hindcast data. The modelling errors that are introduced with the artificial data are difficult to quantify and are found to vary with different schedules and the season. Such methods are not recommended for cost estimation on projects that may be included in a portfolio strategy. Instead, the weather waiting may be calculated directly from hindcast data, and the confidence intervals may be quantified using the Bootstrap Method, which was found to perform better than analytical alternatives. However, if sufficient effort is spent to validate the results, the use of artificial data may be informative for cases where the stakes and the uncertainties are particularly high, such as for operations performed during the late fall and winter season in the North Sea region.
+Keywords: Offshore operations; Operability; Workability; Weather waiting; Downtime; Markov Chain; VAR; Bootstrap; Smoothing; Portfolio
+
+R. Travaglini, L.S.F. Frowijn, A. Bianchini, Z. Lukszo, K. Bruninx,
+Offshore or onshore hydrogen production? A critical analysis on costs and operational considerations for the Dutch North Sea,
+Applied Energy,
+Volume 397,
+2025,
+126290,
+ISSN 0306-2619,
+https://doi.org/10.1016/j.apenergy.2025.126290.
+(https://www.sciencedirect.com/science/article/pii/S0306261925010207)
+Abstract: Ambitious offshore wind energy targets in the North Sea necessitate innovative solutions for efficiently delivering energy to onshore demand locations. Wind-to-hydrogen systems offer a promising pathway, with three archetypes of system configurations: centralized onshore electrolysis (C-ON), centralized offshore electrolysis (C-OFF), and decentralized offshore electrolysis at each wind turbine (D-OFF). This study introduces a high-resolution, time-dependent simulation framework capable of analyzing offshore wind-to-hydrogen systems with a focus on operational dynamics and comprehensive cost estimation. The framework enables detailed analysis of D-OFF, capturing its unique dynamics driven by direct connections to individual wind turbines, including the impacts of dynamic operation. A comprehensive system analysis, spanning from the wind farm to the hydrogen offtaker, reveals a wide cost range, with Levelized Cost of Hydrogen (LCOHs) ranging from 3.0 to 10.5€/kgH2 post 2030. Among the different scenarios analyzed, C-OFF with proton exchange membrane electrolysis achieves the lowest LCOHs due to a reduced need for offshore electrical infrastructure, economies of scale, and efficient dynamic operating characteristics. D-OFF with alkaline electrolysis incurs the highest costs and faces operational challenges, such as electrolyzers shutting down when they occasionally fail to reach the minimum load thresholds, lowering hydrogen production. We illustrate the trade-offs between system configurations’ cost, production rate, and electrolyzer stack lifetime across configurations. Insights from this study can be utilized as a starting point for informed decision-making for large-scale wind-to-hydrogen deployment in the Dutch North Sea region.
+Keywords: Offshore wind-based electrolysis; Decentralized electrolysis; Centralized electrolysis; Hydrogen system configurations; Power-to-x; Wind-to-hydrogen; LCOH
+
+Lorenzo Dutto, Francesco Niosi, Bruno Paduano, Simone Di Carlo, Simone Ambrosini, Stefano Bontumasi, Giovanni Bracco,
+A decision making strategy for cost-effective anchoring and mooring design in floating offshore wind systems,
+Ocean Engineering,
+Volume 353, Part 2,
+2026,
+124768,
+ISSN 0029-8018,
+https://doi.org/10.1016/j.oceaneng.2026.124768.
+(https://www.sciencedirect.com/science/article/pii/S0029801826006025)
+Abstract: Site-specific stationkeeping system optimization is regarded as essential to reduce costs and enhance floating offshore wind turbine power production. However, the selection and design of the anchor system is often overlooked. This study proposes a flexible decision-making strategy to select the most cost-effective anchor at early wind farm design stages, based on a minimum set of input data (seabed type, anchor load angle, and basic mooring line properties) and a bottom-up cost estimation approach. From these parameters, the methodology derives a plausible anchor type, size, and cost. The strategy provides consistent and reasonable size and cost estimates when applied to literature case studies. A review of technical solutions, unit costs, and installation procedures unifies fragmented information from scientific literature and commercial examples. The proposed design method is straightforward to integrate with technological advancements and economic evaluations, and could be extended to other floating offshore applications. Compared to existing alternatives, the proposed strategy relies on a minimal set of input parameters and provides a quantitative basis for selecting the best-performing anchor. It also contributes to advancing stationkeeping system design, cost estimation, and life cycle assessment studies, by enabling selection of more realistic anchor systems without relying solely on designer experience.
+Keywords: Anchors; Cost estimation; Decision making; Floating offshore wind; Mooring,

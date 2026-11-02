@@ -12,11 +12,15 @@ reference library and notes that feed it.
 Research framing (confirmed by the author, 2026-10-26): a mixed-methods case study at a
 digital-wallet company, anonymised as **XYZ** in the manuscript (keep it anonymised). Teams are
 spread over Indonesia, Singapore and Shenzhen (one-hour time-zone gap) under a hybrid,
-non-Scrum process. Quantitative strand: Jira/PMP ticket export of estimated vs actual effort,
-analysed with a two-part model (occurrence and size of *effort tambahan*,
-explained by cross-site team composition). Qualitative strand: confirmation interviews with a
-Tech Lead, Senior Engineer, Project Manager and Product Manager. Proposal submitted end of
-October 2026; sidang targeted for December 2026.
+non-Scrum process. Quantitative strand: Jira/PMP export of estimated vs actual effort per OKR
+project, analysed as in the included SLR studies (since 2026-11-03): keselarasan estimasi–realisasi
+(Spearman per team, Tawosi 2022; within-team Wilcoxon, Ahmed 2026) and bias estimasi
+(ln actual/estimate, Jørgensen 2023; cross-site vs single-site, Jørgensen & Grov 2021); pre-registered
+in `notes/rework/decision-rule-09.md`, notebook 09. The earlier two-part model (notebooks 06–08) is a
+disclosed supplementary check only. Qualitative strand: confirmation interviews with a
+Tech Lead, Senior Engineer, Project Manager and Product Manager. The proposal document
+has not been submitted yet (still editable as of 2026-11-02); sidang targeted for December 2026.
+Bab 2 is being rebuilt around a new SLR (2021–2026, IS/SE only); plan in `notes/slr-metode/plan.md`.
 
 ## Environment and commands
 
@@ -126,6 +130,9 @@ committed.
   of actual effort above the initial estimate, is stated in the definitions in Bab 1, Subbab 2.4 and 3.2.2); effort unit is orang-hari, glossed once as *man-day* in Subbab 3.2.2;
   "lintas situs" for cross-site; keep *effort* / *effort estimation* as italic English terms;
   Global Software Development is rendered "pengembangan perangkat lunak global".
+  Since 2026-11-03: "keselarasan estimasi–realisasi" (alignment) and "bias estimasi" (estimation bias)
+  name the two outcomes; *effort* tambahan is the under-estimation side of bias estimasi; the title names
+  alignment and bias, not *effort* tambahan; "kemunculan dan besaran" and two-part jargon are retired.
 - **Bab 2 is literature only** (author, 2026-10-28): theory, SLR, previous studies, synthesis and a literature-only
   Kerangka Teoretis (constructs, propositions P1/P2, candidate mechanisms). Case and method material (PMP/Jira, OKR,
   XYZ, assignee, interview codes, model and tests, references to Bab 3–5) belongs in Bab 3 onward; the consistency

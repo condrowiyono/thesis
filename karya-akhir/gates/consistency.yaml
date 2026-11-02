@@ -32,7 +32,7 @@ terms:
     find: '[Pp]enelitian ini[^.]{0,160}\btiket\b|tiket Jira/PMP|data tiket Jira aktual'
     in: [bab2]
     use: 'proyek OKR (bila menyebut penelitian ini)'
-    why: 'Bab 2 boleh menyebut tiket saat menggambarkan studi lain (mis. Ersoy dkk.), tetapi penelitian ini memakai proyek OKR sebagai unit analisis.'
+    why: 'Bab 2 boleh menyebut tiket atau isu saat menggambarkan studi lain (mis. Tawosi dkk.), tetapi penelitian ini memakai proyek OKR sebagai unit analisis.'
     severity: error
   - id: pmp-jira
     find: 'Jira/PMP'
@@ -121,25 +121,59 @@ terms:
   - id: bab2-literatur-kasus
     find: '\bPMP\b|\bOKR\b|\bXYZ\b|\bassignee\b|orang-hari|\bJira\b'
     in: [bab2, diagrams-kerangka]
-    allow: ['[Ee]rsoy', 'Paycell', 'person-day']
+    allow: ['tawosi2022', 'pasuksmit2022', 'ahmed2026', 'TAWOS', 'person-day']
     use: 'konsep dari literatur; operasionalisasi kasus (PMP/Jira, OKR, XYZ, assignee) ada di Bab 3'
-    why: 'Bab 2 hanya memuat studi literatur; data dan konteks kasus dibahas mulai Bab 3.'
+    why: 'Bab 2 hanya memuat studi literatur; data dan konteks kasus dibahas mulai Bab 3. Penulis (2026-11-03): kata Jira boleh di Bab 2 bila menggambarkan studi primer SLR yang datanya berasal dari Jira (Tawosi dkk., Pasuksmit dkk., Ahmed), pada baris yang menyitirnya.'
     severity: error
   - id: bab2-literatur-metode
-    find: '\bK[1-9]\b|N1-\d\d|dua-bagian|belotti2015|creswell2018|\bklaster\b|efek tetap|\bAME\b|\buntai\b|wawancara konfirmasi'
+    find: '\bK[1-9][0-9]?\b|N1-\d\d|dua-bagian|belotti2015|creswell2018|\bklaster\b|efek tetap|\bAME\b|\buntai\b|wawancara konfirmasi|\bhurdle\b|zero-inflated|two-part|kula2021'
     in: [bab2, diagrams-kerangka]
     use: 'tidak ada; metode dan instrumen dibahas di Bab 3'
     why: 'Bab 2 hanya memuat studi literatur; desain, model analisis, dan instrumen penelitian dibahas mulai Bab 3.'
     severity: error
 
+  # --- rework after the new SLR (author, 2026-11-03) -----------------------------------------------------
+  - id: dua-bagian-pensiun
+    find: '[Kk]emunculan dan besaran|[Kk]emunculan dan besarnya|dua-bagian|\bhurdle\b|two-part'
+    in: [thesis, bab1, bab2, diagrams]
+    use: 'keselarasan estimasi--realisasi dan bias estimasi'
+    why: 'Penulis (2026-11-03): analisis mengikuti studi primer SLR (Tawosi dkk., Ahmed, Jørgensen dan Grov), bukan model dua-bagian; rumusan kemunculan dan besaran dibuang.'
+    severity: error
+  - id: dua-bagian-bab3
+    find: '[Kk]emunculan dan besaran|dua-bagian|\bhurdle\b|two-part|\bAME\b|smearing'
+    in: [bab3]
+    use: 'keselarasan estimasi--realisasi dan bias estimasi; rancangan regresi lama hanya disebut sebagai analisis pelengkap'
+    why: 'Bab 3 boleh menyebut rancangan regresi terdahulu secara singkat sebagai analisis pelengkap yang diungkapkan, tanpa istilah teknisnya.'
+    severity: warn
+  - id: bias-estimasi
+    find: 'arah (selisih|deviasi|penyimpangan)'
+    in: all
+    use: 'bias estimasi'
+    why: 'Penulis (2026-11-03): istilah mengikuti rujukan (estimation bias; Jørgensen 2023).'
+    severity: warn
+  - id: emsa-jorgensen2022
+    find: 'jorgensen2022(?!mmre)'
+    in: all
+    use: 'jorgensen2023 (versi jurnal)'
+    why: 'jorgensen2022 adalah versi prosiding EMSA dari Jørgensen (2023); SLR memakai versi jurnal.'
+    severity: error
+  - id: slr-lama
+    find: '\b398\b|\b393\b|lima studi primer|2015 hingga 2026|Parsifal'
+    in: all
+    use: 'angka SLR baru (5.655 -> 719 -> 9 studi; 2021-2026)'
+    why: 'Angka dan rentang tahun SLR lama tidak berlaku lagi.'
+    severity: error
+
 # --- alignment checks (implemented in the script; listed here so they can be switched off) ---------------
 alignment:
-  title_constructs: ['komposisi tim lintas situs', 'effort tambahan']
+  title_constructs: ['komposisi tim lintas situs', 'bias estimasi']   # author 2026-11-03: title names alignment and bias, not effort tambahan
   keywords_from_title: ['effort estimation', 'komposisi tim lintas situs']
   rq_tujuan_concepts:            # a concept named in RQ i must also be named in Tujuan i (and vice versa)
     - 'komposisi tim lintas situs'
-    - 'kemunculan'
-    - 'besaran'
+    - 'keselarasan'
+    - 'bias estimasi'
+    - 'umpan balik'
+    - 'ukuran selisih estimasi--realisasi'
     - 'effort estimation'
     - 'perencanaan kapasitas'
   association_word: keterkaitan  # title, RQ and tujuan describe the relationship with this word

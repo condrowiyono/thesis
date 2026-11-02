@@ -1,0 +1,171 @@
+# reviewer=R1 model=claude-fable guide_version=2 date=2026-11-02
+# stage=title_abstract batch=part1/4
+id,decision,code,reason
+jihong2021model,exclude,E3,Psychometrics/IRT simulation of item parameter estimation; not software or IS work.
+kaur2022cosmic,exclude,E2,"Proposes COSMIC-based regression model for mobile test effort, judged by MMRE/PRED only; no gap analysis."
+tariq2021data,exclude,E3,"Natural gas density prediction with ML; energy/petroleum engineering, not IS/SE."
+masroor2021fuzzy,exclude,E2,Fuzzy-logic cost model compared with regression on Desharnais by accuracy only; no estimate-actual gap analysis.
+c2023metrics,exclude,E2,"Proposes modified COCOMO II maintenance-effort model for Python, validated by correlation; no estimated-vs-actual gap analysis."
+m2026novel,exclude,E2,Transformer+GA cost estimation model evaluated by MAE/RMSE/MMRE on benchmark datasets; pure prediction benchmark.
+s2026novel,exclude,E2,"LLM+RAG effort estimation framework evaluated by MMRE on ISBSG; proposes technique, no deviation analysis."
+da2026predicti,exclude,E2,"Story-point predictor from readability/sentiment features, evaluated by MAE vs baselines; prediction benchmark."
+shimange2023south,exclude,I3,"ERP implementation CSF framework in SA government; cost overrun only listed among 16 hindering factors, no estimation analysis."
+gill2025study,exclude,E5,Review study synthesising 23 papers on metaheuristics in software effort estimation; secondary study.
+s2024shaped,exclude,E3,"Drone-borne signal DOA positioning with SDR antenna arrays; signal processing, not IS/SE."
+liu2021data,exclude,E3,Power-system oscillatory stability assessment with random bits forest; electrical engineering.
+osama2025kurtosis,exclude,E3,"Microgrid stability mode estimation via Kurtosis-ESPRIT; power electronics, not IS/SE."
+zaghloul2021framewor,exclude,I3,"Database query performance (response time) prediction framework; execution cost, not project effort estimation."
+mustafa2024random,exclude,E2,"Random forest effort/duration model on SEERA judged by standardized accuracy; expert-judgement comparison only as baseline, no deviation-cause analysis."
+debanjan2026adrl,exclude,E2,DRL cost-to-complete estimator in Agile judged by MRE reduction vs ML baselines; prediction benchmark (odd venue: drug delivery journal).
+muhammad2024enhanced,exclude,E3,Conceptual essay on AI in project management for generic large-scale projects; no software/IS project data.
+l2025analysis,unsure,I3-A,"482 banking software projects; analyses causes of schedule deviation, models by single-team vs multi-team subgroup; language/venue unclear."
+zhao2026adaboost,exclude,E3,AdaBoost cost-risk assessment for university laboratory construction; construction domain.
+susu2026adaptive,exclude,E3,"Tire model and road adhesion estimation for electric vehicles; vehicular control, not IS/SE."
+sisay2025agile,exclude,I1,"Venue arXiv.org: preprint, not a peer-reviewed journal/conference paper (also E4 grey literature)."
+doughman2026enhanced,exclude,E2,"Proposes AI-based enterprise PM framework forecasting delays/costs, judged by prediction accuracy on real-world-like data; no gap analysis."
+hoc2021approach,exclude,E2,"Adam-optimizer regression to adjust FPA effort estimates on ISBSG, compared with Capers Jones by fit; technique benchmark."
+islam2023efficien,exclude,E2,Genetic hybrid maintenance cost estimation framework judged by RMSE/MAE vs regression; prediction benchmark.
+g2025ergodic,exclude,E3,"False data injection attack detection in DC microgrids; power engineering, not IS/SE."
+sharma2023optimize,exclude,E2,GEHO-optimised neuro-fuzzy effort estimator evaluated by MMRE/MdMRE/PRED on benchmark datasets; technique benchmark.
+li2026explaina-0,exclude,E2,GA-BP+SHAP cost estimation model for medical software judged by MMRE/PRED(25) vs ML baselines; prediction benchmark.
+pathik2021analysis,exclude,I3,"Test-case effort from control-flow graph and cyclomatic complexity; measures test execution seconds, no estimate-vs-actual."
+damar2026analysis,exclude,E3,"Toll-road construction time/cost risk, SEM-PLS; construction domain."
+wang2025applicat,exclude,E3,Quantum sensing for EV battery state-of-charge estimation; not IS/SE.
+sousa2023applying,exclude,E2,"ML models for task effort/duration from PM-tool data, judged by MMRE; error-compensation note concerns model error, no deviation-cause analysis."
+lazic2021artifici,exclude,E4,Plenary talk overview of ANN architectures for effort estimation; keynote per edge-case table.
+m2025assessin,include,I3-B,"Experiment: Planning Poker estimates for 20 real projects vs actual effort (MMRE), related to team experience and homogeneity."
+ragothaman2021autonomo,exclude,E3,"Autonomous ground vehicle path planning with GNSS/cellular signals; navigation, not IS/SE."
+hussain2024capabili,exclude,E3,BIM capabilities and delay factors in Saudi infrastructure construction; construction domain.
+peter2022noise,exclude,E3,"Bias adjustment of bat acoustic call counts; ecology, not IS/SE."
+finnegan2023breathle,exclude,E3,VR cycling experiment on breathlessness perception; health/physiology.
+canchariprec2026canchari,exclude,I3,"Open-source Shiny web app for PLS-SEM analysis; a statistics tool, not about effort estimation."
+alghamdi2025cumulati,unsure,I3-B,Refines CDDE for measuring delay and cost impact in four software/IS projects from logs; may evaluate how overrun is measured; odd venue.
+berihu2023causes,exclude,E3,"Time/cost overrun causes in water supply construction projects, Ethiopia; construction domain."
+rohan2026designin,exclude,I1,"Venue arXiv.org: preprint, not peer-reviewed (also quantum error mitigation, outside IS/SE)."
+fahim2025comparat,exclude,E2,Compares AI effort estimation models on Western vs regional datasets by MAE/RMSE/R2 only; technique benchmark.
+ritu2022comparat,exclude,E2,Comparative study of ML techniques for software effort estimation by predictive performance; no gap analysis.
+olcay2026comparat,exclude,E3,"Crude steel production cost forecasting, MLR vs ANN; steel industry, not IS/SE."
+hoc2022comparin,exclude,E2,"DL/MLP vs MLR for function-point effort estimation on ISBSG, judged by PRED(0.30) and SA; benchmark."
+hidayat2023comparis,exclude,E2,"k-NN vs linear regression with PSO feature selection on Desharnais/Maxwell etc., RMSE only; benchmark."
+xuanqi2024controll,exclude,I3,Statistical method for controlling latent homophily in social network regression; not effort estimation.
+qiao2025correcti,exclude,I3,"Econometric correction of measurement error from aggregated data-mining outputs; statistics method, not effort estimation."
+chatterton2026cost,exclude,E2,"OLS regression vs neural networks for DoD software cost estimation on 306 records, MAE/MSE/R2; benchmark."
+yousaf2024customiz,exclude,E2,Proposes D365CustomizePro regression model from 21 ERP projects; expert judgment and COCOMO II only as accuracy baselines.
+sakhrawi2024data,exclude,E2,Correlation/OLS on ISBSG to show functional size improves ML test-effort estimation accuracy; no estimate-actual gap analysis.
+s2025data,exclude,E3,Topology and parameter identification in low-voltage electrical grids; power engineering.
+n2026deep,exclude,E3,Deep learning target parameter estimation in MIMO-OFDM ISAC; signal processing.
+w2026design,exclude,E3,Digital tuning system for superconducting accelerator cavities; physics/electronics.
+hongkun2026design,exclude,E3,"ADC hardware test platform with XGBoost THD estimation; electronics, not software project work."
+a2025determin,exclude,E3,MRI voxel size and susceptibility imaging in Alzheimer trials; health.
+rizky2026developm,exclude,E3,BIM-based cost overrun control in design-and-build construction; construction domain.
+malafeyev2021digital,exclude,I3,"ISBSG regression of defect density against effort, size and work per member; about defects, not estimation error."
+patel2026digitall,exclude,E3,RF front-end calibration in 5G/IoT SoCs; electronics.
+khaled2022distribu,exclude,E3,"Distributed energy generation overview and Edmonton case; energy, not IS/SE."
+hanna2023distribu,exclude,E3,"Distributed transmit beamforming for radios/UAVs; wireless communications, not IS/SE."
+tao2023dynamica,exclude,E3,Vibration estimation of flexible spacecraft plate with neural surrogates; aerospace engineering.
+daud2025evaluati,exclude,E2,"Proposes weighted class-diagram metrics and regression models for early size estimation, judged by estimation accuracy; no gap analysis."
+christian2024editoria,exclude,I1,Journal editorial announcing an issue; not a peer-reviewed primary study.
+xia2021effects,exclude,E3,Bias from incomplete hospital referral network data in infection spread models; health.
+nhung2025efficien,exclude,E2,"CICC clustering initialisation for effort estimation, judged by MAE/PRED and silhouette; technique benchmark."
+sahoo2022effort,exclude,E2,"Effort estimation from UML sequence models with regression/ML, compared by accuracy; technique benchmark."
+argatu2025embedded,exclude,E3,"Battery state-of-charge estimation in mobile robotic platforms; embedded hardware, not IS/SE project work."
+zarai2023enhanced,exclude,E3,Multi-target drone tracking in MIMO FMCW radar; radar signal processing.
+tarun2025enhancin,exclude,I1,"Venue arXiv.org: preprint, not peer-reviewed (also E2: Firefly-optimised analogy estimation judged by MMRE/MAE)."
+ali2025enhancin,exclude,E2,"Expert-guided feature selection with LR/MLP/SVR for Agile effort estimation, judged by R2/MAE; benchmark."
+atoum2024enhancin,exclude,E2,"Pre-trained word embeddings for story point prediction, judged by MAE reduction; prediction benchmark."
+citra2025enhancin,exclude,E2,"Transformer embeddings plus ensemble regressors for story point estimation, judged by MAE; benchmark."
+ritu2025enhancin,exclude,E2,"Cloud framework combining use case points, fuzzy logic and GPR, validated on Desharnais by accuracy; technique proposal."
+gordon2023ensemble,exclude,I3,"EnsembleIV instrumental-variable method for ML-generated regressors; statistics method, not effort estimation."
+gulci2021estimati,exclude,E3,Salvage logging cost estimation after forest fire with GIS; forestry.
+chitrak2021estimati,exclude,E5,"Literature review of ML estimation approaches in Scrum projects; secondary study (mentions estimate-actual gap causes, snowball seed)."
+rout2025estimati,exclude,E3,Lithium-ion battery state-of-health estimation with ML; electrical engineering.
+silhavy2023evaluati,exclude,E2,"Kernel functions in moving-window and spectral-clustering effort models across seven datasets, judged by Pred(0.25)/MAE; benchmark."
+lin2022evaluati,exclude,E3,Numerical integration for p-value combination in GWAS meta-analysis; bioinformatics.
+alsamarraie2023evaluati,exclude,E3,Systematic review of procurement performance in Iraqi public construction projects; construction domain.
+kawaguchi2026experime,exclude,E3,Processor power-supply efficiency control with online power estimation; hardware/electronics.
+jayadi2025explanat,exclude,E2,Decision tree vs linear regression on UCP dataset (MAE) with SHAP feature importance; prediction benchmark.
+saito2024extended,unsure,I3-B,Extended association-rule mining on SE datasets; case study 3 identifies conditions yielding low effort estimation errors.
+o2026fast,exclude,E3,IVIM parameter estimation in breast MRI with physics-informed deep learning; medical imaging.
+ge2023forecast,exclude,I3,"Graph neural network forecasting SDN end-to-end latency; network performance, not project effort estimation."
+alaswad2026from,exclude,E2,Benchmark of zero-shot LLMs vs ML and transformer regressors for story-point and project-level estimation by accuracy; no gap analysis.
+y2026game,exclude,E3,Distributed optimal fuzzy encircling control for multiagent systems; control engineering.
+machireddy2025geospati,exclude,E3,Soil moisture estimation from NDVI and LST satellite data; geospatial/agriculture.
+c2026granular,exclude,I3,"Granular-ball angle-based unsupervised outlier detection; generic ML method, not effort estimation."
+jiang2025hardware,exclude,E3,FPGA OMP accelerator for direction-of-arrival estimation; hardware signal processing.
+evan2024highdimm,exclude,I1,"Venue bioRxiv: preprint, not peer-reviewed (also omics mixed models, outside IS/SE)."
+nunes2026hybrid,exclude,E4,Abstract states it is a thesis plan (doctoral symposium) with no results yet; grey/extended abstract (would be E2 if executed).
+zhao2026identifi,unsure,I3-A,SLR plus 150-questionnaire survey across 12 countries validating 17 Agile cost drivers; may include distribution-related drivers linked to estimation accuracy.
+meedeniya2021impact,unsure,I3-A,Survey of factors affecting effort estimation practice in DevOps (dev-ops cross-team collaboration); communication a key factor; no error data shown.
+terlapu2024improved,exclude,E5,Systematic review of 69 ML effort estimation studies (2015-2024) with added feature-importance experiment; secondary study.
+tilahun2025improvin,exclude,E2,"DNN vs KNN/LR/SVR for object point effort estimation, judged by MAE/RMSE/R2; benchmark."
+sahoo2022improvin,exclude,E2,"Enhanced class point approach refined by regression/SVR, validated by accuracy; technique proposal."
+nhung2024incorpor,exclude,E2,"Stacking ensemble optimising UCP correction factors, judged by MAE/RMSE/MMRE/PRED on four datasets; benchmark."
+phannachitta2026input,exclude,E2,LP4EE robustness variants benchmarked against eight ML methods on 14 datasets by error measures; technique benchmark.
+svetlana2025integrat,exclude,E3,"GIS/remote sensing decision support for mountain region management; environmental, not IS/SE project work."
+oge2021intracer,exclude,E3,Intracerebral hemorrhage volume estimation formulas; clinical medicine.
+zahrin2022issues,exclude,I3,"Interviews and static analysis of requirement smells in Malaysian public-sector RS; about requirement quality, no estimate-vs-actual or distribution data."
+lu2025based,exclude,E3,Least-squares multipath channel measurement on SDR platforms; wireless communications.
+quader2025learnedw,exclude,I3,"Workload memory prediction for DBMS query batches; execution resource cost, not project effort estimation."
+h2023linear,exclude,E3,Real estate price prediction in India with linear regression; not IS/SE.
+y2026localiza,exclude,E3,Narrowband localization with distributed reconfigurable intelligent surfaces; wireless/antennas.
+kambhampati2026joint,exclude,E2,"Multi-task deep model jointly predicting effort and reliability on NASA JM1/KC1/KC2/PC1, judged against baselines; benchmark."
+priya2022machine,exclude,E2,"PCR plus neural network hybrid for effort estimation on JM1 data, judged by MAE/MMRE/PRED; benchmark."
+chepkonga2025machine,exclude,E3,ML vs response surface forecasting of spray dry scrubber desulfurization; chemical engineering.
+ashraf2022malaria,exclude,E3,Automated malaria parasitemia estimation from blood smear imaging; health.
+yenel2026measurin,exclude,E2,Proposes MicroM-based change size measure; four regression effort models on 18 change requests judged by estimation accuracy.
+wu2026method,exclude,E3,Lasso regression for retired lead-acid battery state of health; electrical engineering.
+silhavy2025minimum,exclude,I3,"MDL-MCDA framework for selecting forecasting models across domains; a model-selection statistics method, not estimation error analysis."
+zohourian2026modeling,exclude,E3,Ordinal logistic regression of DT-IoT implementation challenges on construction cost estimate reliability; construction domain.
+rejab2021modified,exclude,E2,Nominal group technique evaluation of HyTEE test-effort estimation tool; no estimate-vs-actual data (test effort estimation per edge-case table).
+li2024multi,exclude,E2,Improved moth-flame optimised multi-kernel SVR tested on five effort datasets by accuracy; benchmark.
+srivastava2024nemaep,exclude,E2,CatBoost ensemble NEMAEP vs SVR/DT/RF/MLP on Cocomo81 and China by MAE/RMSE/R2; benchmark.
+oriekhov2024nonlinea,exclude,E2,"Nonlinear regression for size estimation of Java DS/ML apps from class metrics, compared by MMRE/PRED(0.25); benchmark."
+ersoy2024accuracy,include,I3-B,Industrial FinTech case study correlating design-phase COSMIC size estimates with 12 months of actual effort; variance analysed by developer experience and platform.
+hosni2021value,exclude,E2,"Filter feature selection for single and homogeneous ensemble ML effort estimators on six datasets, judged by accuracy; benchmark."
+khangura2021online,exclude,I3,"ML-based network available-bandwidth estimation on Emulab testbed; network measurement, not project effort estimation."
+najm2022optimal,exclude,E2,Ensemble of optimal additive c-fuzzy regression trees vs RF/tree models on four datasets by Pred(25)/MMRE; benchmark.
+zakaria2021optimiza,exclude,E2,PSO-hybridised SVM/LR/RF to optimise COCOMO parameters on NASA dataset by accuracy; benchmark.
+abnane2024optimize,exclude,E2,"Fuzzy-clustering KNN imputation vs classical KNNI across five SDEE techniques, judged by SA/Pred(0.25); technique benchmark."
+ardiansyah2022optimizi-1,exclude,E2,"PSO-optimised use case complexity weight on data from three software houses, judged by SA/MAE/MBRE vs benchmarks; technique proposal."
+t2025overcomi,exclude,E3,Drill bit and BHA design for pre-salt offshore wells; petroleum engineering.
+anastasiadis2026pahis,exclude,I3,"PaHiS hierarchical parallel performance cost model for sparse solvers; computational cost, not project effort."
+puguh2024particle,exclude,E2,"PSO-based linear regression on three COCOMO datasets, judged by MAE/MSE/RMSE/R2; benchmark."
+cabarat2024pictures,exclude,I3,"Regression of VVC picture decoding time for DVFS power control; software execution time, not project effort."
+shukla2025predictp,exclude,E2,Rank-based weighted ensemble for UCP productivity prediction compared with ML and UCP models by accuracy; benchmark.
+s2026predicti,exclude,E2,"FSMLR model for D365FO report effort from real projects; expert judgment (MMRE 0.31) only as accuracy baseline, no deviation analysis."
+tita2024predicti,exclude,E3,AutoML estimation of hydrocarbons and heavy metals in acid tars; environmental engineering.
+wenqi2026privacy,exclude,E3,"Statistical meta-analysis methodology (MetaHunt) for function-valued quantities; statistics, not IS/SE (venue missing)."
+a2023retracte,exclude,I1,"Record is a retraction notice; article retracted, no valid peer-reviewed content (title suggests E2 stacking ensemble)."
+daraghmeh2023regressi,exclude,I3,"Regression forecasting of cloud subscription costs from VM resource allocation; cloud pricing, not project effort estimation."
+li2026reliabil,exclude,E3,Sensor scheduling in IIoT under age-of-estimation constraint; control/industrial engineering.
+ji2023research,exclude,E3,Rotor position estimation of PMSM motors via SVPWM; electrical engineering.
+singal2025risk,exclude,E2,"Neural network/SVR/ANFIS techniques for risk-integrated effort estimate on Agile and Waterfall datasets, judged by MAE/MMRE; benchmark."
+kaushik2025sense,exclude,E2,"SENSE stacking ensemble on six datasets, judged by MAE/RMSE/R2/PRED/MMRE; benchmark."
+hu2021securing,exclude,I3,"Edge blockchain reward scheme for SDN-IoT flow verification; network security, not effort estimation."
+xia2022sequenti,exclude,E2,"ROME sequential model optimisation of estimation techniques on 1161 waterfall and 120 GitHub projects, judged by MRE/SA; benchmark."
+ramaekers2023software,exclude,E2,"Compares published NN cost estimation methods (COCOMO, GEHO-ANN, OLCE, ANN-NEAT) by RMSE/MMRE/PRED and proposes DRL; no gap analysis."
+kethireddy2023software,exclude,I3,"Software defect prediction with ML algorithms; defect prediction, not estimation error (edge-case table)."
+ramya2023software,exclude,E2,ANN and case-based reasoning models for development effort estimation; technique study with no gap analysis.
+kiran2022software,exclude,E2,"PCA plus linear/polynomial regression for small technical projects, judged by RMSE/R2; technique benchmark."
+sanchez2022software,exclude,E2,"KNN story-point model on 21 agile projects with data augmentation, judged by MSE/MRE; benchmark."
+marapelli2021software,exclude,E2,Ensemble ML regressors on UCP datasets to find best estimation model by regression score; benchmark.
+hosni2024software,exclude,E2,"KNN/SVR/MLP/DT and ensemble for software testing effort on ISBSG, judged by accuracy; benchmark."
+moharram2025software,exclude,E2,"Cascade neural network optimised by modified PSO for effort estimation, judged against standard PSO; benchmark."
+rauber2024software,exclude,I3,"Task-graph scheduling of scientific applications on cloud with performance/cost estimation; execution cost, not project effort."
+chandrasekar2022state,exclude,E3,State estimation for genetic regulatory networks with delays; control theory/biology.
+byun2022statisti,exclude,E3,Techno-economic feasibility of liquid organic hydrogen carriers; chemical/energy engineering.
+venkatesh2022study,exclude,E3,Factors of time and cost overrun in rural building construction projects; construction domain.
+souidi2024systemat,exclude,E5,Systematic mapping study on planning and managing deadlines in GSD incl. effort estimation; secondary study (snowball seed).
+roy2022taxing,unsure,I3-B,"Archival regression on 240 US federal technology programs: baseline (budget/schedule) changes vs scope, granularity, competency; OM venue, IT programs."
+rukadi2025efficien,exclude,E3,Cokriging interpolation of soil salinity in Thailand; soil science.
+d2025impact,exclude,E3,IT adoption and supply chain integration on construction project performance in Indonesian BUMN; construction domain.
+khattab2026model,exclude,E2,"Ensemble MLP/SVR/LR on TF-IDF user-story text for story point prediction, judged by MAE/RMSE; benchmark."
+s2025theoreti,exclude,E3,LoRa ranging accuracy for TDoA localization; wireless communications.
+raouf2026toward,exclude,I3,"DFD-based early estimation of cloud deployment costs vs actual cloud bills; infrastructure cost, not project effort."
+shukla2023towards-1,exclude,E2,"Nonlinear regression models for predicting UCP values on two datasets, compared by accuracy; benchmark."
+benala2022tuning,exclude,E2,Functional link ANN tuned with GA/PSO for development effort estimation; technique study.
+thiessen2022unified,exclude,E3,Unified estimator for Cox regression with missing covariates; biostatistics.
+silhavy2021using,exclude,E2,"Actors-and-use-cases size estimation by stepwise regression, judged by error reduction vs UCP; technique proposal."
+madadizadeh2026variable,exclude,E3,"Tutorial on variable selection in linear regression; general statistics, not IS/SE."
+jrgensen2022when,include,I3-B,"Examines when MMRE is a proper measure of effort estimation accuracy, demonstrated on real-world data; evaluates how gaps should be measured."
+keisuke2026novel,exclude,I1,Bracketed title in a Japanese journal indicates non-English article (also E3: CT effective dose estimation).

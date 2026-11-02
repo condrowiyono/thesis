@@ -29,13 +29,17 @@ mindmap:
       children:
         - title: Kelemahan fase perencanaan
           children:
-            - text: Laju rilis 50\% dari target 80\% (N1-17)
+            - text: Laju rilis 50\% dari target di atas 80\% (N1-17)
             - text: Fitur menjadi \f{carry-over}; \f{backlog} menumpuk (N1-18)
-        - text: Faktor GSD tidak dikonversi menjadi angka estimasi (N1-22)
-          cite: [ali2021]
+        - text: Tidak ada umpan balik estimasi--realisasi per proyek; pemantauan hanya agregat per tim (N1-19)
+          cite: [jorgensen2004]
           inline_cite: true
           style: key
-        - text: Kurang komitmen manajemen (tantangan peringkat pertama); dukungan manajemen atas sebagai faktor keberhasilan
+        - text: 'Estimasi dikunci sebelum alokasi tugas:\ komposisi situs belum diketahui (N1-09)'
+        - text: Akibatnya, faktor GSD tidak dikonversi menjadi angka estimasi (N1-22)
+          cite: [ali2021]
+          inline_cite: true
+        - text: Kurang komitmen dan dukungan manajemen atas
           cite: [shameem2018, kamal2020]
           inline_cite: true
     - title: Manajemen Sumber Daya Manusia
@@ -52,7 +56,7 @@ mindmap:
         - text: Pengembang kurang berpengalaman
           cite: [shameem2018]
           inline_cite: true
-        - text: Manajemen pengetahuan melalui \f{communities of practice}
+        - text: \f{Communities of practice} sebagai faktor keberhasilan penskalaan \f{agile}
           cite: [khan2021agile]
           inline_cite: true
         - text: Perbedaan bahasa dan budaya; kemampuan bahasa bisnis lemah

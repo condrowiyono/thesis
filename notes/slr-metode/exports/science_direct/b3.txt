@@ -1,0 +1,209 @@
+Mohamed Marzouk, Abdallah Mohamed, Ahmed Hamdy,
+Exploratory structural equation modeling to analyze bridge projects cost overruns due to variation orders,
+Journal of Financial Management of Property and Construction,
+Volume 31, Issue 2,
+2026,
+Pages 245-270,
+ISSN 1366-4387,
+https://doi.org/10.1108/JFMPC-10-2023-0065.
+(https://www.sciencedirect.com/science/article/pii/S1366438726000034)
+Abstract: 
+Purpose The purpose of this study is to identify the specific causes of variation orders that affect project costs, as perceived by relevant stakeholders, including contractors, consultants, and clients. Variation orders are considered one of the significant contributors to cost overruns in construction projects. That is why various research efforts have addressed this issue to tackle its impact on construction projects. However, most of these studies have focused on various project types, giving little attention to large-scale infrastructure projects such as bridges. As a result, to address this gap, this study adopts a structural equation modeling (SEM) to investigate the primary causes of variation orders that lead to cost overruns in construction bridge projects. This is accomplished by identifying variation order causes through a comprehensive literature review, in addition to collecting data from eight actual bridge projects in Egypt.
+
+Design/methodology/approach The research methodology involves the identification of the main causes of variation orders on cost overrun in bridge construction projects using an extensive literature review and structured questionnaires. First, an initial set of 51 potential variation order causes was identified. Then, interviews were conducted with eight experts to discuss the relevance of the identified causes to the cost overruns in bridge construction projects in Egypt. Consequently, the refined list of 51 causes served as the foundation for a structured questionnaire survey, which was distributed to 95 experienced professionals specializing in bridge projects in Egypt. Consequently, the responses were analyzed to identify the most significant causes, which consist of thirty main causes, using mean scores as the criterion for ranking. To investigate the underlying relationships among these causes, SEM was conducted using AMOS software. This analysis determined the correlations and interactions of latent variables within a multidimensional performance framework, providing deeper insights into how these causes collectively contribute to project cost overruns.
+
+Findings Using SEM, 19 key variation order causes were identified as significantly affecting bridge construction cost overruns. The aforementioned causes were classified into four latent variables, which form the foundation for eight hypotheses aimed at examining both the interactions among the variables and their impact on cost overruns. The analysis confirms the importance of 19 factors contributing to rising project costs, underlining the complex nature of variation orders in Egyptian bridge construction. Additionally, a case study of a real bridge project is provided that illustrates how these latent factors impacted the cost overruns. This case study acts as a tangible example highlighting the importance of these factors in managing cost performance in bridge construction.
+
+Originality/value This study uses structural equation modeling to identify the primary causes of variation orders resulting in cost overruns within Egyptian bridge construction projects. In contrast to previous research efforts that focused on various types of construction projects, with minimal attention given to bridge construction projects, this research specifically examines bridge projects by integrating practical insights, expert evaluations and thorough statistical analyses. Its value lies in providing assistance to practitioners in improving decision-making, reducing risks and enhancing cost management in bridge projects.
+Keywords: Construction of bridge projects; Cost overruns; Variation orders; Questionnaire survey; Structural equation modeling
+
+Sergio Mazzola, Gabriele Ara, Thomas Benz, Björn Forsberg, Tommaso Cucinotta, Luca Benini,
+Data-driven power modeling and monitoring via hardware performance counter tracking,
+Journal of Systems Architecture,
+Volume 167,
+2025,
+103504,
+ISSN 1383-7621,
+https://doi.org/10.1016/j.sysarc.2025.103504.
+(https://www.sciencedirect.com/science/article/pii/S1383762125001766)
+Abstract: Energy-centric design is paramount in the current embedded computing era: use cases require increasingly high performance at an affordable power budget, often under real-time constraints. Hardware heterogeneity and parallelism help address the efficiency challenge, but greatly complicate online power consumption assessments, which are essential for dynamic hardware and software stack adaptations. We introduce a novel power modeling methodology with state-of-the-art accuracy, low overhead, and high responsiveness, whose implementation does not rely on microarchitectural details. Our methodology identifies the Performance Monitoring Counters (PMCs) with the highest linear correlation to the power consumption of each hardware sub-system, for each Dynamic Voltage and Frequency Scaling (DVFS) state. The individual, simple models are composed into a complete model that effectively describes the power consumption of the whole system, achieving high accuracy and low overhead. Our evaluation reports an average estimation error of 7.5% for power consumption and 1.3% for energy. We integrate these models in the Linux kernel with Runmeter, an open-source, PMC-based monitoring framework. Runmeter manages PMC sampling and processing, enabling the execution of our power models at runtime. With a worst-case time overhead of only 0.7%, Runmeter provides responsive and accurate power measurements directly in the kernel. This information can be employed for actuation policies in workload-aware DVFS and power-aware, closed-loop task scheduling.
+Keywords: Power modeling; Runtime power estimation; Embedded systems; Operating systems; Linux kernel
+
+Michal Štepanovský, Zdeněk Buk, Anežka Pilmann Kotěrová, Jaroslav Brůžek, Šárka Bejdová, Nawaporn Techataweewan, Jana Velemínská,
+Application of machine-learning methods in age-at-death estimation from 3D surface scans of the adult acetabulum,
+Forensic Science International,
+Volume 365,
+2024,
+112272,
+ISSN 0379-0738,
+https://doi.org/10.1016/j.forsciint.2024.112272.
+(https://www.sciencedirect.com/science/article/pii/S0379073824003542)
+Abstract: Objective
+Age-at-death estimation is usually done manually by experts. As such, manual estimation is subjective and greatly depends on the past experience and proficiency of the expert. This becomes even more critical if experts need to evaluate individuals with unknown population affinity or with affinity that they are not familiar with. The purpose of this study is to design a novel age-at-death estimation method allowing for automatic evaluation on computers, thus eliminating the human factor.
+Methods
+We used a traditional machine-learning approach with explicit feature extraction. First, we identified and described the features that are relevant for age-at-death estimation. Then, we created a multi-linear regression model combining these features. Finally, we analysed the model performance in terms of Mean Absolute Error (MAE), Mean Bias Error (MBE), Slope of Residuals (SoR) and Root Mean Squared Error (RMSE).
+Results
+The main result of this study is a population-independent method of estimating an individual's age-at-death using the acetabulum of the pelvis. Apart from data acquisition, the whole procedure of pre-processing, feature extraction and age estimation is fully automated and implemented as a computer program. This program is a part of a freely available web-based software tool called CoxAGE3D, which is available at https://coxage3d.fit.cvut.cz/. Based on our dataset, the MAE of the presented method is about 10.7 years. In addition, five population-specific models for Thai, Lithuanian, Portuguese, Greek and Swiss populations are also given. The MAEs for these populations are 9.6, 9.8, 10.8, 10.5 and 9.2 years, respectively. Our age-at-death estimation method is suitable for individuals with unknown population affinity and provides acceptable accuracy. The age estimation error cannot be completely eliminated, because it is a consequence of the variability of the ageing process of different individuals not only across different populations but also within a certain population.
+Keywords: Adult age-at-death estimation; Acetabulum; Three-dimensional surface analysis; Machine-learning; Automated feature extraction; Multi-linear regression
+
+Teodoro Aguilera, Fernando J. Álvarez,
+Accurate speed and range estimation from dual hyperbolic frequency modulated signals,
+Signal Processing,
+Volume 250,
+2027,
+110791,
+ISSN 0165-1684,
+https://doi.org/10.1016/j.sigpro.2026.110791.
+(https://www.sciencedirect.com/science/article/pii/S016516842600304X)
+Abstract: Accurate speed and range estimation is critical in modern radar and sonar systems operating under challenging conditions such as high target velocities, low Signal-to-Noise Ratios (SNRs), and Doppler-induced distortions. Traditional linear frequency-modulated (LFM) signals suffer from range-Doppler coupling and reduced correlation performance when subjected to substantial Doppler shifts. This paper presents a comprehensive analytical and simulation-based study of Dual Hyperbolic Frequency-Modulated (DHFM) signals, which combine upward and downward frequency sweeps to enable simultaneous and decoupled estimation of target speed and range. We derive closed-form expressions for the matched filter response of DHFM waveforms under Doppler scaling and develop explicit formulas for speed and range extraction from the time separation of correlation peaks. Through extensive software simulations of an airborne sonar system, we systematically evaluate the impact of three key parameters: the sweep rate (k), Signal-to-Noise Ratio (SNR), and propagation-induced attenuation. Our results demonstrate that speed estimation errors drop below 0.05 m/s for k > 5000 across target speeds of up to 100 m/s, while range estimation remains below 0.2 m accuracy even at SNR levels as low as -15 dB. Distance attenuation analysis under ISO 9613-1 atmospheric absorption models shows that both estimators remain robust up to 200 m range with moderate k values. The findings establish DHFM signals as a superior alternative to conventional LFM waveforms for applications requiring high-accuracy parameter estimation in Doppler-sensitive environments, with particular relevance to airborne and underwater sonar systems.
+Keywords: Dual hyperbolic frequency modulation (DHFM); Doppler effect; Matched filter; Range estimation; Speed estimation; Radar systems; Sonar systems
+
+Mehmood Ahmed, Noraini B. Ibrahim, Wasif Nisar, Adeel Ahmed, Muhammad Junaid, Emmanuel Soriano Flores, Divya Anand,
+A Hybrid Model for Improving Software Cost Estimation in Global Software Development,
+Computers, Materials and Continua,
+Volume 78, Issue 1,
+2024,
+Pages 1399-1422,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2023.046648.
+(https://www.sciencedirect.com/science/article/pii/S1546221824001784)
+Abstract: Accurate software cost estimation in Global Software Development (GSD) remains challenging due to reliance on historical data and expert judgments. Traditional models, such as the Constructive Cost Model (COCOMO II), rely heavily on historical and accurate data. In addition, expert judgment is required to set many input parameters, which can introduce subjectivity and variability in the estimation process. Consequently, there is a need to improve the current GSD models to mitigate reliance on historical data, subjectivity in expert judgment, inadequate consideration of GSD-based cost drivers and limited integration of modern technologies with cost overruns. This study introduces a novel hybrid model that synergizes the COCOMO II with Artificial Neural Networks (ANN) to address these challenges. The proposed hybrid model integrates additional GSD-based cost drivers identified through a systematic literature review and further vetted by industry experts. This article compares the effectiveness of the proposed model with state-of-the-art machine learning-based models for software cost estimation. Evaluating the NASA 93 dataset by adopting twenty-six GSD-based cost drivers reveals that our hybrid model achieves superior accuracy, outperforming existing state-of-the-art models. The findings indicate the potential of combining COCOMO II, ANN, and additional GSD-based cost drivers to transform cost estimation in GSD.
+Keywords: Artificial neural networks; COCOMO II; cost drivers; global software development; linear regression; software cost estimation
+
+Geng Liu, Luigi Lavazza,
+Early and quick function points analysis: Evaluations and proposals,
+Journal of Systems and Software,
+Volume 174,
+2021,
+110888,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2020.110888.
+(https://www.sciencedirect.com/science/article/pii/S0164121220302788)
+Abstract: Measuring Function Points following the standard process is sometimes long and expensive. To solve this problem, several early estimation methods have been proposed. Among these, the “NESMA Estimated” method is one of the most widely used; it has also been selected by the International Function Point User Group as the official early function point analysis method, under the name of ‘High-level FPA’ method. A large-scale empirical study has shown that the High-level FPA method – although sufficiently accurate – tends to underestimate the size of software. Underestimating the size of the software to be developed can easily lead to wrong decisions, which can even result in project failure. In this paper we investigate the reasons why the High-level FPA method tends to underestimate. We also explore how to improve the method to make it more accurate. Finally, we propose size estimation models built using different criteria and we evaluate the estimation accuracy of these new models. Our results show that it is possible to derive size estimation models from historical data using simple regression techniques: these models are slightly less accurate than those delivered by the High-level FPA method in terms of absolute estimation errors, but can be used earlier than the High-level FPA method, are cheaper, and do not underestimate software size.
+Keywords: Function Points; Functional Size Measurement; NESMA Estimated; Early size estimation; Function point analysis; High-level FPA
+
+Steven Doyle, Ankita Raturi,
+Proximal sensing of horticultural crops with mobile device LiDAR,
+Smart Agricultural Technology,
+Volume 13,
+2026,
+101799,
+ISSN 2772-3755,
+https://doi.org/10.1016/j.atech.2026.101799.
+(https://www.sciencedirect.com/science/article/pii/S2772375526000237)
+Abstract: Robust, multipurpose 3D plant model datasets are critical for the development of phenotyping and structural characteristic estimation methods. This study details the construction of a multi-crop 3D point cloud dataset collected in-situ, tests the efficacy of HSV thresholding on colorized point cloud data to segment target plants, and evaluates the efficacy of mobile device LiDAR sensors for plant structural data collection. Across the agricultural season, a mobile device LiDAR sensor was used to collect 295 colorized point clouds of pepper, tomato, and watermelon plants. Segmentation with HSV thresholding and processing resulted in an mIoU score of 89%. Spatial accuracy of the sensor was assessed through comparison of physically measured and sensed tomato plant height, yielding a strong regression fit (R2 = 0.95), but with significant error (RMSE = 5 cm). To assess the sensor’s structural characteristic estimation capabilities, aboveground vegetative biomass, leaf and stem biomass, and leaf and stem number were physically measured in tomato and watermelon plants. Convex hull volume and voxel volume at multiple voxel sizes were related to biomass and structure counts using NLS regression. Regressions between plant volume and structural characteristics showed a strong relationship between each crop and the structural characteristics (R2 = 0.86–0.98). Relative error was high in tomato estimates (RRMSE = 22–38%), but comparable in performance to other sensors in watermelon estimates (RRMSE = 12–23%). The spatial and structural characteristic estimation error was attributed to the sensor and scanning software, restricting mobile device LiDAR’s data collection utility with current technology.
+Keywords: Proximal sensing; Point cloud; LiDAR; Biomass estimation; Sensor evaluation
+
+Hui Lu, Ruoliu Zhang, Kefei Mao,
+LS-based multipath channel measurement method using software defined radio platform,
+Measurement,
+Volume 241,
+2025,
+115712,
+ISSN 0263-2241,
+https://doi.org/10.1016/j.measurement.2024.115712.
+(https://www.sciencedirect.com/science/article/pii/S0263224124015975)
+Abstract: Multipath channel measurement is the foundation of multipath channel modeling and analysis. Recently, the software defined radio (SDR) has provided new ideas for the design of multipath channel measurement systems due to universality and reconfigurability. Therefore, this paper introduces a multipath channel measurement method applicable to various SDR platforms. At first, to enhance the resolution of multipath measurements, a signal processing approach combining the least squares (LS) estimation algorithm within the SDR framework is proposed. Furthermore, to mitigate LS estimation errors stemming from high correlation among baseband signals, a scrambled measurement signal is introduced and its effectiveness is demonstrated through eigenvalue decomposition. Next, the systematic errors of In-phase and Quadrature(IQ) imbalance and bandwidth limitation are further analyzed and addressed within the SDR framework. Finally, the proposed measurement method is implemented based on a practical universal software radio peripheral (USRP) device and validated under simulated and real channels. The proposed measurement method mainly focuses on the baseband signal processing within the software component of SDR, making it applicable to most general USRP devices. The experiment results demonstrate that multipath channel measurement results with high accuracy can be obtained.
+Keywords: Multipath channel measurement; Software defined radio; Error processing
+
+Fanny Petermann-Rocha, Consuelo Arce, Fernanda Barra-Niedbalski, Amanda González, Isidora Cherres-Argomedo, Alonso Pizarro,
+Digital anthropometry in adults: Validation of the SCANNER software against objective and self-reported measurements,
+Nutrition,
+2026,
+113456,
+ISSN 0899-9007,
+https://doi.org/10.1016/j.nut.2026.113456.
+(https://www.sciencedirect.com/science/article/pii/S0899900726003631)
+Abstract: Background & Aims
+Emerging digital and image-based methods offer a promising option to address bias associated with self-reported anthropometric data. The aims of this study were i) to assess the agreement and correlation between waist-height ratio (WHtR) from objective data and SCANNER software; and ii) to compare the performance of SCANNER-derived anthropometric measures against self-reported data.
+Methods
+WHtR was calculated from objective measurements, SCANNER-derived estimates obtained from two standardised photographs, and self-reported measurements in 107 adults (54 men, mean age 23 years). Correlation and agreement were assessed using Spearman’s correlation, Lin’s concordance correlation coefficient and Bland–Altman analysis. Estimation errors and performance for identifying WHtR ≥0.50 were compared between SCANNER and self-reported data.
+Results
+SCANNER-derived WHtR showed stronger correlation (ρ=0.905) and concordance (ρc=0.893) with objectively measured WHtR than self-reported WHtR (ρ=0.647 and ρc=0.596, respectively). In the Bland–Altman analysis, SCANNER overestimated objectively measured WHtR by an average of 0.0179. SCANNER also had lower absolute and percentage errors (MAE: 0.0238 vs 0.0435; MAPE: 4.95% vs 8.66%) and greater discriminatory ability for elevated WHtR (AUC: 0.949 vs 0.808; p=0.0014) than self-reported WHtR.
+Conclusions
+SCANNER provided a closer approximation to objectively measured WHtR than self-reported anthropometric data, addressing the principal limitation of the previous synthetic validation. However, the restricted sample size and the homogeneous population warrant cautious interpretation. Further validation in a larger and more diverse group of participants is required.
+Keywords: Anthropometry; Waist-to-Height Ratio; SCANNER; Software
+
+Jelena M. Andrić, Shuangyu Lin, Yuan Cheng, Bin Sun,
+Investigating the possible regression functions for modelling delays in infrastructure projects in South Asia,
+KSCE Journal of Civil Engineering,
+Volume 29, Issue 9,
+2025,
+100209,
+ISSN 1226-7988,
+https://doi.org/10.1016/j.kscej.2025.100209.
+(https://www.sciencedirect.com/science/article/pii/S1226798825003241)
+Abstract: The aim of this paper is to contribute to the studies on schedule delays by analyzing the characteristics of delays, investigating regression functions for modeling the correlation between time overruns and influencing factors, and identifying the causes of delays in infrastructure projects across South Asia. A dataset of 138 completed projects in the region is collected for multiple regression function analysis to identify the best-fit function for modeling the complex pattern between time overruns and influencing factors. To detect the causes of overruns, a content analysis enabled by NVivo software is utilized. A significant contribution of this study is introducing a novel non-parametric regression function as an alternative to the traditional statistical regression functions for modeling the correlation between time overruns and other variables. The mean value of time overruns in infrastructure projects within South Asia is 86.66 %. The main root causes of delays are land acquisition and resettlement, procurement delay, contractor delay, and design revision. Overall, machine learning algorithmic techniques such as random forest regression provide more efficient and flexible models and deepen understanding of complex patterns between time overruns and other variables. The practical application of this study is to serve as a reference for planning future projects.
+Keywords: Delays; Time overruns; Statistical regression analysis; Random forest regression function; Causes of delays; Infrastructure projects; South Asia
+
+Masafumi Itokazu,
+Reliability and accuracy of 2D lower limb joint angles during a standing-up motion for markerless motion analysis software using deep learning,
+Medicine in Novel Technology and Devices,
+Volume 16,
+2022,
+100188,
+ISSN 2590-0935,
+https://doi.org/10.1016/j.medntd.2022.100188.
+(https://www.sciencedirect.com/science/article/pii/S2590093522000753)
+Abstract: OpenPose (OP) and DeepLabCut (DLC) are applications that use deep learning to estimate posture, but there are few reports on the reliability, validity, and accuracy of their 2D lower limb joint motion analysis. This study compared OP and DLC estimates of lower extremity joint angles in standing movements with those of conventional software. A total of nine healthy men participated. The trial task was to stand up from a chair. The motion was recorded by a digital camera, and the joint angles of the hip and knee joints were calculated from the video using OP, DLC, and Kinovea. To confirm reliability and validity, ICC was calculated using the Kinovea value as the validity criterion and the correlation coefficient between OP and DLC. In addition, the agreement between those data was evaluated by the Bland-Altman plot. To evaluate the accuracy of the data, root means square error (RMSE) was calculated and compared for each joint. Although the correlation coefficients and ICC (2, 1) were in almost perfect agreement, fixed and proportional errors were found for most joints. The RMSE was smaller for OP than for DLC. Compared to Kinovea, OP and DLC can estimate the joint angles of the hip and knee joints during the stand-up movement with an estimation error of fewer than 10°, but since they are affected by the resolution of the analysis video and other factors, they need to be validated in a variety of environments and with a variety of movements.
+Keywords: Markerless motion capture; OpenPose; DeepLabCut; Kinovea; Standing-up motion
+
+Iman Soltani Mohammadi, Mohammad Ghanbari, Mahmoud Reza Hashemi,
+GAMORRA: An API-level workload model for rasterization-based graphics pipeline architecture,
+Computers & Graphics,
+Volume 106,
+2022,
+Pages 9-19,
+ISSN 0097-8493,
+https://doi.org/10.1016/j.cag.2022.05.007.
+(https://www.sciencedirect.com/science/article/pii/S0097849322000796)
+Abstract: The performance of applications that require frame rendering time estimation or dynamic frequency scaling, rely on the accuracy of the workload model that is utilized within these applications. Existing models lack sufficient accuracy in their core model. Hence, they require changes to the target application or the hardware to produce accurate results. This paper introduces a mathematical workload model for a rasterization-based graphics Application Programming Interface (API) pipeline, named GAMORRA, which works based on the load of each stage of the pipeline. Firstly, GAMORRA models the load of each stage of the pipeline based on their input data size. Then, the calculated workloads of the stages are fed to a Multiple Linear Regression (MLR) model as explanatory variables. A hybrid offline/online training scheme is proposed as well to train the model. A suite of benchmarks is also designed to tune the model parameters based on the performance of the target system. The experiments were performed on Direct3D 11 and on two different rendering platforms comparing GAMORRA to an AutoRegressive (AR) model, a Frame Complexity Model (FCM) and a frequency-based (FRQ) model. The experiments show an average of 1.27 ms frame rendering time estimation error (9.4%) compared to an average of 1.87 ms error (13.2%) for FCM which is the best method among the three chosen methods. However, this comes at the cost of 0.54 ms (4.6%) increase in time complexity compared to FCM. Furthermore, GAMMORA improves frametime underestimations by 1.1% compared to FCM.
+Keywords: Workload modeling; Rendering time estimation; Graphics API; Pipeline architecture
+
+Zhenqiang Quan, Bo Li, Shaoyi Bei, Xiaoqiang Sun, Nan Xu, Tianli Gu,
+Tire-road friction coefficient estimation method design for intelligent tires equipped with PVDF piezoelectric film sensors,
+Sensors and Actuators A: Physical,
+Volume 349,
+2023,
+114007,
+ISSN 0924-4247,
+https://doi.org/10.1016/j.sna.2022.114007.
+(https://www.sciencedirect.com/science/article/pii/S0924424722006422)
+Abstract: Intelligent tires, as an emerging technology, have great potential in real-time monitoring of tire-road contact information and new automotive active safety design. In this paper, a tire-road friction coefficient estimation method is proposed based on intelligent tire technology. First, an intelligent tire finite element model with the use of five PVDF piezoelectric film sensors attached to the inner liner of the tire is built using ABAQUS software, and the validity of the finite element model is verified by a piezoelectric intelligent tire test platform. Then, through the finite element analysis method and control variable method, the influence of sideslip angle on the voltage signal of each piezoelectric film under the rolling state of tire is analyzed, and when the sideslip angle is 4°, the influence of load, tire pressure, vehicle speed and slip ratio on the voltage signal of each piezoelectric film under the rolling state of tire is analyzed. Finally, based on the signal response analysis of the piezoelectric film sensors, the response mechanism of the predicted object and the linear correlation analysis, the input eigenvalues of each prediction model are extracted. The longitudinal contact patch length estimation model based on the numerical method and the sideslip angle, vertical force, lateral force and aligning moment estimation model based on the neural network algorithm are built, and the predicted parameters are input into the brush tire model to solve the tire-road friction coefficient. The result shows that the estimation error percentage of the friction coefficient estimation method without genetic algorithm optimization is 16.98%, and the estimation error percentage of the friction coefficient estimation method with genetic algorithm optimization is 5.14%, indicating that the genetic algorithm optimization effect is ideal, and the friction coefficient estimation method is practical.
+Keywords: Intelligent tire; PVDF; Finite element analysis; Estimation; Friction coefficient
+
+Ibrahim AL-Wesabi, Abdullrahman A. Al-Shamma'a, Hassan M. Hussein Farh, Riadh Al Dawood, Grant Charles Mwakipunda, Jiazhu Xu,
+Capacitance estimation algorithm based on DC-link voltage ripples using hybrid machine learning techniques in power electronics converters,
+Results in Engineering,
+Volume 27,
+2025,
+106216,
+ISSN 2590-1230,
+https://doi.org/10.1016/j.rineng.2025.106216.
+(https://www.sciencedirect.com/science/article/pii/S2590123025022881)
+Abstract: Capacitors are vital components in power electronic systems, directly influencing their reliability, efficiency, and operational lifespan. Accurate condition monitoring (CM) of capacitors is essential for predictive maintenance, especially in industrial applications such as wind turbine converters. While numerous capacitor health estimation techniques have been proposed, many either incur high hardware costs or exhibit limited accuracy, hindering their practical adoption. This study proposes a novel, software-based CM framework utilizing advanced machine learning (ML) algorithms to estimate the health of DC-link capacitors. The investigated models include Random Forest (RF), K-Nearest Neighbors (KNN), Artificial Neural Networks (ANN), Gradient Boosting (GB), Decision Tree (DT), and Linear Regression (LR). A key contribution of this work is the development of a hybrid ANN-GB-LR model, which significantly outperforms conventional approaches in terms of estimation accuracy. Experimental results demonstrate that the proposed hybrid model achieves an average capacitance estimation error of just 0.142%, with R² values approaching 1, indicating exceptional predictive performance. Comparatively, DT, GB, BR, KNN, and RF yielded higher errors of 0.624%, 0.586%, 0.182%, 0.322%, and 0.304%, respectively. The ANN-GB-LR model also attained the highest accuracy, with lower root mean square error (RMSE) and mean absolute error (MAE) values of 0.0070 (μF) and 0.0049 (μF), respectively. Moreover, the study enhances a previously developed ANN-based method by integrating the hybrid ANN-GB-LR model, resulting in improved accuracy, reduced error margins, and greater robustness. The maximum estimation errors observed for the hybrid and baseline ANN models (ANN–GB–LR1, ANN–GB–LR2, ANN1, and ANN2) were 1.1%, 1.3%, 1.3%, and 1.2%, respectively. The proposed ML-driven monitoring system presents a cost-effective and highly accurate solution for real-time capacitor health assessment, offering strong potential for industrial implementation and enhancing the reliability of modern power electronic systems.
+Keywords: DC-link capacitors; Condition monitoring; Machine learning techniques; Hybrid artificial neural networks- gradient boosting- linear regression model
+
+Syed Sarmad Ali, Jian Ren, Ji Wu,
+Framework to improve software effort estimation accuracy using novel ensemble rule,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 36, Issue 9,
+2024,
+102189,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2024.102189.
+(https://www.sciencedirect.com/science/article/pii/S1319157824002787)
+Abstract: This investigation focuses on refining software effort estimation (SEE) to enhance project outcomes amidst the rapid evolution of the software industry. Accurate estimation is a cornerstone of project success, crucial for avoiding budget overruns and minimizing the risk of project failures. The framework proposed in this article addresses three significant issues that are critical for accurate estimation: dealing with missing or inadequate data, selecting key features, and improving the software effort model. Our proposed framework incorporates three methods: the Novel Incomplete Value Imputation Model (NIVIM), a hybrid model using Correlation-based Feature Selection with a meta-heuristic algorithm (CFS-Meta), and the Heterogeneous Ensemble Model (HEM). The combined framework synergistically enhances the robustness and accuracy of SEE by effectively handling missing data, optimizing feature selection, and integrating diverse predictive models for superior performance across varying project scenarios. The framework significantly reduces imputation and feature selection overhead, while the ensemble approach optimizes model performance through dynamic weighting and meta-learning. This results in lower mean absolute error (MAE) and reduced computational complexity, making it more effective for diverse software datasets. NIVIM is engineered to address incomplete datasets prevalent in SEE. By integrating a synthetic data methodology through a Variational Auto-Encoder (VAE), the model incorporates both contextual relevance and intrinsic project features, significantly enhancing estimation precision. Comparative analyses reveal that NIVIM surpasses existing models such as VAE, GAIN, K-NN, and MICE, achieving statistically significant improvements across six benchmark datasets, with average RMSE improvements ranging from 11.05% to 17.72% and MAE improvements from 9.62% to 21.96%. Our proposed method, CFS-Meta, balances global optimization with local search techniques, substantially enhancing predictive capabilities. The proposed CFS-Meta model was compared to single and hybrid feature selection models to assess its efficiency, demonstrating up to a 25.61% reduction in MSE. Additionally, the proposed CFS-Meta achieves a 10% (MAE) improvement against the hybrid PSO-SA model, an 11.38% (MAE) improvement compared to the Hybrid ABC-SA model, and 12.42% and 12.703% (MAE) improvements compared to the hybrid Tabu-GA and hybrid ACO-COA models, respectively. Our third method proposes an ensemble effort estimation (EEE) model that amalgamates diverse standalone models through a Dynamic Weight Adjustment-stacked combination (DWSC) rule. Tested against international benchmarks and industry datasets, the HEM method has improved the standalone model by an average of 21.8% (Pred()) and the homogeneous ensemble model by 15% (Pred()). This comprehensive methodology underscores our model’s contributions to advancing software project management (SPM) through advanced predictive modeling, setting a new benchmark for software engineering effort estimation.
+Keywords: Software effort estimation (SEE); Data augmentation; Feature selection; Machine learning (ML); Deep learning (DL); Neural network (NN); Ensemble Model
+
+Michal Štepanovský, Zdeněk Buk, Anežka Pilmann Kotěrová, Jaroslav Brůžek, Šárka Bejdová, Nawaporn Techataweewan, Jana Velemínská,
+Automated age‐at‐death estimation from 3D surface scans of the facies auricularis of the pelvic bone,
+Forensic Science International,
+Volume 349,
+2023,
+111765,
+ISSN 0379-0738,
+https://doi.org/10.1016/j.forsciint.2023.111765.
+(https://www.sciencedirect.com/science/article/pii/S0379073823002153)
+Abstract: This work presents an automated data-mining model for age-at-death estimation based on 3D scans of the auricular surface of the pelvic bone. The study is based on a multi-population sample of 688 individuals (males and females) originating from one Asian and five European identified osteological collections. Our method requires no expert knowledge and achieves similar accuracy compared to traditional subjective methods. Apart from data acquisition, the whole procedure of pre-processing, feature extraction and age estimation is fully automated and implemented as a computer program. This program is a part of a freely available web-based software tool called CoxAGE3D. This software tool is available at https://coxage3d.fit.cvut.cz/ Our age-at-death estimation method is suitable for use on individuals with known/unknown population affinity and provides moderate correlation between the estimated age and actual age (Pearson’s correlation coefficient is 0.56), and a mean absolute error of 12.4 years.
+Keywords: Adult age-at-death estimation; Auricular surface; 3D surface analysis; Data mining methods; Automated analysis

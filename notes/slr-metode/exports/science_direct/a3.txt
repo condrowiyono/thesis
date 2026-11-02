@@ -1,0 +1,140 @@
+Ismail Abdul Rahman, Aftab Hameed Memon, Ahmad Tarmizi Abd Karim,
+Examining Factors Affecting Budget Overrun of Construction Projects Undertaken through Management Procurement Method Using PLS-sem Approach,
+Procedia - Social and Behavioral Sciences,
+Volume 107,
+2013,
+Pages 120-128,
+ISSN 1877-0428,
+https://doi.org/10.1016/j.sbspro.2013.12.407.
+(https://www.sciencedirect.com/science/article/pii/S1877042813050301)
+Abstract: This paper focused on examining the effect of various factors on budget overrun in construction projects undertaken using management procurement method in Malaysia. It adopted a quantitative method for data collection using structured questionnaire survey amongst contractors, consultant and clients. A total of 118 samples were collected against 200 questionnaires that had been distributed nationwide. Gathered data was analyzed with an advanced multivariate method of structural equation modeling with PLS approach using SmartPLS software. The major finding showed all the constructs in model contributed significantly to budget overrun with R2 value of 0.623. Also, the developed model has substantial explaining power with GoF value of 0.62. This indicates that the model was able to be generalized in representing the budget overrun factors occurring in construction projects nationwide. By identifying these factors, it will help the construction community to take measures in improving the cost performance of the projects.
+Keywords: Management Procurement Method; Budget overrun; PLS-SEM
+
+Mohamed Marzouk, Abdallah Mohamed, Ahmed Hamdy,
+Exploratory structural equation modeling to analyze bridge projects cost overruns due to variation orders,
+Journal of Financial Management of Property and Construction,
+Volume 31, Issue 2,
+2026,
+Pages 245-270,
+ISSN 1366-4387,
+https://doi.org/10.1108/JFMPC-10-2023-0065.
+(https://www.sciencedirect.com/science/article/pii/S1366438726000034)
+Abstract: 
+Purpose The purpose of this study is to identify the specific causes of variation orders that affect project costs, as perceived by relevant stakeholders, including contractors, consultants, and clients. Variation orders are considered one of the significant contributors to cost overruns in construction projects. That is why various research efforts have addressed this issue to tackle its impact on construction projects. However, most of these studies have focused on various project types, giving little attention to large-scale infrastructure projects such as bridges. As a result, to address this gap, this study adopts a structural equation modeling (SEM) to investigate the primary causes of variation orders that lead to cost overruns in construction bridge projects. This is accomplished by identifying variation order causes through a comprehensive literature review, in addition to collecting data from eight actual bridge projects in Egypt.
+
+Design/methodology/approach The research methodology involves the identification of the main causes of variation orders on cost overrun in bridge construction projects using an extensive literature review and structured questionnaires. First, an initial set of 51 potential variation order causes was identified. Then, interviews were conducted with eight experts to discuss the relevance of the identified causes to the cost overruns in bridge construction projects in Egypt. Consequently, the refined list of 51 causes served as the foundation for a structured questionnaire survey, which was distributed to 95 experienced professionals specializing in bridge projects in Egypt. Consequently, the responses were analyzed to identify the most significant causes, which consist of thirty main causes, using mean scores as the criterion for ranking. To investigate the underlying relationships among these causes, SEM was conducted using AMOS software. This analysis determined the correlations and interactions of latent variables within a multidimensional performance framework, providing deeper insights into how these causes collectively contribute to project cost overruns.
+
+Findings Using SEM, 19 key variation order causes were identified as significantly affecting bridge construction cost overruns. The aforementioned causes were classified into four latent variables, which form the foundation for eight hypotheses aimed at examining both the interactions among the variables and their impact on cost overruns. The analysis confirms the importance of 19 factors contributing to rising project costs, underlining the complex nature of variation orders in Egyptian bridge construction. Additionally, a case study of a real bridge project is provided that illustrates how these latent factors impacted the cost overruns. This case study acts as a tangible example highlighting the importance of these factors in managing cost performance in bridge construction.
+
+Originality/value This study uses structural equation modeling to identify the primary causes of variation orders resulting in cost overruns within Egyptian bridge construction projects. In contrast to previous research efforts that focused on various types of construction projects, with minimal attention given to bridge construction projects, this research specifically examines bridge projects by integrating practical insights, expert evaluations and thorough statistical analyses. Its value lies in providing assistance to practitioners in improving decision-making, reducing risks and enhancing cost management in bridge projects.
+Keywords: Construction of bridge projects; Cost overruns; Variation orders; Questionnaire survey; Structural equation modeling
+
+Ahmed Saber, Ahmed Emam, Hany Elghazaly,
+New fault location scheme for three-terminal untransposed parallel transmission lines,
+Electric Power Systems Research,
+Volume 154,
+2018,
+Pages 266-275,
+ISSN 0378-7796,
+https://doi.org/10.1016/j.epsr.2017.08.038.
+(https://www.sciencedirect.com/science/article/pii/S0378779617303632)
+Abstract: This paper proposes a new fault location scheme in the phase-domain for three-terminal untransposed double-circuit transmission lines utilizing synchronized voltage and current measurements obtained by GPS technique. The proposed scheme is derived taking into consideration the distributed line model and the mutual couplings effect between the parallel lines to obtain accurate results. The proposed scheme is derived based on the transmission line theory and Taylor series expansion of the distributed line model parameters. All fault types including normal shunt faults, evolving faults, and cross-country faults can be discriminated from each other and the fault location can be obtained for all fault types. The evolving faults include earth faults occurring at the same location in two phases of one circuit or two phases of different circuits at different fault inception time. While cross-country faults include earth faults occurring at different locations in two phases of one circuit or two phases of different circuits at same or different fault inception time. The proposed scheme is tested under different fault locations, different fault resistances, different fault inception angles, and all fault types including cross-country and evolving faults. Also, the effect of different sampling rate, measurement and synchronization errors, earth resistivity variations, and transmission line parameters errors on the proposed scheme is considered. Simulations studies conducted by MATLAB software demonstrate that the maximum estimation error in fault location does not exceed 3.06%.
+Keywords: Cross-country faults; Evolving faults; Fault location; Phasor Measurement Unit (PMU)
+
+Mehmood Ahmed, Noraini B. Ibrahim, Wasif Nisar, Adeel Ahmed, Muhammad Junaid, Emmanuel Soriano Flores, Divya Anand,
+A Hybrid Model for Improving Software Cost Estimation in Global Software Development,
+Computers, Materials and Continua,
+Volume 78, Issue 1,
+2024,
+Pages 1399-1422,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2023.046648.
+(https://www.sciencedirect.com/science/article/pii/S1546221824001784)
+Abstract: Accurate software cost estimation in Global Software Development (GSD) remains challenging due to reliance on historical data and expert judgments. Traditional models, such as the Constructive Cost Model (COCOMO II), rely heavily on historical and accurate data. In addition, expert judgment is required to set many input parameters, which can introduce subjectivity and variability in the estimation process. Consequently, there is a need to improve the current GSD models to mitigate reliance on historical data, subjectivity in expert judgment, inadequate consideration of GSD-based cost drivers and limited integration of modern technologies with cost overruns. This study introduces a novel hybrid model that synergizes the COCOMO II with Artificial Neural Networks (ANN) to address these challenges. The proposed hybrid model integrates additional GSD-based cost drivers identified through a systematic literature review and further vetted by industry experts. This article compares the effectiveness of the proposed model with state-of-the-art machine learning-based models for software cost estimation. Evaluating the NASA 93 dataset by adopting twenty-six GSD-based cost drivers reveals that our hybrid model achieves superior accuracy, outperforming existing state-of-the-art models. The findings indicate the potential of combining COCOMO II, ANN, and additional GSD-based cost drivers to transform cost estimation in GSD.
+Keywords: Artificial neural networks; COCOMO II; cost drivers; global software development; linear regression; software cost estimation
+
+Oscar Danilo Montoya,
+A convex OPF approximation for selecting the best candidate nodes for optimal location of power sources on DC resistive networks,
+Engineering Science and Technology, an International Journal,
+Volume 23, Issue 3,
+2020,
+Pages 527-533,
+ISSN 2215-0986,
+https://doi.org/10.1016/j.jestch.2019.06.010.
+(https://www.sciencedirect.com/science/article/pii/S2215098619303167)
+Abstract: This paper proposes a convex approximation approach for solving the optimal power flow (OPF) problem in direct current (DC) networks with constant power loads by using a sequential quadratic programming approach. A linearization method based on the Taylor series is used for the convexification of the power balance equations. For selecting the best candidate nodes for optimal location of distributed generators (DGs) on a DC network, a relaxation of the binary variables that represent the DGs location is proposed. This relaxation allows identifying the most important nodes for reducing power losses as well as the unimportant nodes. The optimal solution obtained by the proposed convex model is the best possible solution and serves for adjusting combinatorial optimization techniques for recovering the binary characteristics of the decision variables. The solution of the non-convex OPF model is achieved via GAMS software in conjunction with the CONOPT solver; in addition the sequential quadratic programming model is solved via quadprog from MATLAB for reducing the estimation errors in terms of calculation of the power losses. To compare the results of the proposed convex model, three metaheuristic approaches were employed using genetic algorithms, particle swarm optimization, continuous genetic algorithms, and black hole optimizers.
+Keywords: Direct current networks; Linear power flow approximation; Convex model; Relaxation of binary variables; Optimal power flow; Power loss reduction
+
+Yan Zhao, Huijun Gao, James Lam,
+New results on H∞ filtering for fuzzy systems with interval time-varying delays,
+Information Sciences,
+Volume 181, Issue 11,
+2011,
+Pages 2356-2369,
+ISSN 0020-0255,
+https://doi.org/10.1016/j.ins.2011.01.032.
+(https://www.sciencedirect.com/science/article/pii/S0020025511000594)
+Abstract: This paper investigates the problem of H∞ filtering for continuous Takagi–Sugeno (T–S) fuzzy systems with an interval time-varying delay in the state. Based on the delay partitioning idea, a new approach is proposed for solving this problem, which can achieve much less conservative feasibility conditions. The attention is focused on the design of an H∞ filter via the parallel distributed compensation scheme such that the filter error system is asymptotically stable and the H∞ attenuation level from disturbance to estimation error is below a prescribed scalar. The constructed Lyapunov–Krasovskii functional, by applying the delay partitioning method, can potentially guarantee the obtained delay-dependent conditions to be less conservative than those in the literature. The obtained results are formulated in the form of linear matrix inequalities (LMIs), which can be readily solved via standard numerical software. Finally, an example is illustrated to show the reduction in conservatism of the proposed filter design method.
+Keywords: Delay partitioning; Fuzzy systems; H∞ filtering; Time-varying delay
+
+Muhammad Usman, Ricardo Britto, Lars-Ola Damm, Jürgen Börstler,
+Effort estimation in large-scale software development: An industrial case study,
+Information and Software Technology,
+Volume 99,
+2018,
+Pages 21-40,
+ISSN 0950-5849,
+https://doi.org/10.1016/j.infsof.2018.02.009.
+(https://www.sciencedirect.com/science/article/pii/S0950584918300326)
+Abstract: Context: Software projects frequently incur schedule and budget overruns. Planning and estimation are particularly challenging in large and globally distributed agile projects. While software engineering researchers have been investigating effort estimation for many years to help practitioners to improve their estimation processes, there is little empirical research about effort estimation in large-scale distributed projects involving agile teams. Objective: The objective of this paper is three-fold: i) To identify how effort estimation is carried out in large-scale distributed agile projects; ii) to analyze the accuracy of the effort estimation processes in large-scale distributed agile projects; and iii) to identify and investigate the factors that impact the accuracy of effort estimates in large-scale distributed agile projects. Method: We performed an exploratory longitudinal case study. The data collection was operationalized through archival research and semi-structured interviews. Results: The main findings of the studied case are: 1) A two-stage estimation process, with re-estimation at the analysis stage, improves the accuracy of the effort estimates; 2) underestimation is the dominant trend; 3) less mature teams incur larger effort overruns; 4) requirements with larger size/scope incur larger effort overruns; 5) requirements developed in multi-site settings incur larger effort overruns as compared to requirements developed in a co-located setting; 6) requirements priorities impact the accuracy of the effort estimates. Conclusion: A two-stage effort estimation process can improve effort estimation accuracy and seems to address some of the challenges in large-scale agile software development. To improve effort estimates one needs to consider team maturity, distribution as well as requirements size and priorities.
+Keywords: Effort estimation; Large-scale software development; Global and agile software development
+
+N. Zakhama, J.A. De La Puente,
+A target code model for incremental prototyping,
+IFAC Proceedings Volumes,
+Volume 27, Issue 15,
+1994,
+Pages 101-106,
+ISSN 1474-6670,
+https://doi.org/10.1016/S1474-6670(17)45758-2.
+(https://www.sciencedirect.com/science/article/pii/S1474667017457582)
+Abstract: The software part of embedded real-time systems is constantly increasing in size and complexity. Therefore, for a company to stay competitive in a strong market, techniques for management of such risks as misunderstanding of customer needs, schedule or budget overrun, quality pitfalls, or in the worst case cancelled projects, are required. The spiral model guides a developer to postpone detailed elaboration of low-risk software elements until the essential high-risk elements of the design are stabilised. The spiral model incorporates prototyping as a risk reduction option at any stage of development. This means supporting executable system models where different parts are represented at different levels of abstractions called (distributed) heterogeneous prototypes. Source code is integrated into the system models through a run-time adaptation technology which is explained in this paper.
+Keywords: Real-time systems; software development; software prototyping; heterogeneous prototyping; distributed prototyping
+
+N. ZAKHAMA, J.A. DE LA PUENTE,
+A TARGET CODE MODEL FOR INCREMENTAL PROTOTYPING,
+Editor(s): J.A. DE LA PUENTE, M.G. RODD,
+In IFAC Postprint Volume,
+Distributed Computer Control Systems 1994,
+Pergamon,
+1995,
+Pages 89-94,
+ISBN 9780080422374,
+https://doi.org/10.1016/B978-0-08-042237-4.50020-2.
+(https://www.sciencedirect.com/science/article/pii/B9780080422374500202)
+Abstract: The software part of embedded real-time systems is constantly increasing in size and complexity. Therefore, for a company to stay competitive in a strong market, techniques for management of such risks as misunderstanding of customer needs, schedule or budget overrun, quality pitfalls, or in the worst case cancelled projects, are required. The spiral model guides a developer to postpone detailed elaboration of low-risk software elements until the essential high-risk elements of the design are stabilised. The spiral model incorporates prototyping as a risk reduction option at any stage of development. This means supporting executable system models where different parts are represented at different levels of abstractions called (distributed) heterogeneous prototypes. Source code is integrated into the system models through a run-time adaptation technology which is explained in this paper.
+
+K. Mathiyalagan, R. Sakthivel, Hongye Su,
+Exponential state estimation for discrete-time switched genetic regulatory networks with random delays,
+Canadian Journal of Physics,
+Volume 92, Issue 9,
+2014,
+Pages 976-986,
+ISSN 0008-4204,
+https://doi.org/10.1139/cjp-2013-0146.
+(https://www.sciencedirect.com/science/article/pii/S0008420414000993)
+Abstract: This paper is concerned with the problem of state estimator design for a class of discrete-time switched genetic regulatory networks (GRNs) with random time delays. The involved time delays are assumed to be randomly time-varying and are modeled by introducing Bernoulli distributed sequences. By using a piecewise Lyapunov–Krasovskii functional together with the linear matrix inequality (LMI) approach, we design a delay-distributed dependent state estimator such that the estimation error system is globally exponentially stable. Further, a class of switching signals specified by the average dwell time is identified to guarantee the exponential state estimation. All the conditions are established in the framework of LMIs, which can easily be solved by using standard numerical software. If a set of LMIs are feasible, then the desired state estimator can be obtained. Finally, a numerical example with simulation result is provided for the GRN model to illustrate the applicability and usefulness of the obtained theory.
+Nous nous penchons ici sur le design d’estimateur d’état pour une classe de réseaux de régulation génétique (GRN) commutés en temps discret, avec retard aléatoire. Nous supposons que les retards qui varient aléatoirement dans le temps peuvent être modélisés par des séquences suivant une distribution de Bernoulli. Utilisant une fonctionnelle par morceau de Lyapunov–Krasovskii, avec une approche d’inégalité matricielle linéaire (LMI), nous développons un estimateur d’état dépendant d’un retard distribué, de telle sorte que le système d’estimation des erreurs est stable au sens de Lyapunov. De plus, nous identifions une classe de signaux de commutation caractérisés par une durée de temporisation moyenne qui garantit cette stabilité. Toutes les conditions sont comprises dans le cadre des LMIs, qui peuvent facilement être résolues en utilisant des logiciels numériques standard. Si un ensemble de LMIs est possible, alors l’estimateur d’état désiré peut être construit. Finalement, nous présentons un exemple de simulation numérique pour le modèle de GRN, afin d’illustrer l’applicabilité et l’utilité de cette théorie.
+Keywords: 02.30.Ks; 89.75.Fb; 02.30.Ks; 89.75.Fb
+
+Jianxun Guo, Hong Song, Shuang Chang, Fushun Liu,
+Dynamic strain field estimation of fixed offshore support structures using limited acceleration measurements,
+Ocean Engineering,
+Volume 313, Part 2,
+2024,
+119399,
+ISSN 0029-8018,
+https://doi.org/10.1016/j.oceaneng.2024.119399.
+(https://www.sciencedirect.com/science/article/pii/S0029801824027379)
+Abstract: The strain history affecting the fatigue life of fixed offshore support structures is one of the most important topics in structural monitoring. However, some critical fatigue locations are located below the seabed, and the installation of strain gauges at these locations entails significant maintenance costs. In contrast, acceleration which reflects the vibration characteristics of the structure is an easily accessible and more stable physical parameter. Therefore, this study presents a strain estimation scheme that uses limited acceleration measurements to estimate the dynamic strain field of the fixed offshore support structures. An adaptive displacement reconstruction method is used to obtain the displacements at the master degrees of freedom, then the global displacements are obtained by the evolutionary orthogonal response expansion method, and finally, these displacements are implemented into the numerical software by redefining the boundary conditions to obtain the dynamic strain field. The advantage of the proposed method over the traditional strain-solving forward problem is that it relies solely on measured acceleration and structural geometry information, without requiring displacement, strain, or modal information. The correctness of the proposed method is verified by a numerical jacket platform model with multi-harmonic and non-stationary random excitations. Furthermore, physical experiments under eccentric rotation and hammering excitations are performed to assess the applicability of the proposed method on a wind turbine model equipped with laser displacement and fibre bragg grating sensors as reference measurements. The results show that the proposed method can accurately predict the dynamic strains of jacket platform and wind turbine support structures, while the appropriate agreement between the estimated strains and the numerical results, and the optical measured response is observed, with maximum estimation errors of 1.80% and 4.63%, respectively. Summarily, the application of the approach enables a new type of strain monitoring applicable to fixed offshore support structures.
+Keywords: Strain field; Virtual sensing; Fixed offshore structure; Acceleration measurements

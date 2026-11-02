@@ -1,0 +1,170 @@
+# reviewer=AI model=claude-sonnet guide_version=2 date=2026-11-02
+# stage=title_abstract batch=part2/4
+id,decision,code,reason
+x2026urban,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+rajput2025comparat,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+langa2023fault,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+liu2024generic,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+lalitha2023methodol,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+s2025novel,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+arora2025novel,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+wei2024robust,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+tahani2022south,exclude,I3,ERP success factors framework survey in South African government; cost overrun only listed as one restricting factor; not estimation error.
+gazzawe2026system,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+l2026wavefiel,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+masoudi2026hybrid,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+themistoklis2025least,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+gardia2026novel,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+unlu2022survey,exclude,I3,Practitioner survey on microservice organizational choices incl. effort estimation practice; no estimation error or team distribution data.
+vignaraj2021precise,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+dijana2026enhanced,exclude,E5,Literature review of AI in Scrum; secondary study.
+rashid2025based,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+gautam2022adaptive,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+sadeghi2023adaptive,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+a2025alzheime,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+ilapaka2026agentic,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+liangyu2026approach,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+khalid2026empirica,unsure,I3-B,Survey of software houses: governance as predictors of schedule delay; delay analysed as outcome but no team distribution or estimate-actual data stated.
+ruk2025experime,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+yurum2026alternat,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+hacaloglu2023explorat,exclude,I3,"Event-based software size measure case study; size measurement, not estimate-vs-actual gap."
+yoo2021analysis,exclude,I3,ERP customization impact on CSR processing time; no estimation error or estimate-vs-actual analysis.
+le2021analyzin,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+k2026applicat,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+sharma2021applying,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+strok2025artifici,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+belay2026associat,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+jorgensen2023awarenes,unsure,I3-B,Jorgensen: right-skewed effort and productivity data and professionals awareness for effort estimates; possible estimate-error relevance.
+b2021educatio,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+marco2022bayesian,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+diego2023breve,exclude,I1,Spanish-language brief review of classic effort estimation models.
+a2021comparat,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+i2026calculat,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+chen2021chaotic,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+kurani2023code,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+rehal2021comparat,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+jayadi2023comparat,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+suangga2025comparat,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+hoc2023comparin,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+murakami2021composit,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+chen2022cooperat,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+qin2026correlat,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+zhang2022counting,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+zou2026dbsel,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+abdul2025data,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+fathipouraza2021data,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+chen2022delay,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+sing2022design,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+humbird2023design,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+hussain2023determin,exclude,I3,"Predicts SLOC from UCP/class points; software size estimation, not effort gap."
+a2025developm,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+s2026digital,exclude,E3,General project management systems and efficiency in project-based organizations; no software projects evident.
+zhang2024dimensio,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+teng2022distribu,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+kong2026distribu,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+prykhodko2022early,exclude,I3,Early software size (LOC) regression model for CodeIgniter apps; size prediction only.
+daud2024explorin,exclude,I3,"Early SLOC estimation with security NFR metrics; size estimation, not effort estimate-actual gap."
+m2021effect,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+maclean2023efficacy,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+ozcelik2026effort,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+jain2022effort,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+khan2021empirica,include,I3-A,"GSD cost drivers identified by SLR plus empirical survey, linked to cost estimation accuracy; matches edge-case row; includes SLR component."
+raj2022enhanced,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+linda2025enhancin,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+muhammad2025enhancin-0,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+muhammad2025enhancin-1,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+christensen2023enhancin,exclude,I3,Agile adoption and competitiveness survey; delays/overruns only background; no overrun analysis.
+khadivar2026enhancin,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+a2026estimasi,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+mirabedini2022estimati,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+jorgemartine2022estimati,exclude,E5,Qualitative systematic study of Scrum estimation techniques; secondary study.
+rongyun2024estimati,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+young2024evaluati,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+gulci2022evaluati,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+salahi2025evaluati,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+toth2024experime,exclude,I3,Experimental comparison of code complexity/cost of service integration approaches; not estimate vs actual.
+marzouk2026explorat,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+barisits2024extendin,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+enoumayri2025feature,exclude,E5,Systematic mapping of feature selection for ANN effort estimation.
+sahoo2024forecast,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+lee2025fully,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+valentina2022generic,exclude,I3,Business process improvement from event logs; cost overrun only motivation; not estimation error.
+octavio2026gitlab,exclude,I1,Spanish-language article (GitLab effort mining framework).
+ansari2026gravitat,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+phan2022heteroge,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+gorstein2025highdimm,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+villalobosar2021hyper,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+f2024identify,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+ndubisi2026impact,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+zhang2023improved,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+r2026improvin,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+valdessouto2021improvin,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+yimiao2024indoor,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+sharma2023integrat,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+alharbi2025intellig,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+fukunaga2022inverse,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+shukla2023know,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+sales2022land,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+rathod2021learning,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+nasoha2025linear,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+alqasrawi2022locally,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+chouchen2024multicr,exclude,I3,Predicts merged/abandoned code changes in code review; not effort estimation.
+thakur2025machine,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+yasmin2024machine,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+eren2023manufact,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+liangyu2024medical,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+pickens2021methods,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+marco2022missing,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+alkherret2021modeling,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+hassan2026modified,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+deeravath2025multinom,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+cresswell2022neck,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+sachin2024novel,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+najm2023interpre,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+labidi2023value,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+sakhrawi2025ontology,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+ning2025optimal,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+srinadhraju2024optimiza,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+ul2022optimizi,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+javier2025optimizi,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+zhang2023overlapp,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+nhung2022parametr,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+dui2025penerapa,exclude,I1,Indonesian-language article on construction cost prediction.
+souidi2025planning,exclude,E5,Systematic mapping on GSD deadline planning; secondary study (snowball seed).
+gupta2021predicti,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+rathod2023predicti,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+berriche2025predicti,unsure,I3-B,Predicts project failure in PM knowledge areas in software companies; overrun possibly among failure outcomes; no estimate-actual detail.
+aizzatul2026project,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+al2023random,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+iqra2025regressi,exclude,I3,"Regression model predicting LOC from specifications; size prediction, overrun only motivation."
+jadhav2023reliable,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+y2024research,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+g2023robot,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+j2025sketch,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+deng2024semipara,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+liu2021simple,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+mehmood2021software,exclude,E5,Title says review of GSD cost estimation models and cost drivers; abstract missing; secondary study (snowball seed).
+srivastava2021software,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+abdallah2026software,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+priya2024software,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+kumar2023software,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+zaineb2022software,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+gouda2022software,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+sakhrawi2022software,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+satwik2025spatiall,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+hou2026state,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+shi2025study,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+jeongwan2024study,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+ahmed2023systemat,exclude,E5,SLR of GSD cost estimation models and cost drivers; secondary study (snowball seed).
+nourani2025temporal,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+adeen2025evolutio,exclude,E5,Survey/review of software effort estimation models; secondary study.
+taresh2025impact,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+guerin2026conflict,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+oriekhov2024three,exclude,I3,Nonlinear regression for Java KLOC size estimation; size prediction only.
+haldar2026toward,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+jang2022tracking,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+ragazzo2023unmanned,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+jaiswal2025using,exclude,E2,Proposes or compares estimation technique judged by prediction accuracy; no analysis of why estimates deviate.
+batina2025utilizin,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+m2024velocity,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."
+wang2023which,exclude,E3,"Outside IS/SE (engineering, health, geoscience, construction, signal/statistics or similar); no software effort estimation topic."

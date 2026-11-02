@@ -1,0 +1,1209 @@
+Zhichen Han, Shengbing Zhang, Zengwang Jin, Changyin Sun,
+Consensus-based distributed secure state estimation for cyber-physical systems against random cyber attacks,
+Information Fusion,
+Volume 126, Part A,
+2026,
+103545,
+ISSN 1566-2535,
+https://doi.org/10.1016/j.inffus.2025.103545.
+(https://www.sciencedirect.com/science/article/pii/S1566253525006177)
+Abstract: Security issues of cyber–physical systems (CPSs) have attracted extensive attention due to the increasing vulnerability to malicious threats from cyber attacks. This paper focuses on the problem of consensus-based distributed secure state estimation for CPSs against cyber attacks. A novel cyber attack mode is established with high randomness. Specifically, the attack is randomly set up in attack position, type, duration and value, and can cause significant devastation due to the stochastic and unpredictable attack characteristics. To counter such attack behavior, a consensus-based distributed secure state estimation with a compensation-based measurement is proposed. The compensation-based measurement, obtained by combining an attack detector and prediction measurement, is utilized to replace the current measurement in the attacked channel. In the consensus-based distributed secure state estimation algorithm, the distributed estimators first adopt the compensation-based measurement to perform the local information fusion estimation, and then use the transmitted estimates to realize the consensus estimation. Furthermore, the information fusion estimator is recursively derived, and a sufficient condition is provided based on the Lyapunov method to provide the convergence of the consensus estimation. Finally, a series of numerical simulations are provided to illustrate the effectiveness of the proposed method.
+Keywords: Cyber–physical systems; Cyber attack; Distributed secure estimation; Consensus estimation
+
+Wenjuan Sheng, Rongjun Yuan, G.D. Peng,
+Enhanced state of charge estimation and surface strain evolution of lithium-ion batteries via quasi-distributed optical sensing,
+Measurement,
+Volume 259, Part B,
+2026,
+119726,
+ISSN 0263-2241,
+https://doi.org/10.1016/j.measurement.2025.119726.
+(https://www.sciencedirect.com/science/article/pii/S0263224125030854)
+Abstract: Optical sensing has become an essential measurement technology for advancing lithium-ion batteries. Conventional optical sensing methods are constrained by inadequate spatial coverage and restricted characterization ability, which fail to represent the multi-dimensional physical processes related to battery electrochemistry sufficiently. This study introduces an innovative framework utilizing quasi-distributed fiber Bragg grating (FBG) sensing to improve the accuracy of state-of-charge (SOC) estimation. Spatially resolved strains from several surface sites are recorded to define spatial variability thoroughly. Additionally, a Convolutional Neural Network (CNN) was utilized to extract significant information from measurement signals, while a Multi-Head Self-Attention (MHSA) mechanism was introduced to assess the relative relevance of each sensing location. Experimental validation was performed with a FBG sensing system with a strain resolution of of 1 pm/με. The findings indicate that the suggested framework significantly enhances state of charge (SOC) estimation, attaining a root mean square error (RMSE) of 0.334 % and a mean absolute error (MAE) of 0.286 %. This represents a decrease of at least 60.05 % in RMSE and 54.24 % in MAE relative to the estimations derived from traditional single-point sensing. This study presents an innovative approach and technological reference for attaining high-accuracy state estimation in battery management systems by integrating quasi-distributed sensing and information extraction techniques.
+Keywords: Fiber optical sensor; Strain; Lithium-ion battery; State-of-charge (SOC); Multi-Head Self-Attention
+
+Mingming Xie, Jianyun Zhang, Zhenxin Bao, Linus Zhang, Zheng Duan, Guoqing Wang, Cuishan Liu, Feifei Yuan, Xiaoxiang Guan,
+Improving evapotranspiration estimation by integrating process-based biophysical variables into a deep learning approach,
+Journal of Hydrology: Regional Studies,
+Volume 63,
+2026,
+103114,
+ISSN 2214-5818,
+https://doi.org/10.1016/j.ejrh.2026.103114.
+(https://www.sciencedirect.com/science/article/pii/S2214581826000121)
+Abstract: Study Region
+103 FLUXNET2015 flux towers distributed across diverse climatic and ecological regions.
+Study Focus
+Accurate estimation of evapotranspiration (ET) is critical for understanding regional ecohydrological processes. Physically based models such as the Penman-Monteith-Leuning (PML) model are robust but often constrained by fixed parameterization schemes, while data-driven approaches such as Long Short-Term Memory (LSTM) networks can capture nonlinearities but depend heavily on training data. To address these limitations, this study developed a hybrid model (PML-LSTM) by integrating biophysical variables from PML simulation into LSTM network. Model performance was systematically evaluated against standalone PML and LSTM across three modelling levels: local (site), type (vegetation type), and group (forest and non-forest).
+New Hydrological Insights for the Region
+The PML-LSTM model achieved superior performance, with median NSE values of 0.851, 0.913, and 0.933 during validation, surpassing both the PML model (0.843, 0.788, 0.766) and the LSTM model (0.818, 0.879, 0.873). Integrating biophysical information in the PML-LSTM model improved ET estimation accuracy and model generalization, leading to more robust spatiotemporal performance under leave-one-out cross-validation and extreme weather extrapolation experiments. Distinct model behaviors emerged under varying sample conditions: the PML model exhibited greater robustness under data-scarce conditions at the local level, while the LSTM and PML-LSTM models benefited from larger training datasets. This study highlights the potential of combining process-based and data-driven approaches to improve ET estimation and provides insights for regional ecohydrological modelling.
+Keywords: Evapotranspiration estimation; Deep learning; Long short-term memory; Penman-monteith-leuning; Hybrid model
+
+Xinkai Hao, Yong Wang, Yanming Liu, Hanlin Gao, Yixin Yang,
+A tensor-based direction-of-arrival estimation method for high-order acoustic sensor arrays,
+Applied Acoustics,
+Volume 254,
+2026,
+111472,
+ISSN 0003-682X,
+https://doi.org/10.1016/j.apacoust.2026.111472.
+(https://www.sciencedirect.com/science/article/pii/S0003682X26002549)
+Abstract: In order to improve the direction-of-arrival (DOA) estimation performance, an array composed of high-order acoustic sensors (HOASs) has been designed in this paper. A HOAS consists of scalar acoustic sensors uniformly distributed on a circular aperture and can extract high-order acoustic information from the acoustic pressure signals based on the phase mode (PM) signal processing. Thus, a HOAS with a simple physical structure can obtain multi-dimensional signals. Then, a tensor model for HOAS arrays was established, and the tensor-based method has been successfully applied to estimate source directions. Simulations indicated that the HOAS array outperforms the acoustic vector sensor array under the same conditions in terms of resolution ability and estimation accuracy. The results also demonstrated that the PM processing has better performance than that of the global acoustic pressure processing. Comparisons of HOAS arrays with different orders for processing showed that HOAS arrays with a higher order have better performance of DOA estimation. On this basis, an experimental array of HOASs was developed. The experimental results showed that the proposed tensor-based DOA estimation method possessed superior target resolution.
+Keywords: High-order acoustic sensor; Phase mode; Tensor-MUSIC; Direction of arrival estimation
+
+Hongjie Cheng, Jiashuo Zhang, Zhihao Liu, Jianhua Li, Zhenwei Hou, Yuan Zhao,
+Estimation of longitudinal speed and road slope in multi-axle distributed drive electric vehicles based on hierarchical fusion,
+Measurement,
+Volume 288,
+2026,
+122596,
+ISSN 0263-2241,
+https://doi.org/10.1016/j.measurement.2026.122596.
+(https://www.sciencedirect.com/science/article/pii/S0263224126023055)
+Abstract: Multi-axle distributed drive electric vehicles (MDDEVs) are a focus of research due to their exceptional potential for dynamic control. Accurate estimation of longitudinal vehicle speed and road slope is a fundamental prerequisite for achieving effective vehicle control. However, in complex operating scenarios, the independent drive structure of MDDEVs compromises the effectiveness of conventional speed measurement methods. Furthermore, the strong coupling between the rapidly varying longitudinal speed and the slowly varying road slope creates significant challenges for current joint estimation methods. To address these issues, this paper proposes a hierarchical fusion estimation architecture for longitudinal vehicle speed and road slope. At the upper layer, a longitudinal speed estimator is constructed based on a time-varying measurement noise interacting multiple model (TMN-IMM). It incorporates a confidence coefficient assessment mechanism for adaptive noise adjustment to achieve robust speed estimation under various driving conditions. Meanwhile, at the lower layer, a road slope estimator is developed using a dual-mode forgetting factor recursive least squares (DFFRLS) method to achieve fused slope identification. Finally, through joint simulation and real vehicle experiments, the feasibility and reliability of the proposed algorithm are verified under various typical operating conditions. Compared with the traditional unscented Kalman filter and IMM, the proposed algorithm demonstrates enhanced estimation accuracy and robustness, reducing the estimation error by an average of 84.79% for longitudinal speed and 88.04% for road slope in all test scenarios. This provides a reliable state benchmark for the control research of MDDEVs.
+Keywords: Multi-axle distributed drive electric vehicles; Longitudinal speed estimation; Confidence coefficient; Road slope estimation; Hierarchical fusion
+
+Xuheng Xiao, Yinliang Xu, Wenchuan Wu, Hongbin Sun,
+An online safety-aware deep reinforcement learning-based method for flexible support of distributed energy resources in distribution networks,
+Applied Energy,
+Volume 426, Part A,
+2026,
+128577,
+ISSN 0306-2619,
+https://doi.org/10.1016/j.apenergy.2026.128577.
+(https://www.sciencedirect.com/science/article/pii/S030626192601233X)
+Abstract: Rising distributed energy resources (DERs) penetration in distribution systems boosts grid flexibility for low-carbon transition, and rational DER management can address volatility and ensure better dispatch compliance. To this end, this paper proposes a novel flexibility support method for distribution networks. First, a flexibility evaluation neural network is constructed to approximate the mapping relationship between heterogeneous DERs and the feasible power range at the root node of DS, thereby delineating the feasible boundary of flexibility support. Second, a deep reinforcement learning (DRL)-based algorithm integrated with an enhanced model-based expert module is developed to achieve balanced allocation of the upper-grid injected power among flexible units. To ensure real-time adaptability under abrupt load fluctuations or DER outages, a gradient-based indicator combined with real-time action/value deviation measurement is adopted to dynamically optimize parameter selection in the distribution system operator's (DSO) policy network, facilitating online adaptive adjustments. Numerical simulations carried out on modified IEEE 33-bus and 141-bus test systems demonstrate the effectiveness of the proposed method, with voltage, branch power, and critical generator output deviations constrained within 0.01 p.u., 0 p.u., and 0.048 p.u., respectively. Furthermore, the proposed framework achieves a more favorable trade-off between economic efficiency and operational security, exhibiting the most balanced performance among state-of-the-art DRL algorithms.
+Keywords: Economic dispatch; Distributed energy resources; Flexibility support; Reinforcement learning; Online adjustment
+
+Yanzheng Zhu, Yapeng Dong, Runan Guo,
+Distributed robust fault estimation for nonlinear heterogeneous multi-agent systems: A new adjustable-parameter-based approach,
+European Journal of Control,
+2026,
+101657,
+ISSN 0947-3580,
+https://doi.org/10.1016/j.ejcon.2026.101657.
+(https://www.sciencedirect.com/science/article/pii/S0947358026002104)
+Abstract: This paper develops a new distributed fault estimation method for a class of nonlinear heterogeneous multi-agent systems with directed graphs. An adjustable-parameter-based fault estimation observer is proposed, in which the derivatives of both distributed and centralized output estimation errors are explicitly incorporated with adjustable parameters to enhance fault estimation accuracy. Based on H∞ performance and pole placement, a multi-constraint observer design approach is provided to determine the fault estimation observer gains. Finally, comparative simulation results are provided to demonstrate the effectiveness and performance advantages of the proposed method.
+Keywords: Distributed fault estimation; Heterogeneous multi-agent systems; Adjustable parameters; Observer design
+
+Yaoyang Li, Hongwei Song, Mingxing Wang, Youlong Zou, Haitao Huang,
+Self-supervised denoising of DAS hydraulic fracturing flow monitoring signals with anisotropic network design,
+Journal of Applied Geophysics,
+Volume 251,
+2026,
+106322,
+ISSN 0926-9851,
+https://doi.org/10.1016/j.jappgeo.2026.106322.
+(https://www.sciencedirect.com/science/article/pii/S0926985126002314)
+Abstract: Distributed acoustic sensing (DAS) technology has become an essential tool for hydraulic fracturing monitoring, enabling real-time acquisition of acoustic signals along the entire wellbore depth and providing data support for perforation cluster flow allocation assessment. However, DAS signals are susceptible to various noise sources, severely affecting flow estimation accuracy. Conventional denoising methods rely on specific signal model assumptions with limited adaptability, while supervised learning methods require paired clean-noisy data, making it difficult to obtain clean labels in practical fracturing monitoring scenarios. We propose the AnisoN2V method, introducing self-supervised learning into DAS hydraulic fracturing flow monitoring signal denoising, achieving effective denoising without paired training data. Meanwhile, considering the spatiotemporal anisotropic characteristics of DAS fracturing signals, anisotropic spatiotemporal convolution modules and temporal blind-spot sampling strategies are designed to preserve perforation cluster spatial resolution while fully exploiting temporal continuity. Experiments based on field data from a shale gas horizontal well demonstrate that AnisoN2V significantly outperforms existing methods in signal-to-noise ratio, correlation coefficient, and root mean square error metrics, with substantially reduced flow allocation estimation errors. Our work provides an effective solution for DAS signal denoising in fracturing monitoring scenarios where clean labels are unavailable.
+Keywords: Distributed acoustic sensing; Hydraulic fracturing; Signal denoising; Self-supervised learning; Flow allocation
+
+Longyuan Xu, Peng Tong, Yinsheng Wei, Mingkai Ding,
+Measurement-level fusion method for distributed HFHSSWR under unknown parameters,
+Digital Signal Processing,
+Volume 183,
+2026,
+106352,
+ISSN 1051-2004,
+https://doi.org/10.1016/j.dsp.2026.106352.
+(https://www.sciencedirect.com/science/article/pii/S1051200426004707)
+Abstract: Distributed shipborne high-frequency hybrid surface-sky wave radar (HFHSSWR) detects targets through the same sky-wave path and different shipborne surface-wave paths. This distributed configuration overcomes aperture constraints and low detection probabilities typical of single shipborne platforms. However, time-varying ionospheric height, time-varying measurement noise, and fixed array biases degrade target state estimation accuracy and tracking performance. These factors are highly correlated with each other as well as with multipath data association, which leads to an inference problem involving high-dimensional latent variables and renders exact solutions computationally intractable. We introduce a message-passing framework into distributed shipborne HFHSSWR to facilitate the joint inference of unknown time-varying parameters and multipath data association. This paper first establishes a measurement model for distributed shipborne HFHSSWR and provides a single-point initialization method. Inspired by the sky-wave mean-field–belief-propagation (MF–BP) network, we then construct MF–BP frameworks for two scenarios: (i) considering only the time-varying fluctuations of ionospheric height and measurement errors; and (ii) considering the time-varying fluctuations of ionospheric height and measurement errors as well as unknown fixed array biases. The proposed networks operate in a closed-loop iterative manner and can directly process measurements from multiple shipborne platforms and multiple propagation paths. Simulation results under different receiver deployment configurations and detection probability conditions show that the proposed method improves target state estimation accuracy and tracking performance compared with the reference algorithm.
+Keywords: Distributed shipborne radar; Unknown parameters; Measurement-level fusion; Target tracking
+
+Jinyu Xu, Lulin Zhang, Jiuxiang Dong,
+Distributed fusion interval estimation for local nonlinear T-S fuzzy systems via membership function-dependent zonotopic analysis,
+Fuzzy Sets and Systems,
+Volume 546,
+2027,
+110096,
+ISSN 0165-0114,
+https://doi.org/10.1016/j.fss.2026.110096.
+(https://www.sciencedirect.com/science/article/pii/S0165011426003325)
+Abstract: For local nonlinear Takagi-Sugeno fuzzy systems, a distributed fusion interval estimation method based on zonotopic analysis is proposed in this paper. A novel membership function-dependent L∞ performance index based on the P-radius is introduced. It couples the zonotope contraction upper bound with the membership functions and scales the uncertainty bound in dominant operating regions, thereby yielding a smaller bound on the estimation error zonotope. To make this performance analysis applicable to local nonlinear systems, a semi-infinite programming scheme is employed at each sampling instant to compute a tight outer-bounding zonotope for the local nonlinear term. On this basis, a distributed fusion estimator is constructed to fuse sensor-wise interval estimates and obtain a refined and reliable global estimate. Simulation results show that the proposed method reduces conservatism and improves estimation accuracy.
+Keywords: Takagi-Sugeno fuzzy systems; Membership function-dependent; Distributed fusion; Local nonlinear; Zonotopic analysis
+
+Guangbao Guo, Yaping Li, Guoqi Qian,
+Distributed loading estimation for general factor model,
+Applied Mathematical Modelling,
+Volume 149,
+2026,
+116280,
+ISSN 0307-904X,
+https://doi.org/10.1016/j.apm.2025.116280.
+(https://www.sciencedirect.com/science/article/pii/S0307904X25003555)
+Abstract: The exponential growth of data has heightened the need for efficient methods to extract actionable insights from large-scale data sets. The general factor model is lauded for its dimensionality reduction and ability to identify common factors within complex data structures, but faces challenges in scalability due to limitations in parameter estimation techniques. We propose a novel distributed estimation method to improve parameter estimation accuracy and computational speed, followed by two novel schemes: distributed general unilateral load scheme and distributed bilateral load scheme. These schemes are specifically designed to handle the increasing size and fragmented nature of modern data sets by segmenting them into manageable subsets for localized estimation, thereby streamlining computations and reducing iterative processes. Numerical analysis in financial data sets confirms the superior efficacy of these schemes. These schemes not only improve the fidelity of estimation but also significantly decrease computational time. These results demonstrate the robustness and practical applicability of the distributed estimation method in real-world scenarios.
+Keywords: General factor model; Distributed estimation; Unilateral loading; Bilateral loading
+
+Hongpo Fu, Yiwen Qi,
+Distributed robust cubature information filter with event-triggered variational Bayesian for WSNs under missing and multi-step delayed measurements,
+Measurement,
+Volume 284,
+2026,
+122185,
+ISSN 0263-2241,
+https://doi.org/10.1016/j.measurement.2026.122185.
+(https://www.sciencedirect.com/science/article/pii/S0263224126018944)
+Abstract: This paper investigates the distributed state estimation problem in wireless sensor networks (WSNs) subject to random missing and multi-step delayed measurements, where the statistical priors (e.g., occurrence probabilities and delay steps) are unknown. To this end, a distributed robust cubature information filter (DRCIF) with event-triggered variational Bayesian (VB) is proposed. First, a unified probabilistic measurement model is established by introducing a Bernoulli variable for measurement loss and a categorical variable for multi-step delay, so that normal, missing, and delayed measurements can be described within a common framework. Then, a variational inference scheme is developed to jointly estimate the system state, latent anomaly indicators, and unknown time-varying anomaly probabilities through fixed-point iterations. Furthermore, to alleviate the computational burden of per-step variational iterations, an adaptive event-triggered mechanism is designed that activates the VB procedure only when the estimated anomaly risk exceeds a prescribed threshold. Finally, the local robust inference is integrated with an average-consensus protocol, and a DRCIF is derived. Simulation results demonstrate that the proposed method improves estimation accuracy and robustness under unknown measurement anomalies while reducing unnecessary computational cost compared with relevant baseline methods.
+Keywords: Distributed state estimation; Measurement loss; Multi-step delay; Robust filter; Variational Bayesian; Event-triggered mechanism
+
+Mingyan Zhu, Yaonan Wang, Tianju Sui, You Wu,
+Finite-time distributed state estimation for networked systems with incomplete measurements,
+Journal of the Franklin Institute,
+Volume 363, Issue 8,
+2026,
+108674,
+ISSN 0016-0032,
+https://doi.org/10.1016/j.jfranklin.2026.108674.
+(https://www.sciencedirect.com/science/article/pii/S0016003226002747)
+Abstract: Networked systems play a critical role in applications such as environmental monitoring and industrial automation. However, real-time global state estimation remains challenging due to incomplete measurements. Traditional centralized methods, such as Kalman filters, generate huge computation and communication overhead, which hinders timely decision-making. In order to overcome these limitations, we propose a finite-time distributed state estimation algorithm, which enables each node to use local sensor data and information exchanged with neighboring nodes to calculate global state estimation. By designing an efficient message exchange mechanism, the proposed algorithm achieves estimation accuracy comparable to that of a centralized Kalman filter within a finite number of iterations. It operates effectively on acyclic communication graphs and can be extended to cyclic graphs by applying loop elimination technology. Rigorous stability analysis and extensive numerical simulations further demonstrate the practical feasibility and effectiveness of the proposed method.
+Keywords: Distributed state estimation; Finite-time; Incomplete measurements; Networked systems
+
+Qiang Li, Ruidong Liu, Guangxin Zhang,
+An improved distributed ICI algorithm for target tracking via LSTM-based adaptive fusion parameters,
+Optics & Laser Technology,
+Volume 203, Part A,
+2026,
+115487,
+ISSN 0030-3992,
+https://doi.org/10.1016/j.optlastec.2026.115487.
+(https://www.sciencedirect.com/science/article/pii/S0030399226008388)
+Abstract: In collaborative positioning systems using heterogeneous optical and non-optical sensors, estimation accuracy is often degraded by unknown cross-correlations and insufficient temporal coupling among sensor observations. To address these challenges, this paper proposes an improved Inverse Covariance Intersection (ICI) fusion method with LSTM-based adaptive fusion parameter prediction. Specifically, local state estimates and covariance-related features are first extracted from multi-sensor time-series measurements. A spatial-attention-enhanced LSTM network is then employed to learn temporal dependencies and estimate the adaptive fusion parameter ω online. The predicted parameter is incorporated into the ICI framework to dynamically adjust the fusion process. Simulation and real-data experiments demonstrate that the proposed method effectively exploits historical information under unknown correlations and achieves higher positioning accuracy and stronger robustness than conventional CI, EI, and ICI methods.
+Keywords: Data fusion; Inverse covariance intersection (ICI); Long short-term memory (LSTM); State estimation; Distributed systems
+
+Hongyuan Gao, Zhiwei Zhang, Qinglin Zhu, Jige Chuai,
+High-resolution distributed array DOA estimation based on phase offset recovery between subarrays,
+Physical Communication,
+Volume 71,
+2025,
+102708,
+ISSN 1874-4907,
+https://doi.org/10.1016/j.phycom.2025.102708.
+(https://www.sciencedirect.com/science/article/pii/S1874490725001119)
+Abstract: In widely existing dynamic scenes, position errors exist between subarrays of the distributed array, and the phase offset between subarrays caused by position errors seriously affects the method performance. However, on the one hand, the existing direction of arrival (DOA) estimation methods in distributed array have low phase offset recovery accuracy between subarrays with fewer snapshot numbers and smaller target azimuthal spacing, which in turn fails to effectively improve the DOA estimation accuracy. On the other hand, the spectral peak search and gradient descent are limited by parameter settings such as step size, initial value, or scan interval, which leads to low accuracy of azimuthal estimation. Consequently, in this work, a novel phase offset recovery method between subarrays is proposed. The proposed method constructs an objective function according to the cost function of the blind source separation (BSS) method and designs a quantum coronavirus herd immunity optimizer (QCHIO) to solve this objective function, which achieves the phase offset recovery. Then another objective function is constructed according to the recovered phase offset and the nonlinear least squares (NLS) idea. And this function is solved through QCHIO, which improves the accuracy of the distributed array direction finding method. Finally, numerical simulations demonstrate that the proposed method has higher phase offset recovery and DOA estimation accuracy compared to the comparison methods with fewer snapshot numbers and smaller target azimuthal spacing, and it does not require parameter settings such as the initial value or searching step size.
+Keywords: Distributed array; Direction of arrival estimation; Blind source separation; Phase offset recovery; Quantum coronavirus herd immunity optimizer
+
+Can Liu, Hui Wang,
+Distributed filter with fixed-lag smoothing for multi-satellite target tracking under noise outliers,
+Aerospace Science and Technology,
+Volume 177, Part D,
+2026,
+112872,
+ISSN 1270-9638,
+https://doi.org/10.1016/j.ast.2026.112872.
+(https://www.sciencedirect.com/science/article/pii/S1270963826012502)
+Abstract: To address degraded tracking accuracy caused by time-varying heavy-tailed noise (HTN) in multi-satellite cooperative target tracking, this paper proposes a distributed Kalman filter with fixed-lag smoothing. The objective is to develop a robust distributed filtering framework that jointly handles time-varying heavy-tailed process and measurement noise, finite-round consensus fusion, and smoothing-window adaptation under resource-limited multi-satellite tracking. Unlike conventional filters, the proposed filter models the prior distribution of the unknown noise as a mixture of two Gaussian distributions (MTG), with the covariance of one of the Gaussian distributions adaptively adjusted using an auxiliary variable based on a power term. The MTG parameters are iteratively calculated using a variational Bayesian method. Then, the MTG is extended to a distributed consensus filter to fuse localized information from a multi-satellite network. A fixed-lag smoothing method based on the information filtering framework is subsequently derived. Moreover, to achieve efficient collaborative state estimation under time-varying HTN, this paper proposes a dynamic event-triggered strategy to adjust the smoothing window length. Simulations demonstrate the superior performance of the proposed distributed smoothing MTG Kalman filter.
+Keywords: Multi-satellite networks; Target tracking; Fixed-lag smoothing; Mixture of two Gaussian distributions; Distributed filter
+
+Zeliang Zhang, Zebo Zhou, Rui Shao, Bei Chen,
+Riemannian optimization for multi-robot cooperative pose estimation under topology asymmetry,
+Measurement,
+Volume 292, Part B,
+2026,
+123177,
+ISSN 0263-2241,
+https://doi.org/10.1016/j.measurement.2026.123177.
+(https://www.sciencedirect.com/science/article/pii/S0263224126028873)
+Abstract: Collaborative pose estimation for multiple mobile platforms faces significant challenges in achieving robust and accurate optimization under asymmetric communication-measurement topologies. This paper proposes a unified Riemannian optimization framework to address the heterogeneous data fusion problem between attitude on the special orthogonal group SO(3) and position in Euclidean space R3. By formulating the collaborative pose estimation as a pose graph optimization problem on the Riemannian manifold, we construct a cost function based on Riemannian metrics for attitude and Euclidean metrics for position. Furthermore, a topology model integrating both communication and measurement links is designed to handle asymmetric scenarios. Centralized and Distributed Riemannian Pose Optimization models (C-RPO and D-RPO) are developed. The derivatives for each type of error term in the cost function are derived, and the optimal solution is obtained via gradient descent on the manifold. Simulation results demonstrate that the proposed method not only enables effective collaborative pose estimation in 3D space but also maintains flexibility and accuracy under dynamic topology changes. Specifically, in symmetric topologies, C-RPO achieves a higher pose estimation accuracy (approximately 0.84 dB for attitude, 1.31 dB for position) than D-RPO, whereas D-RPO exhibits superior adaptability in cases of partial measurement loss.
+Keywords: Cooperative pose estimation; Lie algebra; Riemann optimization; Topology; Error model
+
+Yu Chen, Yuanli Cai, Jiaqi Liu, Yifan Deng, Haonan Jiang,
+Adaptive event-triggered robust distributed filter for nonlinear systems with non-stationary heavy-tailed noise,
+Chaos, Solitons & Fractals,
+Volume 201, Part 1,
+2025,
+117340,
+ISSN 0960-0779,
+https://doi.org/10.1016/j.chaos.2025.117340.
+(https://www.sciencedirect.com/science/article/pii/S0960077925013530)
+Abstract: This paper investigates a novel adaptive event-triggered robust distributed filtering approach for nonlinear sensor networks under communication congestion and nonstationary heavy-tailed noise. To simultaneously ensure high estimation accuracy and low communication overhead, a hybrid model-based adaptive event-triggered mechanism is developed, enabling the dynamic adjustment of triggering thresholds and filter gains based on noise characteristics. A novel distributed filter based on this mechanism is then derived using a sequential fast covariance fusion scheme. Notably, to tackle the nonlinear integration challenge introduced by Student’s t-distribution weighting in the proposed algorithm, a new numerical integration method is proposed by combining cubature rule with Gauss–Laguerre quadrature, achieving high-accuracy approximation. Subsequently, the algorithm’s boundedness is analyzed, and sufficient conditions for mean-square exponential stability are provided. Finally, tracking simulations involving multiple unmanned aerial vehicles validate the effectiveness and superiority of the proposed method.
+Keywords: Nonlinear system; Event-triggered; Filtering; Nonstationary; Heavy-tailed noise
+
+Ye Yuan, Peng Cai, Yunfei Zheng, Xiao Liu, Bo Yang, Shiyuan Wang,
+Deep unfolding-based trainable adaptive quantization for diffusion least mean square algorithm with error compensation,
+Signal Processing,
+Volume 249,
+2026,
+110733,
+ISSN 0165-1684,
+https://doi.org/10.1016/j.sigpro.2026.110733.
+(https://www.sciencedirect.com/science/article/pii/S0165168426002471)
+Abstract: To mitigate the substantial communication overhead incurred by information exchange in distributed adaptive filtering, several communication-efficient methods, including partial transmission, event-triggered communication, and quantization, are developed based on the diffusion least mean square (DLMS) algorithm. However, they may suffer from degraded estimation accuracy when communication resources are highly constrained. To address this issue, this paper proposes a trainable adaptive quantization error compensation diffusion least mean square (TAQ-EC-DLMS) algorithm. Building on a deep unfolding architecture, the proposed TAQ-EC-DLMS algorithm unfolds the iterative process, integrating error compensation and the DLMS algorithm into a layered network. Meanwhile, the key parameters introduced in TAQ-EC-DLMS are treated as trainable variables and optimized through training. This design not only reduces communication overhead, but also preserves estimation accuracy. The mean convergence condition and steady-state mean square deviation (MSD) expression are derived to support theoretical performance analysis. Simulation results verify the theoretical analysis and demonstrate the superior performance of TAQ-EC-DLMS in terms of communication efficiency and steady-state accuracy.
+Keywords: Distributed adaptive filter; Quantization; Deep unfolding; Communication efficiency; Error compensation
+
+Enrico Martini, Ho Jin Choi, Nadia Figueroa, Nicola Bombieri,
+COMETH: Convex optimization for multiview estimation and tracking of humans,
+Expert Systems with Applications,
+Volume 314,
+2026,
+131728,
+ISSN 0957-4174,
+https://doi.org/10.1016/j.eswa.2026.131728.
+(https://www.sciencedirect.com/science/article/pii/S095741742600641X)
+Abstract: In the era of Industry 5.0, monitoring human activity is essential for ensuring both ergonomic safety and overall well-being. While multi-camera centralized setups improve pose estimation accuracy, they often suffer from high computational costs and bandwidth requirements, limiting scalability and real-time applicability. Distributing processing across edge devices can reduce network bandwidth and computational load. On the other hand, the constrained resources of edge devices lead to accuracy degradation, and the distribution of computation leads to temporal and spatial inconsistencies. We address this challenge by proposing COMETH (Convex Optimization for Multiview Estimation and Tracking of Humans), a lightweight algorithm for real-time multi-view human pose fusion that relies on three concepts: it integrates kinematic and biomechanical constraints to increase the joint positioning accuracy; it employs convex optimization-based inverse kinematics for spatial fusion; and it implements a state observer to improve temporal consistency. We evaluate COMETH on both public and industrial datasets, where it outperforms state-of-the-art methods in localization, detection, and tracking accuracy. The proposed fusion pipeline enables accurate and scalable human motion tracking, making it well-suited for industrial and safety-critical applications. The code is publicly available at https://github.com/PARCO-LAB/COMETH.
+Keywords: Kalman filters; Motion capture; Motion analysis; Biomechanics; Multisensor systems; Sensor fusion; Human pose estimation; Tracking; Edge computing
+
+Guo Li, Zhaohui Gao, Wei Li, Shesheng Gao, Juan Xia, Jiahui Yang,
+Event-triggered MCC-CKF for robust state estimation in complex environments with non-Gaussian noise and communication constraints,
+Measurement,
+Volume 256, Part A,
+2025,
+117939,
+ISSN 0263-2241,
+https://doi.org/10.1016/j.measurement.2025.117939.
+(https://www.sciencedirect.com/science/article/pii/S0263224125012989)
+Abstract: Estimating the target process state is crucial in fields such as robotic vision, navigation, target tracking, and autonomous vehicles. While existing methods excel under precise measurements and Gaussian noise, they struggle in practical scenarios due to several challenges: (1) non-Gaussian noise in both process and measurement, (2) constrained communication resources, and (3) measurement outliers that affect estimation accuracy. These challenges collectively affect estimation performance, necessitating a holistic framework to address their coupled effects. To address these issues, we propose both local and distributed filtering algorithms based on a modified event-triggered cubature Kalman filter (CKF) strategy. Our approach formulates a modified cost function using maximum correntropy criterion, enhancing state estimates and nonlinear measurement functions. We also refine the event-triggered strategy by incorporating measurement innovation and introduce an adaptive weighted fusion rule based on Mahalanobis distance. Equipped them all, the proposed algorithm reduces data communication rates by 27% (event-triggered threshold δ = 0.15) and improves distributed fusion accuracy by about 2.2 times compared with existing methods. Comprehensive numerical simulations validate our approach, and a real target tracking experiment demonstrates that, despite using low-accuracy (≈ 5cm) and high-latency (≥ 60cm)) radar, we achieve a remarkable state estimation accuracy of ≈ 2.5 cm. The proposed method holds promise for navigation, robotic awareness and sensing.
+Keywords: Non-Gaussian noises; Cubature Kalman filter; Maximum correntropy; Event-triggered; Packet dropout
+
+Ran Li, Jiming Lin, Hongbing Qiu, Junyi Wang,
+Distributed Graph Estimation under Laplacian Constraints,
+Signal Processing,
+Volume 202,
+2023,
+108744,
+ISSN 0165-1684,
+https://doi.org/10.1016/j.sigpro.2022.108744.
+(https://www.sciencedirect.com/science/article/pii/S0165168422002833)
+Abstract: In recent years, distributed estimation of graph Laplacian matrices for smooth graph signals has received much attention. Traditional methods for estimating the graph Laplacian matrices usually estimate the global parameters in a centralized manner, which is computationally intensive and hard to apply in large-scale networks. In this paper, in order to reduce the computational complexity and meanwhile maintain the estimation accuracy, we propose a distributed graph Laplacian matrix estimation method called the distributed combinatorial graph Laplacian estimation (DCGL). In our method, a local parameter estimation problem is first formulated for each vertex by maximizing the marginal likelihood of the data collected from the neighborhood of the vertex. Then, by discussing the connectivity and Laplacian property of the marginal precision matrix, the Laplacian and structural constraints are added to each local estimation problem to resolve the non-convexity between the local and global estimates. Finally, through a simple and single message-passing rule, the global graph Laplacian matrix is obtained by extracting, combining, and symmetrizing the locally estimated parameters. Experiments on synthetic and real datasets demonstrate that the proposed distributed estimator is asymptotically consistent in the classical regime while having advantages in the high-dimensional regime.
+Keywords: Distributed estimation; Graph Laplacian matrix; Maximizing marginal likelihood; Attractive DC-intrinsic Gaussian Markov random field; Precision matrix
+
+Ming Zhang, Yiwen Geng, Wenwen Wang,
+Assessment of development potential and comprehensive benefits of urban rooftop photovoltaics in China based on high-resolution data and physical model,
+Applied Energy,
+Volume 426, Part B,
+2026,
+128700,
+ISSN 0306-2619,
+https://doi.org/10.1016/j.apenergy.2026.128700.
+(https://www.sciencedirect.com/science/article/pii/S0306261926013565)
+Abstract: Rooftop photovoltaics (RPV) serve as a vital distributed renewable energy solution for urban low-carbon transition. Nevertheless, current RPV assessments commonly compromise estimation accuracy for computational feasibility and inadequately characterize the potential of non-residential buildings, limiting refined large-scale RPV deployment. To address these limitations, this study develops a refined hourly RPV simulation framework by integrating high-resolution building vector data, multi-source meteorological data, and the PVlib physical model. This paper systematically quantifies China's urban RPV potential in terms of installable capacity, power generation, and carbon mitigation at the national scale, and further investigates the spatial heterogeneity of RPV performance across cities and building categories. This paper also evaluates the economic viability of urban RPV systems and clarifies the impacts of rooftop availability, temperature parameters, and initial investment on assessment results via uncertainty analysis. The results demonstrate that China's urban RPV possesses substantial development and carbon reduction potential. Non-residential buildings show distinct advantages due to ample rooftop space and better alignment with urban electricity demand. Significant spatial and scenario-based disparities exist in RPV technical and economic performance. This framework enables high-precision national RPV assessment, providing scientific support for differentiated policy design and optimized large-scale RPV deployment in Chinese cities.
+Keywords: Rooftop photovoltaic; Spatial inequality; Building heterogeneity; Economic feasibility
+
+Haipei Dong, Jiandong Wang, Iman Izadi, Fan Yang,
+A comparison of two typical methods to design alarm deadbands for independently and identically distributed process variables,
+Process Safety and Environmental Protection,
+Volume 201, Part B,
+2025,
+107385,
+ISSN 0957-5820,
+https://doi.org/10.1016/j.psep.2025.107385.
+(https://www.sciencedirect.com/science/article/pii/S0957582025006524)
+Abstract: Alarm systems formulate a critical protection layer for industrial process safety. However, contemporary alarm systems are suffering from excessive nuisance alarms. Deadbands are embedded functions of industrial alarm systems frequently exploited to remove nuisance alarms. In the existing literature, there are two typical methods to design alarm deadbands, either based on the estimated probability density function (PDF) of process variables or the estimated PDF of maximum amplitude deviations. Theoretically, the former method is only applicable to independently and identically distributed (IID) variables, while the latter method does not have this restriction. Since IID variables are often present in practice, an important question is which method should be used for IID variables. Our objective is to answer this question by addressing two technical issues. First, theoretical values of performance indices for both methods are derived to quantify estimation biases. Second, confidence intervals of performance indices for both methods are obtained to measure estimation uncertainties. Based on these results, it is concluded that the former method performs better in terms of yielding performance indices with smaller estimation biases and narrower confidence intervals when data samples are limited, whereas the two methods perform similarly when data samples are sufficient. Numerical and industrial examples are provided to support the obtained results.
+Keywords: Alarm systems; Alarm deadbands; Maximum amplitude deviations; Nuisance alarms
+
+Enhua Zhang, Jian Wang, Xinran Liu, Xiaofeng Liang,
+Bearing-distance-based parameter-agnostic surrounding formation control for autonomous surface vehicles with velocity estimation and learning strategy: theory and experiments,
+Journal of Ocean Engineering and Science,
+2026,
+100773,
+ISSN 2468-0133,
+https://doi.org/10.1016/j.joes.2026.10.006.
+(https://www.sciencedirect.com/science/article/pii/S2468013326001841)
+Abstract: This paper investigates the bearing–distance–based surrounding formation control (BDBSFC) problem for multiple autonomous surface vehicles (ASVs) without velocity measurements and inter-collision. To guarantee formation safety, an artificial potential function (APF) is incorporated into the cooperative control architecture to simultaneously enforce collision avoidance, regulate safe inter-vehicle distances and preserve network connectivity during the formation maneuvering. To remove the requirement for directly measured velocity information, a second-order velocity observer is designed for every ASV to estimate the velocity since the target state can rarely be accurately acquired. Based on the estimated states, an enhanced super-twisting algorithm (STA) is developed where the auxiliary system can improve the convergence performance and the adaptive index can adjust the convergence rate according to the sliding surface. Furthermore, an online parameter-agnostic learning strategy is embedded into the BDBSFC framework to compensate for unknown hydrodynamic dynamics and environmental disturbances without relying on accurate prior vessel models. Such a technique can reduce dependence on prior vessel models and enhance robustness with higher estimation accuracy. The proposed controller achieves the surrounding formation with the prescribed configurations using only bearing and distance. The rigorous stability analysis is presented under the Lyapunov theory where the observer errors and cooperative formation errors are uniformly ultimately bounded. The numerical simulation studies and the experimental results are conducted to demonstrate the effectiveness and superiority of the proposed strategy.
+Keywords: Autonomous surface vehicles (ASVs); Surrounding formation control; Novel STA approach; Collision avoidance; Parameter-agnostic learning strategy; Velocity observer
+
+Hao Ming, Hu Yang,
+Distributed algorithm for best subset regression,
+Expert Systems with Applications,
+Volume 277,
+2025,
+127224,
+ISSN 0957-4174,
+https://doi.org/10.1016/j.eswa.2025.127224.
+(https://www.sciencedirect.com/science/article/pii/S0957417425008462)
+Abstract: High-dimensional massive data modeling faces critical challenges in computational efficiency, memory constraints, and privacy protection. We develop a distributed framework for best subset regression with convex twice-differentiable losses (e.g., linear, multiplicative, and logistic regression). The proposed distributed enhanced primal–dual active set (DEPDAS) algorithm employs enhanced distributed computing to efficiently approximate optimal solutions in low-dimensional parameter spaces. Under standard regularity conditions, DEPDAS preserves the statistical properties of the full-sample-based EPDAS algorithm, including optimal estimation error rates and Oracle properties. With a per-iteration communication cost of O(2T+2p) for DEPDAS, our master-machine initialization strategy accelerates convergence while reducing communication overhead. Furthermore, we derive a lower communication DEPDAS (LCDEPDAS) variant with O(4T) per-iteration cost. Extensive simulations and empirical studies demonstrate the superiority of both algorithms over state-of-the-art methods in estimation accuracy and prediction performance.
+Keywords: Distributed learning; L0 penalty; KKT conditions; Oracle property
+
+Heguang Sun, Huanming Mai, Bo Han, Yi Zhang, Zhongyu Jin, Changsheng Li, Wenqian Tang, Zifan Shen, Ziheng Feng, Xiaoyu Song, Yubin Lan, Wen Du, Xiaoling Deng,
+A conditional generative diffusion model enables joint retrieval of rice LAI and LCC,
+Computers and Electronics in Agriculture,
+Volume 253,
+2026,
+112173,
+ISSN 0168-1699,
+https://doi.org/10.1016/j.compag.2026.112173.
+(https://www.sciencedirect.com/science/article/pii/S0168169926007696)
+Abstract: The critical growth stages of crops have short observation windows and are easily affected by environmental factors, which often limits the availability of field measurements for remote sensing inversion. This limitation is more pronounced in the synergistic inversion of leaf area index (LAI) and leaf chlorophyll content (LCC), where canopy structure and chlorophyll related traits may show similar spectral responses in the visible region. Such spectral overlap can lead to parameter confusion and estimation bias, highlighting the need for methods that can expand training samples while preserving the relationships among spectral features and crop traits. With recent advances in generative modeling, Generative Artificial Intelligence (GAI) provides a potential solution by learning data distributions and generating synthetic samples that preserve these relationships. To address these issues, the study developed a conditional inversion for Remote Sensing model based on a Denoising Diffusion Probabilistic Model (CIRS-DDPM). In this model, LAI and LCC were embedded as continuous conditional variables and fused into the noise prediction network during reverse denoising, allowing the generated samples to better preserve the joint distribution among crop traits and remote sensing features. A Fully connected residual network for One-Dimensional Sequence Features (1D-ResMLP) was introduced as the backbone to improve noise prediction for tabular remote sensing data. The samples generated by CIRS-DDPM were compared with those generated by the Tabular Denoising Diffusion Probabilistic Models (Tab-DDPM) and PROSAIL. The results showed that CIRS-DDPM generated data had feature distributions highly consistent with measured samples. Models trained with CIRS-DDPM generated data also showed strong validation performance using real measurements. The one-dimensional residual network (1D-ResNet) model achieved R2 = 0.822, RMSE = 1.314, and MAE = 1.087 for LAI, and R2 = 0.735, RMSE = 10.397, and MAE = 8.251 for LCC. Compared with models trained using PROSAIL and Tab-DDPM generated data, the R2 values increased by 20.0 % and 57.0 % for LAI, and by 18.4 % and 31.8 % for LCC, respectively. These results indicate that CIRS-DDPM can improve data support for the synergistic inversion of LAI and LCC and provide an effective solution for data limited remote sensing modeling in agriculture.
+Keywords: Generative artificial intelligence; CIRS–DDPM; PROSAIL; UAV remote sensing synergistic inversion; LAI; LCC
+
+Rong Gao, Kaile Cheng, Qingqiang Liu, Yuxuan Shen,
+Intelligent packet-length co-design for distributed state estimation over wireless sensor networks with packet dropouts,
+Neurocomputing,
+Volume 683,
+2026,
+133440,
+ISSN 0925-2312,
+https://doi.org/10.1016/j.neucom.2026.133440.
+(https://www.sciencedirect.com/science/article/pii/S0925231226008374)
+Abstract: Distributed state estimation over wireless sensor networks with unreliable communication is a fundamental problem in intelligent sensing and networked systems. In this paper, a learning-assisted packet-length-aware distributed state estimation framework is developed for systems operating over wireless sensor networks subject to probabilistic packet dropouts. Unlike conventional approaches that treat packet dropouts independently of data representation, the effect of packet length is explicitly modeled throughout the quantization and encoding-decoding process, enabling a more accurate characterization of information degradation during transmission. Based on this formulation, packet-length-dependent distributed state estimators are constructed, revealing how packet length influences estimation accuracy and robustness. Sufficient conditions are derived to guarantee the mean-square ultimate boundedness of the estimation error, and an explicit asymptotic upper bound is obtained. To achieve intelligent performance optimization under communication constraints, a co-design problem is formulated to jointly optimize packet lengths and estimator gains. The resulting nonconvex problem is solved using a particle swarm optimization-based algorithm, which can be interpreted as a population-based learning mechanism that adaptively explores the design space. Simulation results demonstrate that the proposed learning-assisted co-design strategy significantly improves estimation performance compared with conventional distributed estimation schemes. The main innovation of this work lies in integrating packet-length-aware communication modeling with learning-based co-design of estimator parameters, which establishes a unified framework that explicitly links communication resource allocation and distributed estimation performance in wireless sensor networks.
+Keywords: Wireless sensor network; Distributed state estimation; Particle swarm optimization; Packet length design; Probabilistic packet dropout; Ultimate boundedness estimation
+
+Jiaxin Qian, Jie Yang, Weidong Sun, Lingli Zhao, Lei Shi, Hongtao Shi, Chaoya Dang, Qi Dou,
+Application potential and spatiotemporal uncertainty assessment of multi-layer soil moisture estimation in different climate zones using multi-source data,
+Journal of Hydrology,
+Volume 645, Part B,
+2024,
+132229,
+ISSN 0022-1694,
+https://doi.org/10.1016/j.jhydrol.2024.132229.
+(https://www.sciencedirect.com/science/article/pii/S0022169424016251)
+Abstract: Accurately estimating multi-layer soil moisture (SM) through remote sensing methods presents inherent challenges and limitations. Multi-layer SM provides valuable insights into the intricate interactions within the “soil-vegetation-atmosphere” system. This study explored the temporal dynamics of multi-layer SM in the Shandian River Basin, China, from 2019 to 2020. Through sensitivity analysis, we demonstrated the feasibility of using multi-source data for estimating multi-layer SM, including dual polarization radar data, optical vegetation descriptors, terrain factors, soil parameters, and meteorological indices. Initially, surface soil moisture (SSM) at depths of 3 cm and 5 cm was estimated using the modified change detection (MCD) model, which reduces the impact of vegetation. Incorporating constraints from soil parameters during the solving process improved the estimation accuracy of multi-layer SM. Subsequently, the water balance model, involving precipitation and evaporation, was applied to further correct the estimation results of SSM. Based on this, the infiltration process was considered to estimate deeper SM, including near-surface soil moisture (NSSM) at depths of 10 cm and 20 cm, and root zone soil moisture (RZSM) at depths of 40–50 cm. Under this framework, the estimation errors for multi-layer SM were satisfactory (RMSE = 0.041–0.045 cm3/cm3). Finally, we explored the upper limits of multi-layer SM estimation using multi-input and multi-output machine learning regression (MLR) algorithms. With the incorporation of multi-source data, advanced MLR algorithms achieved higher estimation accuracy (RMSE = 0.015–0.022 cm3/cm3) and showed potential for cross-temporal transfer (RMSE = 0.030–0.037 cm3/cm3). Moreover, spatiotemporal robustness revalidation of multi-layer SM was conducted across 17 observation networks distributed cross different climatic zones in China. The results shown that the MCD model achieved satisfactory results in estimating multi-layer SM (RMSE = 0.053–0.064 cm3/cm3), whereas the regression models displayed higher accuracy (RMSE = 0.039–0.051 cm3/cm3). Both the MCD and MLR models yielded similar conclusions, indicating that the estimation accuracy of NSSM and RZSM surpassed that of SSM, primarily due to the relatively lower variability of the former and their strong coupling with vegetation productivity. This study also specifically discussed the influence of factors such as radar incidence angles, soil texture types, and vegetation types on the estimation accuracy of multi-layer SM. This study introduced a novel concept and framework for regional multi-layer and profile SM estimation and real-time prediction through multi-source data, exhibiting high potential for practical applications.
+Keywords: Multi-layer soil moisture; Dual-polarization SAR data; Multi-source data collaboration; Various climatic zones; Spatiotemporal estimation and prediction
+
+Hanlin Gao, Haihao Yang, Gang Wang, Bei Peng, Zhoubin Yao,
+A distributed social-learning Kalman filter,
+Journal of the Franklin Institute,
+Volume 363, Issue 14,
+2026,
+108955,
+ISSN 0016-0032,
+https://doi.org/10.1016/j.jfranklin.2026.108955.
+(https://www.sciencedirect.com/science/article/pii/S0016003226005508)
+Abstract: Distributed target tracking systems are increasingly deployed in practical applications where non-Gaussian and time-varying process noise frequently arise. Under such conditions, conventional distributed Kalman filtering approaches that rely on fixed noise covariance assumptions often suffer from severe performance degradation. In this paper, a Distributed Social-Learning Kalman Filter (D-SKF) is proposed to address distributed state estimation under Non-Gaussian and time-varying noise statistics. The proposed framework formulates noise covariance uncertainty as a finite hypothesis set and enables each node to infer the active noise regime through social learning based on local likelihood evaluation and neighbor information exchange. The identified noise hypothesis is then incorporated into the filtering process to adaptively adjust the estimation gain.Theoretical analysis establishes the boundedness of the estimation error and the convergence of the distributed belief update. Simulation results demonstrate that the proposed D-SKF achieves superior estimation accuracy and robustness compared with existing distributed Kalman filters and robust variants.
+Keywords: Distributed Kalman filter; Social learning; Non-Gaussian noise
+
+Luis Santos-del-Blanco, Sanna Olsson, Katharina B. Budde, Delphine Grivet, Santiago C. González-Martínez, Ricardo Alía, Juan J. Robledo-Arnuncio,
+On the feasibility of estimating contemporary effective population size (Ne) for genetic conservation and monitoring of forest trees,
+Biological Conservation,
+Volume 273,
+2022,
+109704,
+ISSN 0006-3207,
+https://doi.org/10.1016/j.biocon.2022.109704.
+(https://www.sciencedirect.com/science/article/pii/S0006320722002579)
+Abstract: Estimates of contemporary effective population size (Ne) can provide valuable information for genetic conservation and monitoring, pinpointing populations at higher risk of genetic erosion, decreased fitness, maladaptation and, ultimately, demographic decline. There are however potential limitations in the application of commonly employed genetic estimators of contemporary Ne to widespread forest tree populations. Genetic isolation by distance within populations, small and spatially restricted samples, among-population gene flow and overlapping generations are factors that can potentially affect the accuracy of marker-based estimates of contemporary Ne, depending on the demographic scenario. In particular, we illustrate the uncertainty faced by forest researchers and managers when interpreting contemporary Ne estimates obtained for continuously distributed tree populations with large census size N. To that end, we use previously published genotypic data of 21 Pinus pinaster populations, including distinct sampling schemes, together with a widely used method based on linkage disequilibrium patterns observed in a single (one-time) population sample. We hypothesize that spatially restricted sampling might be the main putative factor behind the apparently low Ne/N estimates obtained for the large and continuously-distributed populations studied here. Because of its statistically-inherent assessment difficulty, we call for caution when interpreting marker-based estimates of contemporary Ne for monitoring widely-distributed tree populations or small genetic conservation units embedded within large continuous tree populations.
+Keywords: Effective size; Linkage disequilibrium; Genetic drift; Isolation by distance; Estimation bias; Maritime pine
+
+Chengna Xu, Yu Shao, Tuqiao Zhang, Raziyeh Farmani, Shipeng Chu, Zhihong Long,
+Distributed nodal water demand estimation for real-time modeling of large-scale water distribution systems using Bayesian decomposition,
+Water Research,
+Volume 288, Part A,
+2026,
+124621,
+ISSN 0043-1354,
+https://doi.org/10.1016/j.watres.2025.124621.
+(https://www.sciencedirect.com/science/article/pii/S0043135425015246)
+Abstract: Real-time hydraulic modeling of water distribution systems (WDS) is crucial for effective network operation and control. Nodal water demand, a key time-varying parameter, requires accurate real-time estimation to ensure reliable simulations. However, estimating nodal water demand in large-scale WDS is challenging due to high computational demands. This study presents an innovative distributed estimation approach that decentralizes the process into localized tasks across multiple compute nodes, using Bayesian decomposition. The method also incorporates sensor grouping and global information sharing to improve accuracy and prevent convergence to local optima. Evaluations on two large-scale WDSs show that this approach increases computational efficiency by up to eight times compared to traditional centralized methods, while maintaining comparable accuracy. This represents a significant advancement in real-time hydraulic modeling, offering scalable solutions with important implications for both research and engineering applications.
+Keywords: Water Distribution System; Real-time Modeling; Distributed Estimation; Computational Efficiency
+
+Ziying Huang, Guodong Fan,
+Predicting internal temperature distribution in large-format LiFePO4 batteries via an embedded-sensor-validated electrochemical–thermal model,
+Journal of Energy Storage,
+Volume 173,
+2026,
+123024,
+ISSN 2352-152X,
+https://doi.org/10.1016/j.est.2026.123024.
+(https://www.sciencedirect.com/science/article/pii/S2352152X26026885)
+Abstract: Large-format prismatic lithium-ion batteries exhibit significant internal temperature gradients during operation, which accelerate localized aging and pose serious safety risks. Existing thermal management strategies often rely on surface temperature measurements, which fail to capture critical internal thermal dynamics. This study develops a robust and accurate framework for estimating internal temperature distributions in large-format 314 Ah LiFePO4 prismatic batteries, built upon a distributed electro-thermal coupling model. By embedding T-type thermocouples directly into the battery core to acquire real-time internal temperature data, we develop a coupled electro-thermal model that integrates an extended single-particle electrochemical model with a distributed thermal resistance network model. Experimental validation across multiple operating conditions (up to 200 A) yields an internal temperature estimation accuracy of 0.92∘C RMSE, outperforming surface-temperature-based models particularly during the initial and final charge/discharge stages. The framework further demonstrates rapid convergence from perturbed initial thermal states, enabling robust estimation under uncertain operating conditions. This work provides a practical methodology for non-intrusive internal temperature monitoring and a theoretical foundation for advanced battery thermal management systems.
+Keywords: Large format prismatic battery; Internal temperature estimation; Embedded thermocouple sensing; Coupling model
+
+Xiaoxu Lyu, Peihu Duan, Wen-An Zhang, Ling Shi,
+Data-driven distributed moving horizon estimation with inaccurate prior models,
+Automatica,
+Volume 193,
+2026,
+113238,
+ISSN 0005-1098,
+https://doi.org/10.1016/j.automatica.2026.113238.
+(https://www.sciencedirect.com/science/article/pii/S000510982600422X)
+Abstract: This paper investigates the problem of data-driven distributed moving horizon estimation for unknown linear discrete-time systems using pre-collected data and inaccurate prior system models. First, we construct a distributed system representation by fusing data and prior models from different sensors. Based on this representation, we develop a novel data-driven distributed moving horizon estimator. We then conduct a performance analysis, and propose a parameter design method to ensure the stability of the proposed estimator. Recognizing that the estimator’s performance is highly dependent on the accuracy of the identified system parameters. We further establish a quantitative relation between the parameter estimation accuracy and both the sample number and the accuracy of the prior models. Finally, a target tracking example is presented to demonstrate the effectiveness of the proposed algorithm.
+Keywords: Distributed moving horizon estimation; Data-driven state estimation; Finite sample analysis
+
+Liming Wang, Xuanzhi Zhao, Di Yang, Zengli Liu, Wlodek J. Kulesza, Jingmin Tang, Wen Zhang,
+Optimizing DV-Hop localization through topology-based straight-line distance estimation,
+Computer Networks,
+Volume 258,
+2025,
+111025,
+ISSN 1389-1286,
+https://doi.org/10.1016/j.comnet.2024.111025.
+(https://www.sciencedirect.com/science/article/pii/S1389128624008570)
+Abstract: Wireless sensor networks often use a distributed configuration and rely on self-organizing mechanisms to integrate local information into a global context. This paper considers the 3-hop path as the basic component of a multi-hop path; the 3-hop path has two types of planar topological structures,‘S’-shaped and ‘U’-shaped. This paper provides a deduction of all possible topological structures when a 4-hop structure is merged into a 3-hop structure. Additionally, it offers an iterative method for determining the overall direct distance between the start and end points of an n-hop path along a polyline, given that each node is aware of the distances to nearby nodes. Euler’s four-point formula is utilized in the proposed method to perform two key functions: identifying whether a 3-hop path is ‘U’-shaped or ‘S’-shaped and calculating the straight-line distance within a virtual quadrilateral. The above method is combined with the distance vector routing (DV-Hop) algorithm, and the resulting algorithm is called Path’s Straight Distance DV-Hop (PSDDV-Hop). PSDDV-Hop significantly increases the accuracy of localization by eliminating the polyline bending errors in the distance estimation for an n-hop path. Several issues related to the implementation of PSDDV-Hop are analyzed, and corresponding solutions are provided, including a method of estimating the straight-line distance within no more than 3-hop and the replacement of nonlinear distance–area functions with linear fitting to reduce complexity and compensate for estimation bias. Two distinct strategies for setting the communication radius are introduced to accommodate diverse scenarios. Ultimately, the experiments confirm that PSDDV-Hop provides greater accuracy in localization across diverse network configurations.
+Keywords: Wireless sensor networks; Planar topological structure; DV-Hop; Path’s Straight Distance; Euler’s four-point formula; Geometric modeling
+
+Lu Yan, Jiang Hu,
+Distributed estimation of spiked eigenvalues in spiked population models,
+Journal of Multivariate Analysis,
+Volume 212,
+2026,
+105558,
+ISSN 0047-259X,
+https://doi.org/10.1016/j.jmva.2025.105558.
+(https://www.sciencedirect.com/science/article/pii/S0047259X25001538)
+Abstract: The proliferation of science and technology has led to the prevalence of voluminous data sets distributed across multiple machines. Conventional statistical methodologies may be infeasible in analyzing such massive data sets due to prohibitively long computing durations, memory constraints, communication overheads, and confidentiality considerations. In this paper, we propose distributed estimators of the spiked eigenvalues in spiked population models. The consistency and asymptotic normality of the distributed estimators are derived, and the statistical error analysis of the distributed estimators is also provided. Compared to the estimation from the full sample, the proposed distributed estimation shares the same order of convergence. Simulation study and real data analysis indicate that the proposed distributed estimation and testing procedures have excellent properties in terms of estimation accuracy and stability as well as transmission efficiency.
+Keywords: Asymptotic normality; Compatibility; Distributed estimation; Sample covariance matrices; Spiked population models
+
+Xiangru Bai, Haibo Song, Caizhi Fan,
+Space target positioning method under distributed video satellites with time synchronization error,
+Aerospace Science and Technology,
+Volume 180, Part 5,
+2027,
+113894,
+ISSN 1270-9638,
+https://doi.org/10.1016/j.ast.2026.113894.
+(https://www.sciencedirect.com/science/article/pii/S1270963826022704)
+Abstract: Distributed video satellites provide the advantages of continuous tracking, multiple observation angles, and high data redundancy, which makes them promising for space debris monitoring. However, in practical applications, distributed satellite systems are subject to time synchronization errors caused by clock drift and limited time synchronization precision, which seriously affect the measurement accuracy of satellite observations. More importantly, the errors in the observation equation are coupled with the parameters to be estimated, which makes it difficult to accurately estimate the target position and velocity. To address this issue, this study develops a target positioning model for distributed video satellites that accounts for time synchronization errors and further proposes a two-step filtering approach comprising prediction followed by correction. The proposed method first estimates the parameters by ignoring the coupling between the errors and the target parameters. Then, it uses the prediction results to correct the parameter estimates, thereby achieving effective estimation while accounting for the coupling. In addition, this study demonstrates that the proposed method can achieve the Cramer-Rao Lower Bound under low-noise conditions. Simulation results indicate that under certain simulation scenarios, the proposed method improves position estimation accuracy by 22.24% compared with the Unscented Kalman Filter and effectively reduces the impact of time synchronization errors on positioning accuracy. The theoretical analysis and simulation results reveal that the proposed method has significant advantages in mitigating the effects of error coupling and improving positioning accuracy.
+Keywords: State estimation; Moving target; Video satellite; Time error; Error coupling
+
+Xiaodan Yu, Ruijia Jiang, Xiaolong Jin, Hongjie Jia, Yunfei Mu, Wei Wei, Wanxin Tang,
+Method for compensating multi-time measurement data of distribution network based on alternating minimization matrix completion combined with VMD-ARIMA-LSTM,
+Energy and AI,
+Volume 21,
+2025,
+100563,
+ISSN 2666-5468,
+https://doi.org/10.1016/j.egyai.2025.100563.
+(https://www.sciencedirect.com/science/article/pii/S2666546825000953)
+Abstract: Modern distribution networks with high penetration of distributed energy resources (DERs) are undergoing continuous expansion in scale. However, the increasing complexity of network structure and the high installation cost of measurement equipment introduce operational challenges including state variability and measurement data incompleteness. Substantial data loss significantly compromises fault detection accuracy and network performance, creating obstacles for distributed energy management and posing critical challenges to distribution network state estimation. To address these issues, this paper proposes a hybrid state estimation framework (MC-VMD-ARIMA-LSTM) that integrates alternating-minimization matrix completion (MC) with variational mode decomposition (VMD), autoregressive integrated moving average (ARIMA) modeling, and long short-term memory (LSTM) neural networks for enhanced power flow analysis in low-observability distribution networks. The methodology features a dual-timescale approach: (1) At individual time intervals, an alternating-minimization matrix completion model is formulated, incorporating linearized power flow constraints; (2) For multi-timescale analysis, the measurement dataset undergoes VMD-based decomposition, with subsequent specialized processing where ARIMA handles low-frequency components and LSTM manage high-frequency residuals. The results of state estimation are obtained through systematic component reconstruction. Comprehensive evaluations using IEEE 33-bus distribution network and actual distribution system measurement datasets demonstrate the framework's effectiveness in both multi-timescale data assimilation and state estimation accuracy under limited observability conditions.
+Keywords: Distribution network; Matrix completion; State estimate; Variational mode decomposition; Long short-term memory neural network
+
+Chuanhai Yang, Jingyi Huang, Qingshan Liu,
+Integrated secure relative localization and formation control for multi-robot enclosing and tracking under hybrid attacks,
+Expert Systems with Applications,
+Volume 300,
+2026,
+130375,
+ISSN 0957-4174,
+https://doi.org/10.1016/j.eswa.2025.130375.
+(https://www.sciencedirect.com/science/article/pii/S0957417425039909)
+Abstract: This paper addresses the problem of coordinating multiple robots to enclose and track an unknown target under hybrid attacks. To ensure accurate localization and stable formation, a secure relative localization and formation control framework is proposed. First, a robust recursive least squares estimator (RLSE) is developed that explicitly models both denial of service and false data injection attacks in the estimation process. Second, a coupled-oscillator mechanism is designed to satisfy the persistent excitation condition and generate adaptive circular formation trajectories that follow the moving target. Third, a scalable distributed controller is formulated to maintain the enclosing formation and allow dynamic adjustment of the team size according to task demands. Simulation and experiment results show that, under representative hybrid attack scenarios, the proposed RLSE reduces the tracking RMSE from 0.85m to 0.15m and guarantees uniform ultimate boundedness with a 0.20m bound. Compared with the existing methods, the proposed approach decreases the tracking RMSE by 40 % and improves relative localization accuracy by 27 % in adversarial environments. These results validate that the proposed framework significantly enhances estimation accuracy and formation stability against realistic hybrid attacks.
+Keywords: Multi-robot systems; Relative localization; Formation; Enclosing and tracking; Hybrid attacks
+
+Cong Zhang, Jiahu Qin, Chengzhen Yan, Yang Shi, Yaonan Wang, Man Li,
+Towards invariant extended Kalman filter-based resilient distributed state estimation for moving robots over mobile sensor networks under deception attacks,
+Automatica,
+Volume 159,
+2024,
+111408,
+ISSN 0005-1098,
+https://doi.org/10.1016/j.automatica.2023.111408.
+(https://www.sciencedirect.com/science/article/pii/S0005109823005757)
+Abstract: This paper studies the resilient distributed state estimation problem for moving robots over wireless sensor networks (WSNs) under deception attacks. The state of a moving robot consists of its position and orientation, evolving according to a nonlinear motion model, and the WSNs are mobile. These settings make the problem more challenging than most existing researches on the resilient distributed state estimation which recover stationary or linear states by static WSNs. To achieve the resilient distributed state estimation for the robot over a mobile sensor network (MSN), we propose a novel invariant extended Kalman filter-based resilient distributed state estimation approach. Specifically, based on the mappings between a Lie group and its Lie algebra, we first define a new type of estimation errors and linearize it. Utilizing the linearization results, the calculation of the current prior estimate based on the last posterior one is achieved by each sensor, which avoids the estimation biases induced by the computation of Jacobian matrices. Then, sensors in the MSN fuse the local prior estimates of their neighbors according to the covariance intersection fusion rule, obtaining more accurate estimates than their local prior ones. Finally, measurements collected by the sensors are used to correct the estimates. In the correction process, an adaptive gain is designed for each sensor to restrict the negative effects of the attacks on the estimates, which is crucial for the accomplishment of the resilient estimation task. We illustrate the performance of the approach by convergence analysis of the estimation errors based on the boundedness of the covariance matrix estimates computed in the state estimation process and verify it by simulation and experimental results.
+Keywords: Resilient distributed state estimation; Nonlinear moving robots; Mobile sensor network; Invariant extended kalman filter
+
+Xing Ren, Qing Guo, Dan Jiang, Xiaolin Dai, Jiyu Zhang, Tieshan Li,
+Singularity-free prescribed performance control method with three-region constraints and its implementation in distributed electro-hydraulic servo systems,
+Mechanical Systems and Signal Processing,
+Volume 249,
+2026,
+114109,
+ISSN 0888-3270,
+https://doi.org/10.1016/j.ymssp.2026.114109.
+(https://www.sciencedirect.com/science/article/pii/S0888327026002669)
+Abstract: This paper proposes a novel three-region-constrained prescribed performance control (PPC) method, which divides the domain of control error into Safe region, Transition region, and Danger region, then designs an adjustment factor to dynamically regulate the constraint, ensuring that the control error is subjected to different constraint characteristics depending on the region it lies. This method can completely avoid singularity problems that may arise from any adverse influence, while guaranteeing strict satisfaction of performance constraints under normal operating conditions. In addition, a new bi-bandwidth extended state observer (BESO) with reasonably smooth bandwidth switching mechanism and simple structure is presented, which can achieve high estimation accuracy while effectively suppressing the influence of measurement noise on the obtained signals. Furthermore, the proposed method is implemented in the synchronization control of distributed electro-hydraulic servo systems (DEHSS), an area where relevant research is scarce. Corresponding adaptive fault-tolerant distributed controllers are developed for all follower nodes, which can compensate for the effects of actuator partial loss of effectiveness (LOE) faults and actuator bias faults, while also coping with challenges including measurement noise, input saturation, external disturbances, and unknown nonlinearities. Finally, the effectiveness of the proposed method is validated by both simulations and experiments.
+Keywords: Prescribed performance control; Singularity-free; Three-region constraints; Bi-bandwidth extended state observer; Distributed electro-hydraulic system
+
+Junye Zhu, Yangshu Lin, Chao Yang, Keqi Wang, Zhongwei Zhang, Zhongyang Zhao, Lijie Wang, Zhiming Lin, Qiwen Jin, Chenghang Zheng, Xuecheng Wu, Xiang Gao,
+Hybrid modeling of direct normal irradiance for rooftop photovoltaic systems using multi-feature extraction from cloud images,
+Journal of Building Engineering,
+Volume 106,
+2025,
+112571,
+ISSN 2352-7102,
+https://doi.org/10.1016/j.jobe.2025.112571.
+(https://www.sciencedirect.com/science/article/pii/S2352710225008083)
+Abstract: Highly accurate photovoltaic (PV) power forecasting is essential for the flexible control of building energy systems and for increasing photovoltaic power generation on urban building rooftops. In light of the distributed nature of rooftop photovoltaic systems, the utilization of direct normal irradiance (DNI) estimation methods based on cloud features can effectively improve the accuracy of rooftop PV power forecasting. However, modeling the relationship between DNI and cloud conditions remains challenging due to the complex cloud variation and the ambiguity of key features. This paper proposes a hybrid model for irradiance estimation using ground-based cloud images, combining knowledge-based cloud detection and improved convolutional neural network (CNN) for multi-feature extraction. A new feature extraction module (DC-CNN) based on the AlexNet network is proposed, with dilated convolution (DC) and a coordinate attention mechanism (CA) to enhance the ability to capture global features. These captured features are coupled with cloud cover and thickness features extracted by the knowledge-based feature extraction module to further improve feature comprehensiveness, ultimately for irradiance estimation. Experimental results show that the proposed model achieves excellent performance, with nRMSE = 0.3000, nMAE = 0.1377, and R2 = 0.9218, outperforming several benchmark models. Specifically, nRMSE and nMAE are reduced by at least 15.40 % and 27.98 %, while R2 improves by at least 3.5 %. In conclusion, the proposed model significantly improves irradiance estimation accuracy, providing a reliable solution for more precise PV power forecasting, particularly in complex urban environments.
+Keywords: Solar irradiance estimation; Ground-based cloud images; Cloud detection; Convolutional neural network; Multi-feature extraction
+
+Zihao Jiang, Weidong Zhou, Yu Guo, Chao Zhang, Lu Tian,
+A novel robust multivariate Laplace distribution-based distributed consensus information fusion,
+Measurement,
+Volume 225,
+2024,
+113986,
+ISSN 0263-2241,
+https://doi.org/10.1016/j.measurement.2023.113986.
+(https://www.sciencedirect.com/science/article/pii/S0263224123015506)
+Abstract: The multivariate Laplace distribution (MLD) possesses a lesser set of prior parameters compared to the Student’s t-distribution, thus simplifying the modeling of measurement data subject to heavy-tailed noise corruption. This short communication introduces a novel distributed hybrid consensus fusion algorithm utilizing the MLD modeling and variational Bayesian approach. Firstly, we formulate the measurement noise associated with individual sensor nodes and introduce the hierarchical Gaussian form of MLD to enhance the feasibility of variational inference. Secondly, we opt for the inverse-Wishart (IW) distribution to serve as the conjugate prior to the positive definite matrix, enabling adaptive parameter learning within the MLD context. As a result, a novel hierarchical Gaussian state–space model (SSM) is established for multi-sensors network. Subsequently, we derive a novel local information filter to acquire higher precision information and innovation vector–matrix pairs, outperforming the Student’s t distribution-based filter. These derivations are grounded in the new hierarchical SSM, and the vector–matrix pairs aid in information fusion across the network. Lastly, we present a distributed robust consensus filter for fusing local information using a hybrid consensus approach that devoid of a central fusion node. Simulation results demonstrate that the proposed consensus filter can obtain better estimation accuracy under the interference of heavy-tailed measurement outliers.
+Keywords: Robust information filter; Multivariate Laplace distribution; Sensors network; Hybrid consensus; Heavy-tailed measurement noise; Variational Bayesian
+
+Yida Ning, Jiongqi Wang, Juhui Wei, Bowen Hou,
+Adaptive switching mechanism combined with KL divergence for distributed fusion of multiple model estimators in target tracking,
+Expert Systems with Applications,
+Volume 297, Part A,
+2026,
+129231,
+ISSN 0957-4174,
+https://doi.org/10.1016/j.eswa.2025.129231.
+(https://www.sciencedirect.com/science/article/pii/S0957417425028477)
+Abstract: The distributed fusion exhibits superior scalability and structural robustness, making it commonly employed for fusing the outputs of various multiple model estimators to achieve high-performance target tracking. However, existing distributed fusion encounter two significant challenges: inadequate utilization of local information and the complexity in determining optimal fusion weights. Concerning these issues, this paper introduces a distributed fusion method that integrates Kullback–Leibler divergence with adaptive switching mechanism. First, this method designs a criterion based on minimizing forward Kullback–Leibler divergence for fusing Gaussian mixture model outputs from each multiple model estimator, thereby fully retaining local estimation information. Through theoretical analysis, the consistency of support set and effectiveness of this fusion criterion are verified. Second, a novel adaptive switching mechanism is proposed to increase the selection precision rate of the dominant model by analyzing its historical movement. Additionally, by assessing the probability difference between adjacent moments, the delay in model switching is minimized, enabling real-time optimization of the fusion weights. Finally, simulation experiments are designed for three tracking modes in two distinct scenarios, verifying the proposed method’s effectiveness in terms of model selection precision and fusion estimation accuracy. The method significantly advances intelligent multi-sensor tracking systems.
+Keywords: Adaptive switching mechanism; KL divergence; Distributed fusion; Multiple model estimators; Target tracking
+
+Haibin Yin, Fuyong Wang, Zhongxin Liu,
+Stochastic event-triggered distributed estimation over non-ideal channels: A Bayesian expectation-maximization approach,
+Journal of the Franklin Institute,
+Volume 363, Issue 15,
+2026,
+109027,
+ISSN 0016-0032,
+https://doi.org/10.1016/j.jfranklin.2026.109027.
+(https://www.sciencedirect.com/science/article/pii/S0016003226006216)
+Abstract: This paper investigates distributed state estimation over non-ideal communication channels under stochastic event-triggered mechanisms. Due to unreliable channels, the triggering decisions governing measurement transmissions are unavailable to the estimator. To address this challenge, a Bayesian expectation–maximization based filtering approach is developed under a mild Gaussian prior assumption, in which the unknown triggering decisions are modeled as latent variables. As a result, a closed-form Kalman-like filter is derived for state estimation. Furthermore, the proposed method is extended to a distributed implementation via an average consensus strategy to approximate the performance of a centralized estimator. Numerical simulations demonstrate that the proposed approach achieves high estimation accuracy with reduced communication frequency.
+Keywords: Sensor networks; Distributed estimation; Stochastic event-trigger
+
+Tian Tian, Shuli Sun,
+Fusion estimation against mixed network attacks for systems with random parameter matrices, correlated noises, and quantized measurements,
+Digital Signal Processing,
+Volume 150,
+2024,
+104523,
+ISSN 1051-2004,
+https://doi.org/10.1016/j.dsp.2024.104523.
+(https://www.sciencedirect.com/science/article/pii/S1051200424001489)
+Abstract: This paper is concerned with the information fusion estimation problems for stochastic uncertain systems with quantized measurements and mixed network attacks including random deception attack and denial-of-service (DoS) attack. The cross-correlated random parameter matrices and addictive noises simultaneously exist in the studied system. By resorting to the optimal prediction compensation mechanism for DoS attack, an optimal centralized fusion filter in the linear minimum variance sense is proposed using an innovation analysis approach. In addition, the Kalman-like recursive distributed optimal linear fusion predictor and filter without feedback are presented based on local estimators from single-sensor subsystems. The estimation error cross-covariance matrices between two arbitrary local estimators, and those between local and prior fusion estimators are derived. They have good flexibility due to the parallel structure. However, they have lower accuracy than the centralized fusion estimators. To further improve the estimation accuracy, the distributed optimal linear fusion predictor and filter with feedback are also presented. They avoid the calculation of cross-covariance matrices. Moreover, it has been mathematically proved that they have the same estimation accuracy as the centralized fusion estimators. A simulation example demonstrates the effectiveness of the proposed algorithms.
+Keywords: Information fusion estimator; Mixed network attack; Random parameter matrix; Correlated noise; Quantization
+
+Hanqi Shu, Zufan Zhang,
+Finite-horizon state estimation for multiplex networks under consideration of sensor faults and nonlinear characteristics,
+Neurocomputing,
+Volume 673,
+2026,
+132882,
+ISSN 0925-2312,
+https://doi.org/10.1016/j.neucom.2026.132882.
+(https://www.sciencedirect.com/science/article/pii/S0925231226002791)
+Abstract: This study systematically provides a comprehensive analysis of the finite-horizon state estimation issue in multiplex networks (MNs) characterized by the presence of sensor faults and nonlinear characteristics. As a novel contribution to this field, this paper introduces sensor faults into the context of MNs for the first time and utilizes neural network technology to accurately approximate fault values, thereby significantly mitigating the impact of these faults on state estimation accuracy. Furthermore, to address the prevalent issue of sensor nonlinearity in practical engineering applications, an innovative approach is proposed whereby a Bernoulli distributed random variable is used to capture the stochastic nature of nonlinear system behaviors. Within this theoretical framework, a set of high-performance state estimators is developed, and through rigorous mathematical analysis, adequate conditions are established to ensure the boundedness of the system within the finite-horizon. To enhance the practical applicability of these conditions, they are reformulated into solvable matrix inequality forms, enabling the determination of optimal estimator gain parameters. Finally, comprehensive numerical experiments are conducted to demonstrate the efficacy and feasibility of the developed algorithm.
+Keywords: Finite-horizon state estimation; Multiplex networks control; Sensor faults; Nonlinear system optimization
+
+Fangming Deng, Zhengye Wang, Yang Shen, Jinbo Wang, Wenxiang Luo, Baoquan Wei, Zewen Li, Pei Zhang,
+Interval prediction of distributed photovoltaic power integrating spatial collaborative training and data fluctuation trend perception,
+Sustainable Energy, Grids and Networks,
+Volume 46,
+2026,
+102163,
+ISSN 2352-4677,
+https://doi.org/10.1016/j.segan.2026.102163.
+(https://www.sciencedirect.com/science/article/pii/S2352467726000457)
+Abstract: The current distributed photovoltaic (DPV) systems are geographically dispersed and exhibit significant data volatility, posing challenges for wide-area PV power forecasting. This paper introduces a distributed PV power interval prediction method that combines spatial collaborative training with data volatility trend sensing.First, to address the volatility of PV time series data, we designed a feature construction method based on data decomposition, reconstruction, and importance analysis. We employ Variational Modal Decomposition and Sample Entropy Reconstruction (VMD-SE) for data decomposition and reconstruction. For feature importance ranking, SHapley Additive Explanations (SHAP) are utilized to detect data fluctuation trends and construct relevant features.Subsequently, to address spatial correlation in DPV systems, we propose a Spatial Collaborative Component Hybrid Forecasting method within a federated learning framework, incorporating personalized strategies. This approach leverages multiple model training strategies tailored for different components, preserving model individuality while yielding globally useful insights.Finally, addressing the insufficient estimation accuracy of existing uncertainty quantification techniques when handling complex, non-uniformly distributed data, we propose an improved Adaptive Bandwidth Kernel Density Estimation (ABKDE) method. It dynamically selects bandwidth sizes through adaptive adjustment to generate PV power output curves at different confidence levels.Experimental results demonstrate that under sunny, cloudy, and rainy conditions, the RMSE of the proposed distributed PV power forecasting method is reduced by at least 36.8 %, 23.1 %, and 60.9 %, respectively, while the MAPE is reduced by at least 36.9 %, 23.3 %, and 63.3 %, respectively.
+Keywords: Data decomposition; Distributed Photovoltaics; Interval Prediction; Personalized Federated Learning
+
+Jiantao Shi, Jiawen Tang, Dongdong Yue, Chuang Chen,
+Self-correcting iterative learning fault estimation for discrete parabolic distributed parameter systems with variable pass lengths,
+Journal of the Franklin Institute,
+Volume 362, Issue 13,
+2025,
+107939,
+ISSN 0016-0032,
+https://doi.org/10.1016/j.jfranklin.2025.107939.
+(https://www.sciencedirect.com/science/article/pii/S0016003225004326)
+Abstract: This article addresses the fault estimation (FE) problem for parabolic distributed parameter systems (PDPSs) subject to variable pass lengths, where incomplete historical data and spatiotemporal dynamics pose significant challenges to accurate estimation. To cope with these issues, a self-correcting iterative learning (SCIL) algorithm is proposed for the simultaneous estimation of time-domain and spatiotemporal faults. The algorithm incorporates a recursive interval Gaussian distribution and a Bernoulli distribution to characterize pass length variability and time-point reachability, thereby supporting fault estimation under variable pass lengths across trials. A convergence analysis under the (L2,λ)-norm framework is conducted, and sufficient conditions are derived to ensure bounded fault estimation error in expectation. Numerical simulations validate the effectiveness of the proposed method in improving estimation accuracy and robustness under varying pass lengths.
+Keywords: Self-correcting iterative learning; Distributed parameter systems; Spatiotemporal faults; Variable pass lengths
+
+Heshan Lei, Jinjie Huang, Xiaojun Ban, Hengyu Liang, Jiachen Zhang,
+Information-driven event-based bias compensated pseudolinear Kalman filter for 3D bearings-only tracking under colored noise,
+Aerospace Science and Technology,
+Volume 178, Part A,
+2026,
+112450,
+ISSN 1270-9638,
+https://doi.org/10.1016/j.ast.2026.112450.
+(https://www.sciencedirect.com/science/article/pii/S1270963826008308)
+Abstract: This paper presents an information-driven bias compensated pseudolinear Kalman filter framework for three-dimensional (3D) bearings-only target tracking under colored measurement noise. To overcome the limitations of traditional centralized methods, we introduce a consensus-based distributed filtering architecture that enables peer-to-peer sensor networks to achieve fundamentally unbiased and consistent state estimation in the presence of colored noise. A novel generalized Send-on-Delta (GSoD) event-based mechanism is incorporated to adaptively control communication by quantifying the incremental information contribution of the local posterior information pair relative to its last broadcast instant. The triggering decision jointly evaluates the information-weighted state deviation and the variation of the local information matrix, reflecting both state novelty and estimation confidence evolution. Furthermore, by considering the causes of bias formation, we propose a new event-based distributed bias compensated pseudolinear Kalman filter (EB-PLKF-CBC) specifically under colored noise environments. This approach reduces redundant data transmission while maintaining high estimation accuracy. Finally, the proposed algorithm was validated using a representative tracking example, and the results confirm its effectiveness.
+Keywords: Target tracking; Bearings-only measurements; Distributed state estimation; Colored noise; Pseudolinear filter
+
+Zhenyu Feng, Gang Wang, Bei Peng, Jiacheng He, Kun Zhang,
+Distributed minimum error entropy Kalman filter,
+Information Fusion,
+Volume 91,
+2023,
+Pages 556-565,
+ISSN 1566-2535,
+https://doi.org/10.1016/j.inffus.2022.11.016.
+(https://www.sciencedirect.com/science/article/pii/S1566253522002251)
+Abstract: Recently, the distributed Kalman filter (DKF) has been considered a major method for the applications of Wireless sensor networks (WSNs), for instance, the Internet of Things, and Swarm Intelligence, in which non-Gaussian noise influence is an urgent issue. In this paper, taking any sensor of WSNs as a fusion node, a dynamic Gain Matrix is constructed for its neighbors’ information fusion. Then, the Minimum Error Entropy (MEE) is furtherly introduced into the information fusion process, a modified DKF algorithm called the Distributed Fusion MEE Kalman Filter (DF-MEE-KF) is proposed for eliminating the non-Gaussian noise influence, which improved the estimation accuracy well. Moreover, considering many bad communication conditions of WSNs, such as Communication Denial Environments, and Underwater Acoustic Communication Environments, it is required that the higher estimation accuracy the better, and the lower communication cost the better. Therefore, the diffusion rule is applied for the nodes’ information fusion by constructed fusion weights, thereby an extended DF-MEE-KF algorithm, the Diffusion MEE Kalman filter (Diff-MEE-KF), is obtained. Finally, the convergence of the proposed DF-MEE-KF and Diff-MEE-KF algorithms is proved. Numerical simulation examples also demonstrate that the DF-MEE-KF algorithm performs good estimation accuracy, and the Diff-MEE-KF algorithm achieves a lower communication cost under the same estimation accuracy, when in non-Gaussian noise-influenced WSNs’ applications.
+Keywords: Wireless sensor networks; Information fusion; Distributed Kalman filter; Diffusion strategy; Minimum error entropy
+
+Y.J. Chu, C.M. Mak, M. Wu, J.F. Wu, Y. Zhao,
+A new variable spatial regularized FxLMS algorithm for diffusion active noise control,
+Applied Acoustics,
+Volume 211,
+2023,
+109532,
+ISSN 0003-682X,
+https://doi.org/10.1016/j.apacoust.2023.109532.
+(https://www.sciencedirect.com/science/article/pii/S0003682X23003304)
+Abstract: Distributed multi-channel active noise control (ANC) systems attract a lot of attention due to the reduced computational complexity than centralized control methods and improved stability than decentralized control methods. However, the combination of controllers within a neighborhood in a diffusion manner introduces an estimation bias and may degrade the control accuracy. This is because the secondary sources and error microphones of an ANC system are usually physically placed at different locations and the optimal solution to each controller is different. In this paper, a new diffusion filtered-x least mean squares algorithm (Diff-FxLMS) has been developed that balances combination strength and estimation bias via a variable spatial regularization. The mean squares error criterion subject to a bias constraint is used such that the spatial regularization parameter could be adapted according to the penalized Lagrangian. A detailed performance analysis is carried out, based on which user parameters can be selected automatically. Performance of the proposed variable spatial regularized Diff-FxLMS (VSR-Diff-FxLMS) algorithm and theoretical analysis is verified by simulations.
+Keywords: Active noise control; Diffusion control; Performance analysis
+
+Lidong Huang, Lijuan Chen, Hongyang Wang, Lijun Wang,
+Parametric and semiparametric estimation of correlation for gamma-distributed environmental pollutant data with non-detects,
+Measurement,
+Volume 261,
+2026,
+119981,
+ISSN 0263-2241,
+https://doi.org/10.1016/j.measurement.2025.119981.
+(https://www.sciencedirect.com/science/article/pii/S0263224125033408)
+Abstract: The prevalence of pollutant concentrations below detection limits results in data containing non-detects, which are treated as left-censored observations. Existing methods for estimating correlations typically assume log-normality. Such assumptions cannot accommodate widely observed gamma-distributed data, resulting in biased correlation. To address this gap, parametric and semiparametric algorithms are proposed to estimate Pearson and Spearman correlations using maximum likelihood methods. The parametric method employs the joint probability density function to estimate correlations when the paired variables share the same marginal shapes, whereas the semiparametric method models the dependence structure using a Gaussian copula with different marginal shapes. The robustness of algorithms was evaluated across factors such as sample size, censoring proportion, correlation magnitude and noise levels. The results indicated that precision of both algorithms improved as sample size increased. Higher censoring levels negatively affected estimates, particularly under weak correlations. Recommended censoring thresholds were 60 % and 50 % for positive and negative correlations respectively. These thresholds were based on simulation results, which showed that estimation bias exceeds 10% when the censoring proportion surpasses above thresholds. Compared with existing methods, the proposed algorithms outperformed traditional substitution or delete methods. The proposed algorithms were applied to estimate correlations among eight atmospheric pollutants, thereby enhancing the interpretation of their interrelationships. Furthermore, incorporating censored data into a generalized linear model enabled an effective characterization of pollutant variations associated with the South Asian monsoon. Overall, the methods developed in this study provide a statistically rigorous framework for estimating correlations in gamma-distributed data in the environment.
+Keywords: Detection limit; Atmospheric pollutant; Correlation estimation; Censored data
+
+Zehua Sun, Shuli Sun,
+Distributed recursive linear fusion estimation for multi-sensor multi-rate systems with non-Gaussian noises,
+Signal Processing,
+Volume 243,
+2026,
+110488,
+ISSN 0165-1684,
+https://doi.org/10.1016/j.sigpro.2026.110488.
+(https://www.sciencedirect.com/science/article/pii/S0165168426000022)
+Abstract: This paper is focused on the issue of distributed recursive linear fusion estimation in multi-sensor multi-rate linear discrete-time stochastic systems with non-Gaussian noises. The asynchronous sampling system is transformed into a synchronous sampling system through the pseudo-observation method. First, local filter in the minimum error entropy criterion is obtained at each sensor. Then, a distributed recursive linear fusion filter without feedback in the linear unbiased minimum variance criterion is presented based on local filters from all sensors. Estimation error cross-covariance matrices between local filters are derived. The proposed fusion filter is more accurate than the matrix-weighted fusion filter from local filters. Finally, to further improve the estimation accuracy, a distributed recursive linear fusion filter with feedback is presented, which avoids calculating cross-covariance matrices. The effectiveness of fusion algorithms is verified by simulations.
+Keywords: Multi-sensor multi-rate system; Minimum error entropy; Pseudo-measurement approach; Non-Gaussian noise; Distributed fusion estimation
+
+Mst Sebi Khatun, Dibakar Ghosh, Pritha Das,
+Comparative analysis of reproduction number estimation and parameter inference in SEIR-based disease modeling,
+Chaos, Solitons & Fractals,
+Volume 200, Part 1,
+2025,
+116927,
+ISSN 0960-0779,
+https://doi.org/10.1016/j.chaos.2025.116927.
+(https://www.sciencedirect.com/science/article/pii/S0960077925009403)
+Abstract: Accurate estimation of the reproduction number and the influence of epidemiological parameters are critical for understanding disease dynamics. Although various statistical methods exist for parameter estimation, identifying the most suitable approach remains a challenge. To address this, we examine two complementary strategies: estimating reproduction numbers and inferring key parameters through an extended susceptible–exposed–infectious–recovered model. Five statistical techniques are applied including exponential growth, maximum likelihood, sequential Bayesian, time dependent and Gamma-distributed generation time methods to estimate basic and effective reproduction numbers. Validation with real epidemic data reveals that the time-dependent method is the most accurate, based on the mean square error and the root mean square error. Sensitivity analysis underscores the significant role of the generation time distribution. In the second strategy, Bayesian inference via Markov Chain Monte Carlo using the No-U-Turn Sampler is employed to quantify parameter uncertainty. Diagnostic tools confirm strong convergence, while posterior predictive checks validate the model’s robustness and enhanced predictive accuracy with increased training data.
+Keywords: Statistical inference methods; SEIR model; Bayesian inference; MCMC; Diagnostic tests; Forecast inference
+
+Yuning Wang, Lijun Zhou, Bokai Liu, Bin Tong, Yuqing Xie, Huajun Guan, Yijie Zhou, Dongyang Wang, Lei Guo, Liqing Zhang,
+Estimation method for icing distribution along a railway catenary using CNN-SimAM-PINN hybrid deep learning,
+Cold Regions Science and Technology,
+Volume 251,
+2026,
+105041,
+ISSN 0165-232X,
+https://doi.org/10.1016/j.coldregions.2026.105041.
+(https://www.sciencedirect.com/science/article/pii/S0165232X26002235)
+Abstract: Reliable pantograph-catenary current collection is essential for safe railway operation, while catenary icing severely threatens operational safety and performance. However, accurate icing perception remains challenging due to complex thermodynamic mechanisms and limited monitoring data. To address this problem, this study proposes a physics-informed hybrid deep learning framework, CNN-SimAM-PINN, for estimating icing distribution along the catenary. A location-based distributed parametric traction load model is first developed to quantify the effect of traction-load-induced Joule heating on icing evolution. A dual physics-informed strategy is then introduced by reconstructing temporal load features at the input level and embedding physical constraints in the training loss. The parameter-free SimAM attention mechanism is further used to enhance feature extraction from micrometeorological and traction load data without increasing model complexity. Experimental results show that the proposed method achieves high estimation accuracy and robustness, with an R2 of 0.9953, outperforming conventional data-driven models. The framework provides a cost-effective approach for icing perception in data-scarce scenarios and can support icing prediction and early warning, as well as anti-icing and deicing maintenance.
+Keywords: Catenary; Deep learning; Estimation; Icing distribution; Physics-informed neural networks; Traction load
+
+Shuangsi Xue, Zihang Guo, Junkai Tan, Kai Qu, Hui Cao, Badong Chen,
+Fixed-time formation control for multiagent systems with velocity-based collision avoidance,
+ISA Transactions,
+Volume 169,
+2026,
+Pages 26-38,
+ISSN 0019-0578,
+https://doi.org/10.1016/j.isatra.2025.12.029.
+(https://www.sciencedirect.com/science/article/pii/S0019057825007219)
+Abstract: This paper investigates the formation tracking problem in collision-free multiagent systems (MASs). To address the disruption to control performance caused by external disturbances and unknown dynamics, an extended state observer (ESO) incorporating sliding mode and bias radial basis function neural network (RBFNN) is designed for expeditious estimation. The feedback from the observed information is then utilized to formulate a fixed-time formation strategy. Simultaneously, addressing these challenges increases the computational load and communication costs in MASs. Therefore, a distributed event-triggered mechanism is introduced to dynamically adjust controllers’ update intervals. Furthermore, to address the high initial speed inherent in the fixed-time control strategy, a velocity-based artificial potential field (APF) is designed to prevent collisions between agents and alleviate actuator strain. The semi-globally ultimately fixed-time boundedness (SGUFTB) of the entire system is demonstrated via Lyapunov theory. The validity of the proposed strategy is subsequently confirmed through the execution of comparative simulation experiments involving five omnidirectional robots.
+Keywords: Multiagent systems; Collision avoidance; Formation control; Event-triggered; Fixed-time
+
+Cuijuan Zhang, Lianghao Ji, Shasha Yang, Xing Guo, Huaqing Li,
+Data-driven distributed output consensus control for multi-agent systems with unknown internal state,
+Neurocomputing,
+Volume 615,
+2025,
+128868,
+ISSN 0925-2312,
+https://doi.org/10.1016/j.neucom.2024.128868.
+(https://www.sciencedirect.com/science/article/pii/S0925231224016394)
+Abstract: This paper discusses the topic of optimal output consensus control of linear time-invariant discrete-time multi-agent systems (MASs). The attainment of optimal output consensus control for MASs hinges upon the resolution of the interconnected Hamilton–Jacobi-Bellman equation, a task typically precluded by the inherent intractability of analytical solutions. Furthermore, most real-world systems are too complex to obtain the internal states of systems. To address these issues, a modified deep Q-learning network is constructed using current and historical system data rather than a precise model of the system. First, reconstructing the internal state of each agent using an adaptive distributed observer based on output feedback prevents the system instability brought on by the augmented systems. Then the local error system of the agent can be redefined. Based on the redefined error system, a data-driven adaptive dynamic programming (ADP) method is introduced, realized by using the actor–critic neural network structure. In addition, an experience replay strategy is proposed to reduce the propagation of estimation bias and improve the learning speed. Finally, the comparative numerical simulations substantiate the efficacy of the proposed algorithm in a quantifiable manner.
+Keywords: Optimal control; Multi-agent systems; Output consensus control; Experience replay strategy
+
+Yiru Lin, Rong Jiang, Xueying Hou, Yingming Zhang,
+Improved Huber regression in distributed systems,
+Statistics & Probability Letters,
+Volume 237,
+2026,
+110829,
+ISSN 0167-7152,
+https://doi.org/10.1016/j.spl.2026.110829.
+(https://www.sciencedirect.com/science/article/pii/S0167715226001938)
+Abstract: This paper proposes an interpretable modified Huber loss function based on boxplot theory. Compared with the conventional squared loss function, the proposed method more accurately characterizes complex dependencies among response variables while significantly enhancing robustness against anomalous observations. Relative to the classical Huber loss function, this study achieves improved feasibility and interpretability in the selection mechanism of the robustness parameter. Through numerical simulation experiments and empirical analysis of real data, the results demonstrate that the proposed method exhibits comprehensive advantages in parameter estimation accuracy, statistical robustness, and model interpretability.
+Keywords: Distributed systems; Massive data; Huber loss; Outlier detection; Boxplot
+
+Jirong Zha, Liang Han, Xiwang Dong, Zhang Ren,
+Privacy-preserving push-sum distributed cubature information filter for nonlinear target tracking with switching directed topologies,
+ISA Transactions,
+Volume 136,
+2023,
+Pages 16-30,
+ISSN 0019-0578,
+https://doi.org/10.1016/j.isatra.2022.10.027.
+(https://www.sciencedirect.com/science/article/pii/S0019057822005559)
+Abstract: To address the data security issue of distributed state estimation, this paper proposes a novel consensus-based cubature information filtering algorithm for sensitive nonlinear target tracking under restricted communication. Through a privacy-preserving approach via state decomposition, the algorithm can protect the privacy of local information from adversaries without sacrificing global estimation accuracy. Based on the push-sum consensus, the distributed approach is further extended to switching directed topologies, which is more feasible for tracking with communication constraints. Our method’s average convergence, privacy preservation, and stability are theoretically proved. Finally, simulations are conducted to evaluate the algorithm’s performance on security, accuracy, and robustness.
+Keywords: Privacy preservation; Push-sum consensus; Switching directed topologies; Cubature information filter; Target tracking
+
+ Annu, Rajalakshmi Pachamuthu, James R. Sayer,
+Resource-constrained distributed estimation for traffic congestion in C-V2V networks: An information-theoretic approach,
+Vehicular Communications,
+Volume 60,
+2026,
+101053,
+ISSN 2214-2096,
+https://doi.org/10.1016/j.vehcom.2026.101053.
+(https://www.sciencedirect.com/science/article/pii/S2214209626000549)
+Abstract: We propose a distributed framework for traffic congestion estimation in 5G NR-V2X sidelink (Mode 2) networks that integrates rate-distortion-based compression with consensus filtering. The resulting Compressed Consensus Estimator (CCE) enables vehicles to exchange compact, quantized estimates within existing SCI/PSSCH fields, preserving full 3GPP compliance without requiring extra spectrum. Analytical results establish mean-square error bounds, convergence under quantization and packet loss, and large-deviation reliability. The framework is validated through both system-level simulations (WiLabV2X + SUMO) and a real vehicular dataset, showing that CCE achieves estimation accuracy close to the centralized Cramér-Rao bound, converges within one second, and remains robust under dense traffic and high packet loss. Compared with uncompressed consensus, adaptive gossip, and observer-based baselines, CCE consistently yields lower estimation error and faster convergence, while meeting NR-V2X latency and scalability requirements, enabling practical ITS deployment.
+Keywords: Traffic congestion estimation; C-V2V; Distributed estimation; 5G NR V2X; Resource-constrained communication; Information-theoretic approach; Compressed consensus estimator (CCE)
+
+Xingyu He, Jiashu Zhang, Heying Zhang, Tianci Xu,
+A low-complexity secure aggregation protocol for distributed channel estimation with performance guarantees,
+Computer Networks,
+Volume 289,
+2026,
+112737,
+ISSN 1389-1286,
+https://doi.org/10.1016/j.comnet.2026.112737.
+(https://www.sciencedirect.com/science/article/pii/S1389128626007498)
+Abstract: Distributed estimation leverages node collaboration to significantly enhance the accuracy and robustness of channel estimation. However, traditional distributed algorithms typically rely on direct data transmission between nodes, which poses severe security risks in data-sensitive scenarios. Existing security enhancement schemes mainly fall into two categories: noise injection-based and cryptography-based. However, both have inherent limitations: the former comes at the cost of filtering accuracy, while the latter introduces substantial computational and communication overhead. Furthermore, existing schemes primarily focus on privacy preservation and fail to adequately address practical security requirements such as data integrity assurance and defense against internal malicious attacks. To address the above issues, this paper proposes a lightweight secure aggregation protocol with performance guarantees for distributed channel estimation. First, a vector mapping algorithm is designed to map signed floating-point vectors into the integer domain for processing, thereby significantly improving computational and communication efficiency. Subsequently, by organically integrating a non-interactive masking mechanism with a hash signature algorithm, both data confidentiality and integrity are ensured without sacrificing estimation accuracy. Theoretical and simulation results confirm that the LS-dLMS algorithm guarantees secure and accurate estimation while completely eliminating the dimensional dependence of communication and computational overheads. Exhibiting a highly scalable O(1) dimensional complexity, it is profoundly practical for real-world channel estimation applications.
+Keywords: Channel estimation; Vector mapping algorithm; Secure aggregation; Privacy-preserving; Malicious attacks
+
+Cyril Jaksic, Thomas Perneger, Christophe Combescure,
+Statistically significant results from low-power analyses: A comedy of errors,
+Global Epidemiology,
+Volume 11,
+2026,
+100250,
+ISSN 2590-1133,
+https://doi.org/10.1016/j.gloepi.2026.100250.
+(https://www.sciencedirect.com/science/article/pii/S2590113326000088)
+Abstract: Background
+When low-power analyses yield statistically significant results, they likely overestimate the true effect. Although sample estimates are symmetrically distributed around the true value, those that are by chance very high are more likely to achieve statistical significance. The bias induced by the significance filter increases as power decreases. Here we sought to quantify the estimation bias associated with low power and to contrast it with the type M error, which assesses the same phenomenon from a different perspective.
+Methods
+We used simulations to quantify estimation bias in relation to power among statistically significant results. We computed the type M error, relative bias (ratio of the estimated mean differences and the true value), and proportions of results with various levels of over- and under-estimation.
+Results
+For a medium effect size (Cohen's d of 0.5), overestimation of the mean difference was moderate at high power (≥80%): relative bias was <1.13, about 65% of estimates were roughly accurate (between 0.75 and 1.25 of the true value), and sign errors were virtually absent. In contrast, at low power (<30%), overestimation was strong (relative bias >1.78), and almost no estimates were roughly accurate. Sign errors became noticeably prevalent only at very low levels of power (<10%). In all situations, the relative bias had a lower magnitude than the type M error.
+Conclusion
+Low-power statistically significant results may consist entirely of magnitude errors, sign errors, and type 1 errors with high risk of strong overestimation (double effect). Readers should beware positive results from low-power analyses.
+Keywords: Statistical Bias; Statistical significance; Low power
+
+Lukas Ruess, Alexander Sauer,
+Loss visibility versus spatial detail in industrial district-heating dispatch optimisation,
+Applied Energy,
+Volume 427, Part B,
+2027,
+128857,
+ISSN 0306-2619,
+https://doi.org/10.1016/j.apenergy.2026.128857.
+(https://www.sciencedirect.com/science/article/pii/S0306261926015138)
+Abstract: District-heating dispatch models are simplified, yet their decision costs are seldom quantified. This study distinguishes estimation bias, the objective-value difference between formulations, from decision regret, defined as an L1-relative forward-valued schedule gap based on each schedule’s cost when re-simulated with a high-fidelity forward model incorporating exponential heat losses, computed-friction hydraulics, and consumer differential-pressure constraints. Both are assessed through a 2×2 loss-by-topology set of decomposition controls, in which each contrast changes exactly one phenomenon, extended by a physics-evaluation framework running from a copperplate model to station-resolved hydraulics. Aggregate losses in the copperplate enable exact separation of loss and topology effects. Results are computed for one real network and 135 factorially designed synthetic networks. The copperplate underestimates operating costs by 15.1% but produces schedules whose unprovisioned loss, valued at the marginal unit, adds 46.1%; loss-aware schedules provision this loss and remain hydraulically deliverable. Loss visibility, not spatial topology, explains the discrepancy. Losses account for 95.8% of the copperplate-to-baseline gap, while topology alone, with physics fixed, adds 0.25%. Across synthetic networks, losses explain a median 100.0% of the gap. The topology effect remains within ±0.6% for trunk lengths of at least 5km and never exceeds 2.4%. Aggregate loss adders may conceal the deficiency in one network but do not transfer across scenarios. Forward evaluation of all 174 transmission stations and service laterals using real component data adds less than 1% to the fixed schedule and finds no hydraulic violation. Spatial routing is immaterial under central generation; distributed generation remains open. Results assume fixed capacities, a fixed heating curve, and radial networks.
+Keywords: District heating; Mixed-integer linear programming; Model fidelity; Decision regret; Thermal losses; Network aggregation; Heat pump optimisation
+
+Lei Xi, Yue Quan, Zhihong Liu, Yanying Li,
+A novel controllable bias reinforcement learning method for distributed automatic generation control integrated with large-scale electric vehicles,
+Electric Power Systems Research,
+Volume 232,
+2024,
+110425,
+ISSN 0378-7796,
+https://doi.org/10.1016/j.epsr.2024.110425.
+(https://www.sciencedirect.com/science/article/pii/S0378779624003134)
+Abstract: Due to the introduction of large-scale renewable energy resources and flexible load access, strong random disturbances will bring to the current integrated energy system. The traditional control methods fall short in adequately addressing the frequency regulation needs of distributed systems. From the perspective of distributed automatic generation control (AGC), an optimal coordinated control method is proposed based on reinforcement learning. The proposed method is developed to mitigate the estimation bias of the action-values via the minimum action-value from multiple action-value estimates. Further, the bias of action-value estimates can be adjusted from positive to negative to enhance the control accuracy. Then this method uses behaviour utility trace to achieve adaptive adjustment of the exploration rate, preventing repetitive and unbalanced exploration. Simulation experiments have been performed on the two-area LFC model integrated with electric vehicles and the multi-area integrated energy system model to verify the effectiveness of the proposed control method.
+Keywords: Automatic generation control; Electric vehicles; Clean energy; Reinforcement learning; Multi-area integrated energy systems
+
+Mingyang Luo, Yilian Zhang, Huaicheng Yan, Fuwen Yang,
+Ellipsoid-density-based set-membership global estimation for complex networked systems with absolute and relative measurements,
+Journal of the Franklin Institute,
+Volume 362, Issue 15,
+2025,
+108007,
+ISSN 0016-0032,
+https://doi.org/10.1016/j.jfranklin.2025.108007.
+(https://www.sciencedirect.com/science/article/pii/S0016003225004995)
+Abstract: This paper investigates the global state estimation problem under the influence of unknown-but-bounded process and measurement noises in complex networks. To improve state estimation accuracy and reliability, this paper first designs a distributed set-membership estimation scheme based on absolute and relative measurements. This scheme aims to obtain local state estimation ellipsoidal sets for the considered network nodes subject to unknown-but-bounded noises, which utilizes the relative measurement information among sensor nodes to enhance the accuracy of these local estimations. In addition, considering the accuracy requirements, an ellipsoid-density-based fusion method is proposed to fuse all the local estimation ellipsoids into a global state estimation ellipsoid, thereby improving the accuracy and confidence of the global state estimation. Finally, the effectiveness of the proposed method is verified by simulation examples, demonstrating its superiority for the global state estimation problem.
+Keywords: Distributed set-membership estimation; Complex networks; Relative measurements; Global state estimation
+
+Seyed Saeed Fazlhashemi, Mohammad E. Khodayar, Mahdi Khodayar,
+Microgrid formation for outage recovery: Hybrid randomized ensembled reinforcement learning with decision tree policy interpretation,
+Electric Power Systems Research,
+Volume 261,
+2026,
+112647,
+ISSN 0378-7796,
+https://doi.org/10.1016/j.epsr.2025.112647.
+(https://www.sciencedirect.com/science/article/pii/S0378779625012349)
+Abstract: This paper aims to improve the resilience of the distribution network by forming microgrids in the aftermath of an outage using reinforcement learning (RL). The RL agent learns to determine the status of network switches to form the microgrids and manage the dispatch of distributed energy resources to serve the loads within microgrids. A hybrid randomized ensemble soft actor-critic (HRESAC) algorithm is developed to determine the optimal microgrid formation policy that includes the switching (discrete) and the generation resources dispatch (continuous) actions. The proposed algorithm is applied to the modified IEEE 37-bus and IEEE 123-bus test systems. The results show that the proposed method outperforms the benchmark algorithms in both training and testing. It achieves the highest cumulative reward during training, the highest prioritized average restored load, and the lowest unserved load during testing. Additionally, a dispatch interpreter algorithm is introduced to extract high-quality decision trees (DTs) from the optimal policy obtained by the HRESAC algorithm. It is shown that the procured DTs achieve 99.06% of the HRESAC policy’s performance while using only one-twentieth of the parameters.
+Keywords: Microgrid formation; Markov decision process; Reinforcement learning; Resiliency enhancement; Interpretability
+
+Prabeen Kumar Sahu, Satyakam Baraha, Upendra Kumar Sahoo, Kanuru Srinadh, Santos Kumar Das,
+Distributed estimation of convex event regions in wireless sensor networks using diffusion cooperation and minimum volume ellipsoids,
+Ad Hoc Networks,
+Volume 194,
+2027,
+104404,
+ISSN 1570-8705,
+https://doi.org/10.1016/j.adhoc.2026.104404.
+(https://www.sciencedirect.com/science/article/pii/S1570870526002702)
+Abstract: Wireless sensor networks (WSNs) play a critical role in environmental monitoring applications such as pollution detection, forest surveillance, and disaster management. However, conventional centralized monitoring approaches require frequent data transmission to a fusion center (FC), resulting in significant communication overhead, uneven energy consumption, and reduced network lifetime. To address these challenges, this paper proposes a distributed framework for the estimation of convex event regions based on diffusion cooperation and minimum volume ellipsoid (MVE) representation. The proposed Cooperation-Then-Minimum-Volume-Ellipsoid Formation (CTMVEF) strategy enables sensor nodes (SNs) to collaboratively estimate the geometric boundary of a convex event region using only local communication with neighboring nodes, thereby eliminating the need for centralized processing. An adaptive covariance-weighted diffusion mechanism is introduced to improve convergence speed and robustness under noisy measurements. In addition, a boundary-node-based estimation strategy is employed to reduce computational complexity and communication overhead while preserving estimation accuracy. Extensive simulations demonstrate accurate convex event-region estimation and fast convergence while significantly reducing communication cost and energy consumption compared with conventional centralized approaches, confirming that the proposed framework provides an effective and scalable solution for energy-efficient environmental monitoring in large-scale WSNs.
+Keywords: Distributed signal processing; Convex event-region estimation; Minimum volume ellipsoid; Diffusion cooperation; Energy-efficient communication; Wireless sensor networks
+
+Xiao Zhou, Ram P. Sharma, Fengying Guan,
+Key drivers and nonlinear controls of Moso bamboo aboveground biomass revealed by machine learning models,
+Ecological Indicators,
+Volume 186,
+2026,
+114827,
+ISSN 1470-160X,
+https://doi.org/10.1016/j.ecolind.2026.114827.
+(https://www.sciencedirect.com/science/article/pii/S1470160X2600227X)
+Abstract: Accurate quantification of stand aboveground biomass (SAGB) is fundamental for assessing forest carbon storage, understanding ecosystem processes, and supporting sustainable forest management, particularly in rapidly growing and widely distributed forest, such as moso bamboo (Phyllostachys edulis) forest system. Biomass estimation of this forest remains a quite challenging because stand structural and environmental factors are often not jointly considered, and complex nonlinear relationships among the influencing factors are difficult to represent. In this study, field survey data from 532 moso bamboo sample plots across eight provinces in southern China were compiled to analyze the regional-scale patterns of SAGB. The important machine learning methods, such as random Forest (RF), support vector machine (SVM), boosted regression trees (BRT), and artificial neural network (ANN) were implemented within a unified modeling framework to develop models using stand structure, soil, climate, and topographic variables as predictors. The results consistently identified basal area (BA) and dominant diameter (DD) as the key determinants of SAGB with strong direct effects, whereas environmental variables, including elevation, soil rock fragments (SRF), and Hargreaves reference evaporation (Eref), significantly influenced SAGB through indirect pathways. Among the evaluated models, RF exhibited the strongest prediction performance with R2 > 0.65, effectively capturing the nonlinear responses and reducing estimation bias across the full range of SAGB values. Analysis of variable importance and partial dependence further confirmed the dominant roles of stand structural attributes. Comparison with the published biomass models demonstrated an improved robustness and regional transferability. This study thus provides a comprehensive framework for improving biomass estimation accuracy, enhancing carbon stock assessment, and supporting the sustainable management of Moso bamboo forests.
+Keywords: Variable importance; Boosted regression; Random forest; Support vector machine
+
+Jingkai Shao, Guohua Wei, Jiahao Bai, Jinlong Ren, Xu Wang,
+Efficient direct position-velocity determination for multiple targets in distributed SIMO radar via parameter decoupling,
+Digital Signal Processing,
+Volume 181,
+2026,
+106260,
+ISSN 1051-2004,
+https://doi.org/10.1016/j.dsp.2026.106260.
+(https://www.sciencedirect.com/science/article/pii/S1051200426003787)
+Abstract: In order to efficiently measure the positions and velocities of multiple targets by distributed Single Input Multiple Output (SIMO) staring radar, this paper proposes a direct position-velocity estimation algorithm that decouples motion parameters between targets. Firstly, a time-domain decoupling method is developed to obtain rough estimates of multi-target position and velocity by exploiting the differences in processed echoes induced by range resolution, which effectively reduces the dimensionality of the parameter search space required for computing the cost function. Following this, an alternating iterative estimation mechanism is implemented to reduce the impact of range side lobes, thereby ensuring the precision of measurement. Notably, the proposed algorithm can still effectively decouple multiple target parameters even under single-channel wide-beam antenna configurations with limited angular resolution. The simulation results show that the proposed direct position and velocity determination method achieves similar performance and has much less computational complexity compared to traditional maximum likelihood estimation.
+Keywords: Direct position-velocity determination; Multi-target; Distributed SIMO radar; Alternating iteration
+
+Quanhua Liu, Weiming Pu, Huageng Liu, Zhennan Liang, Dezhi Tian, Xinliang Chen,
+Multi-jamming suppression based on iterative reconstruction of jamming spectrum in distributed array radar,
+Signal Processing,
+Volume 238,
+2026,
+110178,
+ISSN 0165-1684,
+https://doi.org/10.1016/j.sigpro.2025.110178.
+(https://www.sciencedirect.com/science/article/pii/S0165168425002920)
+Abstract: Distributed array radar provides high angular resolution and can create very narrow spatial nulls. This gives it a clear advantage over traditional radar systems in jamming suppression. However, the long baseline of distributed arrays causes time delay inconsistencies for multiple jamming sources. These inconsistencies can greatly reduce the effectiveness of suppression. This paper proposes a method for suppressing multiple jamming signals in distributed array radar. The algorithm estimates jamming parameters between radar units and reconstructs the jamming spectrum in the frequency domain. A key contribution is the design of a novel iterative estimation algorithm that improve estimation accuracy. The core idea of this new algorithm is to use different radar signals in each iteration to update both the jamming spectra and the jamming signal parameters. This approach avoids error accumulation. By using the reconstructed jamming spectra, the algorithm effectively suppresses the original multi-jamming signals. Simulations and measured data both confirm the algorithm’s effectiveness. This demonstrates its potential for practical anti-jamming applications.
+Keywords: Distributed array radar; Multi-jamming suppression; Jamming parameters estimation
+
+Dong Liu, Juan S. Giraldo, Peter Palensky, Pedro P. Vergara,
+Physics-informed distributed reinforcement learning for privacy-aware voltage regulation using local smart meter data,
+Energy and AI,
+Volume 24,
+2026,
+100768,
+ISSN 2666-5468,
+https://doi.org/10.1016/j.egyai.2026.100768.
+(https://www.sciencedirect.com/science/article/pii/S2666546826000947)
+Abstract: Centralized reinforcement learning-based voltage regulation in distribution networks is becoming increasingly difficult due to the growing penetration of distributed energy resources, high computational burden, repeated power flow calculations, and increasing privacy concerns. This paper proposes a physics-informed fully distributed reinforcement learning framework that enables autonomous voltage regulation using only local smart meter data. A Thevenin-equivalent-based local voltage estimation model and a hybrid correction mechanism are developed to support accurate local decision-making without synchronized global measurements or centralized power flow solvers. A lightweight coordination mechanism is further introduced to refine the actions of independently trained local agents. Case studies show that the proposed framework reduces voltage violations by approximately 80%, achieves performance close to that of power flow-based training environments, and achieves a training speedup of about 6×. The results also indicate that the relaxation factors in the reward function and the coordination scaler are critical to voltage regulation efficiency, whereas the discount factor has a smaller impact. These findings demonstrate the practicality of the proposed framework for privacy-aware fully distributed voltage regulation.
+Keywords: Voltage regulation; Reinforcement learning; Distributed optimization; Privacy-aware
+
+Rodrigo Aldana-López, Irene Pérez-Salesa, David Gómez-Gutiérrez, Rosario Aragüés, Carlos Sagüés,
+Super-twisting over networks: A Lyapunov approach for distributed differentiation,
+Nonlinear Analysis: Hybrid Systems,
+Volume 61,
+2026,
+101738,
+ISSN 1751-570X,
+https://doi.org/10.1016/j.nahs.2026.101738.
+(https://www.sciencedirect.com/science/article/pii/S1751570X26000646)
+Abstract: We study distributed differentiation, where agents in a networked system estimate the average of local time-varying signals and their derivatives under mild assumptions on the agents’ signals and their first and second derivatives. Existing sliding-mode methods provide only local stability guarantees and lack systematic gain selection. By isolating the structural features shared with the super-twisting algorithm and encoding them into an abstract model, we construct a Lyapunov function that enables systematic gain design and proves global finite-time convergence to consensus for the distributed differentiator. Building on this framework, we develop an event-triggered implementation using time-varying and state-dependent threshold rules, and derive minimum inter-event time guarantees and accuracy bounds that quantify the trade-off between estimation accuracy and communication effort for the networked system.
+Keywords: Networked systems; Event-triggered hybrid system; Multi-agent systems; Sensor networks
+
+Yukang Cui, Chen Sheng, Bo Min, Bohao Zhu, Mengmou Li,
+Resilient distributed event-triggered joint localization and target tracking for cooperative perception,
+Automatica,
+Volume 191,
+2026,
+113114,
+ISSN 0005-1098,
+https://doi.org/10.1016/j.automatica.2026.113114.
+(https://www.sciencedirect.com/science/article/pii/S0005109826002980)
+Abstract: This paper addresses the joint localization and target tracking (JLATT) problem for multi-robot cooperative perception under deception attacks (DAs). A resilient distributed cooperative sensing framework with an event-triggered mechanism is proposed to address security challenges in dynamic adversarial environments, focusing on the impact of DAs on sensor measurements and estimation accuracy. To enhance estimation resilience in nonlinear dynamic networks under malicious attacks, an information-weighted k-means outlier-removal filter is proposed to identify and exclude anomalous sensor data. Moreover, an event-triggered cooperative communication mechanism is designed to reduce communication and energy costs, with updates triggered only by critical events to balance estimation accuracy and overhead. We establish that the proposed algorithm guarantees consistent and bounded estimation errors in adversarial settings. Numerical simulations demonstrate the effectiveness and robustness of the approach.
+Keywords: Attack resilience; Event-triggered strategy; Joint localization and target tracking; Multi-robot systems
+
+Yimeng Ren, Zhe Li, Xuening Zhu, Yuan Gao, Hansheng Wang,
+Distributed estimation and inference for spatial autoregression model with large scale networks,
+Journal of Econometrics,
+Volume 238, Issue 2,
+2024,
+105629,
+ISSN 0304-4076,
+https://doi.org/10.1016/j.jeconom.2023.105629.
+(https://www.sciencedirect.com/science/article/pii/S0304407623003457)
+Abstract: The rapid growth of online network platforms generates large-scale network data and it poses great challenges for statistical analysis using the spatial autoregression (SAR) model. In this work, we develop a novel distributed estimation and statistical inference framework for the SAR model on a distributed system. We first propose a distributed network least squares approximation (DNLSA) method. This enables us to obtain a one-step estimator by taking a weighted average of local estimators on each worker. Afterwards, a refined two-step estimation is designed to further reduce the estimation bias. For statistical inference, we utilize a random projection method to reduce the expensive communication cost. Theoretically, we show the consistency and asymptotic normality of both the one-step and two-step estimators. In addition, we provide theoretical guarantee of the distributed statistical inference procedure. The theoretical findings and computational advantages are validated by several numerical simulations implemented on the Spark system. Lastly, an experiment on the Yelp dataset further illustrates the usefulness of the proposed methodology.
+Keywords: Spatial autoregression; Large-scale network data; Distributed system; Least squares approximation; Random projection
+
+Guangbao Guo, Qian Wang, James Allison, Guoqi Qian,
+Accelerated distributed expectation-maximization algorithms for the parameter estimation in multivariate Gaussian mixture models,
+Applied Mathematical Modelling,
+Volume 137, Part B,
+2025,
+115709,
+ISSN 0307-904X,
+https://doi.org/10.1016/j.apm.2024.115709.
+(https://www.sciencedirect.com/science/article/pii/S0307904X24004621)
+Abstract: Rapid development for modeling big data requires effective and efficient methods for estimating the parameters involved. Although several accelerated Expectation-Maximization algorithms have been developed, there still exist two major concerns: reducing computational cost and improving model estimation accuracy. We propose three distributed-like algorithms for multivariate Gaussian mixture models, which can accelerate speed and improve estimation accuracy. The first algorithm is distributed algorithm, which is used to speed up the calculation of classic algorithms and improve its estimation accuracy by averaging the one-step estimators obtained from distributed operators. The second algorithm is distributed online algorithm, which is a distributed stochastic approximation procedure that performs online updates when reading online data. The final algorithm is called distributed monotonically over-relaxed algorithm, which uses an over-relaxation factor and a distributing strategy to improve the estimation accuracy of multivariate Gaussian mixture models. We investigate the stability, sensitivity, convergence, and robustness of these algorithms in a numerical study. We also apply these algorithms to three real data sets for validation.
+Keywords: Gaussian mixture models; Accelerated expectation-maximization; Distributed-like expectation-maximization; Online update; Big multi-modal data
+
+Wenjie Wang, Ran Shu, Yijie Yu, Zhigang Chu, Hongyu Shu,
+Data-driven integration of wheel force sensing and yaw stability control in distributed drive electric vehicle: A review and perspective,
+Annual Reviews in Control,
+Volume 61,
+2026,
+101051,
+ISSN 1367-5788,
+https://doi.org/10.1016/j.arcontrol.2026.101051.
+(https://www.sciencedirect.com/science/article/pii/S1367578826000076)
+Abstract: With the rapid advancement of distributed drive electric vehicles (DDEVs), ensuring yaw stability under extreme conditions has become a critical challenge. Although electrification and intelligence have reshaped chassis architectures, the principles of wheel force transmission are unchanged. Current yaw stability control strategies, reliant on estimating rather than measuring tire-road forces, encounter a fundamental bottleneck. The lack of direct wheel force sensing (WFS) primarily causes well-known challenges: (1) insufficient state estimation accuracy under varying road conditions, and (2) limited algorithm adaptability to nonlinear force transmission. While prior reviews cover yaw stability control or sensor technologies separately, few integrate them for DDEVs. To bridge this gap, this paper first analyzes the bottleneck of model dependency. It then reviews yaw stability control strategies for DDEVs, highlighting physical limits. Subsequently, the current status of WFS technologies is summarized, focusing on accuracy, robustness, cost, and real-time constraints. Finally, a comprehensive framework for utilizing wheel force data is presented, illustrating how WFS can (A) empower model-based control, (B) enable advanced data-driven control strategies, and (C) facilitate data applications for offline design. The review identifies unresolved challenges and explores future research direction, emphasizing the potential of treating WFS as a data source for data-driven control frameworks. This paper provides researchers and engineers with an integrated perspective on the convergence of WFS and yaw stability control, offering insights into advancing the safety and reliability of next-generation DDEVs.
+Keywords: Distributed drive electric vehicles; Vehicle system dynamics; Yaw stability control; Wheel force sensing; Data-driven
+
+Chong Zhang, Haiquan Zhao, Chengjin Li,
+Half-quadratic criterion based distributed adaptive graph diffusion algorithm,
+Journal of the Franklin Institute,
+Volume 363, Issue 15,
+2026,
+108919,
+ISSN 0016-0032,
+https://doi.org/10.1016/j.jfranklin.2026.108919.
+(https://www.sciencedirect.com/science/article/pii/S0016003226005144)
+Abstract: The vast majority of current works on graph signal processing algorithms assume that the graph structure matrix is an invariant constant matrix, i.e., they only consider static graph signal scenarios. The existing graph diffusion least mean square (GDLMS) algorithm effectively fills the above gap by successfully transferring the static graph signal scenario to the dynamic graph signal scenario. However, when contaminated by non-Gaussian noise, the performance of the GDLMS algorithm will be seriously degraded, and even the divergence phenomenon occurs. The proposed graph diffusion Generalized Maximum Correntropy Criterion (GDGMCC) algorithm effectively solves the above problem, and it shows better performance against non-Gaussian noise interference. Nevertheless, the non-convex and non-concave nature of the GMCC function itself limits the convergence/tracking rate and adaptive estimation accuracy of the GDGMCC algorithm in non-Gaussian noise environments. Meanwhile, the GMCC function has three parameters that need to be manually tuned, and the manual parameter tuning process is complex and tedious. To solve the above problems, based on the half-quadratic criterion function with strictly convex property, the graph diffusion half-quadratic criterion (GDHQC) algorithm is proposed and the related performance of the GDHQC algorithm is analyzed in this paper. Finally, the superior performance of the GDHQC algorithm is verified by computer simulation experiments.
+Keywords: Adaptive estimation accuracy; Convergence rate; Graph signal processing; Generalized maximum correntropy criterion; Half-quadratic criterion
+
+Shun Tong, Jicheng Ding,
+A novel robust distributed IMM filter for jump Markov systems with random measurement delay,
+Journal of the Franklin Institute,
+Volume 363, Issue 7,
+2026,
+108562,
+ISSN 0016-0032,
+https://doi.org/10.1016/j.jfranklin.2026.108562.
+(https://www.sciencedirect.com/science/article/pii/S0016003226001626)
+Abstract: The estimation accuracy of traditional distributed interacting multiple model (IMM) filtering algorithms will be affected due to the coexistence of heavy-tailed measurement noise (HTMN) and one-step random measurement delay (OSRMD). To address this issue, a novel robust distributed IMM algorithm based on variational Bayesian (VB) method is proposed in this paper. Firstly, HTMN is modeled using student’s t distribution (STD), and OSRMD is described using a Bernoulli variable. Secondly, Hierarchical Gaussian state space models (HGSSM) are constructed by transforming the measurement likelihood function from a weighted sum to an exponential product. Then the VB method is used to jointly infer system state vectors, STD related parameters, Bernoulli distribution variables. What’s more, by using weighted average consensus to modify information pairs and mode probabilities, the stability of sensor network is enhanced, and the estimation accuracy of the proposed algorithm is improved. Finally, the superiority and robustness are verified by a target tracking experiment in solving the coexistence problem of HTMN and OSRMD.
+Keywords: Distributed filter; Interactive multiple model; Variational bayesian; Heavy-tailed measurement noise; Random measurement delay
+
+Jun Pan, Yaxing Yue, Min Tian, Fuquan Nie, Dawei Gao, Guisheng Liao, Zhiguo Shi,
+Enhanced 2D DOA and polarization estimation for sparse distributed orthogonal loop and dipole planar array based on fourth-order cumulant,
+Digital Signal Processing,
+Volume 168, Part C,
+2026,
+105607,
+ISSN 1051-2004,
+https://doi.org/10.1016/j.dsp.2025.105607.
+(https://www.sciencedirect.com/science/article/pii/S1051200425006293)
+Abstract: Two-dimensional (2D) direction-of-arrival (DOA) and polarization estimation using sparse polarimetric array shows advantages in increasing degrees-of-freedom (DoFs) and reducing hardware costs. However, most relevant studies still rely on second-order statistics, which constrain the achievable DoFs. To overcome such limitations, we propose a fourth-order cumulant-based approach for multi-parameter estimation in joint spatial-polarimetric domains. Via such an approach, a covariance-like standard cumulant matrix corresponding to a virtual uniform counterpart of the considered sparse distributed orthogonal loop and dipole planar array is constructed, where we have defined the involved selection matrices in the data reordering process. A virtual spatial-polarimetric rotational-invariance procedure is then presented to obtain an efficient estimation of 2D DOA and polarization in closed form. Simulation results are then included to verify the performance advantages of the proposed approach in terms of identifiability, estimation accuracy, probability of successful resolution, and computational efficiency.
+Keywords: Two-dimensional direction-of-arrival; Polarization; Fourth-order cumulant; DOLD array; Underdetermined
+
+Stelios C. Dimoulias, Georgios C. Kryonidis, Kyriaki-Nefeli D. Malamaki, Fotios P. Fotellis, Apostolos N. Milioudis, Esther Romero-Ramos,
+Droop-control-aided state estimation and false data detection in active distribution systems,
+Sustainable Energy, Grids and Networks,
+Volume 44,
+2025,
+102025,
+ISSN 2352-4677,
+https://doi.org/10.1016/j.segan.2025.102025.
+(https://www.sciencedirect.com/science/article/pii/S2352467725004072)
+Abstract: In this paper, an enhanced state estimation (SE) method for active distribution systems (DSs) is presented. The advancement of the proposed method lies in the integration of the local control logic of the distributed renewable energy sources, i.e., the droop control, into the mathematical formulation of the SE optimization problem. The proposed method is evaluated in comparison with the conventional weighted least squares SE method, both as a stand-alone state estimator and under false data injection cyberattacks. Simulations on two real-world medium-voltage DSs demonstrate the improved performance of the proposed method in terms of estimation accuracy and system observability, as well as its superiority against both random and sophisticated false data injection attacks.
+Keywords: Distributed renewable energy sources; Distribution system state estimation; Droop control; False data detection and removal; False data injection attacks; Photovoltaic units; Weighted least squares
+
+Wenjing An, Derui Ding, Zidong Wang, Qinyuan Liu, Hongli Dong,
+Privacy-preserving distributed optimization for economic dispatch in smart grids,
+Automatica,
+Volume 177,
+2025,
+112275,
+ISSN 0005-1098,
+https://doi.org/10.1016/j.automatica.2025.112275.
+(https://www.sciencedirect.com/science/article/pii/S0005109825001670)
+Abstract: This paper discusses a distributed economic dispatch problem (EDP) of smart grids while preventing sensitive information from being leaked during the communication process. In response to the problem, a novel privacy-preserving distributed economic dispatch strategy is developed via adding an exponentially decaying random noise to minimize the total cost of the grid while ensuring the privacy of sensitive state information. The quantitative relationship between the privacy and the estimation accuracy of eavesdroppers is profoundly disclosed in the framework of (ς,σ)-data-privacy. Furthermore, a sufficient condition on the iteration step size is achieved to ensure that the well-designed algorithm can converge to the optimal value of the addressed EDP exactly by resorting to the classical Lyapunov stability theory. Finally, simulation results verify the effectiveness of the carefully constructed privacy-preserving scheme.
+Keywords: Distributed optimization; Economic dispatch problems; Data privacy; Smart grids
+
+Yasaman Masoudi, S.M. Mahdi Alavi, Damoon Soudbakhsh, Nasser L. Azad,
+Closed-loop electrochemical impedance spectroscopy system identification based on fisher information optimization,
+Automatica,
+Volume 193,
+2026,
+113247,
+ISSN 0005-1098,
+https://doi.org/10.1016/j.automatica.2026.113247.
+(https://www.sciencedirect.com/science/article/pii/S0005109826004310)
+Abstract: Electrochemical Impedance Spectroscopy (EIS) is a powerful tool widely utilized in engineering and scientific disciplines for system characterization and testing. In classic or conventional EIS, excitation is performed as an open-loop system over uniformly distributed frequencies in the logarithmic scale without incorporating any feedback from the preceding steps. The number of frequencies is chosen based on trial and error, which in turn could add to the time and cost of the EIS tests. To address the gaps in classic EIS, this paper proposes a practically implementable closed-loop EIS framework based on Fisher information matrix (FIM) determinant-optimization (D-optimal) problem, where the excitation frequencies are iteratively chosen to maximize the sensitivity of electrochemical-based equivalent circuit models (ECMs) to estimation parameters given the prior observations and estimation data. The proposed FIM EIS framework includes termination criteria based on successive convergence of the estimation parameters. Various FIM D-optimal EIS formulations are elaborated with partial derivative (p.d.) with respect to (w.r.t.) time-contacts or capacitors of the ECMs. As benchmarking systems, the FIM eigenvalue-optimization (E-optimal) EIS, classic EIS using uniform sampling, and sequential EIS with mixed uniform-random sampling are proposed. The effectiveness of these methods is extensively evaluated and compared through synthetic and experimental data and various ordinary- and fractional-order ECM models. The results confirm that FIM EIS methods collect samples from locations of maximum information, which can reduce the time and cost of EIS tests without compromising estimation accuracy.
+Keywords: Electrochemical impedance spectroscopy (EIS); Fisher information matrix (FIM); Closed-loop EIS; Optimization
+
+Xinyuan Huang, Luyao Zhang, Tong Guo, Xiaoxu Lyu, Yao Mao,
+Distributed stochastic Event-Triggered state and unknown input estimation,
+Signal Processing,
+Volume 251,
+2027,
+110895,
+ISSN 0165-1684,
+https://doi.org/10.1016/j.sigpro.2026.110895.
+(https://www.sciencedirect.com/science/article/pii/S0165168426004081)
+Abstract: This paper proposes a Stochastic Event-Triggered Distributed Input and State Simultaneous Estimation (SEDISSE) algorithm for multi-sensor networks (MSNs) subject to unknown inputs. The algorithm integrates a stochastic event-triggering mechanism to reduce communication overhead while preserving the Gaussianity of the posterior distribution. By employing an input decoupling strategy and a diffusion-based consensus protocol, SEDISSE enables simultaneous estimation of system states and unknown inputs in a distributed manner. Theoretical analysis establishes the boundedness and stability of both state and input estimation errors. Simulation results show that the proposed method achieves superior performance over mainstream algorithms in both estimation accuracy and communication efficiency.
+Keywords: Stochastic event-triggered mechanism; Unknown input estimation; Multi-sensor networks; Diffusion kalman filtering
+
+Guangbao Guo, Guoqi Qian,
+Optimal subset selection for distributed local principal component analysis,
+Physica A: Statistical Mechanics and its Applications,
+Volume 658,
+2025,
+130308,
+ISSN 0378-4371,
+https://doi.org/10.1016/j.physa.2024.130308.
+(https://www.sciencedirect.com/science/article/pii/S0378437124008185)
+Abstract: Given that distributed PCA methods may sometimes produce large local approximation error, we propose a novel distributed PCA method, called distributed local PCA, to reduce the error by dimensionality reduction with an optimal subset selection criterion. The advantages of our optimal subset selection for the DLCPA include enhanced accuracy through precise covariance estimation, efficiency in handling large data sets, scalability in managing variable-exceeding-node scenarios, robustness against outliers, flexibility in parameter selection, and adaptability across data distributions. The involved low-dimensional covariance sub-estimators are obtained by computing their local principal components in distributed manner, and the one-step average covariance estimator is computed. Besides, mean squared error (MSE) is selected to measure the performance of the proposed method, and an optimal sub-estimator from the optimal criterion is obtained as having the minimum MSE value among all covariance sub-estimators. It is shown that the proposed method can not only improve the estimation accuracies in both simulated and real data experiments, but also greatly save computing time, which has a good promotion value in tackling big data problems.
+Keywords: Data reduction; Distributed inference; Computational complexity; Local principal component analysis
+
+Xingquan Fu, Guanghui Wen, Dan Zhao, Christoforos N. Hadjicostis,
+Privacy-preserving distributed state estimation: A modified Paillier cryptosystem-based approach,
+Automatica,
+Volume 186,
+2026,
+112863,
+ISSN 0005-1098,
+https://doi.org/10.1016/j.automatica.2026.112863.
+(https://www.sciencedirect.com/science/article/pii/S0005109826000476)
+Abstract: Privacy protection in distributed state estimation for multi-agent systems faces significant challenges due to its vulnerability to external eavesdropping and/or internal honest-but-curious (HBC) agents. Traditional methods often fail to adequately address these dual threats, leading to compromised privacy and communication overhead. To address these issues, this paper introduces a novel privacy-preserving distributed state estimation algorithm based on a modified Paillier cryptosystem. Compared with most existing privacy-preserving distributed state estimation algorithms, the proposed algorithm incorporates a secure covariance intersection fusion process that effectively reduces communication frequency while ensuring strong privacy protection. Specifically designed to defend against both external eavesdroppers and colluding HBC agents, the proposed estimator is shown to posses strong privacy guarantees under these threat models. Furthermore, rigorous mathematical proofs confirm the stability of the estimator by establishing that information matrices and estimation errors remain bounded under mild assumptions. Numerical simulations substantiate the algorithm’s effectiveness and superiority, highlighting enhanced estimation accuracy compared to existing privacy-preserving methods.
+Keywords: Distributed state estimation; Multi-agent systems; Privacy-preservation; Modified Paillier cryptosystem
+
+Sabato Manfredi, Leonardo Molino,
+Resilient distributed Kalman filtering for cyber-physical systems via mean subsequence reduction,
+Information Fusion,
+Volume 133,
+2026,
+104218,
+ISSN 1566-2535,
+https://doi.org/10.1016/j.inffus.2026.104218.
+(https://www.sciencedirect.com/science/article/pii/S1566253526000977)
+Abstract: This paper presents a novel resilient distributed Kalman filtering (DKF) framework based on the Mean Subsequence Reduction mechanism that involves the dot-product (MSR-DP), designed to address security challenges in cyber-physical systems. Unlike conventional methods based on clustering or fixed threshold criteria to isolate compromised sensor data, the proposed resilient MSR-based distributed Kalman Filter algorithm (hereafter referred to as MSR-DP-DKF) dynamically identifies and excludes malicious nodes by leveraging the intrinsic connectivity properties of the network. We rigorously develop the algorithm using graph theoretical concepts such as r-reachability and (r, s)-robustness to ensure sufficient redundancy against adversarial influences–even in sparsely connected networks. Simulations across diverse network topologies demonstrate the magnitude of our contribution: in challenging sparse networks, MSR-DP-DKF achieves complete resilience (0% compromised agents), whereas threshold-based and cluster-based methods fail in up to 100% of runs. This robustness is paired with markedly superior estimation accuracy, reducing the error of non-compromised agents by at least 97.6% compared with threshold-based approaches and by at least 96% compared with cluster-based methods. Furthermore, a discussion on the computation and communication overhead is presented. This work paves the way for more adaptive and robust filtering solutions in critical cyber-physical system applications, ranging from smart grids to autonomous systems.
+Keywords: Cyber-physical systems; Distributed Kalman filtering; Mean subsequence reduction; Information fusion; Wireless sensor networks; Cyber attack
+
+Zhi Wu, Jiachen Jiang, Shu Zheng, Jingtao Zhao, Wei Gu,
+Joint optimal PMU and DULR placement in distribution network considering fault reconstruction and state estimation accuracy,
+International Journal of Electrical Power & Energy Systems,
+Volume 162,
+2024,
+110320,
+ISSN 0142-0615,
+https://doi.org/10.1016/j.ijepes.2024.110320.
+(https://www.sciencedirect.com/science/article/pii/S014206152400543X)
+Abstract: Due to the rapid development of the distribution network, there is an urgent need for high-precision state estimation and safe and stable operation, this paper proposes a joint optimal placement method for Phasor Measurement Unit (PMU) and Dual Use Line Relay (DULR) in distribution networks considering fault reconstruction and state estimation accuracy. The proposed method aims to minimize the cost of PMU and DULR configuration. Based on the known pseudo-measurements and Supervisory Control and Data Acquisition (SCADA) measurements, we use the E-optimal standard design of the state estimation error covariance matrix to form the state estimation accuracy index and take the relay protection function of Feeder Terminal Unit (FTU) device and DULR device into consideration of the fault reconstruction. By solving the mixed integer semidefinite programming (MISDP) model, the optimal placement result is obtained, so that the network under normal condition and the network after multiple fault reconstruction can meet the constraints of state estimation accuracy and load loss rate respectively. The proposed method is tested on IEEE 33-node, 123-node systems as an example. The experimental results show that the proposed method is effective and practical. Note to Practitioners—This study is stimulated by the need for optimizing the placement of Micro-PMU (µPMU) in distribution network. Since the new µPMU device DULR has the same relay protection function as FTU, and distributed generation can supply power to the island after failure, this paper adds the load loss rate to the constraint conditions to study the influence of fault reconstruction on the placement scheme. A new two-step SE method considering mixed measurements was used in this paper to improve the computational efficiency of real-time SE of large-scale system while ensuring the accuracy of the calculation results. We have conducted tests in IEEE-33 and IEEE-123 systems. After preliminary verification, compared with the single fault scenario, we find that the placement scheme considering multiple fault scenarios can effectively improve the accuracy of state estimation and reduce the load loss rate of each fault scenario and only increase the cost a little. The increase in the number of DG and contact lines in the network will also effectively improve the feasibility of the placement scheme. The increase of the number of FTU configurations can effectively reduce the configuration of DULR by adding a small amount of µPMU, reduce the total cost as a result. In future studies, we will further consider the integrated configuration of µPMU, DULR and FTU, to meet more failure scenarios while reducing costs.
+Keywords: Phasor measurement unit (PMU); Distribution network (DN); State estimation (SE); Optimal placement problem (OPP); Fault reconstruction
+
+Zhengbo Li, Qiong Liu, Dingtao Peng,
+Adaptive online stopping for stochastic trace estimation via stable-window uncertainty monitoring,
+Results in Control and Optimization,
+Volume 24,
+2026,
+100788,
+ISSN 2666-7207,
+https://doi.org/10.1016/j.rico.2026.100788.
+(https://www.sciencedirect.com/science/article/pii/S2666720726001360)
+Abstract: Stochastic trace estimation via Hutchinson-type methods typically requires a fixed probe budget specified in advance, leading to either insufficient accuracy or unnecessary computation when the budget is misspecified. We present Adaptive Stochastic Trace Estimation (ASTE), an uncertainty-aware adaptive stopping framework for matrix-free trace estimation that determines the probe count online rather than in advance. ASTE employs Welford recursions for numerically stable online uncertainty tracking, continuously monitoring the relative standard error (RelSE) of the running estimator. To prevent premature termination caused by transient fluctuations in early-stage variance estimates, we introduce a stable-window stopping rule: sampling terminates only when the uncertainty criterion is satisfied for p consecutive steps, providing hysteresis-like robustness against transient signals. The framework offers three implementation variants – ASTE-A (per-sample), ASTE-B (staged with warm-up), and ASTE-C (chunk-based) – enabling adaptive resource allocation across serial, staged, and distributed computational environments. Experiments on synthetic and real-world sparse matrices indicate that ASTE can reduce probe counts by up to 98% relative to fixed-budget baselines, while maintaining estimation accuracy at a level empirically consistent with the prescribed tolerance on the tested instances. In our MATLAB implementation, the adaptive stopping overhead remains below 0.1% of total runtime.
+Keywords: Stochastic trace estimation; Hutchinson estimator; Adaptive stopping; Stable-window stopping; Relative standard error
+
+Liehu Wu, Guodong Qin, Yanbin Zou, Mingyi You, Binhui Chen, Duofang Chen,
+Moving target localization in passive distributed MIMO radar systems with unknown transmitter positions,
+Signal Processing,
+Volume 239,
+2026,
+110265,
+ISSN 0165-1684,
+https://doi.org/10.1016/j.sigpro.2025.110265.
+(https://www.sciencedirect.com/science/article/pii/S0165168425003792)
+Abstract: This paper investigates the problem of moving target localization in passive distributed multiple-input multiple-output (MIMO) radar systems with unknown transmitter positions. Using the angle of arrival (AOA), differential time delay (DTD) and differential frequency shift (DFS) measurements, an efficient localization method is proposed to jointly estimate the positions and velocities of the target and the transmitters. The proposed method provides a closed-form solution without requiring precise time synchronization or the transmission of raw signals among receivers. Theoretical analysis shows that introducing DFS measurements can improve position estimation accuracy and that increasing the number of transmitters further enhances target localization performance. Moreover, this method is proven to achieve the Cramér–Rao lower bound (CRLB) accuracy under small error conditions. Simulation results validate the theoretical development and show that the proposed method outperforms the existing methods.
+Keywords: Moving target localization; Unknown transmitter position; Passive distributed multiple-input multiple-output radar; Closed-form solution; Cramér–Rao lower bound
+
+Mingyang Chen, Yijing Chu, Yuezhe Zhao, Feng Niu, Haitao Sun,
+Effect of wind noise on active noise control headphones and wind noise suppression in distributed filtered-x least mean squares algorithms,
+Applied Acoustics,
+Volume 220,
+2024,
+109951,
+ISSN 0003-682X,
+https://doi.org/10.1016/j.apacoust.2024.109951.
+(https://www.sciencedirect.com/science/article/pii/S0003682X24001026)
+Abstract: Wind noise has detrimental impacts on audio equipment. This paper evaluates the impact of wind noise on the noise control performance of ANC headphones in a variety of windy environments. The findings indicate that the noise reduction performance of headphones degrades as the wind speed increases. To improve the performance of ANC systems in windy environments, the diffusion filtered-x least mean squares (Diff-FxLMS) algorithm has been employed that can effectively suppress the wind noise and disperse the computational burden among nodes across acoustic sensor networks. The theoretical analysis of the Diff-FxLMS algorithm in wind noise environment indicates that an estimation bias has been introduced in the steady-state solution. Computer simulations using recorded wind noise and measured acoustic channels demonstrate that the diffusion algorithm could improve the noise reduction performance in windy environments up to 5 dB approximately.
+Keywords: Wind noise; Active noise control (ANC) headphone; Diffusion filtered-x least mean squares (FxLMS) algorithm
+
+Jaemin Seo, Geunsik Bae, Hyondong Oh,
+Kalman filter-based distributed Gaussian process for unknown scalar field estimation in wireless sensor networks,
+Expert Systems with Applications,
+Volume 285,
+2025,
+127822,
+ISSN 0957-4174,
+https://doi.org/10.1016/j.eswa.2025.127822.
+(https://www.sciencedirect.com/science/article/pii/S0957417425014447)
+Abstract: This paper proposes an online scalar field estimation algorithm of unknown environments using a distributed Gaussian process framework in wireless sensor networks. While kernel-based Gaussian processes are commonly used for scalar field estimation, their centralized nature makes it difficult to deal with a large number of measurements from sensor networks. To address this, recent advancements approximate kernel functions via E-dimensional nonlinear basis functions, improving scalability. However, this requires many basis functions for accurate approximation, increasing computational and communication complexities. We propose a Kalman filter-based distributed Gaussian process framework, which scales linearly with the number of basis functions and includes a new consensus protocol for efficient data transmission and rapid convergence. Simulation results demonstrate rapid consensus convergence and outstanding estimation accuracy achieved by the proposed algorithm. The scalability and efficiency of the proposed approach are further demonstrated by online dynamic environment estimation using sensor networks.
+Keywords: Sensor fusion; Distributed systems; Gaussian process; Consensus algorithm
+
+Yuxuan Zhu, Renjie Qiao, Xiaopeng Gong, Chengtao Cai,
+Prediction-driven distributed cooperative interception for multi-unmanned surface vehicles via spatio-temporal fusion,
+Ocean Engineering,
+Volume 363, Part 2,
+2026,
+126614,
+ISSN 0029-8018,
+https://doi.org/10.1016/j.oceaneng.2026.126614.
+(https://www.sciencedirect.com/science/article/pii/S0029801826024480)
+Abstract: This paper investigates a prediction-driven cooperative interception method for multiple unmanned surface vessels in complex marine environments. A distributed spatio-temporal information fusion framework is developed to improve state consistency and prediction reliability under heterogeneous observations. Each vessel first performs local target-state estimation using an Extended Kalman Filter (EKF), and the resulting local posteriors are fused through covariance-weighted Bayesian information fusion to obtain a globally consistent target state. An exponentially weighted sliding-window mechanism is then introduced at the prediction initialization stage to fuse historical information, enhance temporal continuity, and suppress maneuver-induced prediction jitter. Based on the fused state and stabilized predicted trajectory, a cooperative interception strategy is further designed for proactive pursuit of maneuvering targets. Simulation results in hybrid maneuvering scenarios show that the proposed method achieves higher estimation accuracy, smoother predicted trajectories, and better interception performance than single-USV and non-predictive baselines. The results further indicate that jointly strengthening spatial consistency and history-informed temporal continuity can improve perception reliability, operational robustness, and cooperative interception performance in complex marine environments.
+Keywords: Multi-unmanned surface vehicles; Distributed cooperative estimation; Extended kalman filter; Information fusion; Prediction-driven cooperative interception
+
+Yanan Ma, Jiamei Feng, Qingtao Wu, Ruijuan Zheng, Junlong Zhu, Jiangtao Xi, Mingchuan Zhang,
+Provable causal distributed two-time-scale temporal-difference learning with instrumental variables,
+Expert Systems with Applications,
+Volume 287,
+2025,
+128187,
+ISSN 0957-4174,
+https://doi.org/10.1016/j.eswa.2025.128187.
+(https://www.sciencedirect.com/science/article/pii/S095741742501807X)
+Abstract: Temporal-difference (TD) learning is one of the most popular methods for policy evaluation in reinforcement learning. Nevertheless, existing distributed TD learning may suffer from an estimation bias with respect to rewards during the interactive process between the generation and analysis of data, which leads to failure in the finding process of optimal policy. To correct this bias, we propose a novel distributed two-time-scale TD algorithm by leveraging instrumental variables (IVs) techniques, referred to as D-IV-TD(0). Furthermore, we generalize the D-IV-TD(0) algorithm to a distributed two-time-scale stochastic approximation (SA) approach, referred to as D-IV-SA. We establish finite-time error bounds of D-IV-SA are O(lnt/tκ) and O(lnt/tδ) for two-time-scale parameters respectively, where t is the number of iterations, κ and δ are constants with 0<κ≤δ≤1. Meanwhile, we also establish high probability bounds O(t−κC) and O(t−δC) with probability no less than 1−CθT−κ˜lnT and 1−CωT−δ˜lnT, where κC∈[0,κ−1/2) and δC∈[0,δ−1/2). Finally, we verify the performance of the proposed algorithm through the small ball collision experiment, and the experimental results show that the D-IV-TD(0) algorithm converges quickly and has an error value close to 0.
+Keywords: Distributed two-time-scale temporal-difference; Instrumental variables; Two-time-scale stochastic approximation; Estimation bias
+
+Akram Kohansal, Reza Pakyari,
+Reliability assessment of heterogeneous Dagum-distributed multi-component stress-strength systems under adaptive hybrid progressive censoring,
+Journal of Computational and Applied Mathematics,
+Volume 479,
+2026,
+117238,
+ISSN 0377-0427,
+https://doi.org/10.1016/j.cam.2025.117238.
+(https://www.sciencedirect.com/science/article/pii/S0377042725007526)
+Abstract: This paper develops comprehensive inference procedures for multi-component stress-strength reliability models with heterogeneous Dagum-distributed component strengths under adaptive hybrid progressive censoring (AHPC). We propose both classical and Bayesian estimation strategies, including maximum likelihood estimators (MLEs), asymptotic confidence intervals, approximate Bayesian estimators, and highest posterior density (HPD) credible intervals. A Markov chain Monte Carlo (MCMC) framework combined with Gibbs sampling is employed to handle complex posterior distributions efficiently. The methodology is validated through simulation studies and real-world data analysis, demonstrating the model’s flexibility in capturing heavy-tailed lifetime behavior and providing actionable insights for reliability planning, component selection, and preventive maintenance scheduling. The results highlight that incorporating AHPC schemes leads to improved estimation accuracy and practical adaptability in reliability engineering.
+Keywords: Multi-component reliability; Dagum distribution; Bayesian estimation; Adaptive hybrid progressive censoring
+
+L.A. Galicia-Galicia, C.D. García-Beltrán, O. Hernández-González, G. Valencia-Palomo, J. Morales-Valdez, M.E. Guerrero-Sánchez,
+Multirate sampled-data distributed observer synthesis for building-type structures,
+Measurement,
+Volume 278,
+2026,
+121364,
+ISSN 0263-2241,
+https://doi.org/10.1016/j.measurement.2026.121364.
+(https://www.sciencedirect.com/science/article/pii/S0263224126010730)
+Abstract: A distributed observer scheme is proposed for the simultaneous estimation of displacement and velocity in building-type structures using multirate sampled acceleration measurements under seismic excitation. In contrast to existing distributed observers that rely on continuous or tightly coupled communication–sampling assumptions, the proposed method explicitly decouples the observer error dynamics into observable and unobservable components, enabling independent treatment of measurement sampling and inter-observer communication. A multirate sampled-data communication protocol is introduced, allowing communication schedules while reducing communication frequency and computational load. A Lyapunov-based convergence analysis establishes explicit, less restrictive bounds on sampling and communication intervals and yields a fully explicit gain design that avoids LMI-based optimization, relying instead on pole placement, orthogonal projections, and a spectral condition on the coupling gain. Experimental validation using a five-story scale structure subjected to seismic excitation demonstrates improved estimation accuracy and computational efficiency compared with conventional distributed observer schemes, confirming the practicality and scalability of the proposed approach for structural monitoring systems operating under realistic sensing and communication constraints.
+Keywords: Multisensors; Fusion; Distributed observer; Sampled-data; Building structure
+
+Pengwei Wen, Xu Meng, Boyang Qu, Li Yan, Xuzhao Chai, Haiquan Zhao, Jing Liang,
+An asynchronous hierarchical dual-population framework for collaborative active noise control with online secondary-path modeling,
+Expert Systems with Applications,
+Volume 329,
+2026,
+132986,
+ISSN 0957-4174,
+https://doi.org/10.1016/j.eswa.2026.132986.
+(https://www.sciencedirect.com/science/article/pii/S0957417426018981)
+Abstract: In feedback active noise control (FBANC) systems, achievable noise reduction is inherently constrained by the accuracy of online secondary-path modeling (OSPM), with higher modeling precision leading to improved noise cancellation. To address this limitation, this paper proposes an Asynchronous Hierarchical Dual-Population Cooperative Optimization Algorithm (AH-DCOA) that jointly optimizes noise attenuation and secondary-path estimation accuracy. An execution–optimization asynchronous dual-layer architecture is employed to distribute computationally intensive search operations over extended evaluation frames, thereby reducing the per-sample computational burden and satisfying real-time constraints. In addition, a parameter-smoothing injection mechanism is introduced to enforce Lipschitz continuity and suppress transient disturbances caused by evolutionary updates. Experimental results demonstrate that AH-DCOA achieves effective noise reduction and faster convergence across diverse environments, ensuring stable FBANC operation without sacrificing modeling precision.
+Keywords: Feedback active noise control (FBANC); Online secondary-path modeling (OSPM); AH-DCOA; Dual-layer architecture
+
+Quan Sui, Ambe Harrison,
+A novel decoupled identification-and-tracking framework for photovoltaic global maximum power point tracking under complex shading scenarios,
+Advanced Engineering Informatics,
+Volume 77, Part 2,
+2027,
+105325,
+ISSN 1474-0346,
+https://doi.org/10.1016/j.aei.2026.105325.
+(https://www.sciencedirect.com/science/article/pii/S1474034626010177)
+Abstract: Partial shading in photovoltaic (PV) arrays introduces nonlinearities that create multiple local maxima in the power–voltage curves, often causing conventional and metaheuristic trackers to converge on suboptimal peaks. To address this, this paper proposes a novel physics-informed hierarchical framework that decouples the tracking process into two distinct stages: global identification and localized tracking. In the identification phase, a distributed Physics-Informed Neural Network (PINN) architecture estimates the maximum power point voltage of individual modules using only local electrical measurements, eliminating the need for costly irradiance or temperature sensors. A hierarchical fusion rule is then introduced, leveraging the physical insight that the array-level Global Maximum Power Point (GMPP) is primarily governed by the highest-power string. The hierarchical fusion rule enables precise coarse localization of the GMPP region. In the tracking phase, this localization constrains a Guided Salp Swarm Optimization (GSSA) algorithm to a narrow voltage window, significantly accelerating convergence and preventing local-peak entrapment. The generated reference voltage is enforced by a Robust Adaptive Integral Backstepping Sliding-Mode Controller (RAIBSMC), ensuring stable and rapid regulation despite parametric uncertainties. Simulation results under complex partial shading scenarios show that the proposed framework identifies the global maximum power point region with up to 99.27% voltage estimation accuracy and achieves convergence within approximately 5 ms. Experimental validation on a microcontroller-based platform further confirms the real-time feasibility of the method, with the proposed framework tracking dynamic shading transitions with an experimental convergence time of approximately 6 ms.
+Keywords: Partial shading detection & identification; Physics-informed neural networks; Distributed computing; Guided Salp Swarm Optimization; Robust adaptive integral backstepping sliding-mode controller
+
+Shichao Sun, Yao Zhang, Hanting Zhao, Qianhao Sun, Jiaxing Li, Jianxue Wang,
+Online state estimation based on forecasting-correction-refinement framework for active distribution systems,
+Electric Power Systems Research,
+Volume 265, Part C,
+2027,
+114228,
+ISSN 0378-7796,
+https://doi.org/10.1016/j.epsr.2026.114228.
+(https://www.sciencedirect.com/science/article/pii/S0378779626015130)
+Abstract: The increasing penetration of distributed energy resources and new types of loads introduces rapid power fluctuations and uncertainties into active distribution systems (ADSs), posing challenges to online distribution system state estimation (DSSE) under sudden power changes. This paper develops a functionally decoupled forecasting-correction-refinement framework for online forecasting-aided DSSE. First, recursive least squares (RLS) generates one-step-ahead forecasts of the system states. The resulting forecasts are then rapidly corrected by a covariance-informed linear least-squares estimation (LLSE) stage using fixed and continuously available micro-phasor measurement unit (μPMU) voltage measurements. Subsequently, weighted least squares (WLS) uses the corrected forecasts as prior information and incorporates the remaining heterogeneous measurements to obtain the final current-slot estimates. To maintain stable recursive updating, the LLSE-corrected forecasts, rather than the final WLS estimates, are fed back to update the RLS model. Case studies on modified IEEE 34-bus and IEEE 123-bus systems demonstrate that the proposed method consistently improves state-estimation accuracy over the benchmark methods. It effectively suppresses large forecasting deviations while maintaining stable recursive operation, and exhibits satisfactory scalability and computational efficiency for online applications.
+Keywords: Online state estimation; Active distribution systems; Forecasting-correction-refinement; Linear least squares estimation; Sudden power changes
+
+Abdelhakim Aknouche, Stefanos Dimitrakopoulos, Nadia Rabehi,
+Seasonal ARIMA models with a random period,
+Computational Statistics & Data Analysis,
+Volume 217,
+2026,
+108320,
+ISSN 0167-9473,
+https://doi.org/10.1016/j.csda.2025.108320.
+(https://www.sciencedirect.com/science/article/pii/S0167947325001963)
+Abstract: A general class of seasonal autoregressive integrated moving average models (SARIMA), whose period is an independent and identically distributed random process valued in a finite set, is proposed. This class of models is named random period seasonal ARIMA (SARIMAR). Attention is focused on three subsets of them: the random period seasonal autoregressive (SARR) models, the random period seasonal moving average (SMAR) models and the random period seasonal autoregressive moving average (SARMAR) models. First, the causality, invertibility, and autocovariance shape of these models are revealed. Then, the estimation of the model components (coefficients, innovation variance, probability distribution of the period, (unobserved) sample-path of the random period) is carried out using the Expectation-Maximization algorithm. In addition, a procedure for random elimination of seasonality is developed. A simulation study is conducted to assess the estimation accuracy of the proposed algorithmic scheme. Finally, the usefulness of the proposed methodology is illustrated with two applications about the annual Wolf sunspot numbers and the Canadian lynx data.
+Keywords: EM Algorithm; Irregular seasonality; Non-integer period; Random period; Random period seasonal ARMA models

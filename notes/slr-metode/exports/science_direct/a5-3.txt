@@ -1,0 +1,570 @@
+Yuqing Hu, Chao Zeng, Tongwen Li, Huanfeng Shen,
+Performance comparison of Fengyun-4A and Himawari-8 in PM2.5 estimation in China,
+Atmospheric Environment,
+Volume 271,
+2022,
+118898,
+ISSN 1352-2310,
+https://doi.org/10.1016/j.atmosenv.2021.118898.
+(https://www.sciencedirect.com/science/article/pii/S1352231021007202)
+Abstract: The increase in the PM2.5 concentration has become the focus of public concern due to the health risks it poses. In contrast to the sparsely distributed ground stations, geostationary satellites can provide a unique method of frequently monitoring national-scale PM2.5 concentrations. The Himawari-8 and Fengyun-4A (FY-4A) satellites have both been used to monitor PM2.5 concentrations due to their high spatial (5 km and 4 km, respectively) and temporal resolutions (hourly), but it is still not clear which satellite is more suitable for such studies. In this study, the hourly PM2.5 concentrations were estimated based on a deep belief network using top-of-atmosphere (TOA) reflectance data and other auxiliary variables from April 2018 to March 2019. To comprehensively and effectively verify the accuracy of the results, three cross-validation methods were applied. The evaluation indexes of FY-4A were slightly higher than those of Himawari-8. The distributions of their estimated PM2.5 concentration mappings were consistent in terms of the overall trend, but they exhibit regional inconsistencies. In-depth analysis of the results revealed that the main reasons for these inconsistencies are the differences in the spatial resolution, training data, satellite platforms, and retrieval algorithms. Through comparative analysis, the effects of the satellite platforms and retrieval algorithms were determined to be negligible. In general, the FY-4A satellite was found to be more adaptable to PM2.5 concentration estimation in China due to its wide coverage and high estimation accuracy.
+Keywords: Air pollution; Geostationary satellite; FY-4A; Himawari-8; PM2.5
+
+Yan Li, Lijuan Jia, Zi-Jiang Yang, Ran Tao,
+Diffusion bias-compensated recursive maximum correntropy criterion algorithm with noisy input,
+Digital Signal Processing,
+Volume 122,
+2022,
+103373,
+ISSN 1051-2004,
+https://doi.org/10.1016/j.dsp.2021.103373.
+(https://www.sciencedirect.com/science/article/pii/S1051200421004127)
+Abstract: In recent years, the distributed estimation problem based on the diffusion strategy has received more and more attention, where the node filters cooperate with other in-network node filters to estimate the unknown parameter vector. In this paper, we propose a Diffusion Bias Compensated Recursive Maximum Correntropy Criterion (DBCRMCC) algorithm based on the idea of distributed estimation for adaptive filtering in network containing input noise and non-Gaussian output noise. The Recursive Maximum Correntropy Criterion (RMCC) is an adaptive filtering algorithm with Maximum Correntropy Criterion (MCC) as the cost function which is robust to large outliers. Considering that the estimates directly obtained by the RMCC algorithm are biased when the input is disturbed by noise, this paper proposes the DBCRMCC algorithm under some reasonable assumptions by using the principle of unbiased estimation and combining it with a diffusion strategy. Through bias-compensation for biased estimates and cooperation among node filters, the asymptotic unbiased estimates of the unknown parameters can be obtained. The simulation results show that the proposed DBCRMCC algorithm has acceptable convergence speed and estimation accuracy in the environment where the input signal is noisy and the output noise is non-Gaussian.
+Keywords: Bias-compensation; Diffusion strategy; Maximum correntropy criterion; Non-Gaussian noise; Noisy input; Unbiased estimation
+
+Wei Zhang, Zhijun Li, Yu Shi, Ziwei Zhao,
+Three-dimensional hyperspectral indices: Application of proximal NIR and SWIR spectroscopy for robust stratified soil moisture estimation,
+Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy,
+Volume 358,
+2026,
+127922,
+ISSN 1386-1425,
+https://doi.org/10.1016/j.saa.2026.127922.
+(https://www.sciencedirect.com/science/article/pii/S1386142526004932)
+Abstract: Accurate estimation of the vertical distribution of soil moisture content (SMC) at the field scale remains inherently challenging, particularly under vegetated conditions where optical observations are only indirectly related to subsurface moisture dynamics. This challenge is further exacerbated by the depth-dependent attenuation of soil moisture information as it propagates from the soil profile to the canopy, raising fundamental questions about how canopy spectra encode moisture signals originating from different soil layers. In this context, this study investigates whether integrating multi-band information through three-dimensional spectral representations can improve the characterization of stratified soil moisture and provides an explicit assessment of how spectral–moisture coupling varies with soil depth. The analysis was conducted during the tasseling stage of spring maize and focused on three soil layers (0–20, 20–40, and 40–60 cm). Proximal hyperspectral measurements spanning the 350–1830 nm range were used to construct a comprehensive set of optimal spectral indices (OSIs), including three-dimensional formulations designed to jointly encode moisture-related spectral responses across multiple wavelength regions, as well as conventional two-dimensional indices. These indices were derived in both reflectance and first-order derivative domains, and their performance in estimating depth-specific SMC was evaluated using partial least squares regression, support vector machine, and XGBoost models. All constructed spectral indices exhibited statistically significant correlations with measured SMC (P < 0.05), while the strength of these relationships showed a clear and systematic decline with increasing soil depth. The maximum correlation coefficients decreased from 0.562 in the 0–20 cm layer to 0.514 in the 20–40 cm layer and further to 0.464 in the 40–60 cm layer, indicating a progressive attenuation of soil moisture signals at greater depths. Across all soil layers, first-order derivative–based indices consistently outperformed reflectance-based indices, and three-dimensional OSIs demonstrated superior and more stable performance relative to their two-dimensional counterparts. Among the evaluated regression approaches, XGBoost achieved the highest estimation accuracy, with the optimal model for the 0–20 cm layer yielding an R2 of 0.786, an RMSE of 0.790, and a mean relative error (MRE) of 4.129%. Overall, the results indicate that canopy hyperspectral sensitivity to soil moisture is inherently depth dependent and constrained by vegetation-mediated information transfer processes; within this framework, the superior performance of three-dimensional optimal spectral indices highlights their conceptual value for more effectively encoding distributed, multi-band moisture signals, while simultaneously underscoring the fundamental limitations of optical hyperspectral sensing for retrieving deeper soil moisture under vegetated conditions.
+Keywords: Proximal hyperspectral spectroscopy; Near-infrared and shortwave infrared; Soil moisture content; 3D optimal spectral indices; First-order derivative analysis; Machine learning
+
+Yue Yu, Zhaoyang Jin, Dragan Ćetenović, Lei Ding, Victor Levi, Vladimir Terzija,
+A robust distribution network state estimation method based on enhanced clustering Algorithm: Accounting for multiple DG output modes and data loss,
+International Journal of Electrical Power & Energy Systems,
+Volume 157,
+2024,
+109797,
+ISSN 0142-0615,
+https://doi.org/10.1016/j.ijepes.2024.109797.
+(https://www.sciencedirect.com/science/article/pii/S0142061524000188)
+Abstract: This paper proposes a new forecasting-aided state estimation (FASE) method for distribution systems that mitigates issues with uncertain distributed generation (DG) and lost measurements. We utilize an Improved Particle Swarm Optimization (IPSO)-optimized Density-Based Spatial Clustering of Applications with Noise (DBSCAN) for examination of historical DG output data. Based on identified DG output modes, it facilitates precise state prediction and data reconstruction,. The proposed method employs a Bidirectional Gated Recurrent Unit (BiGRU) neural network for state prediction and a particle filter (PF) for final state filtering. The method verification is provided through Python simulations of the Distribution Transformer Unit (DTU)7k distribution network system, demonstrating improved accuracy and robustness against sudden load change and bad data in measurements.
+Keywords: Density-based spatial clustering of applications with noise; Forecasting-aided state estimation; Improved particle swarm optimization; Machine learning; Neural network; State estimation
+
+Danial Sadrian Zadeh, Behzad Moshiri, Moein Abedini, Josep M. Guerrero,
+Supervised learning for more accurate state estimation fusion in IoT-based power systems,
+Information Fusion,
+Volume 96,
+2023,
+Pages 1-15,
+ISSN 1566-2535,
+https://doi.org/10.1016/j.inffus.2023.03.001.
+(https://www.sciencedirect.com/science/article/pii/S1566253523000829)
+Abstract: Concerned with deploying zero-emission energy sources, reducing energy wasted through transmission lines, and managing power supply and demand, monitoring and controlling microgrids have found utter importance. Accordingly, this paper aims to investigate the efficacy of state estimation fusion for a synchronous generator as well as an induction motor in order to ameliorate system monitoring. A third-order nonlinear state-space model, that operates based on actual input data taken from the Smart Microgrid Laboratory, is assumed for each of the electrical machines. The model parameters are set according to the parameters of the electrical machines. A fusion structure based on the internet of things communication network, which is modified to increase uncertainty, is presented for fusing the state estimates. The data fusion topology is distributed and relies on two data fusion models. The first model is a set of state estimators, referred to as data input-feature output model. The second one fuses the estimators’ outputs based on supervised machine learning methods, referred to as feature input-feature output model. The simulation results in MATLAB and Python show the efficiency of linear regression methods compared with other leveraged methods for data fusion. By comparing the results obtained from both simple and complex estimation filters, it can be deduced that combining simple filters, extended Kalman filter in this case, with simple data fusion methods, linear regression in this case, can produce much more accurate results in a short period of time. Besides, this study shows that the averaging operators are unsuitable for estimation fusion by referring to their convexity condition.
+Keywords: Distributed data fusion; Estimation fusion; Internet of things; Kalman filtering; Nonlinear state estimation; Particle filtering; Power systems; Supervised machine learning
+
+Zongjun Wu, Ningbo Cui, Wenjiang Zhang, Chunwei Liu, Xiuliang Jin, Daozhi Gong, Liwen Xing, Lu Zhao, Shenglin Wen, Yenan Yang,
+Estimating soil moisture content in citrus orchards using multi-temporal sentinel-1A data-based LSTM and PSO-LSTM models,
+Journal of Hydrology,
+Volume 637,
+2024,
+131336,
+ISSN 0022-1694,
+https://doi.org/10.1016/j.jhydrol.2024.131336.
+(https://www.sciencedirect.com/science/article/pii/S0022169424007315)
+Abstract: Soil moisture content is a vital variable in agricultural, hydrological, ecological and climatological processes. However, susceptible to soil type, soil structure, topography, vegetation and human activities, soil moisture content exhibits strong spatial heterogeneity in spatial distribution, which makes it difficult to accurately estimate the soil moisture content distribution information at a large scale using conventional methods. To solve the problem, this study proposed a novel hybrid model (PSO-LSTM) based on the particle swarm optimization (PSO) and long short-term memory (LSTM) network model to accurately predict soil moisture content at a large scale. Five different input combinations were constructed based on the vertical polarization (VV) and cross-polarization (VH) of multi-phase Sentinel-1A data, and the soil moisture content at depths of 5 cm, 10 cm, 20 cm and 40 cm in citrus orchards were estimated using the standalone LSTM and hybrid PSO-LSTM models. The results showed that the estimation accuracy of the hybrid PSO-LSTM model was greater than that of the standalone LSTM model at different depths, with the normalized root mean square error (NRMSE) of 4.568–11.023 % and 18.056–30.156 %, respectively. With the VV polarization as the only inputs, the PSO-LSTM model obtained high prediction accuracy, with the normalized root mean square error (NRMSE) of 5.458–10.125 %, respectively. Therefore, the PSO-LSTM model with VV polarization input was recommended to estimate the soil moisture content at different depths in citrus orchards, which provides important data for decision-making on distributed precision irrigation at a large scale.
+Keywords: Soil moisture content; Particle swarm optimization; Standalone LSTM model; Hybrid PSO-LSTM mode; Multi-phase Sentinel-1A data
+
+Eric Potash, Kaiyu Guan, Andrew J. Margenot, DoKyoung Lee, Arvid Boe, Michael Douglass, Emily Heaton, Chunhwa Jang, Virginia Jin, Nan Li, Rob Mitchell, Nictor Namoi, Marty Schmer, Sheng Wang, Colleen Zumpf,
+Multi-site evaluation of stratified and balanced sampling of soil organic carbon stocks in agricultural fields,
+Geoderma,
+Volume 438,
+2023,
+116587,
+ISSN 0016-7061,
+https://doi.org/10.1016/j.geoderma.2023.116587.
+(https://www.sciencedirect.com/science/article/pii/S0016706123002641)
+Abstract: Estimating soil organic carbon (SOC) stocks in agricultural fields is essential for environmental and agronomic research, management, and policy. Stratified sampling is a classic strategy for estimating mean soil properties, and has recently been codified in SOC monitoring protocols. However, for the specific task of estimating the SOC stock of an agricultural field, concrete guidance is needed for which covariates to stratify on and how much stratification can improve estimation efficiency. It is also unknown how stratified sampling of SOC stocks compares to modern alternatives, notably doubly balanced sampling. To address these gaps, we collected high-density (average of 7 samples ha−1) and deep (average of 75 cm) measurements of SOC stocks at eight commercial fields under maize-soybean production in two US Midwestern states. We combined these measurements with a Bayesian geostatistical model to evaluate stratified and balanced sampling strategies that use a set of readily-available geographic, topographic, spectroscopic, and soil survey data. We examined the number of samples needed to achieve a given level of SOC stock estimation accuracy. While stratified sampling using these variables enables an average sample size reduction of 17% (95% CI, 11% to 23%) compared to simple random sampling, doubly balanced sampling is consistently more efficient, reducing sample sizes by 32% (95% CI, 25% to 37%). The data most important to these efficiency gains are a remotely-sensed SOC index, SSURGO estimates of SOC stocks, and the topographic wetness index. We conclude that in order to meet the urgent challenge of climate change, SOC stocks in agricultural fields could be more efficiently estimated by taking advantage of this readily-available data, especially with doubly balanced sampling.
+Keywords: Soil organic carbon; Sampling; Evaluation; Validation; Geostatistics; Bayesian
+
+Hao Jin, Shuli Sun,
+Distributed Filtering for Sensor Networks with Fading Measurements and Compensations for Transmission Delays and Losses,
+Signal Processing,
+Volume 190,
+2022,
+108306,
+ISSN 0165-1684,
+https://doi.org/10.1016/j.sigpro.2021.108306.
+(https://www.sciencedirect.com/science/article/pii/S0165168421003431)
+Abstract: This paper studies a distributed filtering problem for sensor networks, where sensor nodes may suffer from their own fading measurements and random delayed and lost state estimates of their neighbor nodes. A distributed filter is presented based on statistical characteristics of fading measurements of sensors, where an optimal Kalman filter gain for each sensor node and different optimal consensus filter gains for state estimates of neighbor nodes are solved to minimize locally an upper bound of filtering error covariance matrix under given parameters. The proposed filter has reduced computational cost since calculation of cross-covariance matrices between sensors is avoided. Predictors of delayed and lost estimates of neighbor nodes are used for compensations to improve estimation accuracy. To further minimize the upper bound of covariance matrix, optimal parameters are solved, which are nonlinearly coupled with optimal gains. Their approximate numerical solutions can be obtained by nonlinear optimization methods. The boundedness of covariance matrix of the proposed filter is analyzed. As a special case, a distributed filter with constant delays can be obtained, which has the steady-state property. To further reduce online computational cost, two conservative distributed filters are also presented under the steady-state parameters obtained by using the upper bound of delays.
+Keywords: Distributed filter; fading measurement; compensation of delay and packet loss; consensus filter gain; sensor network
+
+Li Huang, Feiyue Mao, Lin Zang, Yunquan Zhang, Yi Zhang, Taixin Zhang,
+Estimation of hourly PM1 concentration in China and its application in population exposure analysis,
+Environmental Pollution,
+Volume 273,
+2021,
+115720,
+ISSN 0269-7491,
+https://doi.org/10.1016/j.envpol.2020.115720.
+(https://www.sciencedirect.com/science/article/pii/S0269749120364095)
+Abstract: Particulate pollution is closely related to public health. PM1 (particles with an aerodynamic size not larger than 1 μm) is much more harmful than particles with larger sizes because it goes deeper into the body and hence arouses social concern. However, the sparse and unevenly distributed ground-based observations limit the understanding of spatio-temporal distributions of PM1 in China. In this study, hourly PM1 concentrations in central and eastern China were retrieved based on a random forest model using hourly aerosol optical depth (AOD) from Himawari-8, meteorological and geographic information as inputs. Here the spatiotemporal autocorrelation of PM1 was also considered in the model. Experimental results indicate that although the performance of the proposed model shows diurnal, seasonal and spatial variations, it is relatively better than others, with a determination coefficient (R2) of 0.83 calculated based on the 10-fold cross validation method. Geographical map implies that PM1 pollution level in Beijing-Tianjin-Hebei is much higher than in other regions, with the mean value of ∼55 μg/m3. Based on the exposure analysis, we found about 75% of the population lives in an environment with PM1 higher than 35 μg/m3 in the whole study area. The retrieval dataset in this study is of great significance for further exploring the impact of PM1 on public health.
+Keywords: Himawari-8; Hourly PM1; Random forest; Spatiotemporal autocorrelation
+
+Zefeng Xing, Zhao-Liang Li, Si-Bo Duan, Xiangyang Liu, Xiaopo Zheng, Pei Leng, Maofang Gao, Xia Zhang, Guofei Shang,
+Estimation of daily mean land surface temperature at global scale using pairs of daytime and nighttime MODIS instantaneous observations,
+ISPRS Journal of Photogrammetry and Remote Sensing,
+Volume 178,
+2021,
+Pages 51-67,
+ISSN 0924-2716,
+https://doi.org/10.1016/j.isprsjprs.2021.05.017.
+(https://www.sciencedirect.com/science/article/pii/S0924271621001507)
+Abstract: Accurate estimations of daily mean land surface temperature (LST) are important for investigating the urban heat island effect, land-atmosphere energy exchanges, and global climate change. Moderate Resolution Imaging Spectroradiometer (MODIS) sensors can provide up to four instantaneous LSTs of a single day across the world. However, numerous studies, such as those on climate change and hydrology, require the input of daily mean LSTs rather than instantaneous value. In this paper, we propose a practical method to estimate the daily mean LST using instantaneous LST products derived from MODIS. Based on the in situ LST measurements collected from 235 sites distributed globally, multiple linear regressions of two to four valid instantaneous LSTs at different MODIS observations moments (at least one daytime and one nighttime observations) can provide reliable estimates of daily mean LSTs under all-weather conditions with a root mean square error (RMSE) of less than 1.60 K. In addition, the conditions of clouds would affect the estimation accuracy of daily mean LST to a certain extent. Subsequently, an algorithm is proposed to produce the most complete coverage of daily mean LSTs from instantaneous LST products derived from MODIS. Validation results with in situ measurements show that the daily mean LSTs estimated from the MOD11A1 and MYD11A1 products are similar to the daily mean of the in situ LST, with an RMSE of 2.17 K. Furthermore, the daily mean LST derived from MODIS data is successfully applied to calculate the global annual cycle parameters (ACPs) in the annual temperature cycle (ATC) model. The results of this study show that the daily mean LST can be retrieved accurately from combinations of daytime and nighttime LSTs derived from MODIS. We expect that our findings will be useful for various applications involving global LST trend analysis and climate change.
+Keywords: Land surface temperature; Daily mean temperature; MODIS
+
+Gokhan Gurbuz, Volkan Akgul, Kurtulus Sedar Gormus, Senol Hakan Kutoglu,
+Assessment of precipitable water vapor over Turkey using GLONASS and GPS,
+Journal of Atmospheric and Solar-Terrestrial Physics,
+Volume 222,
+2021,
+105712,
+ISSN 1364-6826,
+https://doi.org/10.1016/j.jastp.2021.105712.
+(https://www.sciencedirect.com/science/article/pii/S136468262100167X)
+Abstract: The modernized GLONASS (GLObal NAvigation Satellite System) provides new opportunities for estimating ZWD (zenith wet delay) and PWV (precipitable water vapor) for meteorology and climate related studies. In this study, ZWD/PWV retrieval from GLONASS and GPS (Global Positioning System) observations are assessed by comparing the results with radiosonde observations from nearly co-located GNSS (Global Navigation Satellite Systems) stations. The current consistency between GPS and GLONASS data for ZWD/PWV retrieving is investigated for the first time in the region after the access mode change of the GLONASS. The GPS and GLONASS observations for one month of each season for 8 regionally distributed stations from the CORS-TR (Continuously Operating Reference Stations - Turkey) network are processed. The results show that the GPS ZWD agrees well with the GLONASS ZWD, the RMS (root mean square) of ZWD differences is about 4.1–11.84 mm that is about 0.6–1.78 mm in PWV. ZWD differences are ranged from −20 mm to 20 mm on average for all stations. Correlation coefficients of ZWD differences for GNSS stations exceeds 84%, which means that the results obtained from GLONASS consistent with GPS. Also, PWV estimated from GLONASS observations have almost same RMS values at inland stations, while the combined solution having smallest for most of the stations.
+Keywords: GLONASS; Radiosonde; Zenith wet delay; Precipitable water vapor
+
+Haoqing Li, Bhavya Duvvuri, Ricardo Borsoi, Tales Imbiriba, Edward Beighley, Deniz Erdoğmuş, Pau Closas,
+Online fusion of multi-resolution multispectral images with weakly supervised temporal dynamics,
+ISPRS Journal of Photogrammetry and Remote Sensing,
+Volume 196,
+2023,
+Pages 471-489,
+ISSN 0924-2716,
+https://doi.org/10.1016/j.isprsjprs.2023.01.012.
+(https://www.sciencedirect.com/science/article/pii/S0924271623000187)
+Abstract: Real-time satellite imaging has a central role in monitoring, detecting and estimating the intensity of key natural phenomena such as floods, earthquakes, etc. One important constraint of satellite imaging is the trade-off between spatial/spectral resolution and their revisiting time, a consequence of design and physical constraints imposed by satellite orbit among other technical limitations. In this paper, we focus on fusing multi-temporal, multi-spectral images where data acquired from different instruments with different spatial resolutions is used. We leverage the spatial relationship between images at multiple modalities to generate high-resolution image sequences at higher revisiting rates. To achieve this goal, we formulate the fusion method as a recursive state estimation problem and study its performance in filtering and smoothing contexts. Furthermore, a calibration strategy is proposed to estimate the time-varying temporal dynamics of the image sequence using only a small amount of historical image data. Differently from the training process in traditional machine learning algorithms, which usually require large datasets and computation times, the parameters of the temporal dynamical model are calibrated based on an analytical expression that uses only two of the images in the historical dataset. A distributed version of the Bayesian filtering and smoothing strategies is also proposed to reduce its computational complexity. To evaluate the proposed methodology we consider a water mapping task where real data acquired by the Landsat and MODIS instruments are fused generating high spatial–temporal resolution image estimates. Our experiments show that the proposed methodology outperforms the competing methods in both estimation accuracy and water mapping tasks.
+Keywords: Multimodal image fusion; Online fusion; Bayesian filtering; Water mapping; Super-resolution
+
+Chuanyun Fu, Tarek Sayed,
+Multivariate Bayesian hierarchical Gaussian copula modeling of the non-stationary traffic conflict extremes for crash estimation,
+Analytic Methods in Accident Research,
+Volume 29,
+2021,
+100154,
+ISSN 2213-6657,
+https://doi.org/10.1016/j.amar.2020.100154.
+(https://www.sciencedirect.com/science/article/pii/S2213665720300440)
+Abstract: Recent studies have demonstrated that single conflict indicators represent only a fractional aspect of the severity of a traffic interaction. As such, integrating several conflict indicators in a unified model can improve conflict-based crash estimation. This study develops a multivariate Bayesian hierarchical Gaussian copula modeling approach, which comprises a multivariate Gaussian copula and a Bayesian hierarchical structure. The former has generalized extreme value marginals and captures multivariate dependence among several conflict indicators, while the latter combines traffic conflicts from different sites, incorporating several covariates and site-specific unobserved heterogeneity. The copula approach offers the flexibility in modeling multivariate structures including the selection of margins from various parametric families of univariate distribution and the construction of parametric copulas which satisfies different types of dependence structure. A model estimation approach for the multivariate Bayesian hierarchical Gaussian copula model is proposed and applied to estimate rear-end crashes from four signalized intersections in the city of Surrey, British Columbia. The modified time to collision (MTTC), post encroachment time (PET), and deceleration rate to avoid a crash (DRAC) were employed as conflict indicators. Three covariates including traffic volume, shock wave area, and platoon ratio were considered to account for non-stationarity in conflict extremes. The results show that in terms of crash estimation accuracy, the multivariate Bayesian hierarchical Gaussian copula model outperforms both the bivariate Bayesian hierarchical Gaussian copula models and the recently proposed multivariate Bayesian hierarchical model in which multiple traffic conflict indicators were combined by one dependence parameter.
+Keywords: Traffic conflicts; Crash estimation; Multivariate Gaussian copula; Bayesian hierarchical structure; Generalized extreme value marginal; Non-stationary
+
+Wenlan Yang, Bolin Fu, Sunzhe Li, Zhinan Lao, Tengfang Deng, Wen He, Hongchang He, Zhikun Chen,
+Monitoring multi-water quality of internationally important karst wetland through deep learning, multi-sensor and multi-platform remote sensing images: A case study of Guilin, China,
+Ecological Indicators,
+Volume 154,
+2023,
+110755,
+ISSN 1470-160X,
+https://doi.org/10.1016/j.ecolind.2023.110755.
+(https://www.sciencedirect.com/science/article/pii/S1470160X2300897X)
+Abstract: Karst wetlands are widely distributed throughout the southwest China, and play an important role in enhancing carbon sequestration and improving water quality in karst areas. The internationally important karst wetland of Huixian is the largest karst wetland in China, but its water quality has continued to deteriorate as a result of human influences in recent years. Remote sensing technology has become an important approach to estimate water quality parameters (WQPs). However, the feasibility of combining multi-sensor remote sensing images with deep learning to estimate different WQPs in karst wetlands has not been demonstrated yet. To resolve this issue, this study constructed multiple retrieval models of WQPs (Chlorophyll-a (Chla), Phycocyanin (PC), Turbidity (Turb), Dissolved Oxygen (DO)) in karst wetlands using deep learning (Transformer and Mixture Density Network (MDN)) and optimized shallow machine learning (Random Forest (RF), XGBoost (XGB) and Gradient Boosting (GB)) based on multi-sensor images from satellite and UAV platforms. The performance of deep learning in the inversion of WQPs demonstrated to compare with shallow machine learning using multispectral and hyperspectral images. We further quantitatively evaluated the retrieval performance of UAV and satellite, multispectral and hyperspectral images, and presented predictive mapping of the gradient distribution of WQPs. Finally, this study adopted the SHapley Additive exPlanations (SHAP) to tackle the local and global interpretability of the input features contribution to the output of retrieval models. The results showed that (1) Transformer model presented a good prediction of PC and DO (R2 = 0.649 ∼ 0.844), XGB and GB models achieved the highest accuracy estimation of Chla and Turb (R2 = 0.75). (2) The estimation results of WQPs based on UAV platform (R2 = 0.419 ∼ 0.695) was higher than that of satellite-based images. The estimation accuracy of multispectral images (R2 = 0.338 ∼ 0.718) was slightly higher than that of Zhuhai-1 Orbita hyperspectral (OHS) images. The average accuracy of Turb estimated by UAV images (R2 = 0.565 ∼ 0.752) was higher than that of satellite-based images. OHS hyperspectral images had the best DO estimation (R2 = 0.314 ∼ 0.649). (3) This study found 32.66% and 23.01% of water area with the Chla and Turb concentrations exceeding 60 μg/L and 60 NTU, respectively, which revealed that the Huixian karst wetland has suffered serious water pollution. (4) The SHAP analysis reveals that near infra-red and red band are sensitive to predict Chla and DO, red and red-edge bands are sensitive to predict PC and Turb in the karst wetland.
+Keywords: Karst wetlands; Water quality parameters; Model inversion; Deep learning and machine learning; UAV and satellite platform; Multispectral and hyperspectral images
+
+Manyun Huang, Junbo Zhao, Zhinong Wei, Marco Pau, Guoqiang Sun,
+Decentralized robust state estimation for hybrid AC/DC distribution systems with smart meters,
+International Journal of Electrical Power & Energy Systems,
+Volume 136,
+2022,
+107656,
+ISSN 0142-0615,
+https://doi.org/10.1016/j.ijepes.2021.107656.
+(https://www.sciencedirect.com/science/article/pii/S0142061521008875)
+Abstract: Hybrid AC/DC distribution systems are becoming a popular means to accommodate the increasing penetration of distributed energy resources and flexible loads. This paper proposes a decentralized robust state estimation (DRSE) method for hybrid AC/DC distribution systems using multiple sources of data. In the proposed decentralized implementation framework, a unified robust linear state estimation model is derived for each AC and DC regions, where the regions are connected via AC/DC converters and only limited information exchange is needed. In this context, estimation accuracy may be suffering due to linearization. To enhance the estimation accuracy, a deep neural network (DNN) based on the smart meter data is used to extract hidden system statistical information and allow deriving nodal power injections that keep up with the real-time measurement update rate. This provides the way of integrating smart meter data, SCADA measurements and zero injections together for state estimation. Simulations on two hybrid AC/DC distribution systems show that the proposed DRSE has only slight accuracy loss by the linearization formulation but offers robustness of suppressing bad data automatically, as well as benefits of improving computational efficiency.
+Keywords: State estimation; Hybrid AC/DC distribution systems; Deep neural networks; Smart meters
+
+Yi XIU, Shengying ZHU, Rui XU, Maodeng LI,
+Optimal crater landmark selection based on optical navigation performance factors for planetary landing,
+Chinese Journal of Aeronautics,
+Volume 36, Issue 3,
+2023,
+Pages 254-270,
+ISSN 1000-9361,
+https://doi.org/10.1016/j.cja.2022.08.009.
+(https://www.sciencedirect.com/science/article/pii/S1000936122001790)
+Abstract: Planetary craters are natural navigation landmarks that widely exist and are easily observed. Optical navigation based on crater landmarks has become an important autonomous navigation method for planetary landing. Due to the increase in observed crater landmarks and the limitation of onboard computation, the selection of good crater landmarks has gradually become a research hotspot in the field of landmark-based optical navigation. This paper designs a fast crater landmark selection method, which not only considers the configuration observability of crater subsets but also focuses on the influence on navigation performance arising from the measurement uncertainty and the matching confidence of craters, which is different from other landmark selection methods. The factor of measurement uncertainty, which is anisotropic, correlated and nonidentically distributed, is quantified and integrated into selection based on crater pairing detection and localization error evaluation. In addition, the concept of the crater matching confidence factor is introduced, which reflects the possibility of 2D projection measurements corresponding to 3D positions. Combined with the configuration observability factor, the crater landmark selection indicator is formed. Finally, the effectiveness of the proposed method is verified by Monte Carlo simulations.
+Keywords: Crater-based optical navigation; Crater landmark selection; Crater matching; Measurement uncertainty; Planetary landing
+
+N. Palanisamy, Prawin Angel Michael,
+Online grid impedance estimation for grid-connected inverters using APT-BMFO,
+Sustainable Energy Technologies and Assessments,
+Volume 56,
+2023,
+103095,
+ISSN 2213-1388,
+https://doi.org/10.1016/j.seta.2023.103095.
+(https://www.sciencedirect.com/science/article/pii/S2213138823000887)
+Abstract: In Distributed Power Generation (DPG) system, improving attention and applications are introduced into the energy interface betwixt Renewable Energy (RE) and the grid. Nevertheless, owing to the harmful impact of grid impedance on the control performance and the stability of GCI like power quality, estimation accuracy, frequency, and time period of the injected disturbance into the grid, the usage of GCI sources has come out as a considerable challenge. Hence, by employing the Automatic Parameter Tuning-centric Brownian Mayfly Optimization (MFO) (APT-BMFO), an online Grid Impedance Estimation (GIE) methodology is proposed for GCI. By deploying APT-BMFO, which is also wielded for the Maximum Power Point (MPP) issue by attaining optimal step size rather than a fixed step size, the inverter controller was tuned. The results displayed that the proposed model generated high power nearly 8400 W and by obtaining enhanced stability when weighed against other techniques, the proposed system offers enhanced performance.
+Keywords: Grid impedance; Grid-connected inverters; Point of Common Coupling (PCC); Automatic Parameter Tuning based Brownian Mayfly Optimization algorithm (APT-BMFO); Online grid impedance estimation; PV array
+
+Kemi Ding, Xiaoqiang Ren, Hongsheng Qi, Guodong Shi, Xiaofan Wang, Ling Shi,
+Interference Game for Intelligent Sensors in Cyber–physical Systems,
+Automatica,
+Volume 129,
+2021,
+109668,
+ISSN 0005-1098,
+https://doi.org/10.1016/j.automatica.2021.109668.
+(https://www.sciencedirect.com/science/article/pii/S0005109821001886)
+Abstract: This paper investigates the remote state estimation for a cyber–physical system (CPS) where a group of (primary) sensors transmit sensing data packets to the remote estimators for state estimation via their individual channels. In view of the complexity arising from the scale of such system, it is desirable for the primary sensors to share their channels with the newly-added (potential) ones, especially when the sensing data of primary ones contains less valuable information. However, the channel sharing inevitably leads to signal interference among sensors using the same channels, and it may further degenerate the remote estimation performance. Thus, the system designer should allocate the transmission power for sensors to maximize the global estimation accuracy. We emphasize the non-cooperative nature among sensors, and solve the problem in an exchange market framework with a platform acting on behalf of the system designer, and prove that the optimal power allocation is a spontaneous outcome of the market under well-designed prices. More specifically, under (subsidized) prices announced by the platform, the primary sensors are willing to open up their channels for sharing, in which a distributed optimal power allocation is derived explicitly. To alleviate transmission interference, the platform will charge potential sensors for the use of channels, among which the mutual interaction is formulated as a non-cooperative game and the existence of a pure Nash equilibrium is proved. We also devise an algorithm for the platform to design subsidized/toll prices, which is given in an explicit recursive form with simple iterations, and therefore suited for the platform with limited computation capability.
+
+Yenming J. Chen, Kuo-Hao Chang, Jiuh-Biing Sheu, Chih-Hao Liu, Chy-Chang Chang, Chieh-Hsin Chang, Guan-Xun Wang,
+Vulnerability-based regionalization for disaster management considering storms and earthquakes,
+Transportation Research Part E: Logistics and Transportation Review,
+Volume 169,
+2023,
+102987,
+ISSN 1366-5545,
+https://doi.org/10.1016/j.tre.2022.102987.
+(https://www.sciencedirect.com/science/article/pii/S1366554522003647)
+Abstract: Existing approaches to risk assessment in natural disasters usually suffer from information specificity and data density. For example, road vulnerability assessment requires disaster information on the neighbors of all road segments, but weather stations may be far from such locations. The widely used intensity–duration–frequency analysis is too rough to overcome the tradeoff between estimation accuracy and reliability for assessing road vulnerability. Therefore, this study proposes a machine learning method to replace the frequency-style vulnerability with an intelligent measure, which will enhance the assessment by predicting the missing weather information at all road segments. Compared with conventional interpolation methods, our Markov chain random field kriging can reliably estimate the ungauged information when available stations are distributed asymmetrically. Therefore, our model contributes to the assessment methods by providing accurate and reliable vulnerability information for the transportation network under contemporary changing weather conditions. Through elaborate proofs to demonstrate the theoretical validity of our mathematical results, empirical results are also presented for application to practical governance. The empirical accuracy of 0.3 normalized root mean square error for disasters of storms and earthquakes is sufficient to convince local authorities to change their existing methods. The resulting regionalization in road network vulnerability is also tailor-made for practical applicability.
+Keywords: Disaster management; Road resilience in disasters; Extreme rainfall; Ungauged locations; Markov chain random field (MCRF) kriging; Epidemic type aftershock sequence (ETAS); Percolation clustering; Vulnerability-based regionalization
+
+J. Ghibaudo, M. Aucejo, O. De Smet,
+A Sparse adaptive Bayesian filter for input estimation problems,
+Mechanical Systems and Signal Processing,
+Volume 180,
+2022,
+109416,
+ISSN 0888-3270,
+https://doi.org/10.1016/j.ymssp.2022.109416.
+(https://www.sciencedirect.com/science/article/pii/S0888327022005374)
+Abstract: The present paper introduces a novel Bayesian filter for estimating mechanical excitation sources in the time domain from a set of vibration measurements. The proposed filter is derived from a very general Bayesian formulation, unifying most of the state-of-the-art recursive filters developed in the last decade for solving input-state estimation problems. More specifically, the proposed Bayesian filter allows promoting the spatial sparsity of the estimated input vector, by assuming that the predicted input vector is a random vector with independent and identically distributed components following a generalized Gaussian distribution. To properly estimate the most probable parameters of the latter probability distribution, a nested Bayesian optimization is implemented. The validity of the proposed approach, called Sparse adaptive Bayesian Filter, is assessed both numerically and experimentally. In particular, the comparisons performed with some state-of-the-art filters show that the proposed strategy outperforms the existing filters in terms of input estimation accuracy and avoids the so-called drift effect.
+Keywords: Linear inverse problem; Force localization; Space–time approach; Bayesian filter; Kalman filter
+
+Bolin Fu, Yingying Wei, Linhang Jiang, Hang Yao, Xiaomin Li, Yanli Yang, Mingming Jia, Weiwei Sun,
+Estimation of mangrove heights and aboveground biomass using UAV-LiDAR, Sentinel-1 and ZY-3 stereo images,
+Ecological Informatics,
+Volume 88,
+2025,
+103160,
+ISSN 1574-9541,
+https://doi.org/10.1016/j.ecoinf.2025.103160.
+(https://www.sciencedirect.com/science/article/pii/S1574954125001694)
+Abstract: Mangroves are crucial blue carbon ecosystems that are essential for promoting sustainable global development. Tree height is a key indicator of mangrove health; however, accurately estimating mangrove height in complex coastal environments is challenging. In this study, we constructed mangrove height inversion models using multiple types of remote sensing data and machine learning algorithms (partial least squares regression (PLSR), random forest (RF), and mixture density network (MDN)). We evaluated the performance of UAV-LiDAR point clouds, ZY-3 stereo images, and Sentinel-1 polarimetric and interferometric data in mangrove height inversion, and explored the accuracy differences among the dominant species. We also estimated the aboveground biomass of different dominant mangrove species to better understand their ecological functions and health conditions. The results showed the following: (1) The canopy height model and height variables of the LiDAR point clouds, DVI and near-infrared bands of the ZY-3 stereo images, and polarimetric decomposition parameters of the Sentinel-1 SAR images were more sensitive to mangrove heights. (2) The LiDAR point clouds and Sentinel-1 SAR images achieved the highest inversion accuracy when using the RF algorithm, with R2 values of 0.875 and 0.685, respectively. The ZY-3 stereo images based on MDN obtained the optimal inversion results (R2 = 0.719), with an improvement ranging from 0.143 to 0.198 when compared to the PLSR and RF algorithms. (3) Avicennia marina was associated with the highest estimation accuracy (R2 = 0.897) compared to the other dominant mangrove species. Aegiceras corniculatum and Avicennia marina were associated with the highest inversion accuracy within the height range of 2–3 m (R2 = 0.925, R2 = 0.814, respectively), whereas Kandelia candel yielded the optimal inversion results at the height range of 1–2 m (R2 = 0.652). (4) The aboveground biomass of Aegiceras cornicatum and Kandelia candel ranged from 20.176 to 103.164 Mg/ha and 132.019 to 719.226 Mg/ha, respectively, and the aboveground biomass of Avicennia marina was mainly distributed within the range of 169.916 to 803.204 Mg/ha. Our study provides a reference for monitoring the heights and health of mangroves, as well as their protection and development.
+Keywords: Mangroves; Height inversion; Aboveground biomass; UAV-LiDAR point cloud; Stereo images; Polarimetric interferometric images; Machine learning and deep learning
+
+Akihiro Tsuji, Asuka Ohashi, Kiyotsugu Takaba,
+A Bayesian approach to distributed optimal filtering over a ring network,
+Measurement: Sensors,
+Volume 18,
+2021,
+100223,
+ISSN 2665-9174,
+https://doi.org/10.1016/j.measen.2021.100223.
+(https://www.sciencedirect.com/science/article/pii/S2665917421001860)
+Abstract: This paper is concerned with the state estimation over a sensor network. Distributed estimation algorithms enable us to estimate the system state using the information from other sensors, even when the state is not completely observable from some sensors. The extension of the Kalman filter to the distributed case has been actively studied for the last decade. Many of the previous distributed Kalman filtering algorithms were proposed by incorporating a consensus control in the observer structure. However, these methods do not guarantee the optimality of the state estimates, and it turns out that their estimation accuracy will be significantly deteriorated even for a very simple network topology. To overcome this difficulty, we formulate the distributed state estimation problem based on the Bayesian inference. Then, we derive the optimal distributed estimation algorithm for a sensor network with the ring topology. The effectiveness of the proposed algorithm is also investigated by numerical experiments.
+Keywords: Distributed state estimation; Sensor network; Bayesian inference; Kalman filter
+
+Yuan Wang, Qiangqiang Yuan, Tongwen Li, Liye Zhu,
+Global spatiotemporal estimation of daily high-resolution surface carbon monoxide concentrations using Deep Forest,
+Journal of Cleaner Production,
+Volume 350,
+2022,
+131500,
+ISSN 0959-6526,
+https://doi.org/10.1016/j.jclepro.2022.131500.
+(https://www.sciencedirect.com/science/article/pii/S0959652622011210)
+Abstract: Surface carbon monoxide (CO) is a ubiquitous atmospheric pollutant, which is risky to human health and sustainable developments. To date, data-driven fusion methods have been proposed as new approaches to estimate surface CO concentrations. However, existing related works only focus on national scales or local areas, which cannot contribute to global-scale researches on surface CO. To solve this problem, this study develops a brand-new framework to estimate daily globally distributed surface CO concentrations (2019–2020) at a high spatial resolution (0.05°) through data-driven fusion. Considering the complex relationships between surface CO and multi-source data, an advanced ensemble learning technique, i.e., Deep Forest (DF), is exploited to train the estimation model. Evaluation results (historical) show that the proposed framework presents a desired estimation accuracy over the globe, with the Rs/RMSEs of 0.73/0.273 ppm and 0.77/0.215 ppm at daily and monthly scales, respectively. Meanwhile, the model performance of DF exceeds some frequently-used machine learning techniques, e.g., Light Gradient Boosting Machine and Deep Neural Network. Compared to GEOS Composition Forecasting replay CO product, the proposed framework also performs distinctly better. In addition, seasonal evaluation and uncertainty analyses based on land cover fractions are adopted to fully evaluate the estimated surface CO concentrations. As for the spatial patterns, the estimated results accurately provide the seasonal changes of global high-spatial-resolution surface CO concentrations. At last, the health-related application of ambient CO exposure is discussed in our study. It is discovered that the population-weighted surface CO concentrations of Asia are the most severe in the world, with the annual averaged value ± standard deviation of 0.58 ± 0.13 ppm. The daily surface CO concentrations (0.05°) from our study can help acquire the quantification of global ambient CO exposure and support relevant sustainable researches (e.g., CO-related health effects). The produced global surface CO dataset is available at https://doi.org/10.5281/zenodo.5558611.
+Keywords: Global surface CO; Daily; High spatial resolution; Data-driven fusion; Deep forest
+
+Yigen Zhong, Yonggui Liu,
+Flexible optimal Kalman filtering in wireless sensor networks with intermittent observations,
+Journal of the Franklin Institute,
+Volume 358, Issue 9,
+2021,
+Pages 5073-5088,
+ISSN 0016-0032,
+https://doi.org/10.1016/j.jfranklin.2021.03.025.
+(https://www.sciencedirect.com/science/article/pii/S0016003221001976)
+Abstract: This paper is concerned with the distributed Kalman filtering over the wireless sensor networks (WSNs) in the presence of intermittent observations and different sensing states, where only task nodes are required to estimate the state of a linear time-invariant discrete-time system. A class of flexible binary values is used to develop the adaptability of flexible optimal Kalman filtering (FOKF) for variable sensing states. Based on the minimum error covariance trace principle, two classes of FOKFs have optimal collaborative estimation via their own and community observations, including the original FOKF and the FOKF with uncertain noise variance. The performance analysis of these two types of filters show that they have high estimation accuracy, strong robustness, low energy consumption and user-friendliness. The proposed algorithms are applied to estimate and track the position of a moving target in WSNs. The simulation illustrates that the proposed filters have superior performance, compared with the existing algorithms.
+
+Hao Jin, Shuli Sun,
+Distributed Filtering for Multi-sensor Systems with Missing Data,
+Information Fusion,
+Volumes 86–87,
+2022,
+Pages 116-135,
+ISSN 1566-2535,
+https://doi.org/10.1016/j.inffus.2022.06.007.
+(https://www.sciencedirect.com/science/article/pii/S1566253522000586)
+Abstract: This paper studies distributed estimation problems for multi-sensor systems with missing data. Missing data may occur during sensor measuring or data exchanging among sensor nodes due to unreliability of communication links or external disturbances. Missing data include random missing measurements of sensor itself and random missing estimates of neighbor nodes. Three distributed Kalman filter (DKF) algorithms with the Kalman-like form are designed for each sensor node. When it is available whether a datum is missing or not at each time, an optimal DKF (ODKF) dependent on the knowledge of missing data is presented, where filter gains and covariance matrices require online computing. To reduce online computational cost, a suboptimal DKF (SDKF) is presented, where filter gains and covariance matrices dependent on missing probabilities can be computed offline. When it is unavailable whether a datum is missing or not, a probability-based DKF (PDKF) dependent on missing probabilities is presented. For each DKF algorithm, an optimal Kalman filter gain for measurements of sensor itself and different optimal consensus filter gains for state estimates of its neighbor nodes are designed in the linear unbiased minimum variance (LUMV) sense, respectively. Mean boundedness of covariance matrix of the proposed ODKF is analyzed. Stability and steady-state properties of the proposed SDKF and PDKF are analyzed. Also, the performance of three DKF algorithms is compared. Simulation examples demonstrate effectiveness of the proposed algorithms.
+Keywords: Distributed Kalman filter; Missing data; Multi-sensor system; LUMV; Steady-state property
+
+Sheng He, Diana Pereira, Juan David Perez, Randy L. Gollub, Shawn N. Murphy, Sanjay Prabhu, Rudolph Pienaar, Richard L. Robertson, P. Ellen Grant, Yangming Ou,
+Multi-channel attention-fusion neural network for brain age estimation: Accuracy, generality, and interpretation with 16,705 healthy MRIs across lifespan,
+Medical Image Analysis,
+Volume 72,
+2021,
+102091,
+ISSN 1361-8415,
+https://doi.org/10.1016/j.media.2021.102091.
+(https://www.sciencedirect.com/science/article/pii/S1361841521001377)
+Abstract: Brain age estimated by machine learning from T1-weighted magnetic resonance images (T1w MRIs) can reveal how brain disorders alter brain aging and can help in the early detection of such disorders. A fundamental step is to build an accurate age estimator from healthy brain MRIs. We focus on this step, and propose a framework to improve the accuracy, generality, and interpretation of age estimation in healthy brain MRIs. For accuracy, we used one of the largest sample sizes (N = 16,705). For each subject, our proposed algorithm first explicitly splits the T1w image, which has been commonly treated as a single-channel 3D image in other studies, into two 3D image channels representing contrast and morphometry information. We further proposed a “fusion-with-attention” deep learning convolutional neural network (FiA-Net) to learn how to best fuse the contrast and morphometry image channels. FiA-Net recognizes varying contributions across image channels at different brain anatomy and different feature layers. In contrast, multi-channel fusion does not exist for brain age estimation, and is mostly attention-free in other medical image analysis tasks (e.g., image synthesis, or segmentation), where treating channels equally may not be optimal. For generality, we used lifespan data 0–97 years of age for real-world utility; and we thoroughly tested FiA-Net for multi-site and multi-scanner generality by two phases of cross-validations in discovery and replication data, compared to most other studies with only one phase of cross-validation. For interpretation, we directly measured each artificial neuron’s correlation with the chronological age, compared to other studies looking at the saliency of features where salient features may or may not predict age. Overall, FiA-Net achieved a mean absolute error (MAE) of 3.00 years and Pearson correlation r=0.9840 with known chronological ages in healthy brain MRIs 0–97 years of age, comparing favorably with state-of-the-art algorithms and studies for accuracy and generality across sites and datasets. We also provided interpretations on how different artificial neurons and real neuroanatomy contribute to the age estimation.
+Keywords: Multi-channel fusion; Attention network; Lifespan brain MRI; Age prediction; Deep learning
+
+Yuqiang He, Yinfeng Xia, Yizhen Wang, Baoqun Yin,
+Jointly attention network for crowd counting,
+Neurocomputing,
+Volume 487,
+2022,
+Pages 157-171,
+ISSN 0925-2312,
+https://doi.org/10.1016/j.neucom.2022.02.060.
+(https://www.sciencedirect.com/science/article/pii/S0925231222002235)
+Abstract: Nowadays, crowd counting has shown great practical value in public safety and related fields. Most leading algorithms exploit CNN to generate density maps and have improved the estimation accuracy. However, the counting models still suffer from the challenge of huge scale variations. In order to mitigate this issue, we propose a novel approach named Jointly Attention Network (JANet) for Crowd Counting. It is composed of two major schemes: the Multi-order Scale Attention (MSA) module and the Multi-pooling Relational Channel Attention (MRCA) module. The MSA module explores meaningful high-order statistics and helps the backbone network obtain more discriminative features with rich scale information in an explicit manner. The MRCA module compactly represents the global scope relations and accounts the interdependence among all channel-wise nodes, which is complementary to MSA module. Meanwhile, the Distributed Combinatorial Loss (DCL) is designed to achieve the distributed supervision on intermediate layers at each level. Finally, we conduct extensive studies on multiple crowd counting datasets, the ShanghaiTech, the UCF-QNRF, the JHU-CROWD++, the NWPU-Crowd. The experimental results indicate that our proposed method has achieved superior performance.
+Keywords: Crowd Counting; Attention Mechanism; Computer Vision
+
+Cong Zhang, Jiahu Qin, Heng Li, Yaonan Wang, Shi Wang, Wei Xing Zheng,
+Consensus-based distributed two-target tracking over wireless sensor networks,
+Automatica,
+Volume 146,
+2022,
+110593,
+ISSN 0005-1098,
+https://doi.org/10.1016/j.automatica.2022.110593.
+(https://www.sciencedirect.com/science/article/pii/S0005109822004551)
+Abstract: This paper studies the target tracking problem over wireless sensor networks (WSNs). While most existing works on this problem focus on the single-target case and the few existing two-target tracking methods are based on linear observation models, we pay attention to the two-target tracking over WSNs, considering nonlinear targets’ dynamics and observation models. We divide all the sensors in the WSN into two groups corresponding to the two targets such that sensors in each group only observe one target but collect the information of the other one by communicating with the sensors in the other group. Then, the consensus-based distributed two-target tracking (CDTT) algorithms are proposed, applying the covariance intersection fusion rule to the information form of the extended Kalman filter. With this fusion rule, the consistency of the algorithms is guaranteed and the estimation accuracy is improved. Through analyzing the boundedness of the information matrices and the Lyapunov candidate defined on the estimation errors, we prove that the two-target tracking task can be completed by running the CDTT algorithms under certain conditions. Moreover, we extend the CDTT algorithms to the multi-target case, obtaining the consensus-based distributed multi-target tracking algorithms and showing their performance analysis. Simulation and experimental results are given to illustrate the performance of these tracking algorithms.
+Keywords: Distributed two-target tracking; Nonlinear models; Extended Kalman filter; Covariance intersection fusion rule; Multi-target tracking
+
+Yili Hu, Yongbo Zhao, Sheng Chen, Ben Niu,
+Two-dimensional direction-of-arrival estimation method based on interpolation fitting for airborne conformal MIMO radar in a multipath environment,
+Digital Signal Processing,
+Volume 122,
+2022,
+103374,
+ISSN 1051-2004,
+https://doi.org/10.1016/j.dsp.2021.103374.
+(https://www.sciencedirect.com/science/article/pii/S1051200421004139)
+Abstract: This paper shows a novel two-dimensional direction-of-arrival (2D DOA) estimation method which is based on the interpolation fitting (IF-based) algorithm for airborne conformal MIMO radar with unknown polarization in a multipath environment. Since the backscattered propagation paths from the same target include the direct path (DP) and indirect paths, we can separate the DP signal and indirect path signals from the range bins in signal detection. Therefore, target signals at different range bins can be adopted to measure the 2D DOA, respectively. Each conformal sensor is composed of one electric dipole distributed on the geometric surface of the airborne platform, which requires the 2D DOA estimation is carried out in the case of unknown polarization. Aiming at the problem of 2D DOA estimation with unknown polarization, the IF-MUSIC method is used to measure the 2D DOA through the 2D angle search vector preprocessed by a designed interpolation fitting matrix which can project the 2D angle and 2D polarization state subspace of conformal polarization sensitive array into the 2D angle subspace. To further improve the estimation accuracy, the fusion technology based on the variance minimization criterion is employed, which can obtain the optimal weight coefficients of different path signals. The proposed method needs one channel in each sensor and there is no mutual coupling effect inside the sensor. Finally, numerical experiments verify the high-precision 2D DOA estimation performance.
+Keywords: Airborne conformal MIMO radar; Multipath environment; Unknown polarization; IF-based method; Fusion technology
+
+Khamiss Cheikh, EL Mostapha Boudi, Rabi Rabi, Hamza Mokhliss,
+Multi-component prognostics and maintenance optimization in wind farms using federated learning and hybrid degradation models,
+Journal of Quality in Maintenance Engineering,
+Volume 32, Issue 1,
+2026,
+Pages 291-309,
+ISSN 1355-2511,
+https://doi.org/10.1108/JQME-09-2025-0109.
+(https://www.sciencedirect.com/science/article/pii/S1355251125000274)
+Abstract: 
+Purpose The purpose of this study is to develop a scalable and privacy-preserving predictive maintenance framework for wind farms by addressing the challenges of heterogeneous multi-component degradation. By combining stochastic physics-based models with machine learning techniques under a federated learning (FL) paradigm, the framework aims to provide accurate estimation of remaining useful life (RUL) for critical components while preserving data confidentiality. Furthermore, a multi-objective optimization layer leverages prognostic outputs to minimize maintenance costs and maximize turbine availability, offering an intelligent solution for enhancing reliability and efficiency in modern wind energy infrastructures.
+
+Design/methodology/approach This study proposes an integrated framework for predictive maintenance in wind farms, addressing multi-component degradation through the combination of FL and hybrid degradation models. Under variable wind and load conditions, critical wind turbine components such as gearboxes, bearings and generators exhibit heterogeneous and nonlinear degradation behaviors that challenge conventional maintenance approaches. The proposed framework integrates stochastic physics-based degradation modeling with data-driven learning techniques to enable accurate and interpretable estimation of the RUL at the component level. FL is employed to facilitate decentralized model training while preserving data privacy, allowing turbine-level models to collaboratively improve prognostic performance without the need for centralized data aggregation. Simulation-based evaluation demonstrates that the proposed adaptive framework achieves a reduction in cumulative wear of approximately 35% compared with static maintenance strategies, while increasing the Weibull characteristic life by nearly 49%. In addition, the framework reduces total maintenance cost by about 22%, improves estimation accuracy by lowering the Kalman filter mean absolute error by approximately 44% and increases system availability by more than 140% relative to static policies. These results confirm that the proposed approach provides a scalable, privacy-preserving and cost-efficient solution for predictive maintenance and reliability enhancement in distributed wind farm environments.
+
+Findings The study demonstrates that integrating hybrid degradation models with FL significantly improves the accuracy of RUL estimation for wind turbine components under heterogeneous operating conditions. Simulation results reveal that the proposed framework reduces wear progression, lowers maintenance costs and enhances overall system reliability compared to traditional centralized or periodic strategies. The federated approach ensures data privacy and reduces communication overhead, while the optimization layer effectively balances cost efficiency and turbine availability. These findings highlight the framework’s potential as a scalable, intelligent and privacy-preserving solution for predictive maintenance in modern wind farms.
+
+Research limitations/implications This study is based on simulation experiments and may not fully capture the complexities of real-world wind farm operations, such as unmodeled environmental influences or rare failure modes. The FL framework requires consistent data quality and communication infrastructure across turbines, which may limit applicability in regions with poor connectivity. Future work should involve large-scale field validation, incorporation of more diverse degradation mechanisms and integration with real-time supervisory control systems. Despite these limitations, the framework offers a strong foundation for advancing intelligent, distributed and privacy-preserving predictive maintenance in modern wind energy infrastructures.
+
+Practical implications The proposed framework provides wind farm operators with a scalable tool to optimize maintenance scheduling while reducing downtime and operational costs. By accurately estimating the RUL of critical components such as gearboxes, bearings and generators, operators can shift from fixed-interval maintenance to condition-based strategies, extending component lifespan and improving asset reliability. The FL approach preserves data privacy, enabling collaboration across multiple sites without centralizing sensitive operational data. This enhances trust and data security while supporting widespread adoption, making the framework highly applicable for industrial deployment in modern wind energy infrastructures.
+
+Social implications The adoption of intelligent predictive maintenance in wind farms contributes to greater energy security and sustainability by ensuring higher system reliability and reduced downtime. Improved efficiency in wind energy production supports the global transition toward clean energy, lowering dependence on fossil fuels and reducing greenhouse gas emissions. By preserving data privacy through FL, the framework also fosters trust and collaboration between operators, regulators and stakeholders. Ultimately, this approach strengthens public confidence in renewable energy technologies, promotes green job creation and accelerates the achievement of climate and sustainability goals at both regional and global levels.
+
+Originality/value This study introduces a novel predictive maintenance framework that integrates hybrid degradation models with FL to address the challenges of heterogeneous, multi-component wear in wind farms. Unlike traditional centralized or periodic strategies, the framework enables accurate and interpretable RUL predictions while preserving data privacy and reducing communication costs. The addition of a multi-objective optimization layer ensures cost-efficient and availability-driven maintenance scheduling. This combination of decentralized learning, physics-informed modeling and optimization provides a scalable, intelligent and privacy-preserving solution, offering significant value for advancing maintenance practices in modern renewable energy infrastructures.
+Keywords: Predictive maintenance; Wind farms; Federated learning; Hybrid degradation models; Multi-component prognostics; Remaining useful life; Optimization
+
+Yongze Jin, Guo Xie, Yankai Li, Linyu Shang, Xinhong Hei, Wenjiang Ji, Ning Han, Bo Wang,
+Multi-model train state estimation based on multi-sensor parallel fusion filtering,
+Accident Analysis & Prevention,
+Volume 165,
+2022,
+106506,
+ISSN 0001-4575,
+https://doi.org/10.1016/j.aap.2021.106506.
+(https://www.sciencedirect.com/science/article/pii/S0001457521005376)
+Abstract: Accurately determining a train's state is essential for passenger safety, operation efficiency, and maintenance. However, the actual operation state of a train is composed of a variety of modes and is disturbed by several known or unknown factors, for which an accurate estimator is required. Hence, in this paper, a train multi-mode model considering the actual operation environment is established, and a train state estimation method based on multi-sensor parallel fusion filter is proposed. In the parallel fusion filter, the current mode of train is determined by the proposed sliding window error and voting mechanism, and the global filter are constituted by the local filters, which are fused by linear-weighted summation. The simulation results demonstrate the effectiveness of our method in estimating the train's state. It is worth noting that even if monitoring data are missing or are abnormal, the state estimation accuracy of the proposed technique still meets the requirements of a real system, and the effectiveness and robustness of the method can be verified.
+Keywords: State estimation; Sensor fusion; High-speed train; Gaussian sum filter; Particle filter
+
+Yongchuang Shi, Xiaomin Zhang, Shuyue Yang, Yang Dai, Xuesen Cui, Yumei Wu, Shengmao Zhang, Wei Fan, Haibin Han, Heng Zhang, Fenghua Tang,
+Construction of CPUE standardization model and its simulation testing for chub mackerel (Scomber japonicus) in the Northwest Pacific Ocean,
+Ecological Indicators,
+Volume 155,
+2023,
+111022,
+ISSN 1470-160X,
+https://doi.org/10.1016/j.ecolind.2023.111022.
+(https://www.sciencedirect.com/science/article/pii/S1470160X23011640)
+Abstract: Standardized catch per unit effort (CPUE) data not only yield precise and biologically meaningful abundance indices but also provide crucial insights into the spatio-temporal distribution of fisheries resources, critical for their sustainable utilization and management. In this study, we integrated chub mackerel fishery statistics from the Northwest Pacific Ocean (NPO) and marine remote sensing environmental data, and constructed CPUE standardization models for chub mackerel based on the generalized linear mixed model (GLMM) and spatio-temporal GLMM (Vector Autoregressive Spatio-Temporal, VAST) and evaluated their performance. GLMM is a statistical technique extending GLM with random effects for complex datasets with non-independent observations and correlations or hierarchies. The VAST model is a statistical model for multivariate time series data with observations at different spatial locations, displaying both temporal autocorrelation and spatial dependence. Additionally, influence analysis and simulation testing were employed to quantify the effects of explanatory variables on the differences between nominal CPUE and standardized CPUE, and to assess the estimation accuracy of different models in CPUE standardization, respectively. Finally, the distribution pattern of chub mackerel in the NPO was analyzed by estimating centers of gravity (COGs). The results indicated that: 1) The GLMM model containing all explanatory variables was considered the best model with the smallest conditional Akaike Information Criterion (CAIC), while the VAST model, with only the covariate SST, performed the best. 2) Interactions of year and spatial effects in GLMM and the spatio-temporal variable in VAST, exerted a notable influence on annual standardized CPUE and should be accounted for in the model. 3) Based on simulation testing results, the VAST model exhibited lower model error (root mean square error, RMSE) and model bias, outperforming the GLMM model in CPUE standardization. 4) From 2014 to 2018, chub mackerel exhibited high biomass density widely distributed throughout almost the entire NPO, which shifted to the central-north region from 2019 to 2021. There was no significant northing and easting shift in COGs for the population (P > 0.05). The findings of this research enhance our understanding of the variations in resource abundance indices and spatio-temporal distribution patterns of chub mackerel in the NPO.
+Keywords: Scomber japonicus; CPUE standardization; VAST method; Simulation testing; Northwest Pacific Ocean
+
+Liubing Yin, Shicheng Yan, Meng Li, Weizhe Liu, Shu Zhang, Xinyu Xie, Xiaoxue Wang, Wenting Wang, Shenghua Chang, Fujiang Hou,
+Enhancing soil moisture estimation in alfalfa root-zone using UAV-based multimodal remote sensing and deep learning,
+European Journal of Agronomy,
+Volume 161,
+2024,
+127366,
+ISSN 1161-0301,
+https://doi.org/10.1016/j.eja.2024.127366.
+(https://www.sciencedirect.com/science/article/pii/S1161030124002879)
+Abstract: Accurate estimation of soil moisture content (SMC) is essential for optimizing irrigation schedules and identifying drought-tolerant varieties. The integration of unmanned aerial vehicles (UAVs) with advanced sensors provides a novel method for monitoring SMC with high flexibility, resolution, and performance. This study utilized UAVs to capture RGB, multispectral, and thermal imagery of alfalfa (Medicago sativa L.) at the Linze Grassland Agricultural Experiment Station, Lanzhou University, and to evaluate the potential of fusing multimodal UAV data for SMC estimation in the root zone of densely and uniformly distributed leafy plants, using alfalfa as a case study, within a deep learning framework. Results showed that combining multimodal data—encompassing canopy spectral, structural, thermal, and textural information—significantly improved SMC estimation accuracy. Among the four regression models evaluated—partial least squares (PLSR), support vector machine (SVM), random forest (RF), and deep neural network (DNN)—the DNN model achieved the highest accuracy in overall multimodal data fusion, with a coefficient of determination (R2) of 0.72 and a root mean square error (RMSE) of 4.98%. It demonstrated good predictive performance for both full and deficit irrigation scenarios, with R2 values of 0.74 and 0.75, respectively. The DNN model also provided reliable SMC estimates across the three alfalfa canopy types, with R2 values of 0.72, 0.74, and 0.58, respectively. Moreover, it exhibited superior accuracy under both irrigation regimes and demonstrated strong spatial adaptability, characterized by low spatial dependence and autocorrelation. In conclusion, the DNN model based on UAV-derived multimodal data fusion offers a reliable and robust approach for SMC estimation, providing valuable insights for irrigation management at farmland-scale.
+Keywords: UAV; Soil moisture content; Data fusion; Deep learning; Alfalfa
+
+Han Ma, Changhao Xiong, Shunlin Liang, Zhiliang Zhu, Jinling Song, Yufang Zhang, Tao He,
+Determining the accuracy of the landsat-based land continuous Variable Estimator,
+Science of Remote Sensing,
+Volume 5,
+2022,
+100054,
+ISSN 2666-0172,
+https://doi.org/10.1016/j.srs.2022.100054.
+(https://www.sciencedirect.com/science/article/pii/S2666017222000165)
+Abstract: The inversion framework Land continuous Variable Estimator for Landsat data (LoVE)-Landsat has been recently developed, but the estimation accuracy has not been well determined. LoVE-Landsat is a data-assimilation-based inversion framework capable of estimating a series of daily 30-m spatiotemporal continuous land surface variables from Landsat top-of-atmosphere (TOA) data. This paper presents the comprehensive validation results of a land surface variables estimation conducted through LoVE-Landsat, including the leaf area index (LAI), fraction of absorbed photosynthetically active radiation (FAPAR), surface broadband albedo, incident photosynthetically active radiation (PAR), and incident shortwave radiation (ISR). This validation involved a direct validation using extensive ground measurements and an inter-comparison with existing satellite products. In situ measurements came from a total of 196 sites covering different biome types from seven networks distributed around the world. Among these sites, more than 2000 LAI and FAPAR plot measurements representing the Landsat pixel size were collected from 40 sites of the Bigfoot, VALERI, and ImagineS networks, about 100 LAI and FAPAR reference values at 3-km scale were provided by 52 sites of DIRECT datasets, and nearly 70,000 albedo and ISR and 40,000 PAR tower-based measurements were gathered from 143 sites of Ameriflux, Euroflux, Ozflux, and SURFRAD networks. Results showed that the LoVE-Landsat 30 m LAI estimates were accurate, with R2 = 0.76 and root-mean-square-error (RMSE) = 0.89, and were slightly more accurate than the coarse resolution Global LAnd Surface Satellite (GLASS) LAI product at the kilometer scale (RMSE = 0.75 vs. 0.79). Validation at the 143 flux network sites showed that the daily snow-free LoVE-Landsat 30 m shortwave albedo had an accuracy comparable to the MODIS daily albedo product (RMSE around 0.037) and higher accuracy (RMSE = 0.031) when Landsat had clear-sky observations. Direct validation of ISR and PAR estimation showed high accuracy, with RMSE values of 102.8 and 48.7 W/m2, respectively. Spatial and temporal evaluation at six typical sites also showed that LoVE-Landsat could produce consistent spatially and temporally continuous estimation. Although a more comprehensive validation of all retrievals still needs to be conducted, both the direct validation and product comparison results of the key variables indicate that LoVE-Landsat can estimate a group of spatially and temporally continuous variables from Landsat observations accurately, which demonstrates the strong potential of LoVE-Landsat to generate global 30-m continuous land products.
+Keywords: Validation; Landsat; MODIS; Land continuous variable estimator; GLASS products
+
+Hang Zhang, Zhefeng Gao, Chenran Du, Shansong Bi, Yanyan Fang, Fengling Yun, Sheng Fang, Zhanglong Yu, Yi Cui, Xueling Shen,
+Parameter estimation of three-parameter Weibull probability model based on outlier detection††Electronic supplementary information (ESI) available. See DOI: https://doi.org/10.1039/d2ra05446a,
+RSC Advances,
+Volume 12, Issue 53,
+2022,
+Pages 34154-34164,
+ISSN 2046-2069,
+https://doi.org/10.1039/d2ra05446a.
+(https://www.sciencedirect.com/science/article/pii/S2046206922032107)
+Abstract: ABSTRACT
+The Weibull probability model used in statistical analysis has become more popular in the inconsistency evaluation of used Li-ion batteries due to its flexibility in fitting asymmetrically distributed data. However, despite its better fitting of data with a non-zero minimum, the three-parameter Weibull model is less used because of its complicated calculation. Additionally, the Weibull family is likely to overfit and shows inference from outliers. Although conventional estimation methods for Weibull parameters based on dispersion and symmetry of the overall distribution lead to derivation from the actual data features, there is little research into methods to solve the contradiction between estimation accuracy and proper outlier detection. In this study, a Weibull parameter estimation method was proposed that features simplified computation and eliminates the interference from outliers. The outliers were identified based on the obtained Weibull parameters and excluded from the sample data. The method was implemented for fitting the capacity distribution of Li-ion batteries, which was verified by a chi-square test at a confidence of 95% and the Anderson–Darling test. It showed a higher goodness-of-fit and less error than the results of the maximum likelihood estimated Weibull model as well as the normal distribution. The optimal presetting of column number and peak reference point selection were determined by parameter discussion.
+
+Fengyun Wang, Yimin Zhao, Jiye Zheng, Kangkang Qi, Yangyang Fan, Xulin Yuan, Huaijun Ruan,
+Estimation model of soluble solids content in bagged and non-bagged apple fruits based on spectral data,
+Computers and Electronics in Agriculture,
+Volume 191,
+2021,
+106492,
+ISSN 0168-1699,
+https://doi.org/10.1016/j.compag.2021.106492.
+(https://www.sciencedirect.com/science/article/pii/S0168169921005093)
+Abstract: Response of bagged and non-bagged apple to light is different. Meanwhile, for the same variety, average sugar content of the non-bagged apple is higher than that of the bagged apple. Spectral data have been used to rapidly and quantitatively determine soluble solids content (SSC) of the bagged and non-bagged apples. First, the spectral data were acquired from four circular areas evenly distributed around the equatorial circumference of each apple, which would be used to determine the SSC value. Standard normal variable (SNV) transformation was used to pre-process the spectral data. Second, Monte Carlo cross validation (MCCV) algorithm was employed to reject abnormal samples. Sample set was divided into a training set and a test set by uniform sampling. Third, Characteristic wavelengths were extracted by principal component analysis (PCA) and ant colony optimization (ACO). Finally, regression models between the spectra and SSCs were established by back-propagation neural network (BP-ANN) and partial least squares (PLS). In this study, six non-destructive SSC estimation models were established for the bagged and non-bagged apple fruits, where optimal models were established respectively by comparing estimation accuracy. Results showed that ACO-PLS model achieved the highest SSC estimation accuracy for both bagged and non-bagged apples. The root mean square error (RMSE) and correlation coefficient (R) for the training set of the non-bagged apple fruits were 0.35 °Bx and 0.93, while that for the corresponding test set were 0.32 °Bx and 0.93, respectively. The RMSE and R for the training set of the bagged apple fruits were 0.38 °Bx and 0.94, and that for the corresponding test set were 0.31 °Bx and 0.96, respectively. It indicated the ACO-PLS estimation model is promising for grading interior apple quality because it provides a quick and non-destructive method for measuring the SSC.
+Keywords: Bagged apple fruit; Non-bagged apple fruit; Soluble solids content; Spectral data
+
+Yu Wang, Yuliang Bai, Xiaogang Wang, Yongzhi Shan, Yongtao Shui, Naigang Cui, Yu Li,
+Event-based distributed bias compensation pseudomeasurement information filter for 3D bearing-only target tracking,
+Aerospace Science and Technology,
+Volume 117,
+2021,
+106956,
+ISSN 1270-9638,
+https://doi.org/10.1016/j.ast.2021.106956.
+(https://www.sciencedirect.com/science/article/pii/S1270963821004661)
+Abstract: This paper investigates the distributed 3D bearing-only target tracking problem in UAV network. Because of the limited computation capability and constrained power supply of UAV, traditional time-triggered nonlinear filters would inevitably cause serious network congestions. Thus, we proposed an efficient yet effective algorithm named event-based distributed pseudomeasurement information filter (EB-PMIF) by combining the deterministic Send-on-Delta triggering event-based mechanism and pseudomeasurement information filter in order to reduce the computation load and communication requirements. Since the correlated pseudomeasurement matrix and pseudomeasurement noise in EB-PMIF cause bias estimation, we analyzed the root cause of the bias and proposed a bias compensation filter named event-based distributed bias compensation pseudomeasurement information filter (EB-PMIF-BC) to eliminate the bias and improve the estimation accuracy. The proposed EB-PMIF and EB-PMIF-BC are demonstrated with an illustrative 3D bearing-only target tracking example. Simulation results verify the efficiency and effectiveness of the proposed methods.
+Keywords: Target tracking; Bearing-only measurements; Distributed state estimation; Pseudomeasurement information filter; UAV network
+
+Weiwei Sun, Daosheng Chen, Zhouyuan Li, Saiqiang Li, Siying Cheng, Xiaomeng Niu, Yimeng Cai, Zhenghua Shi, Chaoyang Wu, Gang Yang, Xiaodong Yang,
+Monitoring wetland plant diversity from space: Progress and perspective,
+International Journal of Applied Earth Observation and Geoinformation,
+Volume 130,
+2024,
+103943,
+ISSN 1569-8432,
+https://doi.org/10.1016/j.jag.2024.103943.
+(https://www.sciencedirect.com/science/article/pii/S1569843224002978)
+Abstract: Wetlands are the one of ecosystems with the highest biodiversity, ecological service functions and carbon storage. Affected by the synergistic impacts of human activities and climate change, the global wetland area has decreased by 35 % since 1970, with far-reaching implications on biodiversity loss. Compared with manual ground investigations, remote sensing is considered to be the most promising method for monitoring wetland biodiversity change in order to formulate the effective conservation strategies due to its characteristics of non-contact detection, low cost and timely. Here we used bibliometric method to analyze the study sites, methods, conclusions and shortcomings of published papers globally over the past 60 years for wetland biodiversity monitoring. We show that global distribution of wetlands monitoring was uneven, mostly concentrated in the United States, China and Northern Europe. Current researches mainly focused on coastal, marsh and estuarine wetlands, while other wetland (e.g., lake wetlands, riparian wetlands, artificial peatlands and high-altitude and high-latitude peatlands) monitoring were still lacking. Overall, 20 remote sensing platforms and sensors were used, and the near infrared shortwave length (780 ∼ 1100 nm) was the most reliable and sensitive spectral region. Among various estimation methods, the accuracy of nonlinear, multi-independent variables, and hyperspectral remote sensing models were generally higher than those of linear, single-factor and multispectral models, respectively. The estimation accuracy was affected by both ground sampling time and plant phenology. Most studies focused on the taxonomic and within-habitat diversity (α-diversity) of single-layer communities (grassland), while few paid attentions to the functional and phylogenetic diversity of inter-habitat (β-diversity) and region (γ-diversity) in the multi-layer communities (forest and shrubland), and biodiversity-ecosystem functioning (BEF) relationships. We suggest that prospective studies should strengthen wetland plant diversity monitoring globally. The multi-dimensional spectral data are mined and fused to provide new monitoring models with high accuracy. The monitoring should focus on the scale effects (α, β and γ), BEF relationships, and the plant diversity change with environmental gradients.
+Keywords: Spectral diversity; Near infrared short wave; Spectral variation hypothesis; Hyperspectral and multispectral images; Taxonomic diversity; Diversity maintenance
+
+Chen Wei, Jagadeeshwar L. Tabjula, Jyotsna Sharma, Yuanhang Chen,
+The Modeling of Two-way Coupled Transient Multiphase Flow and Heat Transfer during Gas Influx Management using Fiber Optic Distributed Temperature Sensing Measurements,
+International Journal of Heat and Mass Transfer,
+Volume 214,
+2023,
+124447,
+ISSN 0017-9310,
+https://doi.org/10.1016/j.ijheatmasstransfer.2023.124447.
+(https://www.sciencedirect.com/science/article/pii/S0017931023005926)
+Abstract: Effective management of gas influxes during drilling for either oil-gas or geothermal wells is crucial for ensuring operational safety and minimizing non-productive times, especially for high-pressure, high-temperature (HPHT) situations. In recent years, there has been a growing demand for comprehensive modeling techniques that can accurately predict gas influx behaviors during Managed Pressure Drilling (MPD). However, many existing approaches have neglected the heat transfer processes between wellbore fluids and the surrounding formation during gas influx management, which can significantly impact the estimation accuracy. To address this issue, this paper presents an advanced transient multiphase flow and heat transfer modeling framework that integrates the solution of the energy conservation equation with the multiphase mass and momentum equations using a two-way coupled approach. A set of full-scale experimental data, including fiber-optic-based Distributed Temperature Sensing (DTS) measurements, were used to perform thorough validation and verifications of the developed modeling framework. Multiple existing heat convection correlations were benchmarked against the DTS measurements to determine the best match. The data from multi-depth downhole temperature sensors and Distributed Acoustic Sensing (DAS) were also compared to the results from numerical simulations. The estimation results of the wellbore fluids temperature profiles showed good agreement with the DTS data for both transient single-phase flow cases and gas influx management scenarios. A comparative analysis revealed that the selection of convective heat transfer correlations could significantly affect the simulation accuracy of fluid temperature distributions and gas influx behaviors. The benchmarking and optimized selection of convection correlations help to improve the performance of transient heat-transfer modeling. In addition, the two-way coupled approach shows improved accuracy compared to the decoupled methods, particularly for HPHT situations and more transient processes.
+
+Yifang Shi, Alfonso Farina, Taek Lyul Song, Dongliang Peng, Yunfei Guo,
+Distributed fusion in harsh environments using multiple bearings-only sensors with out-of-sequence-refined measurements,
+Aerospace Science and Technology,
+Volume 117,
+2021,
+106950,
+ISSN 1270-9638,
+https://doi.org/10.1016/j.ast.2021.106950.
+(https://www.sciencedirect.com/science/article/pii/S1270963821004600)
+Abstract: This paper investigates a novel distributed fusion system for target tracking in three dimensional surveillance using multiple asynchronous BO sensors by simultaneously addressing the problems of target mis-detection and clutter disturbance as well as the out-of-sequence (OOS) information fusion. The proposed distributed fusion architecture consists of the local tracking and distributed fusion, wherein, the refined BO measurements output from the local tracking in each BO sensor are transmitted to the fusion center for subsequent distributed fusion. In the local tracking, instead of kinematic state, the target pseudo state is defined and tracked by operating the proposed pseudo state-integrated probabilistic data association (PS-IPDA) algorithm with an approximately linear pseudo state evolution model, resulting in greatly refined BO sensor measurements. In the fusion center, the sequential asynchronous IPDA-general one-step retrodiction update (SAIPDA-GORU) algorithm is proposed to effectively fuse the transmitted origin-unknown OOS refined measurements (OOSRMs) with the central tracks. The SAIPDA-GORU propagates the central track hybrid state to the OOS time by deploying a general one-step retrodiction technique, and mathematically formulates the OOSRMs-to-retrodicted central track association probabilities utilized to facilitate the fusing of currently filtered central track with OOSRMs. Numerical results show that the proposed PS-IPDA algorithm reduces the errors of target bearings measurement by around a half and eliminates more than 60% of the clutter measurements contained in raw detections, saving significant communication bandwidth between local sensors and fusion center. Furthermore, the proposed SAIPDA-GORU method tangibly improves the estimation accuracy and false track discrimination over the existing discarding method, with the potential to be implemented in real-time.
+Keywords: Distributed fusion; Asynchronous bearings-only sensors; Target mis-detection; Clutter disturbance; Out-of-sequence refined measurements
+
+Muhammad Sarfraz Khan, Jaehwan Jeong, Minha Choi,
+An improved remote sensing based approach for predicting actual Evapotranspiration by integrating LiDAR,
+Advances in Space Research,
+Volume 68, Issue 4,
+2021,
+Pages 1732-1753,
+ISSN 0273-1177,
+https://doi.org/10.1016/j.asr.2021.04.017.
+(https://www.sciencedirect.com/science/article/pii/S0273117721003021)
+Abstract: Spatially distributed information of actual Evapotranspiration (ET) is essentially required for various applications in agriculture, as well as studies related to water balance. An Energy Balance model that uses optical and thermal remote sensing datasets is appropriate for the spatially distributed estimation of ET, which is primarily controlled by local environmental conditions. In this study, we use the Surface Energy Balance System (SEBS), which is an Energy Balance model, to estimate an improved actual ET, by integrating canopy height information obtained from ICESat/GLAS, the first space-borne LiDAR satellite. Our model estimates latent heat flux (LE) as a residual of energy balance, while sensible heat flux (H) is estimated based on Monin–Obukhov similarity theory. The spatial variability of H and LE estimated from Landsat TM/ETM+ images were compared with eddy covariance (EC) based in situ flux tower observations, in order to document the SEBS model uncertainties in three forest sites in the East and Southeast Asian ecosystem. We identified that canopy height (hc) is one of the critical parameters that can induce uncertainties in SEBS model estimations. Therefore, hc obtained from LiDAR was introduced in parameterization of the roughness length for momentum transfer (z0m). In situ based hc obtained from flux tower stations, and the normalized difference vegetation index based formulation of hc proposed by Su (2001), were also introduced in the SEBS z0m parameterization. Root mean square error of LiDAR integrated SEBS (SEBSLiDar) for estimated H values reduced by (20, 45, and 23)% compared to Landsat integrated SEBS (SEBSLandsat), and (18, 7, and 9)% compared to In situ integrated SEBS (SEBSInsitu) at the three selected forest sites (SMC, QYZ, and SMF), respectively, while the mean coefficient of determination values for the estimated LE improved by (9.09 and 5.88)% compared to SEBSLandsat and SEBSInsitu, respectively, with reference to ground-based flux tower observations. Our analysis reveals that LiDAR-based parameterization of z0m can significantly increase the accuracy of estimated roughness lengths within an ET model, which can therefore improve the accuracy of the estimated turbulent heat fluxes. SEBSLiDAR was further evaluated for the spatially distributed mapping of actual ET. We have observed that ET estimated by SEBSLandsat overestimated in forest sites compared to EC observations; however, LiDAR-integrated SEBS marginally improved the accuracy of ET, thereby leading to an improvement in the mean correlation value of 0.87 and mean normalized standard deviation value of 0.93 approaching unity based on Taylor diagram, which more closely approximates the actual ground-based measurements. The proposed methodology overcomes the current limitation in the energy balance models in estimating roughness lengths, by providing accurate formulation of hc by specifically incorporating LiDAR measurements in areas of tall vegetation canopies. The operational improvement in roughness lengths by next-generation SEBSLiDAR model provides an opportunity to improve the estimation accuracy of water and energy fluxes, specifically ET. Overall, our proposed SEBSLiDAR model provides a benchmark that is useful to policy makers and water resource managers in devising a plan for sustainable use of water resources in the East Asian region, as well as other similar ecosystems.
+Keywords: Surface Energy Balance System; Roughness length; Canopy height; Landsat; Eddy covariance; Flux tower
+
+Houxiang Wang, Jiaqing Chen, Zihao Yuan, Yangxin Huang, Fuchun Lin,
+A novel method for sparse dynamic functional connectivity analysis from resting-state fMRI,
+Journal of Neuroscience Methods,
+Volume 411,
+2024,
+110275,
+ISSN 0165-0270,
+https://doi.org/10.1016/j.jneumeth.2024.110275.
+(https://www.sciencedirect.com/science/article/pii/S0165027024002206)
+Abstract: Background:
+There is growing interest in understanding the dynamic functional connectivity (DFC) between distributed brain regions. However, it remains challenging to reliably estimate the temporal dynamics from resting-state functional magnetic resonance imaging (rs-fMRI) due to the limitations of current methods.
+New methods:
+We propose a new model called HDP-HSMM-BPCA for sparse DFC analysis of high-dimensional rs-fMRI data, which is a temporal extension of probabilistic principal component analysis using Bayesian nonparametric hidden semi-Markov model (HSMM). Specifically, we utilize a hierarchical Dirichlet process (HDP) prior to remove the parametric assumption of the HMM framework, overcoming the limitations of the standard HMM. An attractive superiority is its ability to automatically infer the state-specific latent space dimensionality within the Bayesian formulation.
+Results:
+The experiment results of synthetic data show that our model outperforms the competitive models with relatively higher estimation accuracy. In addition, the proposed framework is applied to real rs-fMRI data to explore sparse DFC patterns. The findings indicate that there is a time-varying underlying structure and sparse DFC patterns in high-dimensional rs-fMRI data.
+Comparison with existing methods:
+Compared with the existing DFC approaches based on HMM, our method overcomes the limitations of standard HMM. The observation model of HDP-HSMM-BPCA can discover the underlying temporal structure of rs-fMRI data. Furthermore, the relevant sparse DFC construction algorithm provides a scheme for estimating sparse DFC.
+Conclusion:
+We describe a new computational framework for sparse DFC analysis to discover the underlying temporal structure of rs-fMRI data, which will facilitate the study of brain functional connectivity.
+Keywords: Dynamic functional connectivity; Hidden semi-Markov model; Bayesian methods; Resting-state fMRI; Sparsity
+
+Yili Hu, Yongbo Zhao, Sheng Chen, Ben Niu,
+Direction-of-arrival estimation for circular partial coprime array via nuclear norm optimization model after coprime interpolation,
+Digital Signal Processing,
+Volume 128,
+2022,
+103611,
+ISSN 1051-2004,
+https://doi.org/10.1016/j.dsp.2022.103611.
+(https://www.sciencedirect.com/science/article/pii/S1051200422002287)
+Abstract: This paper introduces a special nonlinear generalized coprime array, namely circular partial coprime array (CPCA). The antennas of CPCA are distributed on a circle, but after the antenna positions of CPCA are orthogonally projected to a certain baseline, the antenna spacing satisfies the coprime spacing characteristic of linear coprime array (LCA). Because the CPCA signal cannot be equivalent to the virtual difference coarray signal of LCA after vectoring the covariance matrix of incoming signals, the existing direction-of-arrival (DOA) estimation ideas of LCA model will be invalid in CPCA model. To make full use of the coprime information of CPCA model, the coprime interpolation method which can transform the steering manifolds of CPCA into the steering manifolds of expected LCA (ELCA) will be proposed. To alleviate the negative impact of interpolation error caused by coprime interpolation method on DOA estimation accuracy of CPCA model, a sparse Hermitian Toeplitz matrix (HTM) related to the spatial smoothed matrix will be recovered by the nuclear norm optimization model, where recovering the sparse part of HTM is equivalent to fitting the virtual hole data. Therefore, the recovered HTM can improve the virtual degree of freedom (DOF) of ELCA, and the high-precise DOA estimation can be obtained by combining the recovered HTM and MUSIC spectrum. In addition, the influence of inevitable interpolation error on the CPCA signal model is quantitatively analysed. Finally, simulation experiments verify the effectiveness and compatibility of the coprime interpolation method, and show the estimation performance advantages of the proposed method in CPCA model.
+Keywords: Circular partial coprime array; Coprime interpolation method; Nuclear norm optimization; DOA estimation
+
+Heng Wang, Pengfei Gong, Min Li,
+Consensus-based time synchronization via sequential least squares for strongly rooted wireless sensor networks with random delays,
+Automatica,
+Volume 136,
+2022,
+110045,
+ISSN 0005-1098,
+https://doi.org/10.1016/j.automatica.2021.110045.
+(https://www.sciencedirect.com/science/article/pii/S0005109821005732)
+Abstract: Consensus-based time synchronization, which is built on multi-agent consensus technique, becomes an important synchronization strategy to achieve accurate time synchronization for wireless sensor networks in a fully distributed way. In practical network scenarios, random communication delays are inevitable and have a significant influence on the information exchange procedure. Without dealing with the delays, many synchronization algorithms based on consensus will diverge and the nodes in the network will fail to synchronize with each other. A feasible approach addressing this problem is to design powerful and effective relative skew estimator to suppress the influence caused by delays. In this paper, we propose a sequential least squares algorithm to estimate the skew under delays, which improves the estimation accuracy while reducing the memory requirement. Based on the estimation algorithm and considering the case of the varying skews, we also devise an improved estimation scheme by incorporating a forgetting factor so as to track the skew evolution. By applying the proposed estimation method to average consensus protocol, each node can achieve accurate synchronization in the presence of delays. We theoretically prove the convergence of the whole scheme by using Lyapunov theory and considering strongly rooted topology condition, and provide simulations to show that our scheme outperforms existing consensus-based synchronization schemes under random delays.
+Keywords: Time synchronization; Consensus; Sensor networks; Estimation theory
+
+Yan Zhao, Shengyin Shen, Henry X. Liu,
+A hidden Markov model for the estimation of correlated queues in probe vehicle environments,
+Transportation Research Part C: Emerging Technologies,
+Volume 128,
+2021,
+103128,
+ISSN 0968-090X,
+https://doi.org/10.1016/j.trc.2021.103128.
+(https://www.sciencedirect.com/science/article/pii/S0968090X21001479)
+Abstract: Queue length estimation is critical for traffic signal control and performance measures. With the development of connected vehicle technologies and the popularization of ride-hailing services, probe vehicle data are now being collected on a large scale. Some studies have shown that queue lengths can be estimated using only probe vehicle data. The relevant literature usually assumes the queue lengths in different traffic signal cycles are independent and identically distributed or treats the queues independently. However, in the real world, the queue lengths in different cycles might be correlated. For instance, when there exists an overflow queue, the queue length in the following cycle is correlated with the queue length in the previous cycle. In fact, the correlation of different cycles can provide additional information and thus improve the queue length estimation accuracy. In this paper, we model such queueing processes in probe vehicle environments using a hidden Markov model (HMM), where the queue length in each cycle is a hidden state, and the observed pattern of probe vehicles is an observation. Based on the HMM, we propose two novel cycle-by-cycle queue length estimation methods. In the case where the parameters of the HMM are unknown, we also provide an algorithm that can estimate the parameters from historical probe vehicle data. Validation results show that the proposed cycle-by-cycle queue length estimation methods outperform the existing methods, and the parameter learning algorithm can estimate the parameters adequately.
+Keywords: Probe vehicle; Queue length estimation; Hidden Markov model; Maximum likelihood estimation
+
+Zhaoliang Zeng, Ke Gui, Zemin Wang, Ming Luo, Hong Geng, Erjia Ge, Jiachun An, Xiangyu Song, Guicai Ning, Shixian Zhai, Haizhi Liu,
+Estimating hourly surface PM2.5 concentrations across China from high-density meteorological observations by machine learning,
+Atmospheric Research,
+Volume 254,
+2021,
+105516,
+ISSN 0169-8095,
+https://doi.org/10.1016/j.atmosres.2021.105516.
+(https://www.sciencedirect.com/science/article/pii/S0169809521000685)
+Abstract: The spatial-temporal variations of the ground-based and satellite-derived PM2.5 are crucial for studying air quality, human health, and climate change. However, the existing ground-based PM2.5 monitoring network has sparsely-distributed sites and satellite cannot give 24-h PM2.5, which make it difficult to grasp the spatial and sub-daily variation characteristics of PM2.5. This study aims to fill that gap by establishing a virtual network of hourly PM2.5 concentration using the LightGBM model, based on the high-density ground meteorological observations at ~2400 sites across China. The virtual network shows a desirable performance of hourly PM2.5 estimation across China, with R2 of 0.86, root-mean-square error values of 14.99 μg/m3, and mean absolute error of 9.48 μg/m3 (the results of Cross-Validation). It also exhibits high spatial-temporal consistencies with the observed PM2.5. Spatially, the heaviest PM2.5 pollution is mainly distributed in eastern China (especially the Beijing-Tianjin-Hebei, the Yangtze and Pearl river deltas, and the Sichuan-Chongqing areas). Temporarily, PM2.5 exhibits remarkable seasonal and diurnal changes characterized by higher concentration in winter and nighttime and lower in summer and daytime. Meanwhile, we found that visibility can be used as the primary predictor in the machine learning model to enhance the accuracy of estimated PM2.5. The established virtual hourly PM2.5 network (~2400 stations) provides a more intuitive and detailed PM2.5 data for us to understand the diurnal variation of PM2.5 and monitor inter-regional transport of haze over China. It thus is of benefit to the study of air pollution control and related diseases.
+Keywords: Hourly PM2.5 virtual network; LightGBM; High-density meteorological observations; High temporal resolution; Machine learning

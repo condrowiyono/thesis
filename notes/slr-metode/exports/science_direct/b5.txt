@@ -1,0 +1,40 @@
+Magne Jørgensen, Torleif Halkjelsvik, Knut Liestøl,
+When should we (not) use the mean magnitude of relative error (MMRE) as an error measure in software development effort estimation?,
+Information and Software Technology,
+Volume 143,
+2022,
+106784,
+ISSN 0950-5849,
+https://doi.org/10.1016/j.infsof.2021.106784.
+(https://www.sciencedirect.com/science/article/pii/S0950584921002263)
+Abstract: Context
+The mean magnitude of relative error (MMRE) is an error measure frequently used to evaluate and compare the estimation performance of prediction models and software professionals.
+Objective
+This paper examines conditions for proper use of MMRE in effort estimation contexts.
+Method
+We apply research on scoring functions to identify the type of estimates that minimizes the expected value of the MMRE.
+Results
+We show that the MMRE is a proper error measure for estimates of the most likely (mode) effort, but not for estimates of the median or mean effort, provided that the effort usage is approximately log-normally distributed, which we argue is a reasonable assumption in many software development contexts. The relevance of the findings is demonstrated on real-world software development data.
+Conclusion
+MMRE is not a proper measure of the accuracy of estimates of the median or mean effort, but may be used for the accuracy evaluation of estimates of most likely effort.
+
+Magne Jørgensen,
+Improved measurement of software development effort estimation bias,
+Information and Software Technology,
+Volume 157,
+2023,
+107157,
+ISSN 0950-5849,
+https://doi.org/10.1016/j.infsof.2023.107157.
+(https://www.sciencedirect.com/science/article/pii/S0950584923000113)
+Abstract: Context
+While prior software development effort estimation research has examined the properties of estimation error measures, there has not been much research on the properties of measures of estimation bias.
+Objectives
+Improved measurement of software development effort estimation bias.
+Methods
+Analysis of the extent to which measures of estimation bias meet the criterion that perfect estimates should result in zero bias.
+Results
+Recommendations for measurement of estimation bias for estimates of the mean, median, and mode software development effort. The results include the recommendation to avoid a commonly used measure of effort estimation bias.
+Conclusion
+Proper evaluation of estimation bias requires knowledge about the type of estimates evaluated, together with the selection of a measure of estimation bias that gives zero bias for perfect estimates of that type.
+Keywords: Effort estimation; Bias; Measurement

@@ -1,0 +1,170 @@
+# reviewer=AI model=claude-sonnet guide_version=2 date=2026-11-02
+# stage=title_abstract batch=part4/4
+id,decision,code,reason
+sartini2024conceptu,exclude,E3,Conceptual cost of turbomachinery products at ASME mechanical engineering congress; not software.
+gardia2025comprehe,exclude,E2,Proposes neural network plus optimizer for software cost on PROMISE data; accuracy-only prediction.
+shivam2021four,exclude,I3,Software defect prediction; no estimate-versus-actual or overrun analysis.
+ahmed2024hybrid,unsure,I3-A,"GSD cost drivers added to COCOMO II-ANN, vetted by experts; mainly accuracy benchmark on NASA93, GSD link thin."
+le2021method,exclude,E2,ANFIS-based effort estimation method; accuracy comparison only.
+mohit2025novel,exclude,E2,CatBoost regressor for Scrum effort estimation; prediction accuracy only.
+saxena2024practica,exclude,E2,Stochastic/fuzzy cost model with regression for ERP projects; no explanation of estimate-actual gap.
+zhou2026self,exclude,E3,Resolver-to-digital converter calibration; power electronics.
+h2022study,unsure,I3-B,"OSS maintenance effort estimation with Earned Value Management, mentions time zones; planned versus actual unclear."
+ou2026unified,exclude,E3,Condition monitoring of power electronic converters.
+yang2021comparis,exclude,E3,Rainfall interpolation methods; atmospheric science.
+rai2021hybrid,exclude,E2,Hybrid COCOMO/SVR effort prediction model using team size; accuracy-based.
+vinco2021modular,exclude,E3,Mobile robot observers; control engineering.
+suresh2022pragmati,exclude,E2,Gradient boosting regressor for effort estimation; accuracy-only.
+ozturk2022tuned,exclude,E2,Feed-forward deep network for effort estimation; outperforms comparison algorithms on accuracy.
+m2024driven,exclude,E3,"Cross-industry survey (construction, energy, health, IT) on AI analytics for overrun forecasting; not software-specific, non-IS venue."
+andika2026analisis,exclude,E3,Contract change orders in road construction.
+sun2024accelera,exclude,E3,Vehicle slip regulation control.
+s2025adaptive,exclude,E3,Battery state-of-charge estimation in power converters.
+ritu2026advanced,exclude,E2,Ensemble ML fusion for effort estimation evaluated on benchmark datasets by accuracy.
+ahmed2026driven,exclude,E2,AI framework with regressors on Git signals; judged by MAE/RMSE.
+nahar2025analysis,unsure,I3-B,"Analyses agile estimation practice and ML story-point regression; no clear error or overrun data, practice-survey edge case."
+chopra2025efficien,exclude,E2,CoRXGB deep model for Scrum story point effort; accuracy-only.
+wasiur2021ensemble,exclude,E2,Ensemble of hybrid search algorithms for effort prediction; accuracy-only.
+xia2022intellig,exclude,E3,Deep space radio ranging signal estimation.
+najm2022enhanced,exclude,E2,SVR-RBF with immune network for agile cost estimation; prediction comparison.
+rian2022analisis,exclude,E3,Cost overrun factors in building construction in Pekanbaru.
+meharunnisa2023analysis,exclude,E2,"ML techniques on ISBSG, NASA93 and similar datasets; accuracy comparison."
+pudi2024applicat,exclude,E3,Hardware synthesis library for matrix multiplication.
+stepanovsky2024applicat,exclude,E3,Age-at-death estimation from 3D scans; forensic.
+ankita2022artifici,exclude,E3,ANN cost estimation for building projects.
+opejin2024assessin,exclude,E3,Air quality exposure estimate bias; environmental science.
+mishra2026automate,exclude,E3,Rooftop solar potential from satellite images.
+manchala2023bafs,exclude,E2,Feature-selection plus regression to estimate effort; accuracy-only.
+m2023balancin,exclude,E3,Multilevel converter capacitor voltage balancing.
+pei2023bias,exclude,E3,Multistatic localization signal processing.
+maxwell2024business,exclude,E3,Government business-process analytics framework; not software estimation.
+han2024crsp,exclude,E2,CRSP story point estimation model from task text; prediction accuracy only.
+alwesabi2025capacita,exclude,E3,Capacitor health estimation in power converters.
+najm2022cluster,exclude,E2,Cluster-based fuzzy regression trees compared with other SDCP methods on datasets.
+sharma2025combined,exclude,E2,"Combined ML framework for effort estimation, comparative analysis of accuracy."
+goyal2022comparat,exclude,E2,Compares ML techniques for effort estimation on PROMISE data using accuracy measures.
+jaime2026comparat,exclude,E2,Benchmark of eleven regressors on a COCOMO-like dataset; accuracy only.
+villalobosar2021comparat,exclude,E2,Random search hyper-parameter tuning for effort estimation on PROMISE datasets.
+wang2021comparis,exclude,E3,VO2max estimation in drug addicts; physiology.
+o2025construc,exclude,E2,Builds prediction-ready GitHub dataset for ML effort estimation; no gap analysis.
+zhou2026copas,exclude,E3,Publication bias method for medical meta-analysis.
+f2024cost,exclude,E3,Petroleum project cost proxy models.
+alhazzaa2026cumulati,exclude,E2,Regression on cumulative change-request effort to predict future effort; forecasting method.
+ma2023dynamic,exclude,E3,Offshore fish farm and wind turbine mooring analysis.
+bulkrock2025data,exclude,E2,"ML regression for IT project estimation review/application; prediction, no gap analysis."
+kenney2023decentra,exclude,E3,Clock drift estimation in radar sensor networks.
+ma2024design,exclude,E3,Offshore fish cage and wind turbine design.
+wakudekar2023design,exclude,E2,Novel model versus regression tree for effort estimation; accuracy-based.
+andric2024determin,exclude,E3,Cost overruns in South Asian infrastructure projects.
+y2022developm,exclude,E3,Vancomycin dosing software; clinical pharmacology.
+bagheri2025differen,exclude,E3,Multilevel converter sensor reduction.
+r2026digital,exclude,I3,Digital twin for failure propagation in software ecosystems; not estimation.
+stankovic2021distribu,exclude,E3,Multi-agent temporal-difference learning algorithms; control theory.
+m2026distribu,exclude,E3,Distributed state estimation over sensor networks.
+ding2026dycito,exclude,I3,Class integration test order via reinforcement learning (IEEE TSE); not estimation error.
+wang2025emibd9,exclude,E3,Genetics software for IBD coefficients.
+robert2025economic,exclude,E3,Economic factors and infrastructure project success in construction firms.
+quan2022effects,exclude,E3,Communication problems in Malaysian construction.
+najm2023efficien,exclude,E2,"SHAP explanation of SVR effort model; explains model, not estimate-actual gap."
+camilo2023effort,exclude,E5,"Systematic mapping study of agile effort estimation; secondary study, snowballing seed."
+rasheed2026effort,exclude,E2,Ensemble ML for Scrum story point estimation; prediction accuracy only.
+lin2026enabling,exclude,E3,Satellite communication channel estimation.
+miranda2024enhancin,exclude,I3,ChatGPT-4 evaluating student contributions in planning poker education; no error or overrun data.
+turukmane2026enhancin,exclude,E2,COCOMO II plus agile hybrid model judged by MMRE and PRED(25).
+vifert2025enhancin,exclude,E2,ML and deep learning effort prediction models; accuracy-only.
+malik2025enhancin,exclude,E2,ML regression models for effort estimation on historical project data; accuracy performance analysis.
+rostami2025enhancin,exclude,E3,DC microgrid cyber attack resilience.
+debanjan2026ensemble,exclude,E2,Ensemble neural framework for early cost estimation; prediction accuracy.
+kranzler2023estimati,exclude,E3,Video decoder energy estimation; hardware.
+albaijan2024estimati,exclude,E3,Concrete fracture energy estimation.
+jian2024estimati,exclude,E3,Sow backfat thickness estimation; agriculture.
+feng2021estimati,exclude,E3,Vehicle state estimation with Kalman filter.
+sota2024evaluati,exclude,E3,Benchmark dose methods in toxicology.
+bajusova2026evaluati,exclude,E2,Fitness function for SOMA-calibrated COCOMO effort estimation; benchmark against quantile regression.
+anil2022evolutio,exclude,E5,Text-mining review of five decades of effort estimation literature; secondary study.
+lee2026explaina,exclude,E3,Construction cost overrun prediction with synthetic data.
+hassanali2025explorin,exclude,E2,Stacking ensembles for effort estimation on ISBSG; accuracy comparison.
+wu2025sketch,exclude,E3,Heavy flow detection in software-defined networking; networking.
+smithson2024flexible,exclude,E3,Statistical distribution family.
+c2024frequenc,exclude,E3,Proton magnetometer frequency estimation.
+lin2025fuzzy,exclude,E3,Wind turbine pitch control.
+sukran2021genetik,exclude,I1,Turkish-language title and venue (feature selection for software cost estimation); also accuracy-only (E2).
+basgalupp2025grammar,exclude,E2,Grammar-based evolutionary algorithms compared with ML on effort datasets; accuracy-only.
+oksana2026process,exclude,E3,HR digitalization economics in Ukrainian companies.
+mugnai2023high,exclude,E3,Landslide monitoring with UAS photogrammetry.
+zhang2025hybrid,exclude,I3,Warm-up iteration optimization in Java microbenchmarking; not estimation.
+herath2026industry,exclude,E3,Construction cost estimation readiness in Sri Lanka.
+b2024impact,exclude,E3,Utility relocation impact on road construction.
+vu2023implemen,exclude,E3,RFI source localization with particle filter.
+arbain2025improvin,exclude,E2,MissForest imputation to improve effort estimation accuracy; data-quality prediction method.
+pundir2025improvin,exclude,E3,Capital cost correlations for compressors; chemical engineering.
+ho2021incorpor,exclude,E3,Flood waste estimation.
+ono2021influenc,exclude,E2,"Outlier influence on effort estimation accuracy via simulation on datasets; prediction accuracy, not gap explanation."
+oluwabunmi2025integrat,exclude,E3,"Risk management and financial analysis across construction, energy and IT; general project management."
+shoker2026interpre,exclude,E3,Highway construction cost estimation.
+naofumi2024investig,exclude,I3,Project management principles versus business skills in Japanese software; overrun only background.
+tingfang2023limbare,exclude,E3,Ophthalmic statistics method; bioRxiv.
+luna2026latent,exclude,E3,Latent variable statistics for psychology.
+nhithao2024leveragi,exclude,I1,arXiv preprint on AI effort estimation framework and review; not peer-reviewed.
+k2021local,exclude,E3,Multi-sensor fusion state estimation.
+manuguerra2023machine,exclude,E3,Parametric manufacturing cost estimation.
+s2026machine,exclude,E2,ML software cost estimation on public datasets; accuracy-only.
+catana2026machine,exclude,E2,Task-level effort prediction on a simulated dataset of 500 tasks; predictor evaluation only.
+meridji2025maintena,exclude,E2,"ISBSG enhancement effort factors by ANOVA for prediction; relates features to effort, not estimate-actual gap."
+abdallah2025measurem,exclude,E2,COSMIC sizing with ML to predict web analytics effort; prediction.
+valdessouto2024merging,exclude,E2,Kruskal-Wallis to merge datasets for estimation regression models; prediction modelling.
+sen2026microtor,exclude,E3,Diffusion MRI model fitting software.
+shkarlet2021modeling,exclude,I3,Information security management model for distributed project teams; overrun only mentioned as motivation.
+mohsin2025modellin,exclude,E2,ANN and ANFIS effort models on NASA datasets; accuracy-only.
+puccio2025moving,exclude,E3,Grapevine flower count and yield prediction.
+de2026mutual,exclude,E2,InfoMIMIC data enrichment improving RMSE/MAE of effort predictors.
+narendra2022neural,exclude,I3,Angular component library and GraphQL API security; not estimation.
+yokogawa2024accuracy,exclude,E2,Accuracy of ML functional size approximation on effort estimation performance; predictor evaluation.
+hosni2023value,exclude,E2,Combiners in heterogeneous ensemble effort estimation; accuracy-only.
+y2024online,exclude,E3,Multi-armed bandit learning algorithm.
+eleveld2026openpmx,exclude,E3,Pharmacometrics estimation software.
+o2026optimiza,exclude,E2,"Neuro-fuzzy effort model on NASA93, Desharnais, Albrecht, Kemerer; accuracy evaluation."
+ardiansyah2024optimiza,exclude,E2,Metaheuristic optimisation of use case point weights to raise accuracy.
+ardiansyah2022optimizi-0,exclude,E2,SVM hyperparameter optimisation for use case point productivity prediction.
+janjic2023over,exclude,E3,Over-the-air receiver synchronization.
+s2025ptes,exclude,E3,Triangle counting with local differential privacy; graph algorithms.
+kaur2024partial,exclude,E3,Survey sampling estimators; statistics.
+xiao2022phase,exclude,E3,InSAR phase estimation.
+torquato2023practica,exclude,E3,PV connection hosting capacity in power distribution.
+jain2024predicti,exclude,E3,Hospital length of stay prediction; health.
+sharma2022predicti,exclude,E2,Non-linear power regression for effort prediction; accuracy-only.
+shahzar2024predicti,exclude,E3,Water treatment ANN modelling.
+liu2025pyrgt,exclude,E3,Geological time estimation from seismic data.
+kumar2024recommen,exclude,E2,MCDM to rank ML techniques for effort estimation by accuracy measures.
+itokazu2022reliabil,exclude,E3,Markerless joint angle motion analysis.
+q2025research,exclude,E3,Construction project cost prediction with BP neural network.
+fathima2024risk,exclude,E3,Bridge construction risk analysis.
+hoffmann2021beamform,exclude,E3,Radar network beamforming.
+zohourian2026schedule,exclude,E3,Construction schedule management with digital twins.
+dewi2025sequence,exclude,E2,"COSMIC sequence diagram sizing for cost estimation; estimation method, no gap analysis."
+kaushik2021software,exclude,E2,LSTM-RNN software cost estimation model; accuracy-only.
+sachin2025software,exclude,E2,Compares COCOMO and ML cost estimation on accuracy; no overrun analysis.
+mandal2024software,exclude,E2,"Regression models with SHAP on China, Maxwell, Desharnais; explains predictors of effort, not estimate gap."
+alnaimy2025software,exclude,E2,Ensemble learning effort prediction; accuracy-only.
+n2026software,exclude,E2,UML sequence metrics with ML for effort estimation; prediction.
+rahman2023software,exclude,E2,"KNN, SVR and decision tree effort estimation; accuracy-only."
+bhan2025software,unsure,I3-B,"Effort estimation and monitoring system tracking schedule and cost variance; estimated-versus-actual variance in a tool, unclear."
+ahmad2022software,exclude,E2,LSTM and stacked LSTM effort estimation; MAE/RMSE comparison.
+adhikary2026software,exclude,E3,Software-defined radio power control testbed.
+c2021stakehol,exclude,E3,Stakeholder involvement in port infrastructure projects.
+batruny2024state,exclude,E3,Oil well drilling modelling.
+chang2021study,exclude,E3,Construction worker productivity.
+wang2025swing,exclude,E3,Network traffic measurement filter.
+defita2024tailorai,exclude,E3,Garment industry cost estimation system.
+amarif2024correlat,unsure,I3-B,"Correlates actual effort with COCOMO factors on NASA data via ML feature selection; relates to actual effort, not the estimate gap."
+mahta2022impact,unsure,I3-B,"IT projects from Changepoint: complexity versus cost/time overrun by regression; arXiv venue, preprint status to check."
+iqbal2022influenc,unsure,I3-A,"GSD cost drivers (communication, time zones) increasing effort for estimation; abstract thin on error data."
+almarri2023influenc,exclude,E3,Risks and outturn cost overrun of ICT network infrastructure (Construction Innovation); not software development.
+partha2024toward,exclude,I3,ML decision support in management information systems; not estimation error.
+shukla2023towards-0,exclude,E2,Ensemble use case point prediction; accuracy-only.
+m2026trajecto,exclude,I3,Benchmark subset selection for SWE-agent regression testing; not estimation error.
+wang2023understa,exclude,E2,"Empirical study and prediction of incident time to mitigate; predictor, no estimate-actual gap analysis."
+elbaba2026using,exclude,E2,Feature selection with RF and SVR for effort estimation on China dataset; accuracy-only.
+ahmed2025validati,include,I3-A,Validates GSD cost drivers and estimation models via SLR plus practitioner survey on estimation accuracy; GSD cost estimation.
+ahmed2026when,include,I3-B,"30,000 user stories: story points versus actual effort by Spearman and Kendall, by context."
+sukran2021yazlm,exclude,I1,"Turkish-language title and venue; cost estimation algorithm comparison, also accuracy-only (E2)."

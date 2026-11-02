@@ -16,7 +16,12 @@ roll-up).
 
 Pipeline, run in order from the repo root (`.venv/bin/jupyter nbconvert --to notebook --execute --inplace
 notebooks/<nb>.ipynb`): `01-ingest` → `02-assignee-site-matching` → `03-inclusion-criteria` →
-`04-analysis-dataset` → `05-descriptive` → `06-two-part-model` → `07-robustness`.
+`04-analysis-dataset` → `05-descriptive` → `06-two-part-model` → `07-robustness` → `08-multiverse`.
+`08-multiverse` is a post-hoc robustness description after Cassee and Feldt (2026): 432 analysis paths × 4 claims,
+outcome classes and specification curves (`derived/tables/08-multiverse-*.csv`); it does not change the 07 verdicts.
+`03b-data-overview` sits between 03 and 04 but is not a step: it reads `interim/` after 03 and draws dashboards
+of the whole export and its metadata (completeness, pipeline stage, effort, Epics, people and sites, lead time,
+sample vs excluded). It writes nothing; rerun it after 01–03 change.
 
 `derived/inclusion_flow.csv` is the sample-selection flow (counts per criterion) for the method chapter;
 `derived/tables/` holds model results (06 onward); `derived/figures/` the figures, whose Indonesian labels,

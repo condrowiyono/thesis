@@ -1,0 +1,54 @@
+# reviewer=AI model=claude-sonnet guide_version=2 date=2026-11-03
+# stage=title_abstract batch=snowball
+id,decision,code,reason
+sb_holgeid2022.0realisin,exclude,I3,Public IT benefits realisation; not estimation error or overrun.
+sb_e2026.0beyond,exclude,E5,Systematic review of effort estimation techniques (secondary study).
+sb_atakan2025.0moment,exclude,E3,Reinforced concrete beams; civil engineering.
+sb_abadeer2021.0machine,unsure,I3-B,"No abstract; ML story point estimation industrial experience, workshop paper; full text decides."
+sb_zhang2021.0study,exclude,I3,Bug resolution characteristics; not estimation.
+sb_leo2025.0enhancin,exclude,E2,Task in-progress time prediction judged by validation accuracy; no gap explanation.
+sb_hundhausen2021.0evaluati,exclude,I3,Student team project quality evaluation; not estimation.
+sb_markus2023.0owns,unsure,I3-B,Issue resolution times vs ownership/code quality from Jira; framed on time estimation; estimate link unclear.
+sb_hassan2022.0risk,unsure,I3-A,"No abstract; risk prediction in GSD by ML; may involve overrun, full text decides."
+sb_ning2025.0evaluati,exclude,E3,Soil science.
+sb_taboada2023.0artifici,exclude,E5,Systematic literature review.
+sb_adam2025.0story,exclude,E2,Story point prediction method judged on accuracy.
+sb_arifia2024.0systemat,exclude,E5,Systematic literature review (seed for snowballing).
+sb_mahdi2021.0software,exclude,E5,Review of ML in software project management.
+sb_kula2023.0dynamic,unsure,I3-B,No abstract; dynamic prediction of delays in software projects; schedule gap analysis possible.
+sb_vali2022.0agile,exclude,E2,Replication of deep learning agile estimation benchmarked on accuracy.
+sb_tawosi2022.0multi,exclude,E2,Replication of multi-objective estimation technique; accuracy benchmark.
+sb_carlosomar2024.0optimisi,exclude,E3,Ultrasonic waveform inversion; non-IS.
+sb_zhao2023.0using,exclude,I3,Defect measurement and prediction models for project management; not estimation gap.
+sb_fu2023.0gpt2sp,exclude,E2,Transformer story point estimator; accuracy benchmark.
+sb_jrgensen2023.0evaluati,unsure,I3-B,"No abstract; evaluation of probabilistic project cost estimates, how to measure estimate quality; software context unclear."
+sb_rodriguez2023.0effort,exclude,E2,Decision tree story point cost estimation; accuracy-based.
+sb_ijaz2022.0critique,exclude,I3,Task allocation in distributed agile; not estimation error.
+sb_g2025.0impact,unsure,I3-B,"LLM vs human effort estimation, request format effects on estimates; cognitive bias angle, no distribution."
+sb_mahmood2021.0software,exclude,E2,Performance evaluation of ML estimators by accuracy.
+sb_sahar2025.0comprehe,exclude,E5,Review of effort estimation techniques.
+sb_tawosi2024.0agile,exclude,E2,Replication of GPT2SP story point predictor; accuracy benchmark.
+sb_qureshi2021.0study,exclude,I3,GSD requirements change management; not estimation.
+sb_alvin2024.0rearrang,exclude,E2,Effort estimation approach for remodularisation; prediction method.
+sb_tawosi2022.0investig,exclude,E2,Clustering for story point prediction; accuracy-based.
+sb_moatasem2024.0software,exclude,E2,CNN-PSO cost estimation model; accuracy-based.
+sb_shui2023.0analysis,exclude,E3,Construction project delays.
+sb_sai2026.0techno,exclude,E3,Geothermal energy.
+sb_yauheni2026.0estimati,unsure,I3-B,"Conceptual critique of ML estimation as commitment; venue/peer review doubtful, full text decides."
+sb_halefom2025.0characte,exclude,E3,Agricultural drying review.
+sb_jrgensen2021.0field,unsure,I3-A,No abstract; field experiment on outsourced development contract types; cost outcomes possible.
+sb_pasuksmit2022.0story,unsure,I3-B,"Story point changes, accuracy of revisions across 19k work items; no actual effort clear."
+sb_t2023.0method,exclude,I3,Counting lines of manually written code; not estimation gap.
+sb_tawosi2022.0versatil,unsure,I3-B,"No abstract; agile dataset (story points, possibly time spent); could contain estimate and actual."
+sb_yachao2025.0mapping,exclude,E3,Crop yield mapping.
+sb_dutra2021.0human,exclude,E5,Tertiary study.
+sb_xiaoning2024.0feature,exclude,E2,Cross-company effort estimation feature mapping; accuracy-based.
+sb_khan2021.0empirica,exclude,I3,GSD requirements engineering practices; not estimation.
+sb_mamedova2025.0applicat,exclude,I3,Monitoring service design with systems theory; not estimation.
+sb_carlosdavid2026.0metaheur,exclude,E3,Soil pH agriculture.
+sb_t2024.0computat,exclude,E5,Systematic mapping study.
+sb_lingkai2024.0domain,exclude,E3,Chemical process fault detection.
+sb_amna2025.0egpt,exclude,E2,GPT-2 story point estimator; accuracy-based.
+sb_carlosomar2025.0guided,exclude,E3,Guided wave tomography of pipes.
+sb_sadaquat2025.0effort,exclude,E5,Systematic literature review.
+sb_tomura2024.0generati,unsure,I3-B,"No abstract; explanations for delay prediction in software projects; book chapter, full text decides."

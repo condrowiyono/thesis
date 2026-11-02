@@ -1,0 +1,51 @@
+id,decision,code,reason
+kiran2024deep,exclude,E2,"Proposes deep learning model for estimation, no analysis of estimate-actual gap drivers"
+a2026modular,exclude,E3,Rail construction logistics MIS prototype; not software estimation
+javed2025predicti,exclude,E2,"Builds regression prediction model (MMRE, PRED25) for game effort; no estimate-vs-actual gap analysis"
+gora2023study,exclude,E2,Compares ML models for effort estimation by MMRE/PRED(25)
+m2023study,exclude,E3,"Cost overrun factors in building construction, not software"
+malik2026hybrid,exclude,E2,Hybrid BERT-LSTM user story estimation judged by MAE/RMSE
+fatima2026novel,exclude,E2,Stacking ensemble for story effort judged by MAE/RMSE
+ramessur2021predicti,exclude,E2,"ML model for sprint effort prediction, accuracy only"
+priya2021comparat,exclude,E2,Compares ML/DL algorithms for effort prediction by error metrics
+tajikkhari2025comparis,exclude,E3,Dairy cattle lactation curve modelling
+zahra2022complian,exclude,E3,Nursing/health cross-sectional study
+nisha2025digital,exclude,E3,Power modelling for edge devices; not software project effort
+r2021distribu,exclude,E3,Signal fusion estimation for nonlinear systems
+guo2024dynamic,exclude,E3,"Offshore structure strain estimation, engineering"
+januario2026effect,exclude,E3,Infrastructure project planning in Rwanda; no software projects
+marco2021empirica,exclude,E2,Imputation/preprocessing comparison on ISBSG judged by MAE/RMSE
+shunichiro2026estimati,exclude,E3,Statistical ATE estimator; unrelated domain
+r2022estimati,exclude,E3,Epidemic reproduction number estimation
+fina2025evaluasi,exclude,E2,Compares ML regressors on SEERA by MAE/RMSE/R2
+ade2026faktor,exclude,E3,"Construction project delay factors, Padang building projects"
+jrgensen2023improved,include,I3-B,Evaluates how to measure effort estimation bias (actual vs estimated); measurement-focused SE paper
+stepanek2023estimate,exclude,E3,Monte Carlo parameter estimation statistics; not software effort
+kaur2023machine,exclude,E2,Hybrid ML approach on ISBSG to improve web effort prediction accuracy
+m2023machine,exclude,E2,Compares regression models on SEERA for cost estimation accuracy
+m2022measurem,include,I3-B,Proposes better measures of effort estimation bias (actual-estimated); borderline venue 'Embedded Systems and Applications' but SE topic
+villalobosar2021multi,exclude,E2,"Hyper-parameter tuning of estimation models on ISBSG, accuracy/stability only"
+maddila2023nudge,exclude,E2,Pull request completion-time prediction service; not estimate-vs-actual gap analysis (borderline: distributed development keyword)
+e2026optimiza,exclude,E3,CNC flame cutting gas consumption optimisation
+priya2024optimize,exclude,E2,Optimised CNN for effort estimation judged by MAE/MSE/Pred25
+r2023planning,exclude,E3,Tourist itinerary app; not effort estimation research
+tenekeci2024predicti,exclude,E2,"NLP/CodeBERT size and effort prediction, accuracy only"
+sai2026requirem,exclude,E3,Requirement classification NLP tool; not estimation gap
+zhang2026research,unsure,I3-B,"IS project EVA with planned vs actual cost/schedule variance and correlation, delay causes; unclear if estimate-actual effort data and venue/rigour"
+zhang2026resource,exclude,E3,Multi-agent control systems engineering
+atiyaa2025software,exclude,E2,"K-means plus random forest cost prediction, accuracy only"
+assefa2022software,exclude,E2,Compares ML algorithms on SEERA by MSE/MAE/R2
+ali2023software,exclude,E2,Data segmentation to improve ML effort prediction accuracy
+sahoo2024software-1,exclude,E2,"UML sequence-diagram ML effort prediction, accuracy comparison"
+pusod2021solution,exclude,E3,Construction delays and cost overrun in Pampanga buildings
+kuang2025spatial,exclude,E3,Forest carbon stock geographic regression
+pedro2025static,exclude,E3,"Static program execution cost (CPU) estimation, not project effort"
+ye2026study,exclude,E3,Quasi-Monte Carlo hypothesis testing statistics
+qaderi2023studying,exclude,E3,"Groundwater remediation cost estimation, civil/environmental"
+rankovic2024syntheti,exclude,E2,"ML effort prediction on TAWOS with synthetic data, adjusted R2/MSPE only"
+ali2022impact,exclude,E2,"Parameter optimisation of estimation techniques on SDEE/SFP datasets, accuracy only"
+qi2024time,exclude,E3,Multi-agent formation control and Kalman filtering
+xu2026ultrasou,exclude,E3,Lithium-ion battery state-of-health estimation
+dugartepena2021using,exclude,E2,System dynamics teaching of COCOMO II process; no estimate-actual gap data (no better code; borderline)
+ghosal2024variable,exclude,E3,"Statistical variable selection method, medical application"
+sarbandi2026wind,exclude,E3,Wind speed observer for offshore turbine

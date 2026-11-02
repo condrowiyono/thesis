@@ -16,4 +16,4 @@ Lingkup: settings, thesis, bab1, bab2, bab3, bab4, bab5, lampiran, diagrams, dia
 |---|---|---|---|---|
 | info | penanda | `naskah` | 1 penanda "% TODO (revisi)" masih terbuka |  |
 | info | penanda | `naskah` | 3 penanda "% TODO (isi)" masih terbuka |  |
-| info | penanda | `naskah` | 10 penanda "% TODO (konversi)" masih terbuka |  |
+| info | penanda | `naskah` | 5 penanda "% TODO (konversi)" masih terbuka |  |

@@ -1,0 +1,12 @@
+id,final,code,note
+sb_pasuksmit2022.0story,include,I3-B,R1 and AI include
+sb_jrgensen2021.0field,include,I3-B,R1 and AI include
+sb_kula2023.0dynamic,exclude,E2,R1 include (QA 16) vs AI exclude E2; author 2026-11-03: exclude
+sb_tomura2024.0generati,exclude,E1,"Springer book chapter, no access"
+sb_markus2023.0owns,exclude,,R1 and AI exclude
+sb_g2025.0impact,exclude,,R1 and AI exclude
+sb_hassan2022.0risk,exclude,,R1 and AI exclude
+sb_tawosi2022.0versatil,exclude,,R1 and AI exclude
+sb_abadeer2021.0machine,exclude,,R1 and AI exclude
+sb_jrgensen2023.0evaluati,exclude,,R1 and AI exclude
+sb_yauheni2026.0estimati,exclude,,R1 and AI exclude

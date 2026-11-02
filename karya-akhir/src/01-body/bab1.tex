@@ -15,8 +15,8 @@ Praktik GSD memungkinkan pengembangan berkesinambungan, struktur biaya yang lebi
 
 Di balik manfaat tersebut, GSD membawa tantangan manajerial dan teknis yang tidak dijumpai pada tim satu lokasi.
 \textcite{alqahtani2024} mencatat bahwa isu kepercayaan, komunikasi, dan koordinasi dari jarak jauh memengaruhi kinerja tim terdistribusi.
-Perbedaan budaya, bahasa, dan zona waktu memperberat tantangan tersebut serta menghambat berbagi pengetahuan antartim \parencite{alqahtani2024,bundhun2021}.
-Tantangan ini berdampak langsung pada \f{effort estimation}, yaitu perkiraan \f{effort} yang diperlukan untuk menyelesaikan suatu proyek dan menjadi dasar perencanaan kapasitas tim.
+Perbedaan budaya, bahasa, dan zona waktu memperberat tantangan komunikasi tersebut \parencite{bundhun2021} serta menghambat berbagi pengetahuan antartim \parencite{alqahtani2024}.
+Tantangan ini diduga berdampak pada \f{effort estimation}, yaitu perkiraan \f{effort} yang diperlukan untuk menyelesaikan suatu proyek dan menjadi dasar perencanaan kapasitas tim.
 Siapa yang mengerjakan proyek itu, dan dari situs mana, ditentukan oleh keputusan alokasi tugas.
 \textcite{ijaz2022} menegaskan bahwa alokasi tugas dalam proyek GSD harus mempertimbangkan tujuan proyek, peran dan kapabilitas anggota tim, ketergantungan antartugas, serta risiko yang teridentifikasi.
 
@@ -33,39 +33,65 @@ Pengerjaan satu fitur dapat terbagi lintas negara, misalnya \f{backend} oleh tim
 Keterlibatan lebih dari satu situs pada satu proyek inilah yang dalam penelitian ini disebut komposisi tim lintas situs.
 Apabila realisasi melampaui estimasi awal tersebut, selisihnya disebut \f{effort} tambahan.
 Pada tingkat agregat, selisih itu dapat tertutup oleh proyek lain yang realisasinya di bawah estimasi sehingga laporan kapasitas tim tidak memperlihatkannya.
-Persoalannya baru tampak pada tingkat proyek, yaitu seberapa sering \f{effort} tambahan muncul dan seberapa besar.
+Persoalannya baru tampak pada tingkat proyek dari dua sisi.
+Sisi pertama adalah keselarasan estimasi--realisasi, yaitu sejauh mana proyek yang estimasinya lebih besar memang menghabiskan \f{effort} lebih besar.
+Sisi kedua adalah bias estimasi, yaitu kecenderungan realisasi berada di atas atau di bawah estimasi; sisi bias yang berupa estimasi terlalu rendah tampak sebagai \f{effort} tambahan.
 
 Gejala itu terukur pada data PMP perusahaan.
-Pada 1.536 proyek dari 17 tim selama triwulan ketiga 2024 hingga triwulan kedua 2026 (Lampiran~\ref{appendix:laporanEffort}; kriteria inklusi pada Subbab~\ref{sec:tahapPembersihanData}), realisasi melampaui estimasi awal pada 43,8\% proyek.
-Apabila terjadi, mediannya 5,0 orang-hari atau 66,7\% dari estimasi proyek itu.
-Secara agregat, realisasi seluruh periode hanya 2,2\% di atas estimasi karena 51,9\% proyek justru terealisasi di bawah estimasi sehingga kelebihan dan kekurangan itu saling menutup.
+Pada 1.536 proyek dari 17 tim selama triwulan ketiga 2024 hingga triwulan kedua 2026 (Lampiran~\ref{appendix:laporanEffort}; kriteria inklusi pada Subbab~\ref{sec:tahapPembersihanData}), realisasi melampaui estimasi awal pada 43,8\% proyek, sama dengan estimasi pada 4,3\% proyek, dan berada di bawah estimasi pada 51,9\% proyek.
+Median rasio realisasi terhadap estimasi atas seluruh proyek adalah 0,929; khusus pada proyek yang realisasinya melampaui estimasi, selisihnya bermedian 5,0 orang-hari dan median rasio itu 1,667, yaitu 66,7\% di atas estimasi.
+Secara agregat, realisasi seluruh periode hanya 2,2\% di atas estimasi karena kelebihan pada sebagian proyek dan kekurangan pada sebagian lainnya saling menutup.
 Narasumber mengonfirmasi bahwa perencanaan kapasitas sering meleset (Lampiran~\ref{appendix:wawancara}, N1-19).
-Laju rilis pun hanya mencapai 50\% dari target 80\% sehingga separuh fitur terpaksa menjadi \f{carry-over} ke triwulan berikutnya (Lampiran~\ref{appendix:wawancara}, N1-17, N1-18).
+Laju rilis pun hanya mencapai 50\% dari target di atas 80\% sehingga separuh fitur terpaksa menjadi \f{carry-over} ke triwulan berikutnya (Lampiran~\ref{appendix:wawancara}, N1-17, N1-18).
 Narasumber berharap alokasi tenaga kerja yang disusun pada awal perencanaan benar-benar sesuai dengan realisasi di lapangan (Lampiran~\ref{appendix:wawancara}, N1-20) dan menginginkan cara memprediksi kebutuhan tim secara akurat tanpa revisi terus-menerus di tengah jalan (Lampiran~\ref{appendix:wawancara}, N1-21).
 Harapan tersebut menegaskan kebutuhan untuk memperhitungkan faktor-faktor hambatan GSD sejak tahap perencanaan awal (Lampiran~\ref{appendix:wawancara}, N1-22).
 
 Gambaran di perusahaan XYZ sejalan dengan temuan \textcite{alqahtani2024} mengenai faktor keberhasilan manajemen proyek GSD.
 Studi tersebut mengidentifikasi lima dimensi utama yang memengaruhi keberhasilan GSD, yaitu komunikasi, koordinasi, manajemen sumber daya manusia, teknologi, dan manajemen proyek.
 Komunikasi memperoleh bobot dimensi tertinggi (0,3715), dan studi tersebut menyimpulkan bahwa faktor komunikasi dan koordinasi adalah yang paling penting di antara dua puluh faktor yang dikaji.
-Komunikasi menjembatani perbedaan budaya, sedangkan koordinasi menjaga keselarasan pemahaman para pemangku kepentingan dan memungkinkan alokasi sumber daya yang efisien.
+Komunikasi menjembatani perbedaan budaya, sedangkan koordinasi menjaga kesamaan pemahaman para pemangku kepentingan dan memungkinkan alokasi sumber daya yang efisien.
 Dimensi manajemen proyek mencakup proses manajemen proyek yang esensial dan pemantauan kemajuan, termasuk di dalamnya praktik estimasi.
 Kesesuaian antara temuan studi tersebut dan gejala di perusahaan XYZ menunjukkan bahwa persoalan yang dihadapi bukan semata persoalan lokal, melainkan persoalan yang telah dikenali secara luas dalam penelitian GSD.
 
-Meskipun tantangan GSD telah banyak diidentifikasi dalam literatur dan terkonfirmasi dalam praktik di perusahaan XYZ, estimasi \f{effort} di perusahaan XYZ disusun berdasarkan penilaian pakar (\f{expert judgment}) para \f{lead} dalam satuan orang-hari pada saat perencanaan, dan praktik itu tidak secara eksplisit memperhitungkan variabel khusus GSD.
+Tantangan GSD telah banyak diidentifikasi dalam literatur dan terkonfirmasi dalam praktik di perusahaan XYZ, tetapi pada praktik estimasi di perusahaan XYZ tantangan itu tidak sampai masuk ke angka estimasi.
+Estimasi \f{effort} disusun berdasarkan penilaian pakar (\f{expert judgment}) para \f{lead} dalam satuan orang-hari, ditetapkan sebelum \f{tech lead} mengalokasikan tugas, dan menurut dokumentasi proses internal biasanya sudah memuat penyangga (\f{buffer}).
 Estimasi berbasis penilaian pakar tetap menjadi metode yang paling banyak digunakan di industri, tetapi rentan terhadap optimisme dan estimasi yang terlalu rendah \parencite{jorgensen2004}; pada studi kasus industri yang memakai estimasi pakar dalam proses dua tahap, estimasi yang terlalu rendah merupakan kecenderungan yang dominan \parencite{usman2018}.
-Estimasi seperti itu tidak menangkap beban tambahan akibat hambatan bahasa, perbedaan budaya, koordinasi lintas zona waktu, dan kesenjangan pengetahuan pada tim terdistribusi apabila penilai tidak memperhitungkannya secara eksplisit.
-\textcite{khan2021} mengonfirmasi bahwa faktor kontekstual GSD memengaruhi akurasi estimasi biaya pengembangan perangkat lunak secara signifikan, tetapi belum tersedia panduan praktis yang mengintegrasikan faktor tersebut ke dalam proses estimasi.
-Akibatnya, angka estimasi yang dihasilkan cenderung optimis dan tidak mencerminkan beban kerja nyata tim GSD, sebagaimana tergambar pada data internal perusahaan XYZ.
+Menurut dokumentasi proses internal yang sama, tidak ada langkah yang membandingkan estimasi awal suatu proyek dengan estimasi yang lebih rinci pada tahap berikutnya maupun dengan \f{effort} yang sebenarnya terpakai.
+Selisih estimasi dan realisasi tidak dilaporkan per proyek.
+Pemantauan yang tersedia berupa rata-rata penggunaan tenaga kerja pada tingkat tim (Lampiran~\ref{appendix:wawancara}, N1-19) sehingga tidak memperlihatkan proyek mana yang meleset dan faktor apa yang menyertainya.
+\textcite{jorgensen2004} menegaskan bahwa keterampilan estimasi sulit diperbaiki tanpa umpan balik: tanpa umpan balik mengenai bagaimana berbagai variabel berkaitan dengan \f{effort} yang sebenarnya terpakai, bertambahnya pengalaman tidak dengan sendirinya meningkatkan akurasi estimasi.
+Akibatnya, pengaruh faktor GSD terhadap \f{effort} tidak pernah terlihat oleh penyusun estimasi, dan estimasi tidak menangkap beban tambahan akibat hambatan bahasa, perbedaan budaya, koordinasi lintas zona waktu, dan kesenjangan pengetahuan pada tim terdistribusi.
+Teknik estimasi \f{effort} yang ada memang belum mempertimbangkan aspek budaya, bahasa, temporal, sosial, dan geografis \parencite{ali2021}.
+\textcite{khan2021} menemukan bahwa teknik dan model estimasi biaya yang ada tidak mempertimbangkan pendorong biaya tambahan yang diperlukan agar estimasi dalam GSD akurat, dan belum ada model formal GSD yang diterima secara luas.
 
-Berdasarkan uraian di atas, diperlukan kajian empiris pada data historis organisasi mengenai bagaimana komposisi tim lintas situs, yaitu keterlibatan \f{assignee} di lebih dari satu situs pada satu proyek, berkaitan dengan kemunculan dan besaran \f{effort} tambahan.
-Kajian tersebut menjadi dasar bagi perbaikan praktik \f{effort estimation} pada perencanaan kapasitas tim di lingkungan GSD, khususnya di perusahaan XYZ.
+Sekalipun perbandingan estimasi dan realisasi kelak tersedia, cara mengukur selisihnya ikut menentukan simpulan yang ditarik.
+Ukuran galat yang paling lazim, \f{mean magnitude of relative error} (MMRE), hanya tepat bagi estimasi nilai yang paling mungkin (modus); bagi estimasi yang dimaksudkan sebagai median atau rata-rata, MMRE justru menguntungkan estimasi yang terlalu rendah \parencite{jorgensen2022mmre}.
+\textcite{jorgensen2023} menunjukkan bahwa ukuran bias yang umum dipakai, yaitu rata-rata selisih realisasi dikurangi estimasi dibagi realisasi, tidak menghasilkan bias nol bahkan bagi estimasi rata-rata yang sempurna, melainkan menunjukkan kecenderungan estimasi terlalu tinggi.
+Akibatnya, penyusun estimasi yang sistematis terlalu rendah dapat tampak lebih tidak bias.
+Ukuran yang tepat karena itu bergantung pada jenis estimasi, yaitu apakah angka itu mewakili nilai yang paling mungkin, median, atau rata-rata \parencite{jorgensen2023}.
+Galat yang teramati pun bukan semata cerminan keterampilan estimasi karena bercampur dengan ketidakpastian yang melekat pada pekerjaan, perubahan lingkup, ketidakcocokan jenis estimasi dengan ukurannya, dan galat pengukuran realisasi itu sendiri \parencite{jorgensen2025}.
+Di perusahaan XYZ, dokumentasi proses menyatakan bahwa estimasi OKR memuat penyangga sehingga angka itu tidak secara eksplisit merupakan estimasi nilai yang paling mungkin.
+Ukuran selisih estimasi--realisasi yang sesuai dengan jenis estimasi itu pun belum ditetapkan.
+Penelitian ini karena itu menelaah selisih estimasi--realisasi pada kedua arahnya, yaitu realisasi di atas maupun di bawah estimasi awal, dengan sisi realisasi yang melampaui estimasi awal sebagai \f{effort} tambahan.
+
+Literatur terbaru belum menjawab bagaimana sebaran tim berkaitan dengan selisih estimasi--realisasi yang teramati.
+Tinjauan literatur sistematis yang peneliti lakukan menurut pedoman \textcite{kitchenham2007} mencakup studi sistem informasi dan rekayasa perangkat lunak terbitan 2021--2026 dari lima basis data dan Semantic Scholar, ditambah satu putaran penelusuran sitasi (\f{snowballing}).
+Tinjauan itu menemukan sembilan studi yang mengukur selisih estimasi--realisasi dan faktor yang menyertainya, tetapi tidak satu pun yang mengaitkan sebaran tim dengan selisih yang teramati (Subbab~\ref{sec:hasilSlr} dan~\ref{sec:penelitianSebelumnya}).
+Studi estimasi pada GSD memeringkat pendorong biaya menurut persepsi praktisi \parencite{khan2021}.
+Studi mutakhir pada data pelacak isu, sebaliknya, mengukur keselarasan estimasi dan realisasi melalui korelasi peringkat per proyek dan membandingkan kelompok pekerjaan di dalam proyek yang sama \parencite{tawosi2022,ahmed2026}.
+Ukuran-ukuran itulah yang diterapkan penelitian ini pada data proyek organisasi.
+
+Berdasarkan uraian di atas, diperlukan kajian empiris pada data historis organisasi mengenai keterkaitan komposisi tim lintas situs dengan keselarasan estimasi--realisasi dan bias estimasi, termasuk \f{effort} tambahan sebagai sisi estimasi yang terlalu rendah.
+Komposisi itu diturunkan dari keterlibatan \f{assignee} di lebih dari satu situs pada satu proyek.
+Kajian tersebut menjadi dasar bagi perbaikan praktik \f{effort estimation} pada perencanaan kapasitas tim di lingkungan GSD, khususnya di perusahaan XYZ, dalam bentuk umpan balik estimasi--realisasi yang selama ini tidak ada.
 
 
 %-----------------------------------------------------------------------------%
 \section{Rumusan Masalah}
 \label{sec:rumusanMasalah}
 %-----------------------------------------------------------------------------%
-Berdasarkan latar belakang di atas, masalah utama yang dihadapi perusahaan XYZ adalah estimasi \f{effort} yang menjadi dasar perencanaan kapasitas tidak akurat pada lingkungan GSD: realisasi \f{effort} melampaui estimasi awal yang ditetapkan pada perencanaan triwulanan.
+Berdasarkan latar belakang di atas, masalah utama yang dihadapi perusahaan XYZ adalah estimasi \f{effort} yang menjadi dasar perencanaan kapasitas tidak akurat pada tingkat proyek di lingkungan GSD.
+Realisasi menyimpang dari estimasi awal yang ditetapkan pada perencanaan triwulanan, dan pada 43,8\% proyek realisasi melampaui estimasi itu.
 Tabel~\ref{tab:perumusanMasalah} merinci harapan, kenyataan, masalah, serta dampak yang teramati pada studi kasus.
 
 \begin{table}[htbp]
@@ -76,8 +102,8 @@ Tabel~\ref{tab:perumusanMasalah} merinci harapan, kenyataan, masalah, serta damp
 		\hline
 		\bo{Aspek} & \bo{Uraian} \\ \hline
 		Harapan & Estimasi \f{effort} dan alokasi tenaga kerja yang disusun pada awal perencanaan sesuai dengan kebutuhan riil tim (Lampiran~\ref{appendix:wawancara}, N1-20). \\ \hline
-		Kenyataan & Realisasi melampaui estimasi awal pada 43,8\% proyek; apabila terjadi, mediannya 66,7\% dari estimasi proyek (Lampiran~\ref{appendix:laporanEffort}). \\ \hline
-		Masalah & \bo{Estimasi \f{effort} proyek yang menjadi dasar perencanaan kapasitas tidak akurat: realisasi melampaui estimasi awal.} \\ \hline
+		Kenyataan & Realisasi melampaui estimasi awal pada 43,8\% proyek dan berada di bawah estimasi pada 51,9\% proyek, dengan median rasio realisasi terhadap estimasi 0,929; secara agregat realisasi hanya 2,2\% di atas estimasi sehingga rencana tampak tepat meskipun proyek demi proyek meleset (Lampiran~\ref{appendix:laporanEffort}). \\ \hline
+		Masalah & \bo{Estimasi \f{effort} yang menjadi dasar perencanaan kapasitas tidak akurat pada tingkat proyek: realisasi melampaui estimasi awal.} \\ \hline
 		Dampak & Kepercayaan pemangku kepentingan menurun (Lampiran~\ref{appendix:wawancara}, N1-16).\newline
 		Waktu rilis tertunda: laju rilis proyek pada triwulan kedua tahun 2025 hanya mencapai 50\% dari target di atas 80\% (Lampiran~\ref{appendix:wawancara}, N1-17) sehingga \f{backlog} menumpuk dan penyelesaian proyek berikutnya menjadi lebih lama (Lampiran~\ref{appendix:wawancara}, N1-18). \\ \hline
 	\end{tabular}
@@ -92,10 +118,10 @@ Berikut pembahasan masing-masing akar masalah.
 	\item \bo{Komunikasi (Communication)}
 
 	Komunikasi merupakan tulang punggung keberhasilan proyek perangkat lunak global.
-	Akar masalah yang teridentifikasi berpusat pada komunikasi lintas budaya dan keselarasan informasi.
+	Akar masalah yang teridentifikasi berpusat pada komunikasi lintas budaya dan konsistensi informasi.
 	Narasumber mengamati perbedaan gaya komunikasi antarsitus: rekan kerja dari Tiongkok cenderung langsung dan berbasis data, sedangkan rekan kerja Indonesia lebih luwes (Lampiran~\ref{appendix:wawancara}, N1-05).
 	Hambatan bahasa juga muncul karena diskusi teknis tertentu didominasi bahasa Mandarin sehingga sebagian konteks tidak tertangkap (Lampiran~\ref{appendix:wawancara}, N1-06).
-	Keselarasan informasi terdokumentasi turut menjadi persoalan; perubahan pada dokumen kebutuhan produk (PRD) di Confluence tidak selalu dikomunikasikan kepada seluruh pemangku kepentingan (Lampiran~\ref{appendix:wawancara}, N1-10), dan terdapat \f{tribal knowledge} yang hanya dikuasai satu tim atau satu orang (Lampiran~\ref{appendix:wawancara}, N1-11).
+	Konsistensi informasi terdokumentasi turut menjadi persoalan; perubahan pada dokumen kebutuhan produk (PRD) di Confluence tidak selalu dikomunikasikan kepada seluruh pemangku kepentingan (Lampiran~\ref{appendix:wawancara}, N1-10), dan terdapat \f{tribal knowledge} yang hanya dikuasai satu tim atau satu orang (Lampiran~\ref{appendix:wawancara}, N1-11).
 	Ketika hambatan komunikasi tidak tertangani, konsekuensinya mencakup penundaan rilis, \f{rollback}, dan \f{hotfix} mendadak (Lampiran~\ref{appendix:wawancara}, N1-14).
 	Studi lain mencatat persoalan serupa pada tim terdistribusi berupa kurangnya komunikasi yang efektif, minimnya berbagi pengetahuan, serta kurangnya pelatihan komunikasi bagi anggota tim \parencite{shameem2018}.
 
@@ -111,16 +137,19 @@ Berikut pembahasan masing-masing akar masalah.
 	\item \bo{Manajemen Proyek (Project Management)}
 
 	Manajemen proyek menangani kompleksitas GSD yang diakibatkan perbedaan geografis, keragaman budaya, dan perbedaan zona waktu.
-	Akar masalah pada dimensi ini meliputi kelemahan fase perencanaan dan metode estimasi yang tidak memperhitungkan konteks GSD.
+	Akar masalah pada dimensi ini meliputi kelemahan fase perencanaan dan tidak adanya umpan balik estimasi--realisasi pada tingkat proyek.
 	Kelemahan perencanaan terlihat dari kinerja rilis: dari target laju rilis di atas 80\% per siklus, realisasi pada triwulan kedua tahun 2025 hanya mencapai 50\% (Lampiran~\ref{appendix:wawancara}, N1-17) sehingga fitur yang tersisa menjadi \f{carry-over} dan \f{backlog} semakin menumpuk (Lampiran~\ref{appendix:wawancara}, N1-18).
-	Kondisi tersebut diperburuk oleh metode estimasi yang tidak mengonversi tantangan GSD, seperti budaya, zona waktu, dan komunikasi, menjadi pertimbangan dalam angka estimasi \parencite{ali2021}.
+	Menurut dokumentasi proses internal, tidak ada langkah yang membandingkan estimasi awal suatu proyek dengan realisasinya.
+	Pemantauan yang ada berupa rata-rata penggunaan tenaga kerja pada tingkat tim (Lampiran~\ref{appendix:wawancara}, N1-19) sehingga tidak memberi umpan balik mengenai proyek mana yang meleset dan faktor apa yang menyertainya, padahal umpan balik semacam itu diperlukan untuk memperbaiki estimasi pakar \parencite{jorgensen2004}.
+	Kalaupun perbandingan itu kelak dibuat, ukuran selisihnya harus sesuai dengan jenis estimasi karena ukuran yang tidak cocok dapat menyesatkan \parencite{jorgensen2023}, sedangkan estimasi OKR yang memuat penyangga belum ditetapkan jenisnya.
+	Akibatnya, metode estimasi tidak mengonversi tantangan GSD, seperti budaya, zona waktu, dan komunikasi, menjadi pertimbangan dalam angka estimasi \parencite{ali2021}.
 	Narasumber secara eksplisit berharap faktor-faktor hambatan tersebut dapat diperhitungkan sejak awal sehingga alokasi tenaga kerja yang dikunci pada saat perencanaan merupakan angka yang matang, bukan angka optimis yang kembali meleset (Lampiran~\ref{appendix:wawancara}, N1-22).
-	\textcite{shameem2018} menempatkan manajemen sebagai kategori tantangan terpenting pada pengembangan terdistribusi (bobot 0,533 di antara empat kategori) dengan kurangnya komitmen manajemen sebagai tantangan berperingkat pertama, sedangkan \textcite{kamal2020} menempatkan dukungan manajemen atas yang berkesinambungan di antara lima faktor keberhasilan berprioritas tertinggi (peringkat kelima dari 21 faktor) bagi pengelolaan perubahan kebutuhan \f{agile} dalam GSD.
+	\textcite{shameem2018} menempatkan manajemen sebagai kategori tantangan terpenting dalam penskalaan \f{agile} pada pengembangan terdistribusi (bobot 0,533 di antara empat kategori) dengan kurangnya komitmen manajemen sebagai tantangan berperingkat pertama, sedangkan \textcite{kamal2020} menempatkan dukungan manajemen atas yang berkesinambungan di antara lima faktor keberhasilan berprioritas tertinggi (peringkat kelima dari 21 faktor) bagi pengelolaan perubahan kebutuhan \f{agile} dalam GSD.
 
 	\item \bo{Teknologi (Technology)}
 
 	Teknologi memfasilitasi komunikasi dan kolaborasi untuk mengatasi hambatan geografis.
-	Meskipun dimensi teknologi memperoleh prioritas terendah di antara lima dimensi pada studi \textcite{alqahtani2024}, dimensi ini tetap relevan pada studi kasus.
+	Meskipun dimensi teknologi memperoleh prioritas terendah di antara lima dimensi berdasarkan bobot FAHP pada studi \textcite{alqahtani2024}, dimensi ini tetap relevan pada studi kasus.
 	Akar masalahnya berkaitan dengan keterbatasan sistem pendukung manajemen proyek internal dalam mengakomodasi faktor GSD ke dalam estimasi.
 	Narasumber menginginkan cara yang lebih baik untuk memprediksi kebutuhan tim, misalnya melalui kakas prediksi pada sistem internal (Lampiran~\ref{appendix:wawancara}, N1-21).
 	\textcite{matthiesen2023} mengingatkan bahwa tidak ada perbaikan teknis yang dapat menyelesaikan persoalan dinamika kelompok pada kerja global.
@@ -131,17 +160,37 @@ Berikut pembahasan masing-masing akar masalah.
 	Manajemen sumber daya manusia berfokus pada pengembangan dan pengelolaan modal manusia dalam proyek GSD.
 	Akar masalah utama pada dimensi ini adalah menurunnya kebersamaan antartim dan kesulitan perhitungan kapasitas.
 	Jarak geografis mengurangi kebersamaan dan empati antaranggota tim (Lampiran~\ref{appendix:wawancara}, N1-13), dan ketika tantangan GSD tidak tertangani, moral tim menurun dan kepercayaan pemangku kepentingan ikut turun (Lampiran~\ref{appendix:wawancara}, N1-16).
-	Perhitungan tenaga kerja menjadi tantangan setiap triwulan karena proyek belum matang saat memasuki siklus perencanaan (Lampiran~\ref{appendix:wawancara}, N1-15), dan perencanaan kapasitas sering meleset (Lampiran~\ref{appendix:wawancara}, N1-19): realisasi melampaui estimasi awal pada 43,8\% proyek (Lampiran~\ref{appendix:laporanEffort}).
-	\textcite{shameem2018} mencantumkan pengembang yang kurang berpengalaman sebagai salah satu tantangan tim terdistribusi, \textcite{khan2021agile} menyoroti manajemen pengetahuan melalui \f{communities of practice} dan akuisisi pengetahuan, sedangkan \textcite{javed2023} mengidentifikasi perbedaan bahasa, perbedaan budaya, dan lemahnya kemampuan bahasa bisnis sebagai persoalan jarak sosiokultural yang dapat dimitigasi melalui pelatihan budaya dan pelatihan bahasa Inggris.
+	Perhitungan tenaga kerja menjadi tantangan setiap triwulan karena proyek belum matang saat memasuki siklus perencanaan (Lampiran~\ref{appendix:wawancara}, N1-15), dan perencanaan kapasitas sering meleset (Lampiran~\ref{appendix:wawancara}, N1-19): realisasi melampaui estimasi awal pada 43,8\% proyek, sementara agregatnya hanya 2,2\% di atas estimasi (Lampiran~\ref{appendix:laporanEffort}).
+	\textcite{shameem2018} mencantumkan pengembang yang kurang berpengalaman sebagai salah satu tantangan tim terdistribusi, \textcite{khan2021agile} menempatkan \f{communities of practice} dan akuisisi pengetahuan di antara faktor keberhasilan penskalaan \f{agile}, sedangkan \textcite{javed2023} mengidentifikasi perbedaan bahasa, perbedaan budaya, dan lemahnya kemampuan bahasa bisnis sebagai persoalan jarak sosiokultural, dengan pelatihan budaya dan pelatihan bahasa Inggris sebagai strategi mitigasi bagi perbedaan budaya.
 \end{enumerate}
 
 Gambar~\ref{fig:akarMasalah} merangkum hasil analisis akar masalah tersebut dalam diagram \f{mindmap}.
 Kelima dimensi bermuara pada satu titik yang sama.
 Hambatan komunikasi, alokasi tugas yang tidak tepat pada dimensi koordinasi, kesulitan perhitungan kapasitas pada dimensi sumber daya manusia, dan keterbatasan teknologi semuanya berujung pada estimasi \f{effort} yang tidak akurat pada fase perencanaan proyek.
-Dimensi manajemen proyek, khususnya metode estimasi yang tidak mengonversi tantangan GSD menjadi angka, menjadi titik intervensi yang paling strategis karena di sanalah seluruh tantangan tersebut terakumulasi tanpa terkuantifikasi dalam angka perencanaan.
-Data internal perusahaan XYZ mendukung simpulan tersebut: realisasi yang melampaui estimasi awal pada 43,8\% proyek dan laju rilis 50\% dari target (Tabel~\ref{tab:perumusanMasalah}) merupakan wujud estimasi yang belum memperhitungkan variabel GSD.
-Penelitian ini karena itu menelaah satu karakteristik GSD yang terukur pada data historis, yaitu komposisi tim lintas situs, sebagai penghubung antara tantangan-tantangan tersebut dan estimasi.
-Yang ditelaah adalah bagaimana komposisi itu berkaitan dengan kemunculan dan besaran \f{effort} tambahan.
+Titik intervensi yang paling strategis berada pada dimensi manajemen proyek, yaitu tidak adanya umpan balik estimasi--realisasi pada tingkat proyek.
+Rantai sebabnya sebagai berikut.
+Karena tidak ada langkah yang membandingkan estimasi awal suatu proyek dengan realisasinya, pengaruh faktor GSD, misalnya komposisi situs, terhadap \f{effort} tidak pernah terlihat oleh penyusun estimasi.
+Estimasi OKR, yang ditetapkan dan dikunci sebelum \f{tech lead} mengalokasikan tugas sehingga situs yang akan terlibat belum diketahui, karena itu memakai penyangga yang tidak dibedakan menurut faktor GSD.
+\f{Effort} tambahan pun muncul pada proyek tertentu.
+Tidak terkonversinya tantangan GSD menjadi angka estimasi \parencite{ali2021} dengan demikian merupakan akibat dari ketiadaan umpan balik itu, bukan sebab yang berdiri sendiri: pengaruh tersebut tidak dikonversi karena tidak ada yang melihatnya.
+Data internal perusahaan XYZ konsisten dengan dugaan bahwa estimasi belum memperhitungkan variabel GSD: realisasi melampaui estimasi awal pada 43,8\% proyek dan laju rilis hanya 50\% dari target (Tabel~\ref{tab:perumusanMasalah}).
+Angka 43,8\% itu sendiri merupakan perbandingan estimasi--realisasi pada tingkat proyek yang pertama, yang disusun peneliti untuk penelitian ini.
+
+Faktor GSD pada \f{mindmap} itu, yaitu hambatan bahasa, perbedaan budaya, perbedaan zona waktu satu jam, dan pengetahuan yang hanya dikuasai satu tim atau satu orang, pada dasarnya melekat pada organisasi, bukan pada proyek tertentu.
+Faktor tersebut terutama muncul pada proyek yang melibatkan lebih dari satu situs, misalnya ketika \f{backend} dikerjakan tim di Tiongkok dan \f{frontend} tim di Indonesia, atau ketika waktu rapat harus dicocokkan antarsitus (Lampiran~\ref{appendix:wawancara}, N1-09, N1-07).
+Karena persoalannya tampak pada tingkat proyek, karakteristik GSD yang ditelaah harus berbeda antarproyek; komposisi tim lintas situs adalah karakteristik itu, sekaligus kondisi yang paling mungkin menjadi jalan masuk faktor GSD lainnya ke suatu proyek.
+Komposisi itu juga belum diketahui saat estimasi dikunci karena baru ditentukan pada alokasi tugas, setelah estimasi OKR ditetapkan.
+Menurut urutan proses itu, komposisi tidak dapat tercermin pada estimasi awal dan pengaruhnya baru dapat terlihat melalui umpan balik estimasi--realisasi, yaitu langkah yang justru tidak ada.
+Literatur memberi preseden langsung: \textcite{herbsleb2001} menemukan bahwa permintaan perubahan yang melibatkan lebih dari satu situs memerlukan waktu penyelesaian lebih lama daripada permintaan satu situs, meskipun perbedaan itu hilang setelah jumlah orang dikendalikan; mekanismenya ditelaah pada Subbab~\ref{sec:koordinasiLintasSitus}.
+\textcite{usman2018} melaporkan \f{overrun} \f{effort} yang secara deskriptif lebih besar pada \f{product customization} lintas situs daripada pada tugas yang dikerjakan di satu lokasi, tetapi perbedaan itu tidak signifikan secara statistik.
+Kedua temuan itu berkelindan dengan ukuran pekerjaan: kasus lintas situs pada \textcite{usman2018} umumnya berukuran besar, dan \textcite{tawosi2022} menemukan kecenderungan estimasi terlalu rendah pada 21 dari 32 proyek serta skala estimasi item besar yang tidak konsisten dengan item kecil.
+Kelas ukuran proyek karena itu turut diperiksa dalam penelitian ini.
+Alasan terakhir bersifat praktis: komposisi dapat diturunkan dari catatan PMP/Jira untuk setiap proyek, yaitu dari \f{assignee} beserta situsnya, sedangkan beban komunikasi atau koordinasi per proyek tidak tercatat.
+Sekitar seperempat proyek pada sampel utama (24,9\%) melibatkan lebih dari satu situs, dan 13 dari 17 tim memiliki proyek semacam itu.
+Keempat alasan itu menjadikan komposisi tim lintas situs variabel GSD yang umpan balik estimasi--realisasinya disediakan penelitian ini.
+Pertanyaan penelitian pertama (Subbab~\ref{sec:pertanyaanPenelitian}) menelaah bagaimana komposisi itu berkaitan dengan keselarasan estimasi--realisasi dan bias estimasi.
+Jawabannya menyediakan umpan balik yang berorientasi pada relasi tugas (\f{task relation oriented feedback}) menurut \textcite{jorgensen2004} bagi satu variabel GSD yang belum diketahui saat estimasi dikunci, yaitu komposisi tim lintas situs.
+Pertanyaan penelitian kedua mengubah umpan balik tersebut menjadi praktik: temuan itu, bersama ukuran selisih estimasi--realisasi yang sesuai dengan jenis estimasi menurut literatur, dimanfaatkan pada estimasi berikutnya.
 Alokasi tugas dan manajemen sumber daya manusia tidak dianalisis secara langsung; keduanya menjadi konteks, yaitu alokasi tugas menghasilkan komposisi situs yang diamati, sedangkan perencanaan kapasitas adalah tempat estimasi itu digunakan.
 
 % Catatan konversi: di naskah asli (DOCX), caption "Gambar 1.1 Analisis Akar Masalah" muncul
@@ -164,13 +213,12 @@ Alokasi tugas dan manajemen sumber daya manusia tidak dianalisis secara langsung
 \section{Pertanyaan Penelitian}
 \label{sec:pertanyaanPenelitian}
 %-----------------------------------------------------------------------------%
-Berdasarkan rumusan masalah yang telah diuraikan, pertanyaan penelitian yang diajukan dalam penelitian ini adalah sebagai berikut:
-
-% (dicoret di naskah asli) Bagaimana rancangan metode estimasi tugas pengembangan perangkat lunak yang mengintegrasikan faktor-faktor tantangan \f{Global Software Development} (GSD) sebagai variabel penyesuai pada perusahaan XYZ?
+Rumusan masalah di atas menempatkan persoalannya pada selisih estimasi--realisasi tingkat proyek, baik keselarasannya maupun biasnya, dengan \f{effort} tambahan sebagai sisi bias yang berupa estimasi terlalu rendah, dan menunjuk komposisi tim lintas situs sebagai karakteristik GSD yang berbeda antarproyek dan belum diketahui saat estimasi dikunci.
+Berdasarkan itu, pertanyaan penelitian yang diajukan dalam penelitian ini adalah sebagai berikut:
 
 \begin{enumerate}
-	\item Bagaimana keterkaitan komposisi tim lintas situs dengan kemunculan dan besaran \f{effort} tambahan pada proyek pengembangan perangkat lunak global di perusahaan XYZ?
-	\item Bagaimana temuan tentang keterkaitan komposisi tim lintas situs dengan \f{effort} tambahan dapat dimanfaatkan untuk memperbaiki praktik \f{effort estimation} pada perencanaan kapasitas tim di perusahaan XYZ?
+	\item Bagaimana keterkaitan komposisi tim lintas situs dengan keselarasan estimasi--realisasi dan bias estimasi pada proyek pengembangan perangkat lunak global di perusahaan XYZ?
+	\item Bagaimana temuan tentang keterkaitan komposisi tim lintas situs dengan keselarasan estimasi--realisasi dan bias estimasi, beserta ukuran selisih estimasi--realisasi yang sesuai dengan jenis estimasi menurut literatur, dapat dimanfaatkan sebagai umpan balik untuk memperbaiki praktik \f{effort estimation} pada perencanaan kapasitas tim di perusahaan XYZ?
 \end{enumerate}
 
 
@@ -180,9 +228,10 @@ Berdasarkan rumusan masalah yang telah diuraikan, pertanyaan penelitian yang dia
 %-----------------------------------------------------------------------------%
 Berdasarkan pertanyaan penelitian yang telah dirumuskan, tujuan penelitian ini adalah:
 \begin{enumerate}
-	\item Menganalisis keterkaitan komposisi tim lintas situs dengan kemunculan dan besaran \f{effort} tambahan pada proyek pengembangan perangkat lunak global di perusahaan XYZ berdasarkan data historis sistem manajemen proyek internal (PMP) dan Jira.
-	\item Merumuskan rekomendasi perbaikan praktik \f{effort estimation} pada perencanaan kapasitas tim di perusahaan XYZ berdasarkan temuan tentang keterkaitan komposisi tim lintas situs dengan \f{effort} tambahan, yang ditafsirkan melalui wawancara konfirmasi.
+	\item Menganalisis keterkaitan komposisi tim lintas situs dengan keselarasan estimasi--realisasi dan bias estimasi pada proyek pengembangan perangkat lunak global di perusahaan XYZ berdasarkan data historis sistem manajemen proyek internal (PMP) dan Jira.
+	\item Merumuskan rekomendasi perbaikan praktik \f{effort estimation} pada perencanaan kapasitas tim di perusahaan XYZ, berupa umpan balik estimasi--realisasi, berdasarkan temuan tentang keterkaitan komposisi tim lintas situs dengan keselarasan estimasi--realisasi dan bias estimasi, yang ditafsirkan melalui wawancara konfirmasi, serta ukuran selisih estimasi--realisasi yang sesuai dengan jenis estimasi menurut literatur.
 \end{enumerate}
+Hasil akhir penelitian ini adalah bukti empiris mengenai keterkaitan tersebut serta rekomendasi umpan balik estimasi--realisasi, dengan ukuran selisih yang sesuai, bagi perencanaan kapasitas tim di perusahaan XYZ.
 % Catatan konversi: di naskah asli, baris "Gambar 1.1 Analisis Akar Masalah" berada di posisi ini;
 % lihat figure \ref{fig:akarMasalah} di Subbab Rumusan Masalah.
 
@@ -195,13 +244,14 @@ Adapun manfaat dari penelitian ini adalah sebagai berikut:
 \begin{enumerate}
 	\item Manfaat Teoretis (bagi akademisi)
 	\begin{enumerate}[label=\alph*.]
-		\item Memberikan kontribusi pada literatur manajemen proyek perangkat lunak, khususnya pemahaman empiris mengenai keterkaitan komposisi tim lintas situs dengan kemunculan dan besaran \f{effort} tambahan pada proyek GSD, dengan konteks Asia yang masih jarang dikaji.
+		\item Memberikan kontribusi pada literatur manajemen proyek perangkat lunak berupa bukti empiris dari data proyek organisasi mengenai keterkaitan komposisi tim lintas situs dengan keselarasan estimasi--realisasi dan bias estimasi pada konteks tim di Indonesia, Singapura, dan Tiongkok; keterkaitan itu belum diukur oleh studi sistem informasi dan rekayasa perangkat lunak terbitan 2021--2026 (Bab~\ref{bab:2}).
 		\item Menjadi rujukan bagi penelitian selanjutnya mengenai \f{effort estimation} pada tim GSD beserta mekanisme kandidat di baliknya, seperti komunikasi dan koordinasi lintas situs.
+		\item Memberikan contoh penerapan pada data industri bagi pencocokan ukuran selisih estimasi--realisasi dengan jenis estimasi \parencite{jorgensen2023} serta bagi analisis keselarasan estimasi--realisasi, yang selama ini dilakukan pada estimasi \f{story point} \parencite{tawosi2022,ahmed2026}, pada estimasi proyek dalam satuan orang-hari.
 	\end{enumerate}
 	\item Manfaat Praktis (bagi perusahaan XYZ)
 	\begin{enumerate}[label=\alph*.]
 		\item Memberikan bukti empiris dari data organisasi sebagai dasar perbaikan praktik \f{effort estimation} pada perencanaan kapasitas tim.
-		\item Menjadi masukan bagi pengembangan fitur perencanaan kapasitas pada sistem manajemen proyek internal (PMP).
+		\item Menjadi masukan bagi pengembangan fitur umpan balik estimasi--realisasi pada sistem manajemen proyek internal (PMP), berupa perbandingan estimasi dan realisasi per proyek yang dipilah menurut komposisi situs dengan ukuran selisih yang sesuai dengan jenis estimasi OKR, sebagai dasar perencanaan kapasitas.
 	\end{enumerate}
 \end{enumerate}
 
@@ -214,13 +264,14 @@ Ruang lingkup dari penelitian ini adalah sebagai berikut:
 \begin{enumerate}
 	\item Objek penelitian dibatasi pada \f{effort estimation} proyek pengembangan perangkat lunak di perusahaan XYZ yang melibatkan tim di Indonesia, Singapura, dan Tiongkok; estimasi yang dikaji adalah estimasi awal yang ditetapkan pada penyelarasan OKR.
 	\item Analisis kuantitatif dilakukan pada data historis ekspor PMP/Jira, berupa proyek beserta \f{Epic} Jira yang tertaut dan data keanggotaan tim, periode triwulan ketiga 2024 hingga triwulan kedua 2026, dengan proyek OKR, yaitu proyek yang estimasinya ditetapkan pada penyelarasan OKR, sebagai unit analisis.
+	\item Selisih estimasi--realisasi diukur pada kedua arahnya, yaitu realisasi di atas maupun di bawah estimasi awal. Analisis membandingkan proyek lintas situs dengan proyek satu situs di dalam tim yang sama dan menggambarkan keterkaitan, bukan sebab-akibat; tim yang tidak memiliki kedua jenis proyek dideskripsikan tanpa diikutkan dalam perbandingan itu.
 	\item Alokasi tugas dan manajemen sumber daya manusia tidak dianalisis secara langsung; keduanya menjadi konteks yang menghasilkan komposisi tim lintas situs dan tempat estimasi digunakan.
-	\item Interpretasi temuan divalidasi melalui triangulasi dengan data wawancara dan konfirmasi ringkas bersama narasumber terkait.
+	\item Interpretasi temuan dikonfirmasi melalui wawancara konfirmasi dengan empat peran, yaitu \f{Tech Lead}, \f{Senior Engineer}, \f{Project Manager}, dan \f{Product Manager}.
 \end{enumerate}
 
 
 %-----------------------------------------------------------------------------%
-\section{Sistematika Penelitian}
+\section{Sistematika Penulisan}
 \label{sec:sistematika}
 %-----------------------------------------------------------------------------%
 Karya Akhir ini direncanakan terdiri atas lima bab, yaitu pendahuluan, studi literatur, metodologi penelitian, hasil dan pembahasan, serta kesimpulan dan saran.
@@ -230,13 +281,13 @@ Berikut penjelasan setiap bab tersebut:
 Bab ini menjelaskan latar belakang penelitian, rumusan masalah, pertanyaan penelitian, tujuan dan manfaat penelitian, ruang lingkup, serta sistematika penulisan.
 
 \noindent BAB~\ref{bab:2} STUDI LITERATUR\\
-Bab ini memaparkan teori-teori yang menjadi landasan penelitian, metode pemilihan literatur secara sistematis, penelitian sebelumnya yang relevan beserta studi terkait utama di luar tinjauan sistematis, serta kerangka teoretis penelitian.
+Bab ini memaparkan teori-teori yang menjadi landasan penelitian, metode dan hasil tinjauan literatur sistematis atas studi terbitan 2021--2026, penelitian sebelumnya beserta sintesisnya, termasuk pengukuran selisih estimasi--realisasi, serta kerangka teoretis penelitian yang memuat proposisi P1 dan P2.
 
 \noindent BAB~\ref{bab:3} METODOLOGI PENELITIAN\\
-Bab ini menjelaskan desain penelitian, profil studi kasus dan sumber data, alur penelitian, model analisis, instrumen penelitian, teknik pengolahan dan analisis data, ancaman terhadap validitas, etika penelitian, serta jadwal penelitian.
+Bab ini menjelaskan desain penelitian, profil studi kasus dan sumber data, alur penelitian, operasionalisasi dan rancangan analisis, instrumen penelitian, teknik pengolahan dan analisis data, ancaman terhadap validitas, etika penelitian, serta jadwal penelitian.
 
 \noindent BAB~\ref{bab:4} HASIL DAN PEMBAHASAN\\
-Bab ini akan menyajikan hasil analisis data historis proyek dan triangulasi kualitatif, kemudian membahasnya dalam kaitannya dengan pertanyaan penelitian dan kerangka teoretis.
+Bab ini akan menyajikan hasil analisis data historis proyek mengenai keselarasan estimasi--realisasi dan bias estimasi menurut komposisi tim lintas situs, pemeriksaan kelas ukuran proyek dan pemeriksaan pelengkap, serta hasil wawancara konfirmasi, kemudian membahasnya dalam kaitannya dengan pertanyaan penelitian dan kerangka teoretis.
 
 \noindent BAB~\ref{bab:5} KESIMPULAN DAN SARAN\\
 Bab ini akan memaparkan kesimpulan yang menjawab pertanyaan penelitian, keterbatasan penelitian, serta saran bagi praktik di organisasi dan penelitian selanjutnya.

@@ -49,10 +49,9 @@ Tabel~\ref{tab:desainRiset} merangkum desain penelitian ini.
 \subsection{Profil Organisasi Studi Kasus}
 \label{sec:profilOrganisasi}
 %-----------------------------------------------------------------------------%
-% TODO (konversi): "feature relese" (sic) di naskah asli; dibiarkan apa adanya.
-Studi kasus dilakukan di perusahaan XYZ, perusahaan dompet digital yang produknya dikembangkan oleh tim produk dan pemprogram yang tersebar di Indonesia, Singapura, dan Tiongkok.
+Studi kasus dilakukan di perusahaan XYZ, perusahaan dompet digital yang produknya dikembangkan oleh tim produk dan pemrogram yang tersebar di Indonesia, Singapura, dan Tiongkok.
 Pengembangan perangkat lunak dijalankan dengan proses \f{hybrid} tanpa \f{sprint}: gerbang dokumen berupa studi kelayakan (\f{feasibility study}), PRD, dan rancangan teknis (\f{tech design}) membingkai pembangunan yang iteratif; tanggal pengembangan, QA, UAT, dan rilis ditetapkan per \f{Epic}; rilis mengikuti kalender dua mingguan; dan perencanaan berjalan dalam siklus OKR triwulanan.
-Organisasi menggunakan Jira sebagai repositori utama pekerjaan pengembangan dan sistem internal bernama PMP (\f{Project Management Platform}) yang berjalan di atas Jira untuk mengelola siklus hidup proyek dari permintaan (\f{feature request}) hingga rilis (\f{feature relese}), termasuk pencatatan estimasi dan realisasi \f{effort} per proyek OKR.
+Organisasi menggunakan Jira sebagai repositori utama pekerjaan pengembangan dan sistem internal bernama PMP (\f{Project Management Platform}) yang berjalan di atas Jira untuk mengelola siklus hidup proyek dari permintaan (\f{feature request}) hingga rilis (\f{feature release}), termasuk pencatatan estimasi dan realisasi \f{effort} per proyek OKR.
 Menurut taksonomi \textcite{smite2014}, konteks ini tergolong \f{nearshore insourcing}: seluruh situs merupakan entitas internal perusahaan dengan perbedaan zona waktu satu jam.
 
 %-----------------------------------------------------------------------------%
@@ -108,10 +107,9 @@ Dataset analisis memakai kode acak untuk proyek dan tim; nama, alamat surel, nam
 \subsection{Data Wawancara}
 \label{sec:dataWawancara}
 %-----------------------------------------------------------------------------%
-% TODO (konversi): kalimat terakhir paragraf ini tidak diakhiri tanda titik di naskah asli.
 Data kualitatif bersumber dari dua kegiatan.
 Pertama, wawancara identifikasi masalah yang telah dilakukan pada 5 September 2025 dengan seorang manajer proyek (N1) berpengalaman lebih dari lima tahun mengelola proyek GSD lintas Indonesia, Singapura, dan Tiongkok, dilengkapi diskusi dengan seorang \f{engineering lead} (F1) mengenai praktik estimasi tim; transkrip wawancara tersedia pada Lampiran~\ref{appendix:wawancara}.
-Kedua, wawancara konfirmasi temuan yang direncanakan setelah analisis kuantitatif selesai, untuk memeriksa kesesuaian interpretasi temuan dengan pengalaman praktis narasumber
+Kedua, wawancara konfirmasi temuan yang direncanakan setelah analisis kuantitatif selesai, untuk memeriksa kesesuaian interpretasi temuan dengan pengalaman praktis narasumber.
 
 
 %-----------------------------------------------------------------------------%
@@ -139,16 +137,18 @@ Penelitian direncanakan berlangsung dalam sembilan tahap sebagaimana ditunjukkan
 	\begin{tabular}{|P{0.3\linewidth}|P{0.3\linewidth}|P{0.3\linewidth}|}
 		\hline
 		\bo{Masukan (\f{Input})} & \bo{Proses} & \bo{Luaran (\f{Output})} \\ \hline
-		Jurnal dan penelitian sebelumnya terkait GSD dan \f{effort estimation}; akses narasumber di perusahaan XYZ; data PMP proyek OKR yang menunjukkan skala masalah pada tingkat proyek (Lampiran~\ref{appendix:laporanEffort}). &
-		Wawancara dengan manajer proyek N1 (5 September 2025); analisis akar masalah dengan diagram \f{mindmap} berbasis lima dimensi faktor keberhasilan manajemen proyek GSD \parencite{alqahtani2024}. &
-		Rumusan masalah, pertanyaan penelitian, dan konfirmasi akar masalah berupa praktik estimasi yang belum memperhitungkan variabel GSD (Bab~\ref{bab:1}). \\ \hline
+		Jurnal dan penelitian sebelumnya terkait GSD dan \f{effort estimation}; akses narasumber di perusahaan XYZ; data PMP proyek OKR yang menunjukkan skala masalah pada tingkat proyek (Lampiran~\ref{appendix:laporanEffort}); dokumentasi proses internal mengenai alur estimasi. &
+		Wawancara dengan manajer proyek N1 (5 September 2025); telaah dokumentasi proses internal; analisis akar masalah dengan diagram \f{mindmap} berbasis lima dimensi faktor keberhasilan manajemen proyek GSD \parencite{alqahtani2024}. &
+		Rumusan masalah, pertanyaan penelitian, dan konfirmasi akar masalah berupa tidak adanya umpan balik estimasi--realisasi pada tingkat proyek (Bab~\ref{bab:1}). \\ \hline
 	\end{tabular}
 \end{table}
 
-Pada tahap ini peneliti mengidentifikasi dan memverifikasi masalah utama di perusahaan XYZ melalui dua sumber.
+Pada tahap ini peneliti mengidentifikasi dan memverifikasi masalah utama di perusahaan XYZ melalui tiga sumber.
 Pertama, wawancara dengan N1 selaku manajer proyek (5 September 2025) untuk menggali hambatan GSD yang dialami langsung di lapangan (Lampiran~\ref{appendix:wawancara}).
 Kedua, data PMP proyek OKR yang menunjukkan skala masalah pada tingkat proyek: realisasi melampaui estimasi awal pada 43,8\% proyek OKR, sedangkan selisih agregatnya hanya 2,2\% (Lampiran~\ref{appendix:laporanEffort}); laju rilis 50\% dari target yang disampaikan N1 (Lampiran~\ref{appendix:wawancara}, N1-17) melengkapi gambaran itu.
-Analisis akar masalah dengan diagram \f{mindmap} berbasis lima dimensi faktor keberhasilan manajemen proyek GSD \parencite{alqahtani2024} menghasilkan simpulan bahwa titik intervensi yang paling strategis adalah praktik estimasi yang belum memperhitungkan variabel GSD.
+Ketiga, dokumentasi proses internal mengenai alur estimasi, yang menunjukkan bahwa estimasi OKR ditetapkan sebelum alokasi tugas dan bahwa tidak ada langkah yang membandingkan estimasi awal suatu proyek dengan realisasinya.
+Analisis akar masalah dengan diagram \f{mindmap} berbasis lima dimensi faktor keberhasilan manajemen proyek GSD \parencite{alqahtani2024} menghasilkan simpulan bahwa titik intervensi yang paling strategis adalah tidak adanya umpan balik estimasi--realisasi pada tingkat proyek.
+Tanpa umpan balik itu, pengaruh faktor GSD tidak pernah terlihat dan tidak pernah masuk ke estimasi berikutnya.
 Luaran tahap ini adalah rumusan masalah dan pertanyaan penelitian pada Bab~\ref{bab:1}.
 
 %-----------------------------------------------------------------------------%
@@ -185,13 +185,13 @@ Luaran tahap ini adalah lima studi primer untuk sintesis, teori pendukung, dan i
 	\begin{tabular}{|P{0.3\linewidth}|P{0.3\linewidth}|P{0.3\linewidth}|}
 		\hline
 		\bo{Masukan (\f{Input})} & \bo{Proses} & \bo{Luaran (\f{Output})} \\ \hline
-		Lima studi primer hasil SLR; dimensi persoalan GSD \parencite{herbslebmoitra2001} dan dimensi faktor keberhasilan GSD \parencite{alqahtani2024}; teori kongruensi sosio-teknis \parencite{cataldo2008}; model \f{overhead} GSD \parencite{lamersdorf2010}. &
+		Studi primer PS3--PS5 hasil SLR dan tiga studi terkait di luar SLR \parencite{herbsleb2001,usman2016,kula2022}; dimensi persoalan GSD \parencite{herbslebmoitra2001} dan dimensi faktor keberhasilan GSD \parencite{alqahtani2024}; teori kongruensi sosio-teknis \parencite{cataldo2008}; pola faktor antara dari model alokasi tugas multikriteria GSD \parencite{lamersdorf2010}. &
 		Sintesis literatur menjadi konstruk, proposisi P1 dan P2, mekanisme kandidat, dan batasan kerangka. &
 		Kerangka teoretis yang menempatkan komposisi tim lintas situs sebagai variabel penjelas kemunculan dan besaran \f{effort} tambahan melalui dua proposisi, P1 dan P2, beserta lima mekanisme kandidat yang ditafsirkan melalui wawancara (Subbab~\ref{sec:kerangkaTeoretis}, Gambar~\ref{fig:kerangkaTeoretis}). \\ \hline
 	\end{tabular}
 \end{table}
 
-Kerangka teoretis disusun dengan menyintesis hasil SLR bersama dimensi persoalan GSD \parencite{herbslebmoitra2001}, dimensi faktor keberhasilan GSD \parencite{alqahtani2024}, teori kongruensi sosio-teknis \parencite{cataldo2008}, dan model overhead GSD \parencite{lamersdorf2010}.
+Kerangka teoretis disusun dengan menyintesis studi primer PS3--PS5 hasil SLR dan tiga studi terkait di luar SLR \parencite{herbsleb2001,usman2016,kula2022} bersama dimensi persoalan GSD \parencite{herbslebmoitra2001}, dimensi faktor keberhasilan GSD \parencite{alqahtani2024}, teori kongruensi sosio-teknis \parencite{cataldo2008}, dan pola faktor antara dari model alokasi tugas multikriteria GSD \parencite{lamersdorf2010}, yaitu bahwa faktor GSD memengaruhi tujuan proyek secara tidak langsung melalui faktor antara seperti \f{overhead} komunikasi.
 Sintesis ini menempatkan komposisi tim lintas situs sebagai variabel penjelas kemunculan dan besaran \f{effort} tambahan, dengan lima mekanisme kandidat (komunikasi, koordinasi dan integrasi, pengetahuan, zona waktu, serta jumlah orang yang terlibat) sebagai jalur penjelasnya.
 Kerangka teoretis telah dipaparkan pada Subbab~\ref{sec:kerangkaTeoretis}.
 
@@ -206,14 +206,14 @@ Kerangka teoretis telah dipaparkan pada Subbab~\ref{sec:kerangkaTeoretis}.
 	\begin{tabular}{|P{0.3\linewidth}|P{0.3\linewidth}|P{0.3\linewidth}|}
 		\hline
 		\bo{Masukan (\f{Input})} & \bo{Proses} & \bo{Luaran (\f{Output})} \\ \hline
-		Kerangka teoretis (Tahap 3); hasil wawancara identifikasi masalah; struktur pencatatan effort pada PMP (Subbab~\ref{sec:dataTiket}). &
+		Kerangka teoretis (Tahap 3); hasil wawancara identifikasi masalah; struktur pencatatan \f{effort} pada PMP (Subbab~\ref{sec:dataTiket}). &
 		Operasionalisasi variabel penjelas (indikator lintas situs, entropi situs), variabel terikat (kemunculan dan besaran \f{effort} tambahan), serta variabel kontrol (ukuran tugas, jumlah \f{assignee}, efek tetap tim dan triwulan; keterlibatan lintas tim dan jumlah \f{Epic} pada spesifikasi yang diperluas). &
 		Spesifikasi model dua-bagian yang siap diestimasi (Subbab~\ref{sec:modelAnalisis}). \\ \hline
 	\end{tabular}
 \end{table}
 
 Berdasarkan kerangka teoretis dan struktur data yang diuraikan pada Subbab~\ref{sec:dataTiket}, peneliti merancang model analisis dua-bagian yang dispesifikasikan pada Subbab~\ref{sec:modelAnalisis}.
-Masukan tahap ini adalah kerangka teoretis, hasil wawancara identifikasi masalah, dan struktur pencatatan effort pada PMP; prosesnya adalah operasionalisasi variabel penjelas, variabel terikat, dan variabel kontrol; luarannya adalah spesifikasi model kemunculan dan besaran effort tambahan yang siap diestimasi.
+Masukan tahap ini adalah kerangka teoretis, hasil wawancara identifikasi masalah, dan struktur pencatatan \f{effort} pada PMP; prosesnya adalah operasionalisasi variabel penjelas, variabel terikat, dan variabel kontrol; luarannya adalah spesifikasi model kemunculan dan besaran \f{effort} tambahan yang siap diestimasi.
 
 %-----------------------------------------------------------------------------%
 \subsection{Penyusunan Instrumen Penelitian}
@@ -261,6 +261,7 @@ Kriteria inklusi dirangkum pada Tabel~\ref{tab:kriteriaInklusi}.
 Kriteria diterapkan berurutan; setiap proyek OKR yang tidak lolos dicatat bersama kriteria pertama yang tidak dipenuhinya, dan tidak ada baris yang dihapus dari data sehingga alur seleksi dapat ditelusuri ulang.
 Ukuran tim sengaja tidak dijadikan kriteria karena perbedaan antartim ditangani di dalam model melalui efek tetap tim.
 Jumlah proyek OKR yang tersisa setelah setiap kriteria dilaporkan pada Bab~\ref{bab:4}.
+Dari 19 tim pada ekspor, 17 tim memiliki proyek OKR yang lolos seluruh kriteria dan membentuk sampel utama.
 
 \UIlongtablecaption{Kriteria Inklusi Proyek OKR}
 \UIlongtablelabel{tab:kriteriaInklusi}
@@ -317,7 +318,7 @@ Uji koefisien pada model probabilitas linear dan OLS memakai uji $t$ dengan nila
 Model logistik diuji dengan statistik $z$.
 Karena \f{wild cluster bootstrap} tidak tersedia untuk model nonlinear \parencite{cameron2015}, nilai $p$ \f{wild cluster bootstrap} pada model probabilitas linear menjadi pemeriksaan klaster sedikit bagi P1.
 Efek gabungan kedua bagian terhadap nilai harapan \f{effort} tambahan dalam orang-hari dihitung sebagai hasil kali probabilitas kemunculan dan nilai harapan besaran bila muncul \parencite{belotti2015}: kedua bagian diprediksi untuk setiap proyek dengan indikator lintas situs ditetapkan 0 lalu 1, bagian besaran ditransformasi balik dengan estimator \f{smearing} \parencite{duan1983}, dan interval kepercayaan 95\% yang bersifat aproksimatif diperoleh sebagai interval persentil dari \f{cluster bootstrap} yang mengambil sampel ulang tim sebanyak 499 replikasi.
-Interval ini dibaca sebagai pendekatan karena \f{cluster bootstrap} biasa tidak memperbaiki inferensi pada klaster sedikit \parencite{cameron2008} dan, dengan regresor biner, sebagian sampel ulang dapat kehilangan variasi \parencite{cameron2015}.
+Interval ini dibaca sebagai pendekatan karena \f{cluster bootstrap} varian persentil tidak memperbaiki inferensi pada klaster sedikit \parencite{cameron2008} dan, dengan regresor biner, sebagian sampel ulang dapat kehilangan variasi \parencite{cameron2015}.
 Kriteria penilaian adalah signifikansi statistik dan konsistensi arah koefisien di seluruh spesifikasi; kriteria keputusan dirinci pada Tabel~\ref{tab:kriteriaKeputusan}.
 
 Uji ketahanan yang direncanakan meliputi tujuh pemeriksaan pada spesifikasi utama S4.
@@ -367,12 +368,13 @@ Bentuk validasi ini merupakan penerapan ringan prinsip triangulasi pakar pada ke
 		\hline
 		\bo{Masukan (\f{Input})} & \bo{Proses} & \bo{Luaran (\f{Output})} \\ \hline
 		Temuan yang tervalidasi (Tahap 8); pertanyaan penelitian (Bab~\ref{bab:1}). &
-		Merumuskan jawaban kedua pertanyaan penelitian, implikasi praktis, keterbatasan penelitian, dan saran. &
-		Analisis Data, kesimpulan dan saran. \\ \hline
+		Merumuskan jawaban kedua pertanyaan penelitian, implikasi praktis berupa mekanisme umpan balik estimasi--realisasi, keterbatasan penelitian, dan saran. &
+		Jawaban kedua pertanyaan penelitian, implikasi praktis, keterbatasan, serta kesimpulan dan saran (Bab~\ref{bab:4} dan Bab~\ref{bab:5}). \\ \hline
 	\end{tabular}
 \end{table}
 
 Pada tahap akhir, peneliti menyusun jawaban atas kedua pertanyaan penelitian, merumuskan implikasi praktis bagi praktik estimasi di perusahaan XYZ, menyatakan keterbatasan penelitian, dan menuliskan saran bagi penelitian selanjutnya.
+Rekomendasi praktis diarahkan pada mekanisme umpan balik estimasi--realisasi, yaitu perbandingan estimasi awal dengan realisasi per proyek yang memperhitungkan komposisi situs dan dipakai saat estimasi OKR triwulan berikutnya ditetapkan.
 
 
 %-----------------------------------------------------------------------------%
@@ -477,7 +479,8 @@ Keempat peran tersebut mewakili pihak yang menyusun estimasi (\f{tech lead}), ya
 \end{UIlongtable}
 
 Tabel~\ref{tab:panduanKonfirmasi} memuat draf pertanyaan wawancara konfirmasi.
-Setiap wawancara dibuka dengan pemaparan ringkas temuan kuantitatif, dilanjutkan pertanyaan yang dipetakan ke lima mekanisme kandidat pada Subbab~\ref{sec:kerangkaTeoretis}, yaitu K2 (koordinasi dan integrasi), K3 (komunikasi), K5 (zona waktu), K6 (pengetahuan), dan K8 (jumlah orang yang terlibat), serta ke pertanyaan penelitian kedua (K7).
+Setiap wawancara dibuka dengan pemaparan ringkas temuan kuantitatif, dilanjutkan pertanyaan yang dipetakan ke lima mekanisme kandidat pada Subbab~\ref{sec:kerangkaTeoretis}, yaitu K2 (koordinasi dan integrasi), K3 (komunikasi), K5 (zona waktu), K6 (pengetahuan), dan K8 (jumlah orang yang terlibat).
+Pertanyaan K7 dipetakan ke pertanyaan penelitian kedua, dan K10 ke konfirmasi akar masalah, yaitu umpan balik estimasi--realisasi.
 Pertanyaan bersifat semi-terstruktur: urutan dan pendalaman disesuaikan dengan peran narasumber.
 Agar asal setiap pertanyaan dapat ditelusuri, kolom Referensi menautkannya dengan literatur yang mendasarinya, dengan pernyataan berkode narasumber pada wawancara identifikasi masalah (Lampiran~\ref{appendix:wawancara}), dan dengan bagian metode yang hendak diperiksanya.
 
@@ -499,6 +502,7 @@ Agar asal setiap pertanyaan dapat ditelusuri, kolom Referensi menautkannya denga
 	K7 & Jika komposisi situs terbukti berkaitan dengan \f{effort} tambahan, penyesuaian apa yang realistis diterapkan pada perencanaan kapasitas triwulanan di PMP? & Pertanyaan penelitian kedua & \textcite{souidi2024}; \textcite{britto2015}; N1-15, N1-20--N1-22 \\ \hline
 	K8 & Ketika sebuah proyek mulai tertinggal dari jadwal, apakah tim biasanya menambah pelaksana, termasuk dari situs lain? Jika ya, menurut Anda komposisi lintas situs lebih sering menjadi penyebab atau akibat dari \f{effort} tambahan? & Arah keterkaitan jumlah \f{assignee}; validitas internal & \textcite{herbsleb2001}; Validitas internal, Subbab~\ref{sec:ancamanValiditas}; penanganan jumlah \f{assignee}, Subbab~\ref{sec:tahapAnalisisStatistik} \\ \hline
 	K9 & Apabila proyek yang melibatkan situs Indonesia ternyata lebih sering membutuhkan \f{effort} tambahan, faktor apa yang menurut Anda dapat menjelaskannya: jenis pekerjaan, pola koordinasi, atau cara estimasinya disusun? & Perbedaan antarkombinasi situs; komunikasi dan koordinasi & \textcite{lamersdorf2010}; \textcite{nguyenduc2015}; Bab~\ref{bab:4} \\ \hline
+	K10 & Apakah estimasi OKR suatu proyek pernah dibandingkan dengan realisasinya? Jika ya, bagaimana hasilnya dipakai pada estimasi triwulan berikutnya; jika tidak, apa hambatannya? & Akar masalah: umpan balik estimasi--realisasi & \textcite{jorgensen2004}; N1-19, N1-22; Subbab~\ref{sec:rumusanMasalah} \\ \hline
 \end{UIlongtable}
 
 
@@ -534,7 +538,7 @@ Penandaan ini mengikuti \textcite{cassee2026}, yang menunjukkan melalui analisis
 		\f{Wild cluster bootstrap} & Varian terbatas \parencite{cameron2008} dengan bobot enam titik \parencite{webb2023} dan 999 replikasi \parencite{cameron2015}, pada model probabilitas linear dan OLS spesifikasi S4; nilai $p$ \f{bootstrap} $< 0{,}05$ pada model probabilitas linear menjadi syarat simpulan bagi P1, sedangkan hasil pada OLS bagian besaran dilaporkan sebagai bukti pelengkap \\ \hline
 		Uji spesifisitas (indikatif; ukuran ditetapkan setelah hasil awal) & Definisi B: AME indikator lintas situs pada kemunculan \f{Integration Effort} dan \f{Code Review Effort}, dibaca terhadap laju dasar tiap kategori; mekanisme koordinasi dianggap didukung jika keterkaitan terkuat muncul pada \f{Integration Effort}; kategori yang modelnya tidak konvergen tidak dapat dinilai; bersifat indikatif, bukan aturan keputusan \\ \hline
 		% TODO (revisi): tambahkan rujukan abadie2023 (klaster sebagai masalah desain) setelah teks lengkapnya diunduh.
-		Penentuan simpulan (ditetapkan setelah hasil awal) & Satu simpulan per proposisi untuk setiap ukuran komposisi situs. \bo{Didukung}: arah sesuai proposisi dengan $p < 0{,}05$ dari \f{cluster-robust standard error} pada S2 sampai S4 (untuk P1, AME regresi logistik); untuk P1, nilai $p$ \f{wild cluster bootstrap} pada model probabilitas linear juga $< 0{,}05$; pada \f{leave-one-team-out}, arah tidak pernah berubah dan $p < 0{,}05$ pada sekurang-kurangnya 15 dari 17 iterasi. \bo{Indikasi (sugestif)}: arah konsisten pada S2 sampai S4 dan seluruh iterasi \f{leave-one-team-out}, tetapi sekurang-kurangnya satu kriteria berbasis klaster di atas tidak terpenuhi; dilaporkan beserta ukuran efek dan interval 95\%, bukan hanya ambang $0{,}05$, karena nilai $p$ tidak mengukur besar efek \parencite{wasserstein2016}, serta tidak dibaca sebagai dukungan maupun sebagai bukti tidak adanya keterkaitan. \bo{Tidak didukung}: arah tidak konsisten pada S2 sampai S4 atau pada \f{leave-one-team-out}, atau berlawanan dengan proposisi. Simpulan ditentukan oleh uji berbasis klaster; pada klaster sedikit, \f{wild cluster bootstrap} diutamakan \parencite{cameron2015} dan varian terbatasnya dianjurkan sebagai prosedur rutin \parencite{mackinnon2023}. Uji permutasi hanya bukti pelengkap dan tidak dapat menaikkan simpulan: uji ini mengasumsikan proyek di dalam satu strata tim--triwulan dapat dipertukarkan \parencite{ernst2004}, padahal penugasan lintas situs tidak diacak, dan \textcite{mackinnon2023} tidak menganjurkannya menggantikan uji berbasis klaster kecuali pada klaster berperlakuan yang sangat sedikit, yang tidak berlaku karena 13 dari 17 tim memiliki proyek lintas situs (validitas internal, Subbab~\ref{sec:ancamanValiditas}) \\ \hline
+		Penentuan simpulan (ditetapkan setelah hasil awal) & Satu simpulan per proposisi untuk setiap ukuran komposisi situs. \bo{Didukung}: arah sesuai proposisi dengan $p < 0{,}05$ dari \f{cluster-robust standard error} pada S2 sampai S4 (untuk P1, AME regresi logistik); untuk P1, nilai $p$ \f{wild cluster bootstrap} pada model probabilitas linear juga $< 0{,}05$; pada \f{leave-one-team-out}, arah tidak pernah berubah dan $p < 0{,}05$ pada sekurang-kurangnya 15 dari 17 iterasi. \bo{Indikasi (sugestif)}: arah konsisten pada S2 sampai S4 dan seluruh iterasi \f{leave-one-team-out}, tetapi sekurang-kurangnya satu kriteria berbasis klaster di atas tidak terpenuhi; dilaporkan beserta ukuran efek dan interval 95\%, bukan hanya ambang $0{,}05$, karena nilai $p$ tidak mengukur besar efek \parencite{wasserstein2016}, serta tidak dibaca sebagai dukungan maupun sebagai bukti tidak adanya keterkaitan. \bo{Tidak didukung}: arah tidak konsisten pada S2 sampai S4 atau pada \f{leave-one-team-out}, atau berlawanan dengan proposisi. Simpulan ditentukan oleh uji berbasis klaster; pada klaster sedikit, \f{wild cluster bootstrap} diutamakan \parencite{cameron2015} dan varian terbatasnya dianjurkan sebagai prosedur rutin \parencite{mackinnon2023}. Uji permutasi hanya bukti pelengkap dan tidak dapat menaikkan simpulan: uji ini mengasumsikan proyek di dalam satu strata tim--triwulan dapat dipertukarkan \parencite{ernst2004}, padahal penugasan lintas situs tidak diacak; menurut \textcite{mackinnon2023}, inferensi pengacakan (\f{randomization inference}) berperan sebagai pemeriksaan ketahanan ketika klaster berperlakuan sedikit atau tidak tipikal dan tidak selalu eksak bila perlakuan tidak diacak, sedangkan di sini 13 dari 17 tim memiliki proyek lintas situs (validitas internal, Subbab~\ref{sec:ancamanValiditas}) \\ \hline
 		Analisis konten & Kodebuku awal dari lima mekanisme kandidat (Subbab~\ref{sec:kerangkaTeoretis}); kode baru ditambahkan bila ada pernyataan yang tidak terpetakan; setiap tema harus didukung sekurang-kurangnya satu kutipan berkode \\ \hline
 \end{UIlongtable}
 
@@ -559,9 +563,9 @@ Ancaman terhadap validitas diuraikan mengikuti empat kategori untuk studi kasus 
 	Mitigasinya adalah melaporkan model dengan dan tanpa kontrol jumlah \f{assignee} sebagai batas bawah dan batas atas keterkaitan, melengkapinya dengan pemeriksaan pada proyek dengan sekurang-kurangnya dua \f{assignee} dan dengan jumlah \f{assignee} dalam kelompok, serta menanyakan arah hubungan ini kepada narasumber (K8).
 	Kriteria inklusi I7--I9 mengeluarkan proporsi proyek lintas situs yang lebih besar daripada proyek satu situs sehingga sampel utama dapat kurang mewakili pekerjaan lintas situs; mitigasinya adalah sampel sensitivitas (c) dan pelaporan profil proyek yang dikeluarkan pada Bab~\ref{bab:4}.
 	Situs setiap orang diambil dari potret keanggotaan 2026 dan diberlakukan untuk seluruh triwulan sehingga perpindahan situs selama periode pengamatan tidak tertangkap.
-	Dengan hanya 17 klaster, nilai $p$ dari \f{cluster-robust standard error} bersifat aproksimasi dan tidak semestinya diandalkan sendirian \parencite{mackinnon2023}; uji permutasi mengasumsikan proyek di dalam satu strata tim--triwulan dapat dipertukarkan, yaitu setiap susunan ulangnya sama mungkin bila komposisi situs tidak berpengaruh \parencite{ernst2004}, yang terlalu optimistis apabila pemrogram yang sama mengerjakan beberapa proyek sekaligus; lagi pula penugasan lintas situs tidak diacak, padahal pengacakan itulah satu-satunya dasar inferensi uji permutasi sehingga ujinya tidak dijamin eksak \parencite{ernst2004,mackinnon2023}.
+	Dengan hanya 17 klaster, nilai $p$ dari \f{cluster-robust standard error} bersifat aproksimasi dan tidak semestinya diandalkan sendirian \parencite{mackinnon2023}; uji permutasi mengasumsikan proyek di dalam satu strata tim--triwulan dapat dipertukarkan, yaitu setiap susunan ulangnya sama mungkin bila komposisi situs tidak berpengaruh \parencite{ernst2004}, yang terlalu optimistis apabila pemrogram yang sama mengerjakan beberapa proyek sekaligus; lagi pula, dasar inferensi uji permutasi menurut \textcite{ernst2004} adalah penugasan acak (model pengacakan) atau penarikan sampel acak (model populasi), dan keduanya tidak terpenuhi di sini karena penugasan lintas situs tidak diacak dan proyek bukan sampel acak sehingga ujinya tidak dijamin eksak \parencite{mackinnon2023}.
 	Simpulan per proposisi karena itu ditentukan oleh uji berbasis klaster, yaitu \f{cluster-robust standard error}, \f{wild cluster bootstrap}, dan \f{leave-one-team-out} (penentuan simpulan pada Tabel~\ref{tab:kriteriaKeputusan}), sedangkan hasil uji permutasi dilaporkan sebagai bukti pelengkap.
-	Model bertingkat (\f{multilevel}) dengan \f{pooling} parsial, yang memakai informasi dari klaster besar untuk menstabilkan estimasi klaster kecil dan membatasi \f{overfitting} bila ukuran kelompok tidak seimbang \parencite{furia2022}, merupakan alternatif bagi klaster yang ukurannya tidak seimbang; penelitian ini memakai efek tetap tim dan uji berbasis klaster.
+	Model bertingkat (\f{multilevel}) dengan \f{pooling} parsial, yang memakai informasi dari kelompok besar untuk menstabilkan estimasi kelompok kecil dan membatasi \f{overfitting} bila ukuran kelompok tidak seimbang \parencite{furia2022}, dapat diterapkan pula pada klaster tim yang ukurannya tidak seimbang; penelitian ini memakai efek tetap tim dan uji berbasis klaster.
 	Kesalahan pencocokan \f{assignee} dengan situs dilaporkan sebagai tingkat pencocokan, dan proyek OKR yang tidak seluruh \f{assignee}-nya terpetakan dikeluarkan dari analisis utama (Subbab~\ref{sec:dataKeanggotaan}).
 	\item \bo{Validitas eksternal.}
 	Penelitian mencakup satu perusahaan dengan satu proses \f{hybrid} dan tiga situs yang hanya berselisih satu jam zona waktu; generalisasi dibatasi pada konteks \f{nearshore insourcing} yang serupa.

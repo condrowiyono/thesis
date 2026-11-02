@@ -1,0 +1,5 @@
+claim,Confirmed,"Unconfirmed, positive","Unconfirmed, negative",Opposite,Model fit failure,positive (any p),agrees with 06,median estimate,reference (06),universes
+P1 cross_site,56.71,43.29,0,0,0,100,43.29,0.09502,"Unconfirmed, positive",432
+P1 site_entropy,68.75,31.25,0,0,0,100,68.75,0.1605,Confirmed,432
+P2 cross_site,4.167,86.11,9.722,0,0,90.28,86.11,0.08617,"Unconfirmed, positive",432
+P2 site_entropy,2.083,91.9,6.019,0,0,93.98,91.9,0.1767,"Unconfirmed, positive",432

@@ -1,0 +1,164 @@
+Jose Thiago H. de A. Cabral, Adriano L.I. Oliveira,
+Ensemble Effort Estimation using dynamic selection,
+Journal of Systems and Software,
+Volume 175,
+2021,
+110904,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2021.110904.
+(https://www.sciencedirect.com/science/article/pii/S0164121221000017)
+Abstract: The Software Effort Estimation (SEE) process has been approached in different ways in the literature, including models built from Machine Learning (ML). The combination of these models (Ensemble) is an important research topic in ML, and has lead to improvements in accuracy compared to individual models. This paper proposes heterogeneous and dynamic ensemble selection (DES) models, composed by a set of regressors dynamically selected by classifiers to estimate software development effort. In the training phase, a pool of regression algorithms is trained using training data and a validation data set to validate the models. Next, some classifiers are trained to identify the best regression model from the pool for each training instance. In the test phase each trained classifier is used to dynamically select a regressor model from the pool for predicting the effort for each test instance. The final prediction is given by the combination of the predictions of the regressors selected by the classifiers. An experimental analysis considering a relevant set of software effort estimation problems is reported. The experiments demonstrate that the proposed method outperforms individual regressors and some state of the art models of the literature.
+Keywords: Machine Learning; Software Effort Estimation; Ensemble Effort Estimation; Dynamic selection; Dynamic ensemble selection
+
+Mohammad Azzeh, Ali Bou Nassif, Yousef Elsheikh, Lefteris Angelis,
+On the value of project productivity for early effort estimation,
+Science of Computer Programming,
+Volume 219,
+2022,
+102819,
+ISSN 0167-6423,
+https://doi.org/10.1016/j.scico.2022.102819.
+(https://www.sciencedirect.com/science/article/pii/S0167642322000521)
+Abstract: In general, estimating software effort using a Use Case Point (UCP) size requires the use of productivity as a second prediction factor. However, there are three drawbacks to this approach: (1) there is no clear procedure for predicting productivity in the early stages, (2) the use of fixed or limited productivity ratios does not allow research to reflect the realities of the software industry, and (3) productivity from historical data is often challenging. The new UCP datasets now available allow us to perform further empirical investigations of the productivity variable in order to estimate the UCP effort. Accordingly, four different prediction models based on productivity were used. The results showed that learning productivity from historical data is more efficient than using classical approaches that rely on default or limited productivity values. In addition, predicting productivity from historical environmental factors is not often accurate. From here we conclude that productivity is an effective factor for estimating the software effort based on the UCP in the presence and absence of previous historical data. Moreover, productivity measurement should be flexible and adjustable when historical data is available.
+Keywords: Use Case Points; Software productivity; Software effort estimation; Software size measures; Regression to mean
+
+Yousef Alqasrawi, Mohammad Azzeh, Yousef Elsheikh,
+Locally weighted regression with different kernel smoothers for software effort estimation,
+Science of Computer Programming,
+Volume 214,
+2022,
+102744,
+ISSN 0167-6423,
+https://doi.org/10.1016/j.scico.2021.102744.
+(https://www.sciencedirect.com/science/article/pii/S0167642321001374)
+Abstract: Estimating software effort has been a largely unsolved problem for decades. One of the main reasons that hinders building accurate estimation models is the often heterogeneous nature of software data with a complex structure. Typically, building effort estimation models from local data tend to be more accurate than using the entire data. Previous studies have focused on the use of clustering techniques and decision trees to generate local and coherent data that can help in building local prediction models. However, these approaches may fall short in some aspect due to limitations in finding optimal clusters and processing noisy data. In this paper we used a more sophisticated locality approach that can mitigate these shortcomings that is Locally Weighted Regression (LWR). This method provides an efficient solution to learn from local data by building an estimation model that combines multiple local regression models in k-nearest-neighbor based model. The main factor affecting the accuracy of this method is the choice of the kernel function used to derive the weights for local regression models. This paper investigates the effects of choosing different kernels on the performance of Locally Weighted Regression of a software effort estimation problem. After comprehensive experiments with 7 datasets, 10 kernels, 3 polynomial degrees and 4 bandwidth values with a total of 840 Locally Weighted Regression variants, we found that: 1) Uniform kernel functions cannot outperform non-uniform kernel functions, and 2) kernel type, polynomial degrees and bandwidth parameters have no specific effect on the estimation accuracy. In other words, no change in bandwidth or degree values occurred with a significant difference in kernel rankings. In short, Locally Weighted Regression methods with Triweight or Triangle kernel can perform better than more complex kernels. Hence, we encourage non-uniform kernel methods as smoother function with wide bandwidth and small polynomial degree.
+Keywords: Effort estimation; Locally weighted regression; Kernel function; k-nearest neighbors
+
+Akshay Jadhav, Shishir Kumar Shandilya,
+Reliable machine learning models for estimating effective software development efforts: A comparative analysis,
+Journal of Engineering Research,
+Volume 11, Issue 4,
+2023,
+Pages 362-376,
+ISSN 2307-1877,
+https://doi.org/10.1016/j.jer.2023.100150.
+(https://www.sciencedirect.com/science/article/pii/S230718772300158X)
+Abstract: Effort estimation in the software industry is recognized as one of the most critical activities for the success of the overall solution delivery in the software development process. Software Development Effort Estimation (SDEE) predicts the efforts to develop any software project in terms of persons-month or person-hours. Effort prediction in the early stages of the software development life cycle (SDLC) is always been a challenge. The primary objective of this paper is to analyse different machine learning models and to identify a stable and accurate estimation model for efficient effort estimation. The paper performs a comparative analysis, to analyze the performance of eight different machine learning models, with commonly used datasets in the domain of Software Development Effort Estimation, in terms of eight metrics. On performing experiments and comparing metrics, the analysis showed that the various machine learning estimation models outperformed some particular datasets, hence it can be concluded that machine learning boost-up the performance in the domain of SDEE. Moreover, to conclude, the paper also compared the models based upon the first three choices of models and identified Random Forest has comprehensive superiority and stability in terms of accuracy in estimation, followed by other models.
+Keywords: Software Development Life Cycle; Software Effort Estimation; Machine Learning; Regression
+
+Mehmood Ahmed, Noraini B. Ibrahim, Wasif Nisar, Adeel Ahmed, Muhammad Junaid, Emmanuel Soriano Flores, Divya Anand,
+A Hybrid Model for Improving Software Cost Estimation in Global Software Development,
+Computers, Materials and Continua,
+Volume 78, Issue 1,
+2024,
+Pages 1399-1422,
+ISSN 1546-2218,
+https://doi.org/10.32604/cmc.2023.046648.
+(https://www.sciencedirect.com/science/article/pii/S1546221824001784)
+Abstract: Accurate software cost estimation in Global Software Development (GSD) remains challenging due to reliance on historical data and expert judgments. Traditional models, such as the Constructive Cost Model (COCOMO II), rely heavily on historical and accurate data. In addition, expert judgment is required to set many input parameters, which can introduce subjectivity and variability in the estimation process. Consequently, there is a need to improve the current GSD models to mitigate reliance on historical data, subjectivity in expert judgment, inadequate consideration of GSD-based cost drivers and limited integration of modern technologies with cost overruns. This study introduces a novel hybrid model that synergizes the COCOMO II with Artificial Neural Networks (ANN) to address these challenges. The proposed hybrid model integrates additional GSD-based cost drivers identified through a systematic literature review and further vetted by industry experts. This article compares the effectiveness of the proposed model with state-of-the-art machine learning-based models for software cost estimation. Evaluating the NASA 93 dataset by adopting twenty-six GSD-based cost drivers reveals that our hybrid model achieves superior accuracy, outperforming existing state-of-the-art models. The findings indicate the potential of combining COCOMO II, ANN, and additional GSD-based cost drivers to transform cost estimation in GSD.
+Keywords: Artificial neural networks; COCOMO II; cost drivers; global software development; linear regression; software cost estimation
+
+Nedaa Thamer Qassem, Ibrahim Ahmed Saleh,
+Prediction of Software Cost Estimation Using Stacking Ensemble Learning method,
+Procedia Computer Science,
+Volume 258,
+2025,
+Pages 727-736,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2025.04.305.
+(https://www.sciencedirect.com/science/article/pii/S1877050925014073)
+Abstract: The process of accurate cost estimation is one of the important factors for the success of software projects, so it is necessary to understand the process of estimating the cost and planning in advance to manage the project positively and effectively, which in turn helps the project manager and the client to determine the work budget. This paper introduced Ensemble learning method of stacking. This method works in two stages: the first is to train many individual models called models with basic learners, and the second is to collect model expectations from the first stage as an introduction to an intermediate model called the meta-model that works on the final prediction. The following models (Random Forest (RF), Linear Regression (LR), AdaBoost, XGBoost, Gradient Boost, and K_Nearest Neighbor (K_NN)) are basic learners for the stacking method. The learners were trained on the ISBSG dataset from the ISBSG repository. At the beginning of the work, the dataset was processed to obtain high prediction accuracy, and the characteristics that suit the cost estimation process were determined. The proposed method was applied to it, and the model performance was evaluated using the following accuracy measures (MAE, RMSE, R-squared, MMRE). The results of implementing the stacking model gave a prediction accuracy of 98% and a lower error rate compared to the individual models by 0.0927, thus proving its superiority over the individual models by increasing the estimation accuracy. The results of implementing the algorithm for the accuracy measures, respectively (207,533,0.983,0.0927). The proposed method contributes to producing a software development cost estimation tool with an accuracy of 98%, which in turn helps estimators in pre-estimating the cost and effort with high accuracy, which leads to the success of the work.
+Keywords: software Engineering; cost estimation; ensemble learning; stacking; Decision tree; Random forest; boosting
+
+Anas Ma’ruf, Dimas Ahmad Thoriq, Kresna Surya Buwana,
+An Early Machining Time Estimation for Make-to-Order Manufacturing Using Machine Learning Approach,
+Procedia CIRP,
+Volume 130,
+2024,
+Pages 106-111,
+ISSN 2212-8271,
+https://doi.org/10.1016/j.procir.2024.10.063.
+(https://www.sciencedirect.com/science/article/pii/S2212827124012162)
+Abstract: The machining time estimation of an early production phase is a critical procedure in the make-to-order (MTO) industry for production scheduling and cost estimation processes. However, the existing computer-aided manufacturing (CAM) software used in computer numerical control (CNC) machining time estimation often falls short due to its limited consideration of toolpath control tolerance and geometry. In light of this, our study takes a novel approach by developing three machine learning-based models that incorporate extensive CAM data, including tolerance and geometry-related parameters, to estimate the machining time of MTO-based CNC manufacturing. These models, which include multiple linear regression, gradient boosting trees, and artificial neural networks (ANN), were trained using a case study from an MTO manufacturing company. The results of our study demonstrate that the CNC machining time is significantly influenced by tolerance or geometry-related variables, such as stepover and strategy type, in addition to other expected traditional parameters, including cut length and machining thickness. The validation process further confirmed the superiority of our ANN model, which produced estimations with the lowest Root Mean Squared Error (RMSE), achieving 196.35 s of RMSE on the testing data. This was a remarkable 72% lower than the RMSE produced by benchmark CAM software. Our proposed method thus represents a significant advancement in machining time estimation, with implications for the critical decisions made during the order negotiation phase of the MTO industry.
+Keywords: CNC machining; Machining time estimation; Machine learning
+
+Weijing Wang, Junjie Chen, Lin Yang, Hongyu Zhang, Zan Wang,
+Understanding and predicting incident mitigation time,
+Information and Software Technology,
+Volume 155,
+2023,
+107119,
+ISSN 0950-5849,
+https://doi.org/10.1016/j.infsof.2022.107119.
+(https://www.sciencedirect.com/science/article/pii/S0950584922002282)
+Abstract: Context:
+Incident management plays a significant role in online service systems. Incidents should be mitigated as soon as possible in order to achieve high service stability. However, available resources tend to be limited, and thus engineers have to schedule their tasks carefully. Time to Mitigate (TTM) refers to the time an incident requires to restore the service availability. Predicting TTM can help better estimate maintenance efforts and provide developers more information when arranging their tasks.
+Objective:
+Our work aims to predict TTM precisely, which consists of two main steps. First, we perform an empirical study to understand incidents deeply. Then, we design an effective approach for TTM prediction based on the findings from the empirical study.
+Methods:
+In the empirical study, we used 20 Microsoft online service systems to investigate the duration of each stage in incident management and the relationship between TTM and incident indicators. Then, we propose TTMPred, a deep-learning-based approach for TTM prediction in the continuous triage scenario based on the features identified from our empirical study. In particular, we improve the generality of TTMPred by extending it to predicting the fixing time of traditional software bugs.
+Results:
+We investigate the effectiveness of TTMPred on four large-scale online service systems in Microsoft, as well as four widely-used Bugzilla-based projects. The results show that TTMPred performs better than the compared approaches for both incident TTM prediction and bug-fixing time prediction. For example, on average, TTMPred improves the state-of-the-art regression-based approach by 25.66% in terms of MAE (Mean Absolute Error) on the incident data and 42.14% on MAE on the bug data.
+Conclusion:
+TTMPred can be extended to the bug scenario, and continuously predict accurate bug-fixing time during the triage process.
+Keywords: Incident management; Online service systems; Bug-fixing time; Effort estimation; Software maintenance
+
+ Ritu, Pankaj Bhambri, Mudassir Khan, Barga Mohammed Mujahid,
+Advanced effort estimation in software projects using ensemble-based fusion techniques,
+Egyptian Informatics Journal,
+Volume 33,
+2026,
+100914,
+ISSN 1110-8665,
+https://doi.org/10.1016/j.eij.2026.100914.
+(https://www.sciencedirect.com/science/article/pii/S1110866526000319)
+Abstract: The software development process heavily relies on effort estimation, which is crucial for determining the development approach and methodology. This research aims to propose a methodology to enhance effort estimation, ensuring that initial work estimation remains precise and reliable. In such cases, a fusion approach using an ensemble of Machine Learning (ML) techniques is proposed. The proposed methodology uses linear regression and random forest ML algorithms. The results are cross-checked against well-known datasets to demonstrate their estimation accuracy. A ML method is used to forecast the project’s effort, as some parameters required for work estimation may not be determinable at the beginning of the process. The model is trained using parametric training with fixed-size parameters, with the use case repository data serving as the training set and the China dataset as the test set. The proposed work uses an ensemble model to compute the fusion approach’s result, which is then inputted into a linear regression model. All regression models are then run individually to calculate the effort, and the efficiency of the proposed model is 94% which is a great improvement as compared to the individual model’s performance which is 74% only.
+Keywords: Effort estimation; Machine learning; Software development; China datasets
+
+Ozan Raşit Yürüm, Hüseyin Ünlü, Onur Demirörs,
+An alternative software benchmarking dataset: effort estimation with machine learning,
+Journal of Systems and Software,
+Volume 231,
+2026,
+112591,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2025.112591.
+(https://www.sciencedirect.com/science/article/pii/S0164121225002602)
+Abstract: Effort estimation plays a vital role in software project planning, as accurate estimates of required human resources are essential for success. Traditional estimation models often depend on historical size and effort data, yet organizations frequently struggle to access reliable effort records. Public benchmarking datasets like ISBSG offer useful data but may lack coverage or involve licensing fees. To address this issue, we previously introduced a free, extendable benchmarking dataset that integrates functional size and effort data extracted from 18 studies. In this study, we examine the effectiveness of our dataset for predictive effort estimation and compare it with the widely used ISBSG dataset. Our analysis includes 337 records from our dataset and 732 ISBSG projects, focusing on those with COSMIC size data. We first developed and compared models using linear regression and nine machine learning algorithms — Bayesian Ridge, Ridge Regression, Decision Tree, Random Forest, XGBoost, LightGBM, k-Nearest Neighbors, Multi-Layer Perceptron, and Support Vector Regression. Then, we selected the best-performing models and applied them to an unseen evaluation dataset to assess their generalization performance. The results show that machine learning performance varies based on evaluation method and dataset characteristics. Despite having fewer records, our dataset enabled more accurate predictions than ISBSG in most cases, highlighting its potential for effort estimation. This study demonstrates the viability of our dataset for building predictive models and supports the use of machine learning in improving estimation accuracy. Expanding this dataset could offer a valuable, open-access resource for organizations seeking effective and low-cost estimation solutions.
+Keywords: Size measurement; Effort estimation; COSMIC; ISBSG; Machine learning; Dataset; Benchmarking
+
+Anureet Kaur, Kulwant Kaur,
+A COSMIC function points based test effort estimation model for mobile applications,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 34, Issue 3,
+2022,
+Pages 946-963,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2019.03.001.
+(https://www.sciencedirect.com/science/article/pii/S131915781831317X)
+Abstract: With the substantial proliferation in demand for applications running on mobile devices, developers and testers are foreseen to release applications with high caliber, on time and inside budget. Mobile application testing is imperative and perilous activity in the application development lifecycle, which confirms quality and unswervingly impacts the development effort and affluence of the application. The estimation of effort for testing of apps is a key figure that helps test managers in making approximate accurate decisions for coordinating testing resources. In this study, a regression model is presented to predict test effort for mobile applications considering COSMIC Function Size Measurement (FSM), mobile app characteristics/factors and test factors. The major benefit of this model is that it tends to be utilized at the beginning of mobile app testing life cycle, and thus can assist testers to effectively lead early effort estimation. The model presented is further validated and evaluated for their effectiveness by using a k-fold cross-validation method. MRE, MMRE, MdMRE, PRED (0.25) and PRED (0.50) indices are used for measuring the accuracy of the model and findings suggest that the proposed model gives a good prediction and can be exercised in the mobile software industry for predicting test effort.
+Keywords: Mobile applications; COSMIC; Estimation; Multiple linear regression; Test effort
+
+Jitendra Kumar Gardia, A V S Pavan Kumar, Rakesh Nayak,
+A novel and optimized multi-objective ensemble learning model based software cost estimation,
+Knowledge-Based Systems,
+Volume 349,
+2026,
+116503,
+ISSN 0950-7051,
+https://doi.org/10.1016/j.knosys.2026.116503.
+(https://www.sciencedirect.com/science/article/pii/S0950705126012293)
+Abstract: High-dimensional project attributes, limited sizes, and severe feature redundancy cause overfitting and unstable model generalization, making software cost assessment difficult. Machine learning algorithms enhance prediction accuracy, yet most optimize prediction error and ignore estimate accuracy. Current ensemble-based cost estimating methods rarely use Pareto-driven feature selection in the learning pipeline, resulting in inferior feature representations and limited scalability. This article presents a multi-objective ensemble learning framework that integrates feature selection into optimization to overcome these limitations. The proposed MNDSGC method makes feature selection a bi-objective issue. MNDSGC tunes the crowding distance mechanism to balance estimate error and feature subset size while boosting convergence stability and computing efficiency for high-dimensional cost datasets, unlike NSGA-II. This method preserves solution variety while minimizing estimating error and feature dimensionality. MNDSGC generates Pareto-optimal feature subsets, which heterogeneous regression learners, XGBoost, support vector machine, linear regression, and artificial neural networks evaluate. Multiple stages are needed to resolve high-dimensional redundancy, overfitting, and model instability, while normalizing provides scale consistency. MNDSGC reduced irrelevant characteristics, while the ensemble model improved generalization over simpler models. Results on SEERA and PROMISE datasets show that the proposed approach decreases feature dimensionality by 50% and improves performance. The proposed framework improved R² from 99.284% and 99.04% software cost estimation, and the SEERA dataset, and approximately 18% improved when compared to models without feature selection. The proposed MNDSGC-based ensemble approach outperformed baseline models without feature selection in terms of MAE, MMRE and MAPE.
+Keywords: Software cost estimation; Min-max normalization; Multi-objective; Non-dominated sorting; Genetic crowd distance algorithm; Machine learning
+
+Amrita Sharma, Neha Chaudhary,
+Prediction of Software Effort by Using Non-Linear Power Regression for Heterogeneous Projects Based on Use case Points and Lines of code,
+Procedia Computer Science,
+Volume 218,
+2023,
+Pages 1601-1611,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2023.01.138.
+(https://www.sciencedirect.com/science/article/pii/S1877050923001382)
+Abstract: Software cost estimation is necessary for all software organizations for contract negotiation. Numerous researchers have worked over the last four decades to provide estimation models, which can estimate efforts as accurately as they could, but the continuous change in the development models and use of new programming languages requires the development of new techniques for effort estimation. The size of the project must be estimated to determine the effort involved, which is rely on the programming languages and techniques employed for its development. Use case points, object points, lines of code, and story points are a few of the size matrices that are used for estimation using algorithmic models. There are several estimating techniques for the estimation of algorithmic models for various development approaches, but none of them offers a unified model for effort estimation for procedural and object-oriented projects. This work identifies common parameters for object-oriented and procedural-oriented programming languages. After the identification of common parameters, a combined model is developed for the estimation of effort for object-oriented and procedural-oriented programming language projects. The model's input is the size, which is measured in use case points and lines of source code. Power regression analysis of non-linear regression is applied to design the proposed model is designed using. The identified common parameters are multiplied with the mathematical equation achieved by power regression analysis to estimate the development effort for heterogeneous projects. The proposed work is assessed with the mean magnitude of relative error (MMRE). The error calculated with the proposed model is -0.16. The values of MMRE are further compared with the existing techniques such as linear regression, case-based reasoning, ensemble model, radial basis function neural network, and fuzzy analytic hierarchy process, and it was perceptible from the result that the proposed model delivers minimum error. The proposed work delivers the highest accuracy for software project estimation with the least amount of error.
+Keywords: Type your keywords here; separated by semicolons

@@ -1,0 +1,2250 @@
+[
+ {
+  "seed": "tawosi2022relation",
+  "ref": "[n.d.]. Jira | Issue & Project Tracking Software | Atlassian. https://www.atlassian.com/software/jira  [n.d.]. Jira | Issue & Project Tracking Software | Atlassian. https://www.atlassian.com/software/",
+  "status": "unresolved"
+ },
+ {
+  "title": "Machine Learning-based Estimation of Story Points in Agile Development: Industrial Experience and Lessons Learned",
+  "year": 2021,
+  "doi": "10.1109/rew53955.2021.00022",
+  "venue": "2021 IEEE 29th International Requirements Engineering Conference Workshops (REW)",
+  "authors": "Abadeer, Macarious; Sabetzadeh, Mehrdad",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "Macarious Abadeer and Mehrdad Sabetzadeh . 2021. Machine Learning-based Estimation of Story Points in Agile Development: Industrial Experience and Lessons Learned. In 2021 IEEE 29th International Requ",
+  "status": "in range"
+ },
+ {
+  "title": "Predicting Development Effort from User Stories",
+  "year": 2011,
+  "doi": "10.1109/esem.2011.58",
+  "venue": "2011 International Symposium on Empirical Software Engineering and Measurement",
+  "authors": "Abrahamsson, Pekka; Fronza, Ilenia; Moser, Raimund; Vlasenko, Jelena; Pedrycz, Witold",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Definition and evaluation of a COSMIC measurement procedure for sizing Web applications in a model-driven development environment",
+  "year": 2018,
+  "doi": "10.1016/j.infsof.2018.07.012",
+  "venue": "Information and Software Technology",
+  "authors": "Abrah\u00e3o, Silvia; De Marco, Lucia; Ferrucci, Filomena; Gomez, Jaime; Gravino, Carmine; Sarro, Federica",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Allan\u00a0 J Albrecht . 1979 . Measuring application development productivity . In Proc. Joint Share, Guide, and IBM Application Development Symposium , 1979. Allan\u00a0J Albrecht. 1979. Measuring application",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Allan\u00a0 J. Albrecht and John\u00a0E Gaffney . 1983 . Software function, source lines of code, and development effort prediction: a software science validation. IEEE transactions on software engineering6 (19",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "A Hitchhiker's guide to statistical tests for assessing randomized algorithms in software engineering",
+  "year": 2012,
+  "doi": "10.1002/stvr.1486",
+  "venue": "Software Testing, Verification and Reliability",
+  "authors": "Arcuri, Andrea; Briand, Lionel",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Kent Beck and Martin Fowler . 2001. Planning extreme programming . Addison-Wesley Professional . Kent Beck and Martin Fowler. 2001. Planning extreme programming. Addison-Wesley Professional.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Sarah Boslaugh . 2012. Statistics in a nutshell: A desktop quick reference . \u201d O\u2019Reilly Media , Inc .\u201d. Sarah Boslaugh. 2012. Statistics in a nutshell: A desktop quick reference. \u201d O\u2019Reilly Media, Inc",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "A Deep Learning Model for Estimating Story Points",
+  "year": 2019,
+  "doi": "10.1109/tse.2018.2792473",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Choetkiertikul, Morakot; Dam, Hoa Khanh; Tran, Truyen; Pham, Trang; Ghose, Aditya; Menzies, Tim",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Jacob Cohen . 2013. Statistical power analysis for the behavioral sciences . Academic press . Jacob Cohen. 2013. Statistical power analysis for the behavioral sciences. Academic press.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Mike Cohn. 2005. Agile estimating and planning. Pearson Education.  Mike Cohn. 2005. Agile estimating and planning. Pearson Education.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Christophe Croux and Catherine Dehon . 2010. Influence functions of the Spearman and Kendall correlation measures. Statistical methods & applications 19, 4 ( 2010 ), 497\u2013515. Christophe Croux and Cath",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Web Effort Estimation: Function Point Analysis vs. COSMIC",
+  "year": 2016,
+  "doi": "10.1016/j.infsof.2015.12.001",
+  "venue": "Information and Software Technology",
+  "authors": "Di Martino, Sergio; Ferrucci, Filomena; Gravino, Carmine; Sarro, Federica",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Web Effort Estimation: Function Point Analysis vs. COSMIC",
+  "year": 2016,
+  "doi": "10.1016/j.infsof.2015.12.001",
+  "venue": "Information and Software Technology",
+  "authors": "Di Martino, Sergio; Ferrucci, Filomena; Gravino, Carmine; Sarro, Federica",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Sergio Di\u00a0Martino , Filomena Ferrucci , Carmine Gravino , and Federica Sarro . 2020. Assessing the Effectiveness of Approximate Functional Sizing Approaches for Effort Estimation. Information and Soft",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "F. Ferrucci , C. Gravino , P. Salza , and F. Sarro . 2015. Investigating Functional and Code Size Measures for Mobile Applications . In Proceedings of Euromicro Conference on Software Engineering and ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Filomena Ferrucci , Carmine Gravino , Pasquale Salza , and Federica Sarro . 2015. Investigating Functional and Code Size Measures for Mobile Applications: A Replicated Study . In Product-Focused Softw",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Martin Fowler , Jim Highsmith , 2001 . The agile manifesto . Software Development 9 , 8 (2001), 28 \u2013 35 . Martin Fowler, Jim Highsmith, 2001. The agile manifesto. Software Development 9, 8 (2001), 28\u2013",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "GPT2SP: A Transformer-Based Agile Story Point Estimation Approach",
+  "year": 2023,
+  "doi": "10.1109/tse.2022.3158252",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Fu, Michael; Tantithamthavorn, Chakkrit",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "Michael Fu and Chakkrit Tantithamthavorn . 2022. GPT2SP: A Transformer-Based Agile Story Point Estimation Approach . IEEE Transactions on Software Engineering( 2022 ). Michael Fu and Chakkrit Tantitha",
+  "status": "in range"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Michael Gammage . 2011 . Why Your IT Project May Be Riskier Than You Think . HARVARD BUSINESS REVIEW 89 , 11 (2011), 22 \u2013 22 . Michael Gammage. 2011. Why Your IT Project May Be Riskier Than You Think.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Andrew\u00a0 R Gilpin . 1993. Table for conversion of Kendall\u2019s Tau to Spearman\u2019s Rho within the context of measures of magnitude of effect for meta-analysis. Educational and psychological measurement 53, ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "On the Use of Hidden Markov Model to Predict the Time to Fix Bugs",
+  "year": 2018,
+  "doi": "10.1109/tse.2017.2757480",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Habayeb, Mayy; Murtaza, Syed Shariyar; Miranskyy, Andriy; Bener, Ayse Basar",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Alaa El\u00a0Deen Hamouda . 2014. Using agile story points as an estimation technique in cmmi organizations. In 2014 agile conference . IEEE , 16\u201323. Alaa El\u00a0Deen Hamouda. 2014. Using agile story points as",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Interpreting the magnitudes of correlation coefficients.",
+  "year": 2003,
+  "doi": "10.1037/0003-066x.58.1.78",
+  "venue": "American Psychologist",
+  "authors": "Hemphill, James F.",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "James\u00a0F Hemphill. 2003. Interpreting the magnitudes of correlation coefficients.(2003).  James\u00a0F Hemphill. 2003. Interpreting the magnitudes of correlation coefficients.(2003).",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A replicated study on correlating agile team velocity measured in function and story points",
+  "year": 2014,
+  "doi": "10.1145/2593868.2593874",
+  "venue": "Proceedings of the 5th International Workshop on Emerging Trends in Software Metrics",
+  "authors": "Huijgens, Hennie; Solingen, Rini van",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A NEW MEASURE OF RANK CORRELATION",
+  "year": 1938,
+  "doi": "10.1093/biomet/30.1-2.81",
+  "venue": "Biometrika",
+  "authors": "KENDALL, M. G.",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Continual Prediction of Bug-Fix Time Using Deep Learning-Based Activity Stream Embedding",
+  "year": 2020,
+  "doi": "10.1109/access.2020.2965627",
+  "venue": "IEEE Access",
+  "authors": "Lee, Youngseok; Lee, Suin; Lee, Chan-Gun; Yeom, Ikjun; Woo, Honguk",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "RNN-CNN MODEL:A Bi-directional Long Short-Term Memory Deep Learning Network For Story Point Estimation",
+  "year": 2020,
+  "doi": "10.1109/citisia50690.2020.9371770",
+  "venue": "2020 5th International Conference on Innovative Technologies in Intelligent Systems and Industrial Applications (CITISIA)",
+  "authors": "Marapelli, Bhaskar; Carie, Anil; Islam, Sardar M. N.",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "Bhaskar Marapelli Anil Carie and Sardar\u00a0MN Islam. 2020. RNN-CNN MODEL: A Bi-directional Long Short-Term Memory Deep Learning Network For Story Point Estimation. In 2020 5th International Conference on",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Mann\u2010Whitney\n                    <scp>U</scp>\n                    Test",
+  "year": 2010,
+  "doi": "10.1002/9780470479216.corpsy0524",
+  "venue": "The Corsini Encyclopedia of Psychology",
+  "authors": "McKnight, Patrick E.; Najab, Julius",
+  "abstract": "Abstract\n                  The Mann\u2010Whitney U test, which is also known as the Wilcoxon rank sum test, tests for differences between two groups on a single, ordinal variable with no specific distribution (Mann &amp; Whitney, 1947; Wilcoxon, 1945). In contrast, the independent samples t\u2010test, which is also a test of two groups, requires the single variable to be measured at the interval or ratio level, rather than the ordinal level, and to be normally distributed. We accordingly refer to the Mann\u2010Whitney U test as the nonparametric version of the parametric t\u2010test. Both tests require two independently sampled groups and assess whether two groups differ on a single, continuous variable. The two tests, however, differ on the assumed distribution. A nonparametric test assumes no specific distribution, whereas a parametric test assumes a specific distribution. Thus, the Mann\u2010Whitney U is conceptually similar to the t\u2010test for determining whether two sampled groups are from a single population. When data do not meet the parametric assumptions of the t\u2010test, the Mann\u2010Whitney U tends to be more appropriate.",
+  "seed": "tawosi2022relation",
+  "ref": "Patrick\u00a0E McKnight and Julius Najab. 2010. Mann-Whitney U Test. The Corsini encyclopedia of psychology(2010) 1\u20131.  Patrick\u00a0E McKnight and Julius Najab. 2010. Mann-Whitney U Test. The Corsini encyclope",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "The JIRA Repository Dataset",
+  "year": 2015,
+  "doi": "10.1145/2810146.2810147",
+  "venue": "Proceedings of the 11th International Conference on Predictive Models and Data Analytics in Software Engineering",
+  "authors": "Ortu, Marco; Destefanis, Giuseppe; Adams, Bram; Murgia, Alessandro; Marchesi, Michele; Tonelli, Roberto",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "K Pearson . 1895 . Notes on Regression and Inheritance in the Case of Two Parents Proceedings of the Royal Society of London, 58 , 240 - 242 . K Pearson. 1895. Notes on Regression and Inheritance in t",
+  "status": "unresolved"
+ },
+ {
+  "title": "Cost and effort estimation in agile software development",
+  "year": 2014,
+  "doi": "10.1109/icroit.2014.6798284",
+  "venue": "2014 International Conference on Reliability Optimization and Information Technology (ICROIT)",
+  "authors": "Popli, Rashmi; Chauhan, Naresh",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Estimating Story Points from Issue Reports",
+  "year": 2016,
+  "doi": "10.1145/2972958.2972959",
+  "venue": "Proceedings of the The 12th International Conference on Predictive Models and Data Analytics in Software Engineering",
+  "authors": "Porru, Simone; Murgia, Alessandro; Demeyer, Serge; Marchesi, Michele; Tonelli, Roberto",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Atef\u00a0Tayh Raslan , Nagy\u00a0Ramadan Darwish , and Hesham\u00a0Ahmed Hefny . 2015 . Towards a fuzzy based framework for effort estimation in agile software development . International Journal of Computer Scienc",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "An Extension of Shapiro and Wilk's W Test for Normality to Large Samples",
+  "year": 1982,
+  "doi": "10.2307/2347973",
+  "venue": "Applied Statistics",
+  "authors": "Royston, J. P.",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort estimation for agile software development",
+  "year": 2017,
+  "doi": "10.1145/3143434.3143450",
+  "venue": "Proceedings of the 27th International Workshop on Software Measurement and 12th International Conference on Software Process and Product Measurement",
+  "authors": "Salmanoglu, Murat; Hacaloglu, Tuna; Demirors, Onur",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Using Function Points in Agile Projects",
+  "year": 2011,
+  "doi": "10.1007/978-3-642-20677-1_13",
+  "venue": "Lecture Notes in Business Information Processing",
+  "authors": "Santana, C\u00e9lio; Leoneo, Fabiana; Vasconcelos, Alexandre; Gusm\u00e3o, Cristine",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Empirical assessment of machine learning models for agile software development effort estimation using story points",
+  "year": 2017,
+  "doi": "10.1007/s11334-017-0288-z",
+  "venue": "Innovations in Systems and Software Engineering",
+  "authors": "Satapathy, Shashank Mouli; Rath, Santanu Kumar",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Using developers' features to estimate story points",
+  "year": 2018,
+  "doi": "10.1145/3202710.3203160",
+  "venue": "Proceedings of the 2018 International Conference on Software and System Process",
+  "authors": "Scott, Ezequiel; Pfahl, Dietmar",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Predicting the bug fixing time using word embedding and deep long short term memories",
+  "year": 2020,
+  "doi": "10.1049/iet-sen.2019.0260",
+  "venue": "IET Software",
+  "authors": "Sepahvand, Reza; Akbari, Reza; Hashemi, Sattar",
+  "abstract": "\n                    In bug fixing process, estimating the \u2018Time to Fix Bug\u2019 is one of the factors that helps the triager to allocate jobs in a better way. Due to the limitation of resources for bug fixing, the bugs with long fixing time must be identified, as soon as possible, after receiving the report. This helps the prioritisation and fixing process of the bug reports. In the process of bug fixing, a temporal sequence of activities is done. Each activity is represented by a term. Useful semantic information and long\u2010term dependency are available between terms in the sequence, but it is usually underutilised by existing bug fixing time predictor approaches. This work presents a novel deep learning\u2010based model (called DeepLSTMPred) that (i) converts constituent terms to a vector of real numbers by considering their semantic meaning, (ii) finds the long\u2010term dependencies between terms by deep long short term memory (LSTM) and (iii) classifies sequences to short fixing time or long fixing time. DeepLSTMPred is evaluated on bug reports extracted from the Mozilla project. The results show that the proposed method has better performance in comparison with a state\u2010of\u2010the\u2010art approach (that is the hidden Markov\u2010based model). The experimental results show that DeepLSTMPred achieves 15\u201320% improvement in terms of accuracy, precision,\n                    f\n                    \u2010score, and recall.\n                  ",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Evaluating prediction systems in software project estimation",
+  "year": 2012,
+  "doi": "10.1016/j.infsof.2011.12.008",
+  "venue": "Information and Software Technology",
+  "authors": "Shepperd, Martin; MacDonell, Steve",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort Estimation via Text Classification And Autoencoders",
+  "year": 2018,
+  "doi": "10.1109/ijcnn.2018.8489030",
+  "venue": "2018 International Joint Conference on Neural Networks (IJCNN)",
+  "authors": "Soares, Rodrigo G. F.",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Ian Sommerville. 2016. Software Engineering GE.Pearson Australia Pty Limited.  Ian Sommerville. 2016. Software Engineering GE.Pearson Australia Pty Limited.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "The Proof and Measurement of Association Between Two Things.",
+  "year": 1961,
+  "doi": "10.1037/11491-005",
+  "venue": "Studies in individual differences: The search for intelligence.",
+  "authors": "Spearman, C.",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "Charles Spearman. 1961. The proof and measurement of association between two things.(1961).  Charles Spearman. 1961. The proof and measurement of association between two things.(1961).",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Charles Symons . 2019. The COSMIC Method for Measuring the Work-Output Component of Productivity . In Rethinking Productivity in Software Engineering . Springer , 191\u2013204. Charles Symons. 2019. The CO",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Measurement of Software Size: Advances Made by the COSMIC Community",
+  "year": 2016,
+  "doi": "10.1109/iwsm-mensura.2016.021",
+  "venue": "2016 Joint Conference of the International Workshop on Software Measurement and the International Conference on Software Process and Product Measurement (IWSM-MENSURA)",
+  "authors": "Symons, Charles; Abran, Alain; Ebert, Christof; Vogelezang, Frank",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A versatile dataset of agile open source software projects",
+  "year": 2022,
+  "doi": "10.1145/3524842.3528029",
+  "venue": "Proceedings of the 19th International Conference on Mining Software Repositories",
+  "authors": "Tawosi, Vali; Al-Subaihin, Afnan; Moussa, Rebecca; Sarro, Federica",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "in range"
+ },
+ {
+  "title": "Investigating the Effectiveness of Clustering for Story Point Estimation",
+  "year": 2022,
+  "doi": "10.1109/saner53432.2022.00101",
+  "venue": "2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+  "authors": "Tawosi, Vali; Al-Subaihin, Afnan; Sarro, Federica",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "in range"
+ },
+ {
+  "title": "Agile Effort Estimation: Have We Solved the Problem Yet? Insights From the Replication of the GPT2SP Study",
+  "year": 2024,
+  "doi": "10.1109/saner60148.2024.00111",
+  "venue": "2024 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+  "authors": "Tawosi, Vali; Moussa, Rebecca; Sarro, Federica",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "Vali Tawosi Rebecca Moussa and Federica Sarro. 2022. Deep Learning for Agile Effort Estimation Have We Solved the Problem Yet?arxiv:2201.05401\u00a0[cs.SE]  Vali Tawosi Rebecca Moussa and Federica Sarro. 2",
+  "status": "in range"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Vali Tawosi Rebecca Moussa and Federica Sarro. 2022. Online Appendix containing Data and R Scripts for this study. https://github.com/SOLAR-group/SPvsDevelopmentEffort.git  Vali Tawosi Rebecca Moussa ",
+  "status": "unresolved"
+ },
+ {
+  "title": "Multi-Objective Software Effort Estimation: A Replication Study",
+  "year": 2022,
+  "doi": "10.1109/tse.2021.3083360",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Tawosi, Vali; Sarro, Federica; Petrozziello, Alessio; Harman, Mark",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "Vali Tawosi , Federica Sarro , Alessio Petrozziello , and Mark Harman . 2021. Multi-objective software effort estimation: a replication study . IEEE Transactions on Software Engineering( 2021 ). Vali ",
+  "status": "in range"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Adam Trendowicz and Ross Jeffery . 2014. Software project effort estimation. Foundations and Best Practice Guidelines for Success , Constructive Cost Model\u2013COCOMO pags ( 2014 ), 277\u2013293. Adam Trendowi",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Comparison of Functional Size Based Estimation and Story Points, Based on Effort Estimation Effectiveness in SCRUM Projects",
+  "year": 2014,
+  "doi": "10.1109/seaa.2014.83",
+  "venue": "2014 40th EUROMICRO Conference on Software Engineering and Advanced Applications",
+  "authors": "Ungan, Erdir; Cizmeli, Numan; Demirors, Onur",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort estimation in agile software development",
+  "year": 2015,
+  "doi": "10.1145/2745802.2745813",
+  "venue": "Proceedings of the 19th International Conference on Evaluation and Assessment in Software Engineering",
+  "authors": "Usman, Muhammad; Mendes, Emilia; B\u00f6rstler, J\u00fcrgen",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort estimation in agile software development",
+  "year": 2014,
+  "doi": "10.1145/2639490.2639503",
+  "venue": "Proceedings of the 10th International Conference on Predictive Models in Software Engineering",
+  "authors": "Usman, Muhammad; Mendes, Emilia; Weidt, Francila; Britto, Ricardo",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A Study of Bug Resolution Characteristics in Popular Programming Languages",
+  "year": 2021,
+  "doi": "10.1109/tse.2019.2961897",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Zhang, Jie M.; Li, Feng; Hao, Dan; Wang, Meng; Tang, Hao; Zhang, Lu; Harman, Mark",
+  "abstract": "",
+  "seed": "tawosi2022relation",
+  "ref": "   ",
+  "status": "in range"
+ },
+ {
+  "seed": "tawosi2022relation",
+  "ref": "Shahid Kamal\u00a0Tipu Ziauddin and Shahrukh Zia. 2012. An effort estimation model for agile software development. Advances in computer science and its applications (ACSA) 2 1(2012) 314\u2013324.  Shahid Kamal\u00a0",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Systematic literature review of ensemble effort estimation",
+  "year": 2016,
+  "doi": "10.1016/j.jss.2016.05.016",
+  "venue": "Journal of Systems and Software",
+  "authors": "Idri, Ali; Hosni, Mohamed; Abran, Alain",
+  "abstract": "",
+  "seed": "jrgensen2022when",
+  "ref": "Idri 2016 Systematic literature review of ensemble effort estimation J. Syst. Softw.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Making and Evaluating Point Forecasts",
+  "year": 2011,
+  "doi": "10.1198/jasa.2011.r10138",
+  "venue": "Journal of the American Statistical Association",
+  "authors": "Gneiting, Tilmann",
+  "abstract": "",
+  "seed": "jrgensen2022when",
+  "ref": "Gneiting 2011 Making and evaluating point forecasts J. Am. Stat. Assoc.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "jrgensen2022when",
+  "ref": "J\u00f8rgensen 2014 Communication of software cost estimates ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "jrgensen2022when",
+  "ref": "Samset 2016  ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "On the Distribution of Activity Time in PERT",
+  "year": 1988,
+  "doi": "10.1057/jors.1988.132",
+  "venue": "Journal of the Operational Research Society",
+  "authors": "Golenko-Ginzburg, Dimitri",
+  "abstract": "",
+  "seed": "jrgensen2022when",
+  "ref": "Golenko-Ginzburg 1988 On the distribution of activity time in PERT J. Oper. Res. Soc.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "jrgensen2022when",
+  "ref": "Halkjelsvik 2018  ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "A simulation study of the model evaluation criterion mmre",
+  "year": 2003,
+  "doi": "10.1109/tse.2003.1245300",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Foss, T.; Stensrud, E.; Kitchenham, B.; Myrtveit, I.",
+  "abstract": "",
+  "seed": "jrgensen2022when",
+  "ref": "Foss 2003 A simulation study of the model evaluation criterion MMRE IEEE Trans. Softw. Eng.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "The Impact of Lessons-Learned Sessions on Effort Estimation and Uncertainty Assessments",
+  "year": 2009,
+  "doi": "10.1109/tse.2009.2",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Jorgensen, M.; Gruschke, T.M.",
+  "abstract": "",
+  "seed": "jrgensen2022when",
+  "ref": "J\u00f8rgensen 2009 The impact of lessons-learned sessions on effort estimation and uncertainty assessments IEEE Trans. Softw. Eng.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A simulation study of the model evaluation criterion mmre",
+  "year": 2003,
+  "doi": "10.1109/tse.2003.1245300",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Foss, T.; Stensrud, E.; Kitchenham, B.; Myrtveit, I.",
+  "abstract": "",
+  "seed": "jrgensen2023improved",
+  "ref": "Foss 2003 A simulation study of the model evaluation criterion MMRE IEEE Trans. Softw. Eng.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Evaluation of Probabilistic Project Cost Estimates",
+  "year": 2023,
+  "doi": "10.1109/tem.2021.3067050",
+  "venue": "IEEE Transactions on Engineering Management",
+  "authors": "J\u00f8rgensen, Magne; Welde, Morten; Halkjelsvik, Torleif",
+  "abstract": "",
+  "seed": "jrgensen2023improved",
+  "ref": "J\u00f8rgensen 2021 Evaluation of probabilistic project cost estimates IEEE Trans. Eng. Manage.",
+  "status": "in range"
+ },
+ {
+  "seed": "jrgensen2023improved",
+  "ref": "J\u00f8rgensen 2014 Communication of software cost estimates ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "On the Distribution of Activity Time in PERT",
+  "year": 1988,
+  "doi": "10.1057/jors.1988.132",
+  "venue": "Journal of the Operational Research Society",
+  "authors": "Golenko-Ginzburg, Dimitri",
+  "abstract": "",
+  "seed": "jrgensen2023improved",
+  "ref": "Golenko-Ginzburg 1988 On the distribution of activity time in PERT J. Oper. Res. Soc.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "jrgensen2023improved",
+  "ref": "Samset 2016 Governance schemes for major public investment projects: a comparative study of principles and practices in six countries ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Evaluating probabilistic software development effort estimates: Maximizing informativeness subject to calibration",
+  "year": 2019,
+  "doi": "10.1016/j.infsof.2019.08.006",
+  "venue": "Information and Software Technology",
+  "authors": "J\u00f8rgensen, Magne",
+  "abstract": "",
+  "seed": "jrgensen2023improved",
+  "ref": "J\u00f8rgensen 2019 Evaluating probabilistic software development effort estimates: maximizing informativeness subject to calibration Inf. Softw. Technol.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Making and Evaluating Point Forecasts",
+  "year": 2011,
+  "doi": "10.1198/jasa.2011.r10138",
+  "venue": "Journal of the American Statistical Association",
+  "authors": "Gneiting, Tilmann",
+  "abstract": "",
+  "seed": "jrgensen2023improved",
+  "ref": "Gneiting 2011 Making and evaluating point forecasts J. Am. Stat. Assoc.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "jrgensen2023improved",
+  "ref": "Stuart 1994  ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "When is the mode functional the Bayes classifier?",
+  "year": 2017,
+  "doi": "10.1002/sta4.148",
+  "venue": "Stat",
+  "authors": "Gneiting, Tilmann",
+  "abstract": "In classification problems, the mode of the conditional probability distribution, that is, the most probable category, is the Bayes classifier under zero\u2010one or misclassification loss. Under any other cost structure, the mode fails to persist. \u00a92017 The Authors. Stat Published by John Wiley &amp; Sons Ltd",
+  "seed": "jrgensen2023improved",
+  "ref": "Gneiting 2017 When is the mode functional the Bayes classifier? Stat",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "The mode functional is not elicitable",
+  "year": 2013,
+  "doi": "10.1093/biomet/ast048",
+  "venue": "Biometrika",
+  "authors": "Heinrich, C.",
+  "abstract": "",
+  "seed": "jrgensen2023improved",
+  "ref": "Heinrich 2014 The mode functional is not elicitable Biometrika",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Parkinson's Law as a goal-setting phenomenon",
+  "year": 1967,
+  "doi": "10.1016/0030-5073(67)90021-9",
+  "venue": "Organizational Behavior and Human Performance",
+  "authors": "Bryan, Judith F.; Locke, Edwin A.",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A framework for the analysis of software cost estimation accuracy",
+  "year": 2006,
+  "doi": "10.1145/1159733.1159745",
+  "venue": "Proceedings of the 2006 ACM/IEEE international symposium on Empirical software engineering",
+  "authors": "Grimstad, Stein; J\u00f8rgensen, Magne",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "From origami to software development: A review of studies on judgment-based predictions of performance time.",
+  "year": 2012,
+  "doi": "10.1037/a0025996",
+  "venue": "Psychological Bulletin",
+  "authors": "Halkjelsvik, Torleif; J\u00f8rgensen, Magne",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "The influence of selection bias on effort overruns in software development projects",
+  "year": 2013,
+  "doi": "10.1016/j.infsof.2013.03.001",
+  "venue": "Information and Software Technology",
+  "authors": "J\u00f8rgensen, Magne",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Evaluation of Probabilistic Project Cost Estimates",
+  "year": 2023,
+  "doi": "10.1109/tem.2021.3067050",
+  "venue": "IEEE Transactions on Engineering Management",
+  "authors": "J\u00f8rgensen, Magne; Welde, Morten; Halkjelsvik, Torleif",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "in range"
+ },
+ {
+  "title": "Reasons for software effort estimation error: impact of respondent role, information collection approach, and data analysis method",
+  "year": 2004,
+  "doi": "10.1109/tse.2004.103",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Jorgensen, M.; Molokken-Ostvold, K.",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "jorgensen2025analyzin",
+  "ref": "Kahneman 2021  ",
+  "status": "unresolved"
+ },
+ {
+  "seed": "jorgensen2025analyzin",
+  "ref": "Morlidge 2013 How good is a \u201cgood\u201d forecast? Forecast errors and their avoidability Foresight: The International Journal of Applied Forecasting",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Making and Evaluating Point Forecasts",
+  "year": 2011,
+  "doi": "10.1198/jasa.2011.r10138",
+  "venue": "Journal of the American Statistical Association",
+  "authors": "Gneiting, Tilmann",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "When should we (not) use the mean magnitude of relative error (MMRE) as an error measure in software development effort estimation?",
+  "year": 2022,
+  "doi": "10.1016/j.infsof.2021.106784",
+  "venue": "Information and Software Technology",
+  "authors": "J\u00f8rgensen, Magne; Halkjelsvik, Torleif; Liest\u00f8l, Knut",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "in range"
+ },
+ {
+  "title": "How large are software cost overruns? A review of the 1994 CHAOS report",
+  "year": 2006,
+  "doi": "10.1016/j.infsof.2005.07.002",
+  "venue": "Information and Software Technology",
+  "authors": "J\u00f8rgensen, Magne; Mol\u00f8kken-\u00d8stvold, Kjetil",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Inferring Skill from Tests of Programming Performance: Combining Time and Quality",
+  "year": 2011,
+  "doi": "10.1109/esem.2011.39",
+  "venue": "2011 International Symposium on Empirical Software Engineering and Measurement",
+  "authors": "Bergersen, Gunnar R.; Hannay, Jo E.; Sjoberg, Dag I.K.; Dyba, Tore; Karahasanovic, Amela",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "jorgensen2025analyzin",
+  "ref": "Rao 2014 Effect of Scope Creep in Software Projects-Its Bearing on Critical SuccessFactors International Journal of Computer Applications",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Realising benefits in public IT projects: A multiple case study",
+  "year": 2022,
+  "doi": "10.1049/sfw2.12079",
+  "venue": "IET Software",
+  "authors": "Holgeid, Knut Kjetil; J\u00f8rgensen, Magne; Volden, Gro Holst; Berg, Helene",
+  "abstract": "Abstract\n                  Information Technology (IT) investments in the public sector are large, and it is essential that they lead to benefits for the organisations themselves and wider society. While there is evidence suggesting a positive connection between the existence of benefits management practices and the realisation of benefits, less is known about how to implement such practices effectively. The aim of this paper is to provide insights into when benefits are most likely to be realised, and how benefits management practices and roles should be implemented, in order to have a positive effect on the success of projects in terms of realising benefits. We collected data relating to 10 public IT projects in Norway. For each project, information on benefits management was collected from project documents by interviewing the project owners and benefits owners and via follow\u2010up surveys. The benefits with the highest degree of realisation were those internal to the organisation, while those with the lowest degree were societal benefits. Projects assessed as having more specific, measurable, accountable, and realistically planned benefits were more successful in terms of realising benefits. Benefit owners were most effective when they were able to attract attention to the benefits to be realised, had a strong mandate, and had the domain expertise.",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "in range"
+ },
+ {
+  "title": "A field experiment on trialsourcing and the effect of contract types on outsourced software development",
+  "year": 2021,
+  "doi": "10.1016/j.infsof.2021.106559",
+  "venue": "Information and Software Technology",
+  "authors": "J\u00f8rgensen, Magne; Grov, Jon",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "in range"
+ },
+ {
+  "title": "Countering Parkinson's law for improving productivity",
+  "year": 2013,
+  "doi": "10.1145/2442754.2442768",
+  "venue": "Proceedings of the 6th India Software Engineering Conference",
+  "authors": "Kamma, Damodaram; Geetha, G.; Neela, J. Padma",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Impact of Budget and Schedule Pressure on Software Development Cycle Time and Effort",
+  "year": 2009,
+  "doi": "10.1109/tse.2009.18",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Ning Nan, ; Harter, D.E.",
+  "abstract": "",
+  "seed": "jorgensen2025analyzin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "m2025assessin",
+  "ref": "DeMarco 2013  ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Piloting XP on four mission-critical projects",
+  "year": 2004,
+  "doi": "10.1109/ms.2004.47",
+  "venue": "IEEE Software",
+  "authors": "Drobka, J.; Noftz, D.; Rekha Raghu, ",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "m2025assessin",
+  "ref": "Boehm 2009  ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "m2025assessin",
+  "ref": "Borade 2013 Software project effort and cost estimation techniques International Journal of Advanced Research in Computer Science and Software Engineering",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "m2025assessin",
+  "ref": "Stellman 2005  ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "An Empirical Study of Using Planning Poker for User Story Estimation",
+  "year": null,
+  "doi": "10.1109/agile.2006.16",
+  "venue": "AGILE 2006 (AGILE'06)",
+  "authors": "Haugen, N.C.",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Human Factors and their Influence on Software Development Teams - A Tertiary Study",
+  "year": 2021,
+  "doi": "10.1145/3474624.3474625",
+  "venue": "Brazilian Symposium on Software Engineering",
+  "authors": "Dutra, Eliezer; Diirr, Bruna; Santos, Gleison",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "in range"
+ },
+ {
+  "title": "The Impact of Human Factors on Agile Projects",
+  "year": 2015,
+  "doi": "10.1109/agile.2015.11",
+  "venue": "2015 Agile Conference",
+  "authors": "Chagas, Aline; Santos, Melquizedequi; Santana, Celio; Vasconcelos, Alexandre",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Exploring the human and organizational aspects of software cost estimation",
+  "year": 2010,
+  "doi": "10.1145/1833310.1833325",
+  "venue": "Proceedings of the 2010 ICSE Workshop on Cooperative and Human Aspects of Software Engineering",
+  "authors": "Magazinius, Ana; Feldt, Robert",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Could social factors influence the effort software estimation?",
+  "year": 2015,
+  "doi": "10.1145/2804381.2804385",
+  "venue": "Proceedings of the 7th International Workshop on Social Software Engineering",
+  "authors": "Lenarduzzi, Valentina",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "m2025assessin",
+  "ref": "Soto 2013 Five-factor model of personality Journal of Research in Personality",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Birds of a Feather Gel Together: Impact of Team Homogeneity on Software Quality and Team Productivity",
+  "year": 2019,
+  "doi": "10.1109/access.2019.2929152",
+  "venue": "IEEE Access",
+  "authors": "Qamar, Nosheen; Malik, Ali Afzal",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Determining the Relative Importance of Personality Traits in Influencing Software Quality and Team Productivity",
+  "year": 2020,
+  "doi": "10.31577/cai_2020_5_994",
+  "venue": "Computing and Informatics",
+  "authors": "Qamar, Nosheen; Malik, Ali Afzal",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort estimation in agile software development",
+  "year": 2014,
+  "doi": "10.1145/2639490.2639503",
+  "venue": "Proceedings of the 10th International Conference on Predictive Models in Software Engineering",
+  "authors": "Usman, Muhammad; Mendes, Emilia; Weidt, Francila; Britto, Ricardo",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Confidence in software cost estimation results based on MMRE and PRED",
+  "year": 2008,
+  "doi": "10.1145/1370788.1370804",
+  "venue": "Proceedings of the 4th international workshop on Predictor models in software engineering",
+  "authors": "Korte, Marcel; Port, Dan",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A simulation study of the model evaluation criterion mmre",
+  "year": 2003,
+  "doi": "10.1109/tse.2003.1245300",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Foss, T.; Stensrud, E.; Kitchenham, B.; Myrtveit, I.",
+  "abstract": "",
+  "seed": "m2025assessin",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "m2025assessin",
+  "ref": "Cohn 2006 Planning poker Chapter",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "m2025assessin",
+  "ref": "Sami 2024 Individual information form ",
+  "status": "unresolved"
+ },
+ {
+  "seed": "m2025assessin",
+  "ref": "Sami 2024 Estimation collection ",
+  "status": "unresolved"
+ },
+ {
+  "title": "Context-Centric Pricing",
+  "year": 2017,
+  "doi": "10.1145/3127005.3127012",
+  "venue": "Proceedings of the 13th International Conference on Predictive Models and Data Analytics in Software Engineering",
+  "authors": "Alelyani, Turki; Mao, Ke; Yang, Ye",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A method of requirements change management for global software development",
+  "year": 2016,
+  "doi": "10.1016/j.infsof.2015.09.005",
+  "venue": "Information and Software Technology",
+  "authors": "Ali, Naveed; Lai, Richard",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Employee retention and turnover in global software development",
+  "year": 2018,
+  "doi": "10.1145/3196369.3196375",
+  "venue": "Proceedings of the 13th International Conference on Global Software Engineering",
+  "authors": "Bass, Julian M.; Beecham, Sarah; Razzak, Mohammed Abdur; Noll, John",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Think locally, act globally: Improving defect and effort prediction models",
+  "year": 2012,
+  "doi": "10.1109/msr.2012.6224300",
+  "venue": "2012 9th IEEE Working Conference on Mining Software Repositories (MSR)",
+  "authors": "Bettenburg, N.; Nagappan, M.; Hassan, A. E.",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort Estimation in Agile Global Software Development Context",
+  "year": 2014,
+  "doi": "10.1007/978-3-319-14358-3_15",
+  "venue": "Lecture Notes in Business Information Processing",
+  "authors": "Britto, Ricardo; Usman, Muhammad; Mendes, Emilia",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Software project management tools in global software development: a systematic mapping study",
+  "year": 2016,
+  "doi": "10.1186/s40064-016-3670-7",
+  "venue": "SpringerPlus",
+  "authors": "Chadli, Saad Yasser; Idri, Ali; Ros, Joaqu\u00edn Nicol\u00e1s; Fern\u00e1ndez-Alem\u00e1n, Jos\u00e9 Luis; de Gea, Juan M. Carrillo; Toval, Ambrosio",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "iqbal2022influenc",
+  "ref": "Mario Coccia. 2018. Measurement of the evolution of technology: A new perspective. arXiv preprint arXiv:1803.08698(2018).  Mario Coccia. 2018. Measurement of the evolution of technology: A new perspec",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Measuring trust in teams: Development and validation of a multifaceted measure of formative and reflective indicators of team trust",
+  "year": 2011,
+  "doi": "10.1080/13594320903272083",
+  "venue": "European Journal of Work and Organizational Psychology",
+  "authors": "Costa, Ana Cristina; Anderson, Neil",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Measuring trust in teams: Development and validation of a multifaceted measure of formative and reflective indicators of team trust",
+  "year": 2011,
+  "doi": "10.1080/13594320903272083",
+  "venue": "European Journal of Work and Organizational Psychology",
+  "authors": "Costa, Ana Cristina; Anderson, Neil",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Challenges and Solutions in Distributed Software Development Project Management: A Systematic Literature Review",
+  "year": 2010,
+  "doi": "10.1109/icgse.2010.18",
+  "venue": "2010 5th IEEE International Conference on Global Software Engineering",
+  "authors": "da Silva, Fabio Q.B.; Costa, Catarina; Franca, A. Cesar C.; Prikladinicki, Rafael",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A validation of the component-based method for software size estimation",
+  "year": 2000,
+  "doi": "10.1109/32.879821",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Dolado, J.J.",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "iqbal2022influenc",
+  "ref": "D Hartama , Herman Mawengkang , M Zarlis , and RW Sembiring . 2017 . Smart City: Utilization of IT resources to encounter natural disaster. In Journal of Physics: Conference Series, Vol.\u00a0890 . IOP Pub",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Requirement Validation for Embedded Systems in Automotive Industry Through Modeling",
+  "year": 2020,
+  "doi": "10.1109/access.2019.2963774",
+  "venue": "IEEE Access",
+  "authors": "Iqbal, Danish; Abbas, Assad; Ali, Mazhar; Khan, Muhammad Usman Shahid; Nawaz, Raheel",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A concerted effort towards flourishing global software development",
+  "year": 2006,
+  "doi": "10.1145/1138506.1138521",
+  "venue": "Proceedings of the 2006 international workshop on Global software development for the practitioner",
+  "authors": "Ju, Dehua",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Situational requirement engineering framework for Global Software Development",
+  "year": 2014,
+  "doi": "10.1109/i4ct.2014.6914179",
+  "venue": "2014 International Conference on Computer, Communications, and Control Technology (I4CT)",
+  "authors": "Khan, Huma Hayat; bin Mahrin, Mohd. Naz'ri; bt Chuprat, Suriayati",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Factors affecting the outcome of Global Software Development projects: An empirical study",
+  "year": 2013,
+  "doi": "10.1109/iccci.2013.6466113",
+  "venue": "2013 International Conference on Computer Communication and Informatics",
+  "authors": "Kumar, S. Arun; Thangavelu, Arun Kumar",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Risk assessment on distributed software projects",
+  "year": 2010,
+  "doi": "10.1145/1810295.1810387",
+  "venue": "Proceedings of the 32nd ACM/IEEE International Conference on Software Engineering - Volume 2",
+  "authors": "Lima, Adailton Magalh\u00e3es",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Key factors that influence task allocation in global software development",
+  "year": 2017,
+  "doi": "10.1016/j.infsof.2017.06.009",
+  "venue": "Information and Software Technology",
+  "authors": "Mahmood, Sajjad; Anwer, Sajid; Niazi, Mahmood; Alshayeb, Mohammad; Richardson, Ita",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Causal Analysis of Factors Governing Collaboration in Global Software Development Teams",
+  "year": 2010,
+  "doi": "10.1109/icgse.2010.23",
+  "venue": "2010 5th IEEE International Conference on Global Software Engineering",
+  "authors": "Mohapatra, Prateeti; Bjorndal, Petra; Smiley, Karen",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "iqbal2022influenc",
+  "ref": "Mohammad Muhairat , Saleh Aldaajeh , and Rafa\u00a0 E Al-Qutaish . 2010 . The impact of global software development factors on effort estimation methods . European Journal of Scientific Research 46 , 2 (20",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Toward successful project management in global software development",
+  "year": 2016,
+  "doi": "10.1016/j.ijproman.2016.08.008",
+  "venue": "International Journal of Project Management",
+  "authors": "Niazi, Mahmood; Mahmood, Sajjad; Alshayeb, Mohammad; Qureshi, Abdul Majid; Faisal, Kanaan; Cerpa, Narciso",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Factors Affecting Audio and Text-Based Communication Media Choice in Global Software Development Projects",
+  "year": 2009,
+  "doi": "10.1109/icgse.2009.23",
+  "venue": "2009 Fourth IEEE International Conference on Global Software Engineering",
+  "authors": "Niinimaki, Tuomas; Piri, Arttu; Lassenius, Casper",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Software Effort Estimation of GSD Projects Using Calibrated Parametric Estimation Models",
+  "year": 2016,
+  "doi": "10.1145/2905055.2905177",
+  "venue": "Proceedings of the Second International Conference on Information and Communication Technology for Competitive Strategies",
+  "authors": "Ramacharan, S.; Rao, K. Venu Gopala",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "iqbal2022influenc",
+  "ref": "Md\u00a0Rounok Salehin. 2013. Missing requirements information and its impact on software architectures: A case study. (2013).  Md\u00a0Rounok Salehin. 2013. Missing requirements information and its impact on s",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "A Comparison of Team Performance Measures for Global Software Development Student Teams",
+  "year": 2009,
+  "doi": "10.1109/icgse.2009.36",
+  "venue": "2009 Fourth IEEE International Conference on Global Software Engineering",
+  "authors": "Swigger, Kathleen; Serce, Fatma Cemile; Alpaslan, Ferda Nur; Brazile, Robert; Dafoulas, George; Lopez, Victor",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Risks and risk mitigation in global software development: A tertiary study",
+  "year": 2014,
+  "doi": "10.1016/j.infsof.2013.06.005",
+  "venue": "Information and Software Technology",
+  "authors": "Verner, J.M.; Brereton, O.P.; Kitchenham, B.A.; Turner, M.; Niazi, M.",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Applying Q-methodology to analyse the success factors in GSD",
+  "year": 2013,
+  "doi": "10.1016/j.infsof.2013.01.003",
+  "venue": "Information and Software Technology",
+  "authors": "Vizca\u00edno, Aurora; Garc\u00eda, F\u00e9lix; Villar, Jos\u00e9 Carlos; Piattini, Mario; Portillo, Javier",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Simulation in Software Engineering with System Dynamics: A Case Study",
+  "year": 2009,
+  "doi": "10.4304/jsw.4.10.1127-1135",
+  "venue": "Journal of Software",
+  "authors": "Wu, Minghui; Yan, Hui",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Simulation in Software Engineering with System Dynamics: A Case Study",
+  "year": 2009,
+  "doi": "10.4304/jsw.4.10.1127-1135",
+  "venue": "Journal of Software",
+  "authors": "Wu, Minghui; Yan, Hui",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Phase distribution of software development effort",
+  "year": 2008,
+  "doi": "10.1145/1414004.1414016",
+  "venue": "Proceedings of the Second ACM-IEEE international symposium on Empirical software engineering and measurement",
+  "authors": "Yang, Ye; He, Mei; Li, Mingshu; Wang, Qing; Boehm, Barry",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Taxonomy of Factors Causing Integration Failure during Global Software Development",
+  "year": 2018,
+  "doi": "10.1109/access.2017.2782843",
+  "venue": "IEEE Access",
+  "authors": "Zafar, Atique Ahmad; Saif, Shahela; Khan, Muzafar; Iqbal, Javed; Akhunzada, Adnan; Wadood, Abdul; Al-Mogren, Ahmad; Alamri, Atif",
+  "abstract": "",
+  "seed": "iqbal2022influenc",
+  "ref": "   ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Global projects: Strategic perspectives",
+  "year": 2010,
+  "doi": "10.1016/j.scaman.2010.09.005",
+  "venue": "Scandinavian Journal of Management",
+  "authors": "Ainamo, Antti; Artto, Karlos; Levitt, Raymond E.; Orr, R.J.; Scott, W.R.; Tainio, Risto",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Ainamo, A., Artto, K., Levitt, R.E., Orr, R.J., Scott, W.R., Tainio, R.: Global projects: strategic perspectives. Scand. J. Manage. 26(4), 343\u2013351 (2010)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "souidi2024systemat",
+  "ref": "Vinaja, R.: The world IT project global issues in information technology. J. Glob. Inf. Technol. Manag. 23(4), 329\u2013330 (2020)",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "souidi2024systemat",
+  "ref": "Shrivastava, S.V., Date, H.: A framework for risk management in globally distributed agile software development (Agile GSD). Differences 4(3), 97\u2013111 (2015)",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Empirical Investigation About the Factors Affecting the Cost Estimation in Global Software Development Context",
+  "year": 2021,
+  "doi": "10.1109/access.2021.3055858",
+  "venue": "IEEE Access",
+  "authors": "Khan, Junaid Ali; Khan, Saif Ur Rehman; Iqbal, Javed; Rehman, Inayat Ur",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Khan, J.A., Khan, S.U.R., Iqbal, J., Rehman, I.U.: Empirical investigation about the factors affecting the cost estimation in global software development context. IEEE Access 9, 22274\u201322294 (2021)",
+  "status": "in range"
+ },
+ {
+  "title": "Communication, Knowledge and Co-ordination Management in Globally Distributed Software Development: Informed by a scientific Software Engineering Case Study",
+  "year": 2009,
+  "doi": "10.1109/icgse.2009.58",
+  "venue": "2009 Fourth IEEE International Conference on Global Software Engineering",
+  "authors": "Taweel, Adel; Delaney, Brendan; Arvanitis, Theodoros N.; Zhao, Lei",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Taweel, A., Delaney B., Arvanitis, T. N., Zhao, L.: Communication, knowledge and co-ordination management in globally distributed software development: Informed by a scientific software engineering ca",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Global IT Project Management: An Agile Planning Assistance",
+  "year": 2020,
+  "doi": "10.1007/978-3-030-53187-4_63",
+  "venue": "Lecture Notes in Electrical Engineering",
+  "authors": "Belkasmi, Mohammed Ghaouth; Bougroun, Zineb; Farissi, Ilhame El; Emharraf, Mohamed; Belouali, Saida; Chadli, Sara; Saber, Mohammed",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Belkasmi, M. G. et al. Global it project management: An agile planning assistance. In: Lecture Notes in Electrical Engineering, vol. 684 LNEE, pp. 575\u2013582 (2020).",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "souidi2024systemat",
+  "ref": "Kitchenham, B., Charters S.: Guidelines for performing systematic literature reviews in software engineering. Engineering. Technical Report, ver. 2.3 EBSE Technical Report. EBSE, (2007)",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Systematic Mapping Studies in Software Engineering",
+  "year": 2008,
+  "doi": "10.14236/ewic/ease2008.8",
+  "venue": "Electronic Workshops in Computing",
+  "authors": "Petersen, Kai; Feldt, Robert; Mujtaba, Shahid; Mattsson, Michael",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Petersen, K., Feldt, R., Mujtaba, S., Mattsson, M.: Systematic mapping studies in software engineering. In 12th International Conference on Evaluation and Assessment in Software Engineering, EASE (200",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Task Coordination in an Agile Distributed Software Development Environment",
+  "year": 2006,
+  "doi": "10.1109/ccece.2006.277524",
+  "venue": "2006 Canadian Conference on Electrical and Computer Engineering",
+  "authors": "Mak, David; Kruchten, Philippe",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Mak, D. K. M., Kruchten, P. B.: Task coordination in an agile distributed software development environment. In: Canadian Conference on Electrical and Computer Engineering, p. 606\u2013611 (2006)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Task assignment to distributed teams based on a qualitative multi-criteria approach",
+  "year": 2017,
+  "doi": "10.23919/cisti.2017.7975971",
+  "venue": "2017 12th Iberian Conference on Information Systems and Technologies (CISTI)",
+  "authors": "Filho, Marum Simao; Pinheiro, Placido Rogerio; Albuquerque, Adriano Bessa",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Filho, M. S., Pinheiro, P. R., Albuquerque, A. B.: Task assignment to distributed teams based on a qualitative multi-criteria approach. In: Iberian Conference on Information Systems and Technologies, ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Task assignment to distributed teams aided by a hybrid methodology of verbal decision analysis",
+  "year": 2017,
+  "doi": "10.1049/iet-sen.2016.0306",
+  "venue": "IET Software",
+  "authors": "Sim\u00e3o Filho, Marum; Pinheiro, Pl\u00e1cido R.; Albuquerque, Adriano Bessa",
+  "abstract": "An increasingly common practice in large software development companies is to distribute tasks among geographically dispersed teams. This practice can bring many benefits, such as gains in terms of time and cost, but many are the challenges. One of the major challenges regards the method of assigning tasks to remote teams. This method involves knowing, classifying and ordering the factors that drive the assignment of tasks in a distributed scenario. This is a typical scenario for decision\u2010making based on multiple criteria. Verbal decision analysis (VDA) is a multi\u2010criteria framework to decision\u2010making. This study presents a hybrid methodology structured on methods of VDA for classification ORdinal CLASSification (ORCLASS) and ordering (ZAPROS III\u2010i) of factors that drive task assignment to distributed teams in software development projects. Tasks were grouped according to their type, i.e. requirements, architecture, implementation, and testing.",
+  "seed": "souidi2024systemat",
+  "ref": "Filho, M.S., Pinheiro, P.R., Albuquerque, A.B.: Task assignment to distributed teams aided by a hybrid methodology of verbal decision analysis. IET Software 11(5), 245\u2013255 (2017)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Key factors that influence task allocation in global software development",
+  "year": 2017,
+  "doi": "10.1016/j.infsof.2017.06.009",
+  "venue": "Information and Software Technology",
+  "authors": "Mahmood, Sajjad; Anwer, Sajid; Niazi, Mahmood; Alshayeb, Mohammad; Richardson, Ita",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Mahmood, S., Anwer, S., Niazi, M., Alshayeb, M., Richardson, I.: Key factors that influence task allocation in global software development. Inf. Softw. Technol. 91, 102\u2013122 (2017)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effect of Project Management in Requirements Engineering and Requirements Change Management Processes for Global Software Development",
+  "year": 2018,
+  "doi": "10.1109/access.2018.2834473",
+  "venue": "IEEE Access",
+  "authors": "Shafiq, Muhammad; Zhang, Qinghua; Akbar, Muhammad Azeem; Khan, Arif Ali; Hussain, Shahid; Amin, Fazal-E; Khan, Asfandyar; Soofi, Aized Amin",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Shafiq, M., et al.: Effect of project management in requirements engineering and requirements change management process for global software development. IEEE Access 6, 25747\u201325763 (2018)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Empirical Investigation of Critical Requirements Engineering Practices for Global Software Development",
+  "year": 2021,
+  "doi": "10.1109/access.2021.3092679",
+  "venue": "IEEE Access",
+  "authors": "Khan, Habib Ullah; Niazi, Mahmood; El-Attar, Mohamed; Ikram, Naveed; Khan, Siffat Ullah; Gill, Asif Qumer",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Khan, H.U., Niazi, M., El-Attar, M., Ikram, N., Khan, S.U., Gill, A.Q.: Empirical investigation of critical requirements engineering practices for global software development. IEEE Access 9, 93593\u2013936",
+  "status": "in range"
+ },
+ {
+  "title": "Identification and Prioritization of Agile Requirements Change Management Success Factors in the Domain of Global Software Development",
+  "year": 2020,
+  "doi": "10.1109/access.2020.2976723",
+  "venue": "IEEE Access",
+  "authors": "Kamal, Tahir; Zhang, Qinghua; Akbar, Muhammad Azeem; Shafiq, Muhammad; Gumaei, Abdu; Alsanad, Ahmed",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Kamal, T., Zhang, Q., Akbar, M.A., Shafiq, M., Gumaei, A., Alsanad, A.: Identification and prioritization of agile requirements change management success factors in the domain of global software devel",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Toward successful agile requirements change management process in global software development: a client\u2013vendor analysis",
+  "year": 2020,
+  "doi": "10.1049/iet-sen.2019.0128",
+  "venue": "IET Software",
+  "authors": "Kamal, Tahir; Zhang, Qinghua; Akbar, Muhammad Azeem",
+  "abstract": "\n                    Requirements change management (RCM) is an important and complicated phase in the agile for the software development process. The objective of this study was to identify and analyse the factors that can positively affect the agile RCM (ARCM) process in the context of global software development (GSD). To this end, a questionnaire survey was carried out with researcher and practitioner participants working in the field of GSD. From the 56 survey respondents, a total of 20 factors that can positively influence the ARCM activities in GSD were identified. The authors also performed a client\u2013vendor\u2010based analysis to investigate the significance of the considered factors for different organisation types. Additionally, they compared the data collected from researchers and practitioners. The comparison results (\n                    r\n                    s\n                    (20)\u2009=\u20090.076) revealed that there exists a positive correlation between the rankings in each data set. The investigated factors were mapped to ten project management book of knowledge areas, and the mapping results revealed that human resource management is the most significant knowledge area amongst the investigated factors. The findings of this study provide a robust framework to assist GSD firms in implementing ARCM activities.\n                  ",
+  "seed": "souidi2024systemat",
+  "ref": "Kamal, T., Zhang, Q., Akbar, M.A.: Toward successful agile requirements change management process in global software development: a client-vendor analysis. IET Software 14(3), 265\u2013274 (2020)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A fuzzy analytical hierarchy process to prioritize the success factors of requirement change management in global software development",
+  "year": 2020,
+  "doi": "10.1002/smr.2292",
+  "venue": "Journal of Software: Evolution and Process",
+  "authors": "Akbar, Muhammad Azeem; Shameem, Mohammad; Khan, Arif Ali; Nadeem, Mohammad; Alsanad, Ahmed; Gumaei, Abdu",
+  "abstract": "AbstractPlanning and managing of requirement change management (RCM) process in global software development (GSD) are a complicated task, but the RCM plays a significant role in developing the quality software within time and budget. The key aim of this study is to prioritize the factors that could positively influence the RCM program in GSD context. To achieve the study objective, the questionnaire survey study was conducted to get the feedback of the practitioners concerning the success factors of RCM in GSD context. Moreover, the fuzzy analytical hierarchy process (FAHP) was applied. The application of FAHP is novel in this research domain as it has been effectively applied previously in various other research areas, for example, supplier selection, electronics and electrical, personnel selection, and agile software development. The results of this study will provide the prioritization\u2010based taxonomy of RCM success factors and also contribute by introducing the novel FAHP approach in the research domain of RCM in GSD. The FAHP approach assists the practitioners to reduce the uncertainty and vague opinions of RCM experts.",
+  "seed": "souidi2024systemat",
+  "ref": "Akbar, M.A., Shameem, M., Khan, A.A., Nadeem, M., Alsanad, A., Gumaei, A.: A fuzzy analytical hierarchy process to prioritize the success factors of requirement change management in global software de",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Success factors influencing requirements change management process in global software development",
+  "year": 2019,
+  "doi": "10.1016/j.cola.2018.12.005",
+  "venue": "Journal of Computer Languages",
+  "authors": "Akbar, Muhammad Azeem; Sang, Jun; Nasrullah, ; Khan, Arif Ali; Mahmood, Sajjad; Qadri, Syed Furqan; Hu, Haibo; Xiang, Hong",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Akbar, M.A., et al.: Success factors influencing requirements change management process in global software development. J Comput Lang 51, 112\u2013130 (2019)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Readiness model for requirements change management in global software development",
+  "year": 2020,
+  "doi": "10.1002/smr.2264",
+  "venue": "Journal of Software: Evolution and Process",
+  "authors": "Akbar, Muhammad Azeem; Mahmood, Sajjad; Huang, Zhiqiu; Khan, Arif Ali; Shameem, Mohammad",
+  "abstract": "AbstractRequirements Change Management (RCM) is one of the challenges faced by Global Software Development (GSD) organisations as requirements evolution is inevitable due to dynamic business and operating environments. GSD organisations face issues when dealing with RCM because many organisations embark on GSD without understanding their readiness to undertake such an initiative. Currently, there is no readiness model to assess the RCM process in the context of GSD. The objective of this study is to develop a requirements change management readiness model (RCMRM) for GSD organisations. A Systematic Mapping Study (SMS) was conducted to identify the primary studies related to RCM in the GSD projects. By using SMS, 109 primary studies were selected and 73 RCM practices were identified which were used to design the readiness levels of the proposed RCMRM. To validate the RCMRM, initially, two case studies were conducted in two GSD organisations. Based on the suggestions and recommendations of the case study participants,the RCMRM was further modified. The updated version of RCMRM was further validated by two different GSD organisations. The results of the second case study indicate that RCMRM is effective in assessing the readiness of the RCM process in the context of GSD.",
+  "seed": "souidi2024systemat",
+  "ref": "Akbar, M.A., Mahmood, S., Huang, Z., Khan, A.A., Shameem, M.: Readiness model for requirements change management in global software development. J. Software-Evol. Process 32(10), e2264 (2020)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A Study on Mitigating the Communication and Coordination Challenges During Requirements Change Management in Global Software Development",
+  "year": 2021,
+  "doi": "10.1109/access.2021.3090098",
+  "venue": "IEEE Access",
+  "authors": "Qureshi, Saim; Khan, Saif Ur Rehman; Iqbal, Javed; Inayat-Ur-Rehman, ",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Qureshi, S., Khan, S.U.R., Iqbal, J., et al.: A study on mitigating the communication and coordination challenges during requirements change management in global software development. IEEE Access 9, 8",
+  "status": "in range"
+ },
+ {
+  "title": "Decision Support System for Risk Assessment and Management Strategies in Distributed Software Development",
+  "year": 2017,
+  "doi": "10.1109/access.2017.2757605",
+  "venue": "IEEE Access",
+  "authors": "Aslam, Adeel; Ahmad, Naveed; Saba, Tanzila; Almazyad, Abdulaziz S.; Rehman, Amjad; Anjum, Adeel; Khan, Abid",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Aslam, A., et al.: Decision support system for risk assessment and management strategies in distributed software development. IEEE Access 5, 20349\u201320373 (2017)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "souidi2024systemat",
+  "ref": "Shrivastava, S., Rathod, U.: A goal-driven risk management approach for distributed agile development projects. Australas. J. Inf. Syst. 23, 1\u201330 (2019)",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Risk Prediction Applied to Global Software Development using Machine Learning Methods",
+  "year": 2022,
+  "doi": "10.14569/ijacsa.2022.0130913",
+  "venue": "International Journal of Advanced Computer Science and Applications",
+  "authors": "Hassan, Hossam; Abdel-Fattah, Manal A.; Ghoneim, Amr",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Hassan, H., Abdel-Fattah, M.A., Ghoneim, A.: Risk prediction applied to global software development using machine learning methods. Int. J. Adv. Comput. Sci. Appl. https://doi.org/10.14569/IJACSA.2022",
+  "status": "in range"
+ },
+ {
+  "title": "Risk Management Framework for Distributed Software Team: A Case Study of Telecommunication Company",
+  "year": 2019,
+  "doi": "10.1016/j.procs.2019.11.113",
+  "venue": "Procedia Computer Science",
+  "authors": "Wan Husin, Wan Suzila; Yahya, Yazriwati; Mohd Azmi, Nurulhuda Firdaus; Amir Sjarif, Nilam Nur; Chuprat, Suriayati; Azmi, Azri",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Husin, W.S.W., Yahya, Y., Azmi, N.F.M., Sjarif, N.N.A., Chuprat, S., Azmi, A.: Risk management framework for distributed software team: a case study of telecommunication company. Procedia Comput Sci 1",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort Estimation in Agile Global Software Development Context",
+  "year": 2014,
+  "doi": "10.1007/978-3-319-14358-3_15",
+  "venue": "Lecture Notes in Business Information Processing",
+  "authors": "Britto, Ricardo; Usman, Muhammad; Mendes, Emilia",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Britto, R., Usman, M., Mendes, E.: Effort estimation in agile global software development context. In: Agile Methods. Large-Scale Development, Refactoring, Testing, and Estimation, pp. 182\u2013192. Spring",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "An Empirical Investigation on Effort Estimation in Agile Global Software Development",
+  "year": 2015,
+  "doi": "10.1109/icgse.2015.10",
+  "venue": "2015 IEEE 10th International Conference on Global Software Engineering",
+  "authors": "Britto, Ricardo; Mendes, Emilia; Borstler, Jurgen",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Britto, R., Mendes, E., Borstler, J.: An empirical investigation on effort estimation in agile global software development. In: 2015 IEEE 10th International Conference on Global Software Engineering (",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort Estimation in Co-located and Globally Distributed Agile Software Development: A Comparative Study",
+  "year": 2016,
+  "doi": "10.1109/iwsm-mensura.2016.042",
+  "venue": "2016 Joint Conference of the International Workshop on Software Measurement and the International Conference on Software Process and Product Measurement (IWSM-MENSURA)",
+  "authors": "Usman, Muhammad; Britto, Ricardo",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Usman, M., Britto, R., Effort estimation in co-located and globally distributed agile software development: a comparative study. In: Proceedings\u201426th International Workshop on Software Measurement, IW",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "NextMove: A Framework for Distributed Task Coordination",
+  "year": 2007,
+  "doi": "10.1109/aswec.2007.33",
+  "venue": "2007 Australian Software Engineering Conference (ASWEC'07)",
+  "authors": "Mak, David K.M.; Kruchten, Philippe B.",
+  "abstract": "",
+  "seed": "souidi2024systemat",
+  "ref": "Mak, D. K. M., Kruchten, P. B.: Nextmove: A framework for distributed task coordination. In: 2007 Australian Software Engineering Conference (ASWEC\u201907), pp. 399\u2013408 (2007).",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A Critique on Task Allocation Processes in Distributed Agile Software Development",
+  "year": 2022,
+  "doi": "10.1155/2022/8312253",
+  "venue": "Scientific Programming",
+  "authors": "Ijaz, Farah; Aslam, Waqar; AlSanad, Abeer Abdulaziz; Aslam, Zahid; Ullah, Insaf; ullah, Fazl",
+  "abstract": "Distributed agile software development is implemented to tackle the increasing competition and changing requirements of the software industry. It inspires the development of emergent software applications and supports user satisfaction with fast delivery to market at low cost. Distributed software development presents a complex distributed team structure of the software industry having various workplaces. Distributed agile software development requires effective and well-organized decisions during task allocation. Task allocation is a challenging activity across the spectrum of committed software developers in a distributed environment. Effective task allocation under the pressure of achieving project objectives is a complex management problem in distributed agile software development. Task allocation process is proposed to support effective task allocation in distributed agile software development. Firstly, we identify different aspects of the task allocation context to explore the basic requirements of decision-making in DASD. Based on the information related to the identified aspects, different types of process activities are defined; those should be fulfilled to support the task allocation decisions. Task allocation process during software project planning requires comprehensive information about various factors that influence decision-making. The proposed task allocation process is evaluated based on the process activities. None of the current state-of-the-art research works focus on an approach for task allocation that completely fulfills all activities related to high-level processes or low-level processes. We fill this gap by identifying, classifying, sequencing, and proposing these activities that can be used to realize a methodical approach for a generic task allocation process in a distributed agile software development setup.",
+  "seed": "souidi2024systemat",
+  "ref": "Ijaz, F., Aslam, W., Alsanad, A.A., Aslam, Z., Ullah, I., Ullah, F.: A critique on task allocation processes in distributed agile software development. Sci Program 1, 8312253 (2022)",
+  "status": "in range"
+ },
+ {
+  "title": "Global projects: Strategic perspectives",
+  "year": 2010,
+  "doi": "10.1016/j.scaman.2010.09.005",
+  "venue": "Scandinavian Journal of Management",
+  "authors": "Ainamo, Antti; Artto, Karlos; Levitt, Raymond E.; Orr, R.J.; Scott, W.R.; Tainio, Risto",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Ainamo A, Artto K, Levitt RE, Orr RJ, Scott WR, Tainio R (2010) Global projects: Strategic perspectives. Scandinavian J Manag 26(4):343\u2013351",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "souidi2025planning",
+  "ref": "Vinaja R (2020) The world IT project global issues in information technology. J Glob Inf Technol Manag 23(4):329\u2013330",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "souidi2025planning",
+  "ref": "Shrivastava SV, Date H (2015) A framework for risk management in globally distributed agile software development (Agile GSD). Differences 4(3):97\u2013111",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Empirical Investigation About the Factors Affecting the Cost Estimation in Global Software Development Context",
+  "year": 2021,
+  "doi": "10.1109/access.2021.3055858",
+  "venue": "IEEE Access",
+  "authors": "Khan, Junaid Ali; Khan, Saif Ur Rehman; Iqbal, Javed; Rehman, Inayat Ur",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Khan JA, Khan SUR, Iqbal J, Rehman IU (2021) Empirical investigation about the factors affecting the cost estimation in global software development context. IEEE Access 9:22274\u201322294",
+  "status": "in range"
+ },
+ {
+  "title": "Communication, Knowledge and Co-ordination Management in Globally Distributed Software Development: Informed by a scientific Software Engineering Case Study",
+  "year": 2009,
+  "doi": "10.1109/icgse.2009.58",
+  "venue": "2009 Fourth IEEE International Conference on Global Software Engineering",
+  "authors": "Taweel, Adel; Delaney, Brendan; Arvanitis, Theodoros N.; Zhao, Lei",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Taweel A, Delaney B, Arvanitis TN, Zhao L (2009) Communication, knowledge and co-ordination management in globally distributed software development: informed by a scientific software engineering case ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Global IT Project Management: An Agile Planning Assistance",
+  "year": 2020,
+  "doi": "10.1007/978-3-030-53187-4_63",
+  "venue": "Lecture Notes in Electrical Engineering",
+  "authors": "Belkasmi, Mohammed Ghaouth; Bougroun, Zineb; Farissi, Ilhame El; Emharraf, Mohamed; Belouali, Saida; Chadli, Sara; Saber, Mohammed",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Belkasmi MG et al (2020) Global it project management: an agile planning assistance. Lect Notes Electr Eng 684 LNEE, pp 575\u2013582",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "souidi2025planning",
+  "ref": "Kitchenham B, Charters S (2007) Guidelines for performing systematic literature reviews in software engineering. Engineering. Technical report, ver. 2.3 ebse technical report. ebse",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Task Coordination in an Agile Distributed Software Development Environment",
+  "year": 2006,
+  "doi": "10.1109/ccece.2006.277524",
+  "venue": "2006 Canadian Conference on Electrical and Computer Engineering",
+  "authors": "Mak, David; Kruchten, Philippe",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Mak DKM, Kruchten PB (2006) Task coordination in an agile distributed software development environment. In: Canadian conference on electrical and computer engineering, pp 606\u2013611",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Task assignment to distributed teams based on a qualitative multi-criteria approach",
+  "year": 2017,
+  "doi": "10.23919/cisti.2017.7975971",
+  "venue": "2017 12th Iberian Conference on Information Systems and Technologies (CISTI)",
+  "authors": "Filho, Marum Simao; Pinheiro, Placido Rogerio; Albuquerque, Adriano Bessa",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Filho MS, Pinheiro PR, Albuquerque AB (2017) Task assignment to distributed teams based on a qualitative multi-criteria approach. In: Iberian conference on information systems and technologies, CISTI",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Task assignment to distributed teams aided by a hybrid methodology of verbal decision analysis",
+  "year": 2017,
+  "doi": "10.1049/iet-sen.2016.0306",
+  "venue": "IET Software",
+  "authors": "Sim\u00e3o Filho, Marum; Pinheiro, Pl\u00e1cido R.; Albuquerque, Adriano Bessa",
+  "abstract": "An increasingly common practice in large software development companies is to distribute tasks among geographically dispersed teams. This practice can bring many benefits, such as gains in terms of time and cost, but many are the challenges. One of the major challenges regards the method of assigning tasks to remote teams. This method involves knowing, classifying and ordering the factors that drive the assignment of tasks in a distributed scenario. This is a typical scenario for decision\u2010making based on multiple criteria. Verbal decision analysis (VDA) is a multi\u2010criteria framework to decision\u2010making. This study presents a hybrid methodology structured on methods of VDA for classification ORdinal CLASSification (ORCLASS) and ordering (ZAPROS III\u2010i) of factors that drive task assignment to distributed teams in software development projects. Tasks were grouped according to their type, i.e. requirements, architecture, implementation, and testing.",
+  "seed": "souidi2025planning",
+  "ref": "Filho MS, Pinheiro PR, Albuquerque AB (2017) Task assignment to distributed teams aided by a hybrid methodology of verbal decision analysis. IET Softw 11(5):245\u2013255",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Key factors that influence task allocation in global software development",
+  "year": 2017,
+  "doi": "10.1016/j.infsof.2017.06.009",
+  "venue": "Information and Software Technology",
+  "authors": "Mahmood, Sajjad; Anwer, Sajid; Niazi, Mahmood; Alshayeb, Mohammad; Richardson, Ita",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Mahmood S, Anwer S, Niazi M, Alshayeb M, Richardson I (2017) Key factors that influence task allocation in global software development. Inf Softw Technol 91:102\u2013122",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effect of Project Management in Requirements Engineering and Requirements Change Management Processes for Global Software Development",
+  "year": 2018,
+  "doi": "10.1109/access.2018.2834473",
+  "venue": "IEEE Access",
+  "authors": "Shafiq, Muhammad; Zhang, Qinghua; Akbar, Muhammad Azeem; Khan, Arif Ali; Hussain, Shahid; Amin, Fazal-E; Khan, Asfandyar; Soofi, Aized Amin",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Shafiq M et al (2018) Effect of project management in requirements engineering and requirements change management process for global software development. IEEE Access 6:25747\u201325763",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Empirical Investigation of Critical Requirements Engineering Practices for Global Software Development",
+  "year": 2021,
+  "doi": "10.1109/access.2021.3092679",
+  "venue": "IEEE Access",
+  "authors": "Khan, Habib Ullah; Niazi, Mahmood; El-Attar, Mohamed; Ikram, Naveed; Khan, Siffat Ullah; Gill, Asif Qumer",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Khan HU, Niazi M, El-Attar M, Ikram N, Khan SU, Gill AQ (2021) Empirical investigation of critical requirements engineering practices for global software development. IEEE Access 9:93593\u201393613",
+  "status": "in range"
+ },
+ {
+  "title": "Identification and Prioritization of Agile Requirements Change Management Success Factors in the Domain of Global Software Development",
+  "year": 2020,
+  "doi": "10.1109/access.2020.2976723",
+  "venue": "IEEE Access",
+  "authors": "Kamal, Tahir; Zhang, Qinghua; Akbar, Muhammad Azeem; Shafiq, Muhammad; Gumaei, Abdu; Alsanad, Ahmed",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Kamal T, Zhang Q, Akbar MA, Shafiq M, Gumaei A, Alsanad A (2020) Identification and prioritization of agile requirements change management success factors in the domain of global software development.",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Toward successful agile requirements change management process in global software development: a client\u2013vendor analysis",
+  "year": 2020,
+  "doi": "10.1049/iet-sen.2019.0128",
+  "venue": "IET Software",
+  "authors": "Kamal, Tahir; Zhang, Qinghua; Akbar, Muhammad Azeem",
+  "abstract": "\n                    Requirements change management (RCM) is an important and complicated phase in the agile for the software development process. The objective of this study was to identify and analyse the factors that can positively affect the agile RCM (ARCM) process in the context of global software development (GSD). To this end, a questionnaire survey was carried out with researcher and practitioner participants working in the field of GSD. From the 56 survey respondents, a total of 20 factors that can positively influence the ARCM activities in GSD were identified. The authors also performed a client\u2013vendor\u2010based analysis to investigate the significance of the considered factors for different organisation types. Additionally, they compared the data collected from researchers and practitioners. The comparison results (\n                    r\n                    s\n                    (20)\u2009=\u20090.076) revealed that there exists a positive correlation between the rankings in each data set. The investigated factors were mapped to ten project management book of knowledge areas, and the mapping results revealed that human resource management is the most significant knowledge area amongst the investigated factors. The findings of this study provide a robust framework to assist GSD firms in implementing ARCM activities.\n                  ",
+  "seed": "souidi2025planning",
+  "ref": "Kamal T, Zhang Q, Akbar MA (2020) Toward successful agile requirements change management process in global software development: A client-vendor analysis. IET Softw 14(3):265\u2013274",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A fuzzy analytical hierarchy process to prioritize the success factors of requirement change management in global software development",
+  "year": 2020,
+  "doi": "10.1002/smr.2292",
+  "venue": "Journal of Software: Evolution and Process",
+  "authors": "Akbar, Muhammad Azeem; Shameem, Mohammad; Khan, Arif Ali; Nadeem, Mohammad; Alsanad, Ahmed; Gumaei, Abdu",
+  "abstract": "AbstractPlanning and managing of requirement change management (RCM) process in global software development (GSD) are a complicated task, but the RCM plays a significant role in developing the quality software within time and budget. The key aim of this study is to prioritize the factors that could positively influence the RCM program in GSD context. To achieve the study objective, the questionnaire survey study was conducted to get the feedback of the practitioners concerning the success factors of RCM in GSD context. Moreover, the fuzzy analytical hierarchy process (FAHP) was applied. The application of FAHP is novel in this research domain as it has been effectively applied previously in various other research areas, for example, supplier selection, electronics and electrical, personnel selection, and agile software development. The results of this study will provide the prioritization\u2010based taxonomy of RCM success factors and also contribute by introducing the novel FAHP approach in the research domain of RCM in GSD. The FAHP approach assists the practitioners to reduce the uncertainty and vague opinions of RCM experts.",
+  "seed": "souidi2025planning",
+  "ref": "Akbar MA, Shameem M, Khan AA, Nadeem M, Alsanad A, Gumaei A (2021) A fuzzy analytical hierarchy process to prioritize the success factors of requirement change management in global software developmen",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Success factors influencing requirements change management process in global software development",
+  "year": 2019,
+  "doi": "10.1016/j.cola.2018.12.005",
+  "venue": "Journal of Computer Languages",
+  "authors": "Akbar, Muhammad Azeem; Sang, Jun; Nasrullah, ; Khan, Arif Ali; Mahmood, Sajjad; Qadri, Syed Furqan; Hu, Haibo; Xiang, Hong",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Akbar MA et al (2019) Success factors influencing requirements change management process in global software development. J Comput Lang 51:112\u2013130",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Readiness model for requirements change management in global software development",
+  "year": 2020,
+  "doi": "10.1002/smr.2264",
+  "venue": "Journal of Software: Evolution and Process",
+  "authors": "Akbar, Muhammad Azeem; Mahmood, Sajjad; Huang, Zhiqiu; Khan, Arif Ali; Shameem, Mohammad",
+  "abstract": "AbstractRequirements Change Management (RCM) is one of the challenges faced by Global Software Development (GSD) organisations as requirements evolution is inevitable due to dynamic business and operating environments. GSD organisations face issues when dealing with RCM because many organisations embark on GSD without understanding their readiness to undertake such an initiative. Currently, there is no readiness model to assess the RCM process in the context of GSD. The objective of this study is to develop a requirements change management readiness model (RCMRM) for GSD organisations. A Systematic Mapping Study (SMS) was conducted to identify the primary studies related to RCM in the GSD projects. By using SMS, 109 primary studies were selected and 73 RCM practices were identified which were used to design the readiness levels of the proposed RCMRM. To validate the RCMRM, initially, two case studies were conducted in two GSD organisations. Based on the suggestions and recommendations of the case study participants,the RCMRM was further modified. The updated version of RCMRM was further validated by two different GSD organisations. The results of the second case study indicate that RCMRM is effective in assessing the readiness of the RCM process in the context of GSD.",
+  "seed": "souidi2025planning",
+  "ref": "Akbar MA, Mahmood S, Huang Z, Khan AA, Shameem M (2020) Readiness model for requirements change management in global software development. J Softw Evol Process 32(10)",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A Study on Mitigating the Communication and Coordination Challenges During Requirements Change Management in Global Software Development",
+  "year": 2021,
+  "doi": "10.1109/access.2021.3090098",
+  "venue": "IEEE Access",
+  "authors": "Qureshi, Saim; Khan, Saif Ur Rehman; Iqbal, Javed; Inayat-Ur-Rehman, ",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Qureshi S, Khan SUR, Iqbal J (2021) A study on mitigating the communication and coordination challenges during requirements change management in global software development. IEEE Access 9:88217\u201388242",
+  "status": "in range"
+ },
+ {
+  "title": "Decision Support System for Risk Assessment and Management Strategies in Distributed Software Development",
+  "year": 2017,
+  "doi": "10.1109/access.2017.2757605",
+  "venue": "IEEE Access",
+  "authors": "Aslam, Adeel; Ahmad, Naveed; Saba, Tanzila; Almazyad, Abdulaziz S.; Rehman, Amjad; Anjum, Adeel; Khan, Abid",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Aslam A et al (2017) Decision support system for risk assessment and management strategies in distributed software development. IEEE Access 5:20349\u201320373",
+  "status": "outside 2021-2026"
+ },
+ {
+  "seed": "souidi2025planning",
+  "ref": "Shrivastava S, Rathod U (2019) A goal-driven risk management approach for distributed agile development projects. Australas J Inf Syst 23:1\u201330",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Risk Prediction Applied to Global Software Development using Machine Learning Methods",
+  "year": 2022,
+  "doi": "10.14569/ijacsa.2022.0130913",
+  "venue": "International Journal of Advanced Computer Science and Applications",
+  "authors": "Hassan, Hossam; Abdel-Fattah, Manal A.; Ghoneim, Amr",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Hassan H, Abdel-Fattah MA, Ghoneim A (2022) Risk prediction applied to global software development using machine learning methods. Int J Adv Comput Sci Appl 13(9)",
+  "status": "in range"
+ },
+ {
+  "title": "Risk Management Framework for Distributed Software Team: A Case Study of Telecommunication Company",
+  "year": 2019,
+  "doi": "10.1016/j.procs.2019.11.113",
+  "venue": "Procedia Computer Science",
+  "authors": "Wan Husin, Wan Suzila; Yahya, Yazriwati; Mohd Azmi, Nurulhuda Firdaus; Amir Sjarif, Nilam Nur; Chuprat, Suriayati; Azmi, Azri",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Husin WSW, Yahya Y, Azmi NFM, Sjarif NNA, Chuprat S, Azmi A (2019) Risk management framework for distributed software team: a case study of telecommunication company. Procedia Comput Sci 161:178\u2013186",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort Estimation in Agile Global Software Development Context",
+  "year": 2014,
+  "doi": "10.1007/978-3-319-14358-3_15",
+  "venue": "Lecture Notes in Business Information Processing",
+  "authors": "Britto, Ricardo; Usman, Muhammad; Mendes, Emilia",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Britto R, Usman M, Mendes E (2014) Effort estimation in agile global software development context. In: Agile methods. Large-scale development, refactoring, testing, and estimation, Springer Internatio",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "An Empirical Investigation on Effort Estimation in Agile Global Software Development",
+  "year": 2015,
+  "doi": "10.1109/icgse.2015.10",
+  "venue": "2015 IEEE 10th International Conference on Global Software Engineering",
+  "authors": "Britto, Ricardo; Mendes, Emilia; Borstler, Jurgen",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Britto R, Mendes E, Borstler J (2015) An empirical investigation on effort estimation in agile global software development. In: 2015 IEEE 10th international conference on global software engineering (",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "Effort Estimation in Co-located and Globally Distributed Agile Software Development: A Comparative Study",
+  "year": 2016,
+  "doi": "10.1109/iwsm-mensura.2016.042",
+  "venue": "2016 Joint Conference of the International Workshop on Software Measurement and the International Conference on Software Process and Product Measurement (IWSM-MENSURA)",
+  "authors": "Usman, Muhammad; Britto, Ricardo",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Usman M, Britto R (2017) Effort estimation in co-located and globally distributed agile software development: a comparative study. In: Proceedings 26th international workshop on software measurement, ",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "NextMove: A Framework for Distributed Task Coordination",
+  "year": 2007,
+  "doi": "10.1109/aswec.2007.33",
+  "venue": "2007 Australian Software Engineering Conference (ASWEC'07)",
+  "authors": "Mak, David K.M.; Kruchten, Philippe B.",
+  "abstract": "",
+  "seed": "souidi2025planning",
+  "ref": "Mak DKM, Kruchten PB (2007) Nextmove: a framework for distributed task coordination. In: 2007 Australian software engineering conference (ASWEC\u201907), pp 399\u2013408",
+  "status": "outside 2021-2026"
+ },
+ {
+  "title": "A Critique on Task Allocation Processes in Distributed Agile Software Development",
+  "year": 2022,
+  "doi": "10.1155/2022/8312253",
+  "venue": "Scientific Programming",
+  "authors": "Ijaz, Farah; Aslam, Waqar; AlSanad, Abeer Abdulaziz; Aslam, Zahid; Ullah, Insaf; ullah, Fazl",
+  "abstract": "Distributed agile software development is implemented to tackle the increasing competition and changing requirements of the software industry. It inspires the development of emergent software applications and supports user satisfaction with fast delivery to market at low cost. Distributed software development presents a complex distributed team structure of the software industry having various workplaces. Distributed agile software development requires effective and well-organized decisions during task allocation. Task allocation is a challenging activity across the spectrum of committed software developers in a distributed environment. Effective task allocation under the pressure of achieving project objectives is a complex management problem in distributed agile software development. Task allocation process is proposed to support effective task allocation in distributed agile software development. Firstly, we identify different aspects of the task allocation context to explore the basic requirements of decision-making in DASD. Based on the information related to the identified aspects, different types of process activities are defined; those should be fulfilled to support the task allocation decisions. Task allocation process during software project planning requires comprehensive information about various factors that influence decision-making. The proposed task allocation process is evaluated based on the process activities. None of the current state-of-the-art research works focus on an approach for task allocation that completely fulfills all activities related to high-level processes or low-level processes. We fill this gap by identifying, classifying, sequencing, and proposing these activities that can be used to realize a methodical approach for a generic task allocation process in a distributed agile software development setup.",
+  "seed": "souidi2025planning",
+  "ref": "Ijaz F, Aslam W, Alsanad AA, Aslam Z, Ullah I, Ullah F. A critique on task allocation processes in distributed agile software development. Sci Program 2022",
+  "status": "in range"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Allan J. Albrecht and John E Gaffney. 1983. Software function, source lines of code, and development effort prediction: a software science validation. IEEE transactions on software engineering 6 (1983",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Mahni\u02c7c V, Hovelja T. On using planning poker for estimating user stories. Journal of Systems and Software. 2012 Sep 1;85(9):2086-95.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Usman, M., Mendes, E. and B\u00a8orstler, J., 2015, April. Effort estimation in agile software development: a survey on the state of the practice. In Proceedings of 19th international conference on Evaluat",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Salmanoglu, M., Hacaloglu, T. and Demirors, O., 2017, October. Effort estimation for agile software development: Comparative case studies using COSMIC functional size measurement and story points. In ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "C\u00b4elio Santana, Fabiana Leoneo, Alexandre Vasconcelos, and Cristine Gusm\u02dcao. 2011. Using function points in agile projects. In International Conference on Agile Software Development. Springer, 176-191",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "GPT2SP: A Transformer-Based Agile Story Point Estimation Approach",
+  "year": 2023,
+  "doi": "10.1109/tse.2022.3158252",
+  "venue": "IEEE Transactions on Software Engineering",
+  "authors": "Fu, Michael; Tantithamthavorn, Chakkrit",
+  "abstract": "",
+  "seed": "ahmed2026when",
+  "ref": "Fu, M. and Tantithamthavorn, C., 2022. GPT2SP: A transformer-based agile story point estimation approach. IEEE Transactions on Software Engineering, 49(2), pp.611-625.",
+  "status": "in range"
+ },
+ {
+  "title": "Effort and Cost Estimation Using Decision Tree Techniques and Story Points in Agile Software Development",
+  "year": 2023,
+  "doi": "10.3390/math11061477",
+  "venue": "Mathematics",
+  "authors": "Rodr\u00edguez S\u00e1nchez, Eduardo; V\u00e1zquez Santacruz, Eduardo Filem\u00f3n; Cervantes Maceda, Humberto",
+  "abstract": "Early effort estimation is important for efficiently planning the use of resources in an Information Technology (IT) project. However, limited research has been conducted on the topic of effort estimation in agile software development using artificial intelligence. This research project contributes to strengthening the use of hybrid models composed of algorithmic models and learning oriented techniques as a project-level effort estimation method in agile frameworks. Effort estimation in agile methods such as Scrum uses a story point approach that measures, using an arithmetic scale, the effort required to complete a release of the system. This project relied on labeled historical data to estimate the completion time measured in days and the total cost of a project set in Pakistani rupees (PKR). using a decision tree, random forest and AdaBoost to improve the accuracy of predictions. Models were trained using 10-fold cross-validation and the relative error was used as a comparison with literature results. The bootstrap aggregation (bagging) ensemble made of the three techniques provides the highest accuracy, and project classification also improves the estimates.",
+  "seed": "ahmed2026when",
+  "ref": "Rodr\u00b4\u0131guez S\u00b4anchez, E., V\u00b4azquez Santacruz, E.F. and Cervantes Maceda, H., 2023. Effort and cost estimation using decision tree techniques and story points in agile software development. Mathematics,",
+  "status": "in range"
+ },
+ {
+  "title": "A predictive model to estimate effort in a sprint using machine learning techniques",
+  "year": 2021,
+  "doi": "10.1007/s41870-021-00669-z",
+  "venue": "International Journal of Information Technology",
+  "authors": "Ramessur, Melvina Autar; Nagowah, Soulakshmee Devi",
+  "abstract": "",
+  "seed": "ahmed2026when",
+  "ref": "Ramessur, M.A. and Nagowah, S.D., 2021. A predictive model to estimate effort in a sprint using machine learning techniques. International Journal of Information Technology, 13(3), pp.1101-1110.",
+  "status": "in range"
+ },
+ {
+  "title": "On the Relationship Between Story Points and Development Effort in Agile Open-Source Software",
+  "year": 2022,
+  "doi": "10.1145/3544902.3546238",
+  "venue": "Proceedings of the 16th ACM / IEEE International Symposium on Empirical Software Engineering and Measurement",
+  "authors": "Tawosi, Vali; Moussa, Rebecca; Sarro, Federica",
+  "abstract": "",
+  "seed": "ahmed2026when",
+  "ref": "Tawosi V, Moussa R, Sarro F. On the relationship between story points and development effort in Agile open-source software. In Proceedings of 16th ACM/IEEE International Symposium on Empirical Softwar",
+  "status": "in range"
+ },
+ {
+  "title": "A versatile dataset of agile open source software projects",
+  "year": 2022,
+  "doi": "10.1145/3524842.3528029",
+  "venue": "Proceedings of the 19th International Conference on Mining Software Repositories",
+  "authors": "Tawosi, Vali; Al-Subaihin, Afnan; Moussa, Rebecca; Sarro, Federica",
+  "abstract": "",
+  "seed": "ahmed2026when",
+  "ref": "Tawosi V, Al-Subaihin A, Moussa R, Sarro F. A versatile dataset of agile open source software projects. In Proceedings of the 19th International Conference on Mining Software Repositories 2022 May (pp",
+  "status": "in range"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Spearman C. The proof and measurement of association between two things, 15,72-101. The American Journal of Psychology, 100(3/4), special centennial issue (AutumnWinter,1987),1904;441-471.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Kendall, MG, Gibbons JD. Rank Correlation Methods. Fifth edn. London: Griffin; 1955.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Kitchenham BA, Pfleeger SL, Pickard LM, Jones PW, Hoaglin DC, El Emam K, Rosenberg J. Preliminary guidelines for empirical research in software engineering. IEEE Transactions on software engineering. ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Cohen J. Statistical power analysis for the behavioral sciences. routledge; 2013 May 13.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Lesterhuis A, Symons CR. The COSMIC Functional Size Measurement Method version 3.0 Advanced and Related topics, December 2007.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Coelho E, Basu A. Effort estimation in agile software development using story points. International Journal of Applied Information Systems (IJAIS). 2012 Aug;3(7).",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Abrahamsson P, Fronza I, Moser R, Vlasenko J, Pedrycz W. Predicting development effort from user stories. In International Symposium on Empirical Software Engineering and Measurement 2011 Sep 22 (pp. ",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "ISO/IEC, \"20926: Software and systems engineering - Software measurement - IFPUG functional size measurement method.\" 2009.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Ungan E, Cizmeli N, Demir\u00a8ors O. Comparison of functional size based estimation and story points, based on effort estimation effectiveness in SCRUM projects. In 40th EUROMICRO Conference on Software E",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Usman M, Mendes E, Weidt F, Britto R. Effort estimation in agile software development: a systematic literature review. InProceedings of the 10th international conference on predictive models in softwa",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Jorgensen M, Shepperd M. A systematic review of software development cost estimation studies. IEEE Transactions on software engineering. 2006 Dec 11;33(1):33-53.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Marapelli B, Carie A, Islam SM. RNN-CNN model: A bi-directional long short-term memory deep learning network for story point estimation. In 5th International Conference on Innovative Technologies in I",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Story points changes in agile iterative development",
+  "year": 2022,
+  "doi": "10.1007/s10664-022-10192-9",
+  "venue": "Empirical Software Engineering",
+  "authors": "Pasuksmit, Jirat; Thongtanunam, Patanamon; Karunasekera, Shanika",
+  "abstract": "Abstract\n                  Story Points (SP) are an effort unit that is used to represent the relative effort of a work item. In Agile software development, SP allows a development team to estimate their delivery capacity and facilitate the sprint planning activities. Although Agile embraces changes, SP changes after the sprint planning may negatively impact the sprint plan. To minimize the impact, there is a need to better understand the SP changes and an automated approach to predict the SP changes. Hence, to better understand the SP changes, we examine the prevalence, accuracy, and impact of information changes on SP changes. Through the analyses based on 19,349 work items spread across seven open-source projects, we find that on average, 10% of the work items have SP changes. These work items typically have SP value increased by 58%-100% relative to the initial SP value when they were assigned to a sprint. We also find that the unchanged SP reflect the development time better than the changed SP. Our qualitative analysis shows that the work items with changed SP often have the information changes relating to updating the scope of work. Our empirical results suggest that SP and the scope of work should be reviewed prior or during sprint planning to achieve a reliable sprint plan. Yet, it could be a tedious task to review all work items in the product (or sprint) backlog. Therefore, we develop a classifier to predict whether a work item will have SP changes after being assigned to a sprint. Our classifier achieves an AUC of 0.69-0.8, which is significantly better than the baselines. Our results suggest that to better manage and prepare for the unreliability in SP estimation, the team can leverage our insights and the classifier during the sprint planning. To facilitate future studies, we provide the replication package and the datasets, which are available online.",
+  "seed": "ahmed2026when",
+  "ref": "Pasuksmit J, Thongtanunam P, Karunasekera S. Story points changes in agile iterative development: An empirical study and a prediction approach. Empirical Software Engineering. 2022 Nov;27(6):156.",
+  "status": "in range"
+ },
+ {
+  "seed": "ahmed2026when",
+  "ref": "Choetkiertikul, M., Dam, H.K., Tran, T., Pham, T., Ghose, A. and Menzies, T., 2018. A deep learning model for estimating story points. IEEE Transactions on Software Engineering, 45(7), pp.637-656.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Agile Effort Estimation: Have We Solved the Problem Yet? Insights From the Replication of the GPT2SP Study",
+  "year": 2024,
+  "doi": "10.1109/saner60148.2024.00111",
+  "venue": "2024 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+  "authors": "Tawosi, Vali; Moussa, Rebecca; Sarro, Federica",
+  "abstract": "",
+  "seed": "ahmed2026when",
+  "ref": "Tawosi, V., Moussa, R. and Sarro, F., 2024, March. Agile effort estimation: Have we solved the problem yet? insights from the replication of the GPT2SP study. In IEEE International Conference on Softw",
+  "status": "in range"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Ahmed, M., Siddiqui, A. A., Khan, S., & Junaid, M. (2021). Software cost estimation in the global software development business: A review of models and cost drivers for economic business. Internationa",
+  "status": "unresolved"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Aljedaibi, W., & Alsulami, A. A. (2021). A CMMI-Based Method for Software Development Process Assessment: Applying CMMI Process in Saudi",
+  "status": "unresolved"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Banywesize, R. B. (2022). Project length and management control. Master. Kampala International University, Kampala.",
+  "status": "unresolved"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Binu, A. (2025). Delays in Software Projects: Identifying Contributing Factors. Master. J\u00f6nk\u00f6ping university, J\u00f6nk\u00f6ping.",
+  "status": "unresolved"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Calabrese, J., Esponda, S., Pasini, A., & Pesado, P. (2020, October). Data Evaluation Model Using GQM Approach. In Argentine Congress of Computer Science. Cham: Springer International Publishing, 141-",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Chiang, H. Y., & Lin, B. M. (2020). A decision model for human resource allocation in project management of software development. IEEE access, 8, 38073-38081.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "De Sousa, A. L., De Souza, C. R., & Reis, R. Q. (2022). A 20-year mapping of Bayesian belief networks in software project management. IET Software, 16(1), 14-28.",
+  "status": "unresolved"
+ },
+ {
+  "title": "Evaluating Commit, Issue and Product Quality in Team Software Development Projects",
+  "year": 2021,
+  "doi": "10.1145/3408877.3432362",
+  "venue": "Proceedings of the 52nd ACM Technical Symposium on Computer Science Education",
+  "authors": "Hundhausen, Christopher; Carter, Adam; Conrad, Phillip; Tariq, Ahsun; Adesope, Olusola",
+  "abstract": "",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Hundhausen, C., Carter, A., Conrad, P., Tariq, A., & Adesope, O. (2021, March). Evaluating commit, issue and product quality in team software development projects. In Proceedings of the 52nd ACM Techn",
+  "status": "in range"
+ },
+ {
+  "title": "An Empirical Analysis of the Influence of Project Governance and Information Technology Governance on Project Delay",
+  "year": 2022,
+  "doi": "10.1177/09721509221121179",
+  "venue": "Global Business Review",
+  "authors": "Khalid, Mahwish; Khan, Rao Aamir; Khushnood, Muhammad; Aslam, Sohail; Khattak, Zeeshan Zaib; Abbas, Sammar",
+  "abstract": "Project delay adversely affects the cost overrun, poor quality and stakeholder\u2019s disputes thus resulting in unsuccessful projects. Project delay has a number of antecedents including the governance of project and information technology. The study provides empirical analysis of determinants of schedule delays in project completion. This will test the hypothesis that assumes that project governance and information technology governance are major predictor of project schedule delays. The study considers the software industry located in twin cities of Islamabad and Rawalpindi, Pakistan. According to the Pakistan Security and Exchange Commission, there are 245 software houses registered in Islamabad while 80 are registered in Rawalpindi. The study has used survey questionnaires to gather required information. Data was collected through simple random sampling techniques from 220 respondents. The data collected was analysed by doing structural equation modelling (SEM) to examine the said relationships. The reliability and validity of the instrument is established by the Cronbach\u2019s \u03b1, composite reliability, and average variance extracted having values above threshold of 0.7, 0.7, and 0.5, respectively. The regression weight for first hypothesis (H1) assuming negative relationship between ITG and PD is \u22120.292. The second hypothesis (H2) assuming negative relationship between PG and PD has regression value of \u22120.418. The values of both hypotheses are significant. The study empirically tests the relationship between ITG, PG, and PD. The results suggest that better project governance (PG) reduces project delay (PD) and vice versa. Similarly, an appropriate information technology governance (ITG) also reduces the project delay (PD).",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Khalid, M., Khan, R. A., Khushnood, M., Aslam, S., Khattak, Z. Z., & Abbas, S. (2022). An Empirical analysis of the influence of project governance and information technology governance on project del",
+  "status": "in range"
+ },
+ {
+  "title": "Empirical Investigation About the Factors Affecting the Cost Estimation in Global Software Development Context",
+  "year": 2021,
+  "doi": "10.1109/access.2021.3055858",
+  "venue": "IEEE Access",
+  "authors": "Khan, Junaid Ali; Khan, Saif Ur Rehman; Iqbal, Javed; Rehman, Inayat Ur",
+  "abstract": "",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Khan, J. A., Khan, S. U. R., Iqbal, J., & Rehman, I. U. (2021). Empirical investigation about the factors affecting the cost estimation in global software development context. IEEE Access, 9, 22274-22",
+  "status": "in range"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Koulinas, G. K., Xanthopoulos, A. S., Tsilipiras, T. T., & Koulouriotis, D. E. (2020). Schedule delay risk analysis in construction projects with a simulation-based expert system. Buildings, 10(8), 1-",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Dynamic Prediction of Delays in Software Projects using Delay Patterns and Bayesian Modeling",
+  "year": 2023,
+  "doi": "10.1145/3611643.3616328",
+  "venue": "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+  "authors": "Kula, Elvan; Greuter, Eric; van Deursen, Arie; Gousios, Georgios",
+  "abstract": "",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Kula, E., Greuter, E., van Deursen, A., & Gousios, G. (2023, November). Dynamic prediction of delays in software projects using delay patterns and bayesian modeling. In Proceedings of the 31st ACM Joi",
+  "status": "in range"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Kuutila, M., M\u00e4ntyl\u00e4, M., Farooq, U., & Claes, M. (2020). Time pressure in software engineering: A systematic review. Information and Software Technology, 121, 1-70.",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "Software Project Management Using Machine Learning Technique\u2014A Review",
+  "year": 2021,
+  "doi": "10.3390/app11115183",
+  "venue": "Applied Sciences",
+  "authors": "Mahdi, Mohammed Najah; Mohamed Zabil, Mohd Hazli; Ahmad, Abdul Rahim; Ismail, Roslan; Yusoff, Yunus; Cheng, Lim Kok; Azmi, Muhammad Sufyian Bin Mohd; Natiq, Hayder; Happala Naidu, Hushalini",
+  "abstract": "Project management planning and assessment are of great significance in project performance activities. Without a realistic and logical plan, it isn\u2019t easy to handle project management efficiently. This paper presents a wide-ranging comprehensive review of papers on the application of Machine Learning in software project management. Besides, this paper presents an extensive literature analysis of (1) machine learning, (2) software project management, and (3) techniques from three main libraries, Web Science, Science Directs, and IEEE Explore. One-hundred and eleven papers are divided into four categories in these three repositories. The first category contains research and survey papers on software project management. The second category includes papers that are based on machine-learning methods and strategies utilized on projects; the third category encompasses studies on the phases and tests that are the parameters used in machine-learning management and the final classes of the results from the study, contribution of studies in the production, and the promotion of machine-learning project prediction. Our contribution also offers a more comprehensive perspective and a context that would be important for potential work in project risk management. In conclusion, we have shown that project risk assessment by machine learning is more successful in minimizing the loss of the project, thereby increasing the likelihood of the project success, providing an alternative way to efficiently reduce the project failure probabilities, and increasing the output ratio for growth, and it also facilitates analysis on software fault prediction based on accuracy.",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Mahdi, M. N., Mohamed Zabil, M. H., Ahmad, A. R., Ismail, R., Yusoff, Y., Cheng, L. K., ... & Happala Naidu, H. (2021). Software project management using machine learning technique-a review. Applied S",
+  "status": "in range"
+ },
+ {
+  "title": "Software effort estimation accuracy prediction of machine learning techniques: A systematic performance evaluation",
+  "year": 2021,
+  "doi": "10.1002/spe.3009",
+  "venue": "Software: Practice and Experience",
+  "authors": "Mahmood, Yasir; Kama, Nazri; Azmi, Azri; Khan, Ahmad Salman; Ali, Mazlan",
+  "abstract": "AbstractSoftware effort estimation accuracy is a key factor in effective planning, controlling, and delivering a successful software project within budget and schedule. The overestimation and underestimation both are the key challenges for future software development, henceforth there is a continuous need for accuracy in software effort estimation. The researchers and practitioners are striving to identify which machine learning estimation technique gives more accurate results based on evaluation measures, datasets and other relevant attributes. The authors of related research are generally not aware of previously published results of machine learning effort estimation techniques. The main aim of this study is to assist the researchers to know which machine learning technique yields the promising effort estimation accuracy prediction in software development. In this article, the performance of the machine learning ensemble and solo techniques are investigated on publicly and non\u2010publicly domain datasets based on the two most commonly used accuracy evaluation metrics. We used the systematic literature review methodology proposed by Kitchenham and Charters. This includes searching for the most relevant papers, applying quality assessment (QA) criteria, extracting data, and drawing results. We have evaluated a state\u2010of\u2010the\u2010art accuracy performance of 35 selected studies (17 ensemble, 18 solo) using mean magnitude of relative error and PRED (25) as a set of reliable accuracy metrics for performance evaluation of accuracy among two techniques to report the research questions stated in this study. We found that machine learning techniques are the most frequently implemented in the construction of ensemble effort estimation (EEE) techniques. The results of this study revealed that the EEE techniques usually yield a promising estimation accuracy than the solo techniques.",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Mahmood, Y., Kama, N., Azmi, A., Khan, A. S., & Ali, M. (2022). Software effort estimation accuracy prediction of machine learning techniques: A systematic performance evaluation. Software: Practice a",
+  "status": "in range"
+ },
+ {
+  "title": "Application of Systems Theory in the Design of System Monitoring Service of Hardware-Software Complex",
+  "year": 2025,
+  "doi": "10.37394/23202.2025.24.25",
+  "venue": "WSEAS TRANSACTIONS ON SYSTEMS",
+  "authors": "Mamedova, Natalia; Bolonin, Timofey",
+  "abstract": "In this paper, we propose a solution for applying the principles of structural analysis of systems to the design of a monitoring system for a hardware-software warehouse management complex. Taking into account the theoretical and methodological basis of systems theory for the choice of architectural solutions for systems engineering research and in the design of information systems is a non-trivial approach to design because it goes against the established practice of functional design within the boundaries of the market conjuncture of hardware and software architecture means. It is proposed to consider the principles of systems theory application as an approach to science-based information system design through the relationship between systems theory and system monitoring. The study consistently implements the approach to the design of the monitoring system of the hardware-software complex of warehouse management based on the principles of structural analysis of systems. The approach was applied iteratively to all components of the designed system and in describing the order of their interaction in order to find an efficient and resource-saving architectural solution. This allowed me to design the architecture of the system monitoring service. The principles of structural analysis of systems are shown in describing the functionality of the service, implemented for the internal logic of the server. The process and results of this study represent a positive practice of an orderly and informed approach to designing IT solutions without the prevalence of random or opportunistic factors characterizing the external environment of the design process.",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Mamedova, N., & Bolonin, T. (2025). Application of Systems Theory in the Design of System Monitoring Service of Hardware-Software Complex. WSEAS Transactions on Systems, 24, 288-302.",
+  "status": "in range"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Rahikkala, J., Hyrynsalmi, S., Sepp\u00e4nen, M., & Lepp\u00e4nen, V. (2016, June). The impact of a delayed software project on product launch coordination: A case study. In 2016 International Conference on Eng",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "seed": "alghamdi2025cumulati",
+  "ref": "Sepasgozar, S. M., Karimi, R., Shirowzhan, S., Mojtahedi, M., Ebrahimzadeh, S., & McCarthy, D. (2019). Delay causes and emerging digital tools: A novel model of delay analysis, including integrated pr",
+  "status": "older than 2021 (from citation text)"
+ },
+ {
+  "title": "The Analysis Performance of Project Delays in Pile Foundation Work",
+  "year": 2023,
+  "doi": "10.29138/ijebd.v6i1.2158",
+  "venue": "IJEBD (International Journal of Entrepreneurship and Business Development)",
+  "authors": "Shui, Steven; Rifai, Andri Irfan; Pamadi, Mulia",
+  "abstract": "Purpose: Delays are common in construction projects. The term \"project delay\" refers to a project's completion date later than anticipated. Lack of performance by contractors or project managers in resolving issues can result in project delays. The factors that cause project delays must be considered to reduce delays. This study aims to examine the elements contributing to Batam island\u2019s pile foundation construction delays.&#x0D;\nFindings: The factor of delays is an important key of the analysis to prevent delays in future projects&#x0D;\nDesign/methodology/approach: This research uses a case study at Batam Island. The analysis is done with SPSS 26 program.&#x0D;\nResearch limitations/implications: Analysis of delay caused by pile foundation in Batam island.&#x0D;\nPractical implications: Analysis of the delay caused by a project according to the result of the questionnaire.&#x0D;\nOriginality/value: Original Paper&#x0D;\nPaper type: A Case Study",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Shui, S., Rifai, A. I., & Pamadi, M. (2023). The analysis performance of project delays in pile foundation work. IJEBD (International Journal of Entrepreneurship and Business Development), 6(1), 172-1",
+  "status": "in range"
+ },
+ {
+  "title": "Artificial Intelligence Enabled Project Management: A Systematic Literature Review",
+  "year": 2023,
+  "doi": "10.3390/app13085014",
+  "venue": "Applied Sciences",
+  "authors": "Taboada, Ianire; Daneshpajouh, Abouzar; Toledo, Nerea; de Vass, Tharaka",
+  "abstract": "In the Industry 5.0 era, companies are leveraging the potential of cutting-edge technologies such as artificial intelligence for more efficient and green human-centric production. In a similar approach, project management would benefit from artificial intelligence in order to achieve project goals by improving project performance, and consequently, reaching higher sustainable success. In this context, this paper examines the role of artificial intelligence in emerging project management through a systematic literature review; the applications of AI techniques in the project management performance domains are presented. The results show that the number of influential publications on artificial intelligence-enabled project management has increased significantly over the last decade. The findings indicate that artificial intelligence, predominantly machine learning, can be considerably useful in the management of construction and IT projects; it is notably encouraging for enhancing the planning, measurement, and uncertainty performance domains by providing promising forecasting and decision-making capabilities.",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Taboada, I., Daneshpajouh, A., Toledo, N., & De Vass, T. (2023). Artificial intelligence enabled project management: a systematic literature review. Applied Sciences, 13(8), 1-23.",
+  "status": "in range"
+ },
+ {
+  "title": "Generating Explanations for AI-Powered Delay Prediction in Software Projects",
+  "year": 2024,
+  "doi": "10.1007/978-3-031-55642-5_14",
+  "venue": "Generative AI for Effective Software Development",
+  "authors": "Tomura, Shunichiro; Dam, Hoa Khanh",
+  "abstract": "",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Tomura, S., & Dam, H. K. (2024). Generating explanations for AI-powered delay prediction in software projects. In Generative AI for Effective Software Development. Cham: Springer Nature Switzerland, 2",
+  "status": "in range"
+ },
+ {
+  "title": "Optimizing Deep Learning Model for Software Cost Estimation Using Hybrid Meta-Heuristic Algorithmic Approach",
+  "year": 2022,
+  "doi": "10.1155/2022/3145956",
+  "venue": "Computational Intelligence and Neuroscience",
+  "authors": "ul Hassan, Ch Anwar; Khan, Muhammad Sufyan; Irfan, Rizwana; Iqbal, Jawaid; Hussain, Saddam; Sajid Ullah, Syed; Alroobaea, Roobaea; Umar, Fazlullah",
+  "abstract": "Effective software cost estimation significantly contributes to decision-making. The rising trend of using nature-inspired meta-heuristic algorithms has been seen in software cost estimation problems. The constructive cost model (COCOMO) method is a well-known regression-based algorithmic technique for estimating software costs. The limitation of the COCOMO models is that the values of these coefficients are constant for similar kinds of projects whereas, in reality, these parameters vary from one organization to another organization. Therefore, for accurate estimation, it is necessary to fine-tune the coefficients. The research community is now examining deep learning (DL) as a forward-looking solution to improve cost estimation. Although deep learning architectures provide some improvements over existing flat technologies, they also have some shortcomings, such as large training delays, over-fitting, and under-fitting. Deep learning models usually require fine-tuning to a large number of parameters. The meta-heuristic algorithm supports finding a good optimal solution at a reasonable computational cost. Additionally, heuristic approaches allow for the location of an optimum solution. So, it can be used with deep neural networks to minimize training delays. The hybrid of ant colony optimization with BAT (HACO-BA) algorithm is a hybrid optimization technique that combines the most common global optimum search technique for ant colonies (ACO) in association with one of the newest search techniques called the BAT algorithm (BA). This technology supports the solution of multivariable problems and has been applied to the optimization of a large number of engineering problems. This work will perform a two-fold assessment of algorithms: (i) comparing the efficacy of ACO, BA, and HACO-BA in optimizing COCOMO II coefficients; and (ii) using HACO-BA algorithms to optimize and improve the deep learning training process. The experimental results show that the hybrid HACO-BA performs better as compared to ACO and BA for tuning COCOMO II. HACO-BA also performs better in the optimization of DNN in terms of execution time and accuracy. The process is executed upto 100 epochs, and the accuracy achieved by the proposed DNN approach is almost 98% while NN achieved accuracy of up to 85% on the same datasets.",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Ul Hassan, C. A., Khan, M. S., Irfan, R., Iqbal, J., Hussain, S., Sajid Ullah, S., ... & Umar, F. (2022). Optimizing Deep Learning Model for Software Cost Estimation Using Hybrid Meta-Heuristic Algori",
+  "status": "in range"
+ },
+ {
+  "title": "Using GQIM Model and Gompertz Model to Measure, Analyze, and Optimize the Whole Process of Software Project",
+  "year": 2023,
+  "doi": "10.1155/2023/2032876",
+  "venue": "Mathematical Problems in Engineering",
+  "authors": "Zhao, Li; Wu, Yongchun; Wang, Xiujuan; Zhu, Meihong",
+  "abstract": "This paper proposes a novel concept of using defect management technology to measure, predict, and optimize the management of the entire software project cycle. It first utilizes the software defect measurement GQIM model and prediction Gompertz model to track and quantify the defects of the entire project cycle. Then, the specific optimization strategy is proposed to manage the core processes of the project management, including project scope management, project time management, project quality management, project human resource management, project communication management, and project risk management. This study solves the quantification problems that are common in the current software project management process, such as complex testing procedures, high defect repair costs, and high communication costs. Furthermore, it contributes to promote the overall level of project management in the software industry. Taking the SDLM\u2019s electronic banking software project management as an example, the various management quality indicators before and after the optimization of the project management process strongly indicate that using software defect management technology to optimize the software project management process is feasible and effective.",
+  "seed": "alghamdi2025cumulati",
+  "ref": "Zhao, L., Wu, Y., Wang, X., & Zhu, M. (2023). Using GQIM Model and Gompertz Model to Measure, Analyze, and Optimize the Whole Process of Software Project. Mathematical Problems in Engineering, 2023(1)",
+  "status": "in range"
+ }
+]

@@ -1,0 +1,44 @@
+Magne Jørgensen,
+Improved measurement of software development effort estimation bias,
+Information and Software Technology,
+Volume 157,
+2023,
+107157,
+ISSN 0950-5849,
+https://doi.org/10.1016/j.infsof.2023.107157.
+(https://www.sciencedirect.com/science/article/pii/S0950584923000113)
+Abstract: Context
+While prior software development effort estimation research has examined the properties of estimation error measures, there has not been much research on the properties of measures of estimation bias.
+Objectives
+Improved measurement of software development effort estimation bias.
+Methods
+Analysis of the extent to which measures of estimation bias meet the criterion that perfect estimates should result in zero bias.
+Results
+Recommendations for measurement of estimation bias for estimates of the mean, median, and mode software development effort. The results include the recommendation to avoid a commonly used measure of effort estimation bias.
+Conclusion
+Proper evaluation of estimation bias requires knowledge about the type of estimates evaluated, together with the selection of a measure of estimation bias that gives zero bias for perfect estimates of that type.
+Keywords: Effort estimation; Bias; Measurement
+
+Sukhpreet Kaur Khangura, Sami Akın,
+Online available bandwidth estimation using multiclass supervised learning techniques,
+Computer Communications,
+Volume 170,
+2021,
+Pages 177-189,
+ISSN 0140-3664,
+https://doi.org/10.1016/j.comcom.2021.02.009.
+(https://www.sciencedirect.com/science/article/pii/S0140366421000724)
+Abstract: In order to answer how much bandwidth is available to an application from one end to another in a network, state-of-the-art estimation techniques, based on active probing, inject artificial traffic with a known structure into the network. At the receiving end, the available bandwidth is estimated by measuring the structural changes in the injected traffic, which are caused by the network path. However, bandwidth estimation becomes difficult when packet distributions are distorted by non-fluid bursty cross traffic and multiple links. This eventually leads to an estimation bias. One known approach to reduce the bias in bandwidth estimations is to probe a network with constant-rate packet trains and measure the average structural changes in them. However, one cannot increase the number of packet trains in a designated time period as much as needed because high probing intensity overloads the network and results in packet losses in probe and cross traffic, which distorts probe packet gaps and inflicts more bias. In this work, we propose a machine learning-based, particularly classification-based, method that provides reliable estimates utilizing fewer packet trains. Then, we implement supervised learning techniques. Furthermore, considering the correlated changes over time in traffic in a network, we apply filtering techniques on estimation results in order to track the changes in the available bandwidth. We set up an experimental testbed using the Emulab software and a dumbbell topology in order to create training and testing data for performance analysis. Our results reveal that our proposed method identifies the available bandwidth significantly well in single-link networks as well as networks with heavy cross traffic burstiness and multiple links. It is also able to estimate the available bandwidth in randomly generated networks where the network capacity and the cross traffic intensity vary substantially. We also compare our technique with the others that use direct probing and regression approaches, and show that ours has better performance in terms of standard deviation around the actual bandwidth values.
+Keywords: Available bandwidth estimation; Network measurement; Machine learning; Supervised learning; Support vector machines; k-nearest neighbors; Bagging; AdaBoost; Neural networks
+
+Miguel Angel Canchari-Preciado,
+CANCHARI PLS-SEM PRO: A reproducible web-based application for partial least squares structural equation modeling,
+SoftwareX,
+Volume 34,
+2026,
+102718,
+ISSN 2352-7110,
+https://doi.org/10.1016/j.softx.2026.102718.
+(https://www.sciencedirect.com/science/article/pii/S2352711026002104)
+Abstract: Partial Least Squares Structural Equation Modeling (PLS-SEM) is widely adopted across disciplines but often requires specialized software that may limit accessibility and reproducibility. CANCHARI PLS-SEM PRO is an open-source web application developed in R and Shiny that provides a comprehensive, reproducible environment for PLS-SEM analysis. The software integrates measurement model assessment (AVE, CR, Cronbach's alpha, HTMT), structural model estimation, bias-corrected bootstrapping (5000 resamples), predictive evaluation (PLS Predict, blindfolding), measurement invariance testing (MICOM, permutation-based), multi-group analysis (MGA), and robustness testing via the Gaussian Copula approach. All analyses are conducted through a browser-based graphical interface without any programming requirement, and results can be exported as APA 7-formatted Word documents, Excel workbooks, HTML reports, and ZIP bundles. By standardizing analytical workflows, eliminating installation barriers, and making source code publicly available on GitHub, the application substantially enhances accessibility and reproducibility in structural equation modeling research. The software is freely available and designed to support researchers, educators, and students.
+Keywords: PLS-SEM; Structural equation modeling; Statistical software; Reproducible research; Shiny; Web application; Bootstrapping; MICOM; Multi-group analysis

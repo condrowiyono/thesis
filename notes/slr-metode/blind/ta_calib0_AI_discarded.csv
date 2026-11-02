@@ -1,0 +1,53 @@
+# reviewer=AI model=claude-sonnet (assistant screener) guide_version=1 date=2026-11-02
+# stage=title_abstract batch=calibration
+id,decision,code,reason
+z2023novel,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+x2022privacy,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+mensah2022classifi,exclude,E2,Bellwether windows and learners on Maxwell/ISBSG judged by prediction accuracy; no analysis of estimate-actual gap.
+hongxuan2024multi,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+s2025driven-1,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+dijana2026enhanced,exclude,E5,"Literature review of AI in Scrum, 305 records, 18 included."
+a2025alzheime,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+k2026applicat,exclude,E2,"Effort prediction framework from UML activity metrics and regression; accuracy-oriented, no estimate-vs-actual gap analysis."
+goyal2022comparat,exclude,E2,"Compares ANN, SVR, GLR on PROMISE datasets by MAR and MMRE."
+r2022cross,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+a2025determin,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+s2024developm,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+lei2024distribu,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+k2025efficien,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+yu2022energy,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+shunichiro2026estimati,exclude,E3,Statistical ATE estimator under limited overlap; not software engineering.
+albaijan2024estimati,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+rout2025estimati,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+abnane2023evaluati,exclude,E2,Ensemble missing-data imputation for effort estimation techniques; evaluated by estimation accuracy only.
+b2026experime,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+z2025fedlore,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+z2023filterin,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+sahoo2024forecast,exclude,E2,Effort prediction from UML class model attributes with custom regression model; accuracy-focused.
+sukran2021genetik,exclude,E2,"Genetic-algorithm feature selection for software cost estimation; prediction method, no gap analysis."
+machireddy2025geospati,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+aqeem2026health,exclude,E3,"Health care professionals estimating spirometry use; no abstract, clearly clinical domain."
+v2025hybrid,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+y2024industri,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+changsen2022improvin,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+kemi2021interfer,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+y2024intermit,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+x2026mcnet,exclude,E2,"Multi-task neural network for software cost prediction, accuracy compared with CatBoost, XGBoost, SVR."
+m2023machine,exclude,E2,Compares eight regression models on SEERA dataset for cost estimation accuracy.
+y2026mass,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+khamiss2026multi,exclude,E3,"Wind farm prognostics and maintenance; no abstract, engineering domain."
+z2026pareto,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+sarah2025effect,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+y2023optimal,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+shuzhan2021output,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+j2025paramete,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+y2025relative,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+t2024self,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+y2024sensor,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+c2023software,exclude,E5,Systematic literature review of 52 software cost/effort estimation articles.
+s2023software,exclude,E2,"Multi-objective Binary Rao feature selection for effort estimation, validated on benchmark datasets by accuracy."
+k2023software,exclude,E3,"Non-software domain (signal processing, power, sensors, control, biomedical or geoscience); ""estimation"" is not effort estimation."
+chang2021study,exclude,E3,Construction labour productivity in Kuala Lumpur; not software.
+adeen2025evolutio,exclude,E5,Survey/review of software effort estimation models from 1970 to 2025.
+oriekhov2024three,exclude,E2,Nonlinear regression model proposed for Java software size estimation; prediction model only.
+partha2024toward,exclude,E3,AI/DSS in management information systems for decision-making; no effort or schedule estimation gap.
