@@ -1,168 +1,177 @@
-# Alur penelitian (Gambar 3.1, Subbab 3.3) -- source of assets/diagrams/alur-penelitian.tex.
-# Replaces assets/pics/gambar-3-1-alur-penelitian.png. Edit, then run (repo root):
+# Alur penelitian (Gambar 3.1, Subbab 3.6) -- source of assets/diagrams/alur-penelitian.tex.
+# Edit, then run (repo root):
 #   .venv/bin/python karya-akhir/diagrams/build_diagrams.py alur-penelitian --preview
-# Row texts must match the stage tables (Tabel tahap 1-9) in bab3.tex; stage titles match the \subsection titles.
+# Row texts equal the cells of Tabel "Masukan, Proses, dan Luaran Tiap Tahap Penelitian" (tab:tahapPenelitian)
+# in bab3.tex; stage titles equal the first column of that table.
 
 width: 15
 font: \scriptsize
 
 styles:
   header:  {draw: none, fill: none, font: \footnotesize\bfseries}
-  io:      {fill: white, draw: black!55, minimum height: 1.55cm}
-  process: {fill: RoyalBlue!7, draw: RoyalBlue!70!black, line width: 0.8pt, minimum height: 1.55cm}
+  io:      {fill: white, draw: black!55, minimum height: 1.6cm}
+  process: {fill: RoyalBlue!7, draw: RoyalBlue!70!black, line width: 0.8pt, minimum height: 1.6cm}
 
 edge_styles:
   flow: {draw: black!70}
 
 nodes:
-  - {id: hin, at: [2.0, 1.25], width: 3.45, style: header, title: Masukan}
-  - {id: hpr, at: [7.4, 1.25], width: 4.75, style: header, title: Proses}
-  - {id: hout, at: [12.85, 1.25], width: 3.3, style: header, title: Luaran}
+  - {id: hin, at: [1.95, 1.25], width: 3.3, style: header, title: Masukan}
+  - {id: hpr, at: [7.35, 1.25], width: 5.5, style: header, title: Proses}
+  - {id: hout, at: [12.75, 1.25], width: 3.3, style: header, title: Luaran}
+
   - id: in1
-    at: [2.0, 0.0]
-    width: 3.45
+    at: [1.95, 0]
+    width: 3.2
     style: io
-    text: "Literatur GSD dan \\f{effort estimation}; data PMP proyek OKR; akses narasumber"
+    text: "Wawancara pendahuluan N1; dokumentasi proses internal; data PMP proyek OKR; literatur"
   - id: p1
-    at: [7.4, 0.0]
-    width: 4.75
+    at: [7.35, 0]
+    width: 5.5
     style: process
     title: "1. Identifikasi Masalah"
-    text: "wawancara N1; analisis akar masalah berdasarkan lima dimensi faktor keberhasilan GSD"
+    text: "analisis akar masalah dengan diagram \\f{mindmap} dari bukti yang tersedia"
   - id: out1
-    at: [12.85, 0.0]
-    width: 3.3
+    at: [12.75, 0]
+    width: 3.2
     style: io
-    text: "Rumusan masalah dan pertanyaan penelitian (Bab 1)"
+    text: "Rumusan masalah, akar masalah, dan pertanyaan penelitian (Bab 1)"
+
   - id: in2
-    at: [2.0, -2.3]
-    width: 3.45
+    at: [1.95, -2.4]
+    width: 3.2
     style: io
-    text: "Kata kunci dari kerangka PICOC; lima basis data akademik"
+    text: "Kerangka PICOC; lima basis data dan Semantic Scholar; 12 benih penelusuran sitasi"
   - id: p2
-    at: [7.4, -2.3]
-    width: 4.75
+    at: [7.35, -2.4]
+    width: 5.5
     style: process
-    title: "2. Studi Literatur (SLR)"
-    text: "protokol Kitchenham dan Charters: seleksi dan penilaian kualitas"
+    title: "2. Tinjauan Literatur Sistematis"
+    text: "protokol \\textcite{kitchenham2007}; penyaringan tiga penilai; penilaian kualitas; satu putaran \\f{snowballing}"
   - id: out2
-    at: [12.85, -2.3]
-    width: 3.3
+    at: [12.75, -2.4]
+    width: 3.2
     style: io
-    text: "Lima studi primer; teori pendukung; celah penelitian"
+    text: "Sembilan studi primer; celah penelitian; ukuran selisih estimasi--realisasi (Bab 2)"
+
   - id: in3
-    at: [2.0, -4.6]
-    width: 3.45
+    at: [1.95, -4.8]
+    width: 3.2
     style: io
-    text: "Hasil SLR; teori GSD, kongruensi sosio-teknis, dan faktor antara"
+    text: "Hasil SLR; teori koordinasi lintas situs; bukti sebelum 2021"
   - id: p3
-    at: [7.4, -4.6]
-    width: 4.75
+    at: [7.35, -4.8]
+    width: 5.5
     style: process
     title: "3. Penyusunan Kerangka Teoretis"
-    text: "sintesis konstruk, proposisi P1--P2, dan mekanisme kandidat"
+    text: "sintesis konstruk, proposisi P1 (keselarasan) dan P2 (bias), konsistensi, dan mekanisme kandidat"
   - id: out3
-    at: [12.85, -4.6]
-    width: 3.3
+    at: [12.75, -4.8]
+    width: 3.2
     style: io
     text: "Kerangka teoretis (Gambar 2.1)"
+
   - id: in4
-    at: [2.0, -6.9]
-    width: 3.45
+    at: [1.95, -7.2]
+    width: 3.2
     style: io
-    text: "Kerangka teoretis; struktur pencatatan \\f{effort} pada PMP"
+    text: "Kerangka teoretis; struktur pencatatan \\f{effort} pada PMP; metode studi hasil SLR"
   - id: p4
-    at: [7.4, -6.9]
-    width: 4.75
+    at: [7.35, -7.2]
+    width: 5.5
     style: process
-    title: "4. Perancangan Model Analisis"
-    text: "operasionalisasi variabel penjelas, terikat, dan kontrol"
+    title: "4. Perancangan Analisis dan Aturan Keputusan"
+    text: "operasionalisasi ukuran, pengelompokan, kelas ukuran, dan ambang sel minimum; penanggalan dan komit aturan keputusan"
   - id: out4
-    at: [12.85, -6.9]
-    width: 3.3
+    at: [12.75, -7.2]
+    width: 3.2
     style: io
-    text: "Spesifikasi model dua-bagian (Subbab 3.4)"
+    text: "Rancangan analisis dan aturan keputusan (Subbab 3.3)"
+
   - id: in5
-    at: [2.0, -9.2]
-    width: 3.45
+    at: [1.95, -9.6]
+    width: 3.2
     style: io
-    text: "Spesifikasi model; mekanisme kandidat (Subbab 2.4)"
+    text: "Rancangan analisis; mekanisme kandidat; tiga hal yang tidak terekam pada ekspor"
   - id: p5
-    at: [7.4, -9.2]
-    width: 4.75
+    at: [7.35, -9.6]
+    width: 5.5
     style: process
     title: "5. Penyusunan Instrumen Penelitian"
-    text: "panduan wawancara konfirmasi dan skrip pengolahan data"
+    text: "penyusunan panduan wawancara konfirmasi yang ditelusur ke Bab 2; penyusunan skrip pengolahan data"
   - id: out5
-    at: [12.85, -9.2]
-    width: 3.3
+    at: [12.75, -9.6]
+    width: 3.2
     style: io
-    text: "Panduan wawancara; skrip pengolahan data terdokumentasi"
+    text: "Panduan wawancara konfirmasi (Subbab 3.5); skrip pengolahan data terdokumentasi"
+
   - id: in6
-    at: [2.0, -11.5]
-    width: 3.45
+    at: [1.95, -12]
+    width: 3.2
     style: io
-    text: "Ekspor proyek OKR PMP/Jira (triwulan ketiga 2024 hingga triwulan ketiga 2026, 19 tim); data keanggotaan tim"
+    text: "Ekspor proyek OKR PMP/Jira; data keanggotaan tim"
   - id: p6
-    at: [7.4, -11.5]
-    width: 4.75
+    at: [7.35, -12]
+    width: 5.5
     style: process
     title: "6. Penggabungan dan Pembersihan Data PMP/Jira"
-    text: "penyelarasan ekspor; pencocokan \\f{assignee}; kriteria inklusi I1--I10; pembentukan variabel"
+    text: "penyelarasan ekspor; pencocokan \\f{assignee} ke situs; kriteria inklusi I1--I10; penyamaran"
   - id: out6
-    at: [12.85, -11.5]
-    width: 3.3
+    at: [12.75, -12]
+    width: 3.2
     style: io
-    text: "Dataset proyek OKR tersamar; alur seleksi; laporan kualitas pencocokan"
-  - id: in7
-    at: [2.0, -13.8]
-    width: 3.45
-    style: io
-    text: "Dataset proyek OKR; spesifikasi model"
-  - id: p7
-    at: [7.4, -13.8]
-    width: 4.75
-    style: process
-    title: "7. Analisis Statistik dan Uji Ketahanan"
-    text: "estimasi S1--S5; uji permutasi, \\f{wild cluster bootstrap}, \\f{leave-one-team-out}, sampel sensitivitas, uji spesifisitas"
-  - id: out7
-    at: [12.85, -13.8]
-    width: 3.3
-    style: io
-    text: "Koefisien model dan hasil uji ketahanan"
-  - id: in8
-    at: [2.0, -16.1]
-    width: 3.45
-    style: io
-    text: "Hasil analisis statistik; kodebuku wawancara"
-  - id: p8
-    at: [7.4, -16.1]
-    width: 4.75
-    style: process
-    title: "8. Triangulasi Kualitatif dan Konfirmasi Temuan"
-    text: "pencocokan tema kodebuku; wawancara konfirmasi narasumber"
-  - id: out8
-    at: [12.85, -16.1]
-    width: 3.3
-    style: io
-    text: "Interpretasi temuan tervalidasi"
-  - id: in9
-    at: [2.0, -18.4]
-    width: 3.45
-    style: io
-    text: "Temuan tervalidasi; pertanyaan penelitian"
-  - id: p9
-    at: [7.4, -18.4]
-    width: 4.75
-    style: process
-    title: "9. Analisis Data dan Pembuatan Kesimpulan"
-    text: "merumuskan jawaban pertanyaan penelitian, implikasi praktis, keterbatasan, dan saran"
-  - id: out9
-    at: [12.85, -18.4]
-    width: 3.3
-    style: io
-    text: "Bab 4 dan Bab 5 Karya Akhir"
+    text: "Dataset proyek OKR tersamar; alur seleksi sampel"
 
+  - id: in7
+    at: [1.95, -14.4]
+    width: 3.2
+    style: io
+    text: "Dataset proyek OKR; aturan keputusan"
+  - id: p7
+    at: [7.35, -14.4]
+    width: 5.5
+    style: process
+    title: "7. Analisis Keselarasan, Konsistensi, dan Bias"
+    text: "$\\rho$ Spearman per tim; uji Wilcoxon \\f{signed-rank} lintas tim; uji $t$ Welch dan uji dua proporsi; pemeriksaan kelas ukuran"
+  - id: out7
+    at: [12.75, -14.4]
+    width: 3.2
+    style: io
+    text: "Koefisien keselarasan, ukuran bias, deskripsi konsistensi, dan simpulan per proposisi"
+
+  - id: in8
+    at: [1.95, -16.8]
+    width: 3.2
+    style: io
+    text: "Temuan tahap 7; kodebuku dari kerangka teoretis"
+  - id: p8
+    at: [7.35, -16.8]
+    width: 5.5
+    style: process
+    title: "8. Wawancara Konfirmasi dan Triangulasi"
+    text: "wawancara empat peran; pengodean manual; analisis konten terarah; pencocokan temuan dengan pernyataan narasumber"
+  - id: out8
+    at: [12.75, -16.8]
+    width: 3.2
+    style: io
+    text: "Tafsir temuan yang terkonfirmasi; jenis estimasi OKR; praktik revisi dan umpan balik"
+
+  - id: in9
+    at: [1.95, -19.2]
+    width: 3.2
+    style: io
+    text: "Temuan terkonfirmasi; pertanyaan penelitian"
+  - id: p9
+    at: [7.35, -19.2]
+    width: 5.5
+    style: process
+    title: "9. Penarikan Kesimpulan"
+    text: "perumusan jawaban kedua pertanyaan penelitian, umpan balik estimasi--realisasi, keterbatasan, dan saran"
+  - id: out9
+    at: [12.75, -19.2]
+    width: 3.2
+    style: io
+    text: "Bab 4 dan Bab 5"
 
 edges:
   - {from: in1.east, to: p1.west, style: flow}

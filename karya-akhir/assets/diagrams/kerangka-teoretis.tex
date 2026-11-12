@@ -7,42 +7,62 @@
   n-construct/.style={box, fill=RoyalBlue!8, draw=RoyalBlue!70!black, line width=0.8pt},
   n-outcome/.style={box, fill=RoyalBlue!8, draw=RoyalBlue!70!black, line width=0.8pt},
   n-mechanism/.style={box, fill=white, draw=black!55},
-  n-control/.style={box, fill=black!4, draw=black!50, dashed},
+  n-alternative/.style={box, fill=black!4, draw=black!50, dashed},
   n-strand/.style={box, fill=Goldenrod!12, draw=Goldenrod!70!black},
   n-aim/.style={box, fill=ForestGreen!8, draw=ForestGreen!70!black},
   e-tested/.style={edge, line width=1.1pt, draw=RoyalBlue!70!black},
+  e-described/.style={edge, line width=0.8pt, draw=RoyalBlue!70!black, dashed},
   e-mechanism/.style={edge, dashed},
-  e-control/.style={edge, densely dotted, line width=0.8pt},
-  e-method/.style={edge, draw=Goldenrod!70!black, line width=0.8pt},
+  e-alternative/.style={edge, densely dotted, line width=0.8pt},
+  e-feedback/.style={edge, draw=ForestGreen!60!black, line width=0.8pt},
 ]
-\node[n-construct, text width=2.7cm, font=\linespread{1}\scriptsize] (komposisi) at (1.5,2.05) {\textbf{Komposisi tim lintas situs}\\ (variabel penjelas)\\ keterlibatan dan sebaran anggota antarsitus\\ \textcolor{black!65}{\textcite{herbslebmoitra2001}; \textcite{nguyenduc2015}}};
-\node[n-outcome, text width=2.7cm, font=\linespread{1}\scriptsize] (kemunculan) at (13.4,2.75) {\textbf{Bagian 1: kemunculan}\\ realisasi melebihi estimasi awal};
-\node[n-outcome, text width=2.7cm, font=\linespread{1}\scriptsize] (besaran) at (13.4,1.0) {\textbf{Bagian 2: besaran}\\ besar selisihnya, bila muncul};
-\node[n-control, text width=5.6cm, font=\linespread{1}\scriptsize] (kontrol) at (7.45,4.9) {\textbf{Variabel kontrol}\\ ukuran tugas; jumlah orang yang terlibat; perbedaan antartim dan antarperiode\\ \textcolor{black!65}{\textcite{usman2018}}};
-\node[n-mechanism, text width=2.5cm, font=\linespread{1}\scriptsize] (komunikasi) at (1.5,-1.85) {\textbf{Komunikasi}\\ hambatan bahasa; perubahan kebutuhan tidak tersampaikan\\ \textcolor{black!65}{\textcite{alqahtani2024}; \textcite{khan2021}; \textcite{usman2018}}};
-\node[n-mechanism, text width=2.5cm, font=\linespread{1}\scriptsize] (koordinasi) at (4.5,-1.85) {\textbf{Koordinasi dan integrasi}\\ ketergantungan teknis antarkomponen\\ \textcolor{black!65}{\textcite{cataldo2008}; \textcite{kula2022}; \textcite{usman2018}}};
-\node[n-mechanism, text width=2.5cm, font=\linespread{1}\scriptsize] (pengetahuan) at (7.5,-1.85) {\textbf{Pengetahuan}\\ \f{tribal knowledge}; biaya berbagi pengetahuan\\ \textcolor{black!65}{\textcite{zahedi2016}}};
-\node[n-mechanism, text width=2.5cm, font=\linespread{1}\scriptsize] (zonawaktu) at (10.5,-1.85) {\textbf{Zona waktu}\\ penjadwalan rapat; keputusan tertunda\\ \textcolor{black!65}{\textcite{nguyenduc2015}; \textcite{britto2015}; \textcite{khan2021}}};
-\node[n-mechanism, text width=2.5cm, font=\linespread{1}\scriptsize] (jumlahorang) at (13.5,-1.85) {\textbf{Jumlah orang yang terlibat}\\ kerja lintas situs melibatkan lebih banyak orang\\ \textcolor{black!65}{\textcite{herbsleb2001}}};
-\node[fit=(kemunculan)(besaran), inner sep=0.08cm] (terikatin) {};
-\node[lbl, anchor=south west, inner sep=2pt, align=left, text width=3.0cm, font=\linespread{1}\scriptsize\bfseries] (terikattitle) at (terikatin.north west) {Variabel terikat: \f{effort} tambahan\\ \mdseries\textcolor{black!65}{\textcite{kula2021}}};
+\node[n-construct, text width=2.7cm, font=\linespread{1}\scriptsize] (komposisi) at (1.5,2.0) {\textbf{Komposisi tim lintas situs}\\ (konstruk penjelas)\\ anggota proyek berada di lebih dari satu situs\\ \textcolor{black!65}{\textcite{herbslebmoitra2001}; \textcite{nguyenduc2015}}};
+\node[n-outcome, text width=2.7cm, font=\linespread{1}\scriptsize] (keselarasan) at (13.3,4.3) {\textbf{Keselarasan estimasi--realisasi}\\ estimasi lebih besar diikuti realisasi lebih besar\\ \textcolor{black!65}{\textcite{tawosi2022}; \textcite{ahmed2026}}};
+\node[n-outcome, text width=2.7cm, font=\linespread{1}\scriptsize] (konsistensi) at (13.3,2.0) {\textbf{Konsistensi estimasi}\\ realisasi tiap kelas estimasi serupa dan sebanding\\ \textcolor{black!65}{\textcite{tawosi2022}}};
+\node[n-outcome, text width=2.7cm, font=\linespread{1}\scriptsize] (bias) at (13.3,-0.2) {\textbf{Bias estimasi}\\ realisasi di atas estimasi (\f{effort} tambahan) atau di bawahnya\\ \textcolor{black!65}{\textcite{jorgensen2023}}};
+\node[n-alternative, text width=5.4cm, font=\linespread{1}\scriptsize] (alternatif) at (7.2,6.8) {\textbf{Penjelasan tandingan: ukuran estimasi}\\ pekerjaan besar cenderung diestimasi terlalu rendah dan lebih sering lintas situs\\ \textcolor{black!65}{\textcite{tawosi2022}; \textcite{usman2018}}};
+\node[n-aim, text width=2.5cm, font=\linespread{1}\scriptsize] (umpanbalik) at (13.5,7.0) {\textbf{Umpan balik estimasi--realisasi}\\ berorientasi relasi tugas\\ \textcolor{black!65}{\textcite{jorgensen2004}}};
+\node[n-mechanism, text width=2.1cm, font=\linespread{1}\scriptsize] (koordinasi) at (1.25,-3.6) {\textbf{Komunikasi dan koordinasi}\\ ketergantungan dan integrasi antarsitus\\ \textcolor{black!65}{\textcite{cataldo2008}; \textcite{kula2022}}};
+\node[n-mechanism, text width=2.1cm, font=\linespread{1}\scriptsize] (pengetahuan) at (3.75,-3.6) {\textbf{Pengetahuan}\\ biaya berbagi pengetahuan tidak diketahui sejak awal\\ \textcolor{black!65}{\textcite{zahedi2016}}};
+\node[n-mechanism, text width=2.1cm, font=\linespread{1}\scriptsize] (zonawaktu) at (6.25,-3.6) {\textbf{Zona waktu}\\ keputusan tertunda; jam kerja tidak tumpang tindih\\ \textcolor{black!65}{\textcite{nguyenduc2015}; \textcite{britto2015}}};
+\node[n-mechanism, text width=2.1cm, font=\linespread{1}\scriptsize] (jumlahorang) at (8.75,-3.6) {\textbf{Jumlah orang}\\ kerja lintas situs melibatkan lebih banyak orang\\ \textcolor{black!65}{\textcite{herbsleb2001}}};
+\node[n-strand, text width=2.1cm, font=\linespread{1}\scriptsize] (estimasiulang) at (11.2,-3.6) {\textbf{Estimasi ulang dan perubahan lingkup}\\ estimasi awal usang setelah lingkup berubah\\ \textcolor{black!65}{\textcite{pasuksmit2022}; \textcite{ahmed2026}}};
+\node[n-strand, text width=2.1cm, font=\linespread{1}\scriptsize] (anggaran) at (13.7,-3.6) {\textbf{Estimasi sebagai anggaran}\\ pekerjaan menyesuaikan diri dengan estimasi\\ \textcolor{black!65}{\textcite{jorgensen2025}; \textcite{jorgensen2021}}};
+\node[fit=(keselarasan)(konsistensi)(bias), inner sep=0.08cm] (terikatin) {};
+\node[lbl, anchor=south west, inner sep=2pt, align=left, text width=2.0cm, font=\linespread{1}\scriptsize\bfseries] (terikattitle) at (terikatin.north west) {Konstruk luaran};
 \begin{scope}[on background layer]
 \node[fit=(terikatin)(terikattitle), inner sep=0pt, rectangle, rounded corners=3pt, draw=RoyalBlue!60!black, fill=RoyalBlue!3] (terikat) {};
 \end{scope}
-\node[fit=(komunikasi)(koordinasi)(pengetahuan)(zonawaktu)(jumlahorang), inner sep=0.08cm] (mekanismein) {};
-\node[lbl, anchor=south west, inner sep=2pt, align=left, font=\linespread{1}\scriptsize\bfseries] (mekanismetitle) at (mekanismein.north west) {Mekanisme kandidat (faktor antara; \textcite{lamersdorf2010})};
+\node[fit=(koordinasi)(pengetahuan)(zonawaktu)(jumlahorang), inner sep=0.08cm] (mekGsdin) {};
+\node[lbl, anchor=south west, inner sep=2pt, align=left, font=\linespread{1}\scriptsize\bfseries] (mekGsdtitle) at (mekGsdin.north west) {Mekanisme koordinasi lintas situs (\textcite{lamersdorf2010})};
 \begin{scope}[on background layer]
-\node[fit=(mekanismein)(mekanismetitle), inner sep=0pt, rectangle, rounded corners=3pt, draw=black!45, dashed, fill=black!2] (mekanisme) {};
+\node[fit=(mekGsdin)(mekGsdtitle), inner sep=0pt, rectangle, rounded corners=3pt, draw=black!45, dashed, fill=black!2] (mekGsd) {};
 \end{scope}
-\draw[e-tested] ([yshift=3mm]komposisi.east) -- node[lbl, pos=0.5, yshift=1.2mm, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {P1: berasosiasi positif\\ \textcolor{black!65}{\textcite{britto2015};}\\ \textcolor{black!65}{\textcite{herbsleb2001}}} (kemunculan.west);
-\draw[e-tested] ([yshift=-3mm]komposisi.east) -- node[lbl, pos=0.5, yshift=-1.2mm, below, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {P2: berasosiasi positif\\ \textcolor{black!65}{\textcite{usman2018}}} (besaran.west);
-\draw[e-control] (kontrol.east) -| (terikat.north);
-\draw[e-mechanism] (komposisi.south) -- node[lbl, midway, right, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {memunculkan} (mekanisme.north -| komposisi.south);
-\draw[e-mechanism] (mekanisme.north -| besaran.south) -- node[lbl, midway, left, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {menambah \f{effort}} (terikat.south);
-\draw[e-tested] (0.1,-3.55) -- ++(0.8,0);
-\node[anchor=west, inner sep=1pt, font=\scriptsize] at (1.05,-3.55) {proposisi yang diuji};
-\draw[e-mechanism] (3.85,-3.55) -- ++(0.8,0);
-\node[anchor=west, inner sep=1pt, font=\scriptsize] at (4.8,-3.55) {jalur mekanisme};
-\draw[e-control] (7.6,-3.55) -- ++(0.8,0);
-\node[anchor=west, inner sep=1pt, font=\scriptsize] at (8.549999999999999,-3.55) {dikendalikan};
+\node[fit=(estimasiulang)(anggaran), inner sep=0.08cm] (mekDinamikain) {};
+\node[lbl, anchor=south west, inner sep=2pt, align=left, font=\linespread{1}\scriptsize\bfseries] (mekDinamikatitle) at (mekDinamikain.north west) {Dinamika estimasi (hasil SLR)};
+\begin{scope}[on background layer]
+\node[fit=(mekDinamikain)(mekDinamikatitle), inner sep=0pt, rectangle, rounded corners=3pt, draw=Goldenrod!70!black, dashed, fill=Goldenrod!4] (mekDinamika) {};
+\end{scope}
+\draw[e-tested] ([yshift=4mm]komposisi.east) -- node[lbl, pos=0.45, yshift=1mm, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {P1: keselarasan lebih rendah\\ \textcolor{black!65}{\textcite{herbsleb2001}; \textcite{cataldo2008}}} (keselarasan.west);
+\draw[e-described] (komposisi.east) -- node[lbl, pos=0.5, yshift=-0.5mm, below, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {dideskripsikan, tanpa proposisi} (konsistensi.west);
+\draw[e-tested] ([yshift=-4mm]komposisi.east) -- node[lbl, pos=0.45, yshift=-1mm, below, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {P2: lebih sering dan lebih besar terlalu rendah\\ \textcolor{black!65}{\textcite{britto2015}; \textcite{usman2018}}} (bias.west);
+\draw[e-alternative] (alternatif.east) -| (terikat.north west);
+\draw[e-mechanism] (komposisi.south) -- node[lbl, midway, right, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {memunculkan} (mekGsd.north -| komposisi.south);
+\draw[e-mechanism] (mekGsd.north -| jumlahorang.north) -- (8.75,-1.45) -- node[lbl, midway, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {menambah \f{effort}} (11.9,-1.45) -- (terikat.south west);
+\draw[e-mechanism] (mekDinamika.north) -- node[lbl, pos=0.3, right, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {mengubah selisih} (terikat.south);
+\draw[e-feedback] ([xshift=10mm]terikat.north) -- ([xshift=4mm]umpanbalik.south);
+\draw[e-tested] (0.1,-5.4) -- ++(0.8,0);
+\node[anchor=west, inner sep=1pt, font=\scriptsize] at (1.05,-5.4) {proposisi (P1, P2)};
+\draw[e-described] (5.0,-5.4) -- ++(0.8,0);
+\node[anchor=west, inner sep=1pt, font=\scriptsize] at (5.95,-5.4) {dideskripsikan, tanpa proposisi};
+\draw[e-mechanism] (9.9,-5.4) -- ++(0.8,0);
+\node[anchor=west, inner sep=1pt, font=\scriptsize] at (10.85,-5.4) {mekanisme kandidat (tidak diuji)};
+\draw[e-alternative] (0.1,-5.9) -- ++(0.8,0);
+\node[anchor=west, inner sep=1pt, font=\scriptsize] at (1.05,-5.9) {penjelasan tandingan};
+\draw[e-feedback] (5.0,-5.9) -- ++(0.8,0);
+\node[anchor=west, inner sep=1pt, font=\scriptsize] at (5.95,-5.9) {dasar umpan balik};
+\node[n-mechanism, minimum width=0.6cm, minimum height=0.3cm, inner sep=0pt] at (10.3,-5.9) {};
+\node[anchor=west, inner sep=1pt, font=\scriptsize] at (10.85,-5.9) {teori koordinasi lintas situs};
+\node[n-strand, minimum width=0.6cm, minimum height=0.3cm, inner sep=0pt] at (0.5,-6.4) {};
+\node[anchor=west, inner sep=1pt, font=\scriptsize] at (1.05,-6.4) {temuan SLR (dinamika estimasi)};
 \end{tikzpicture}%

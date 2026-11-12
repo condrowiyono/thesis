@@ -1,18 +1,24 @@
 # Analisis akar masalah (Gambar 1.1, Subbab 1.2) -- source of assets/diagrams/analisis-akar-masalah.tex.
-# Replaces the XMind export assets/pics/gambar-1-1-analisis-akar-masalah.png.
+# Ditulis ulang dari nol pada 2026-11-03 mengikuti blueprint (notes/fresh/blueprint.md): masalah inti adalah
+# estimasi effort OKR yang tidak akurat pada tingkat proyek dan tidak terlihat karena estimasi tidak pernah
+# dibandingkan dengan realisasi (akar masalah, penulis 2026-10-28). Empat cabang mengikuti rantai sebab; setiap
+# daun bersandar pada bukti: kode N1-xx (transkrip Lampiran 1), "dokumentasi proses" (dokumentasi proses internal
+# mengenai alur estimasi, dinyatakan di Bab 1 dan Bab 3), "data PMP" (sampel utama proyek OKR, Lampiran 2),
+# atau sitasi (kunci references.bib yang juga disitir di teks Bab 1).
+# Sisi kiri dan kanan dibagi agar tingginya seimbang (halaman landscape sekitar 13,5 cm), bukan menurut urutan
+# rantai sebab; urutan itu ada di teks Subbab 1.2.
 # Edit, then run (repo root):
 #   .venv/bin/python karya-akhir/diagrams/build_diagrams.py analisis-akar-masalah --preview
 # Layout is automatic (layout: mindmap): list branches and items; the script stacks and connects them.
 # The page is landscape (UIlandscape): about 23 cm wide and 13.5 cm tall for the drawing.
-# Every item must match the Subbab 1.2 text it summarises; N1-xx codes refer to the Lampiran 1 transcript
-# (checked by gates/check_consistency.py); citations must pass the traceability gate (notes/traceability/).
+# Every item must match the Subbab 1.2 text it summarises (checked by gates/check_consistency.py).
 
 layout: mindmap
 width: 23
 font: \scriptsize
 
 mindmap:
-  widths: {root: 2.4, branch: 1.9, group: 2.0, leaf: 4.75}
+  widths: {root: 2.6, branch: 1.9, group: 1.7, leaf: 5.0}
   gap: 0.28
   line_height: 0.33
   char_width: 0.148
@@ -20,81 +26,64 @@ mindmap:
   group_gap: 0.12
   branch_gap: 0.3
   root:
-    title: "Estimasi \\f{effort} yang menjadi dasar perencanaan kapasitas tidak akurat: realisasi melampaui estimasi awal"
+    title: "Estimasi \\f{effort} OKR tidak akurat pada tingkat proyek dan tidak terlihat: realisasi melampaui estimasi awal pada 43,8\\% proyek, tetapi estimasi tidak pernah dibandingkan dengan realisasi (data PMP)"
     font: \footnotesize
   branches:
     # ---------------------------------------------------------------- left
-    - title: Manajemen Proyek
+    - title: Proses estimasi OKR
       side: left
       children:
-        - title: Kelemahan fase perencanaan
+        - title: Dikunci sebelum alokasi tugas
           children:
-            - text: Laju rilis 50\% dari target di atas 80\% (N1-17)
-            - text: Fitur menjadi \f{carry-over}; \f{backlog} menumpuk (N1-18)
-        - text: Tidak ada umpan balik estimasi--realisasi per proyek; pemantauan hanya agregat per tim (N1-19)
+            - text: Penilaian pakar \f{Tech Lead} dan \f{QA Lead} dalam orang-hari pada penyelarasan OKR, sebelum alokasi tugas (dokumentasi proses)
+            - text: Memuat penyangga, tetapi jenis estimasinya tidak dinyatakan (dokumentasi proses)
+              cite: [jorgensen2023]
+              inline_cite: true
+        - title: Masukan perencanaan belum matang
+          children:
+            - text: Perhitungan tenaga kerja sulit tiap triwulan; proyek belum matang saat masuk triwulan (N1-15)
+            - text: Angka yang dikunci saat perencanaan optimis dan kembali meleset (N1-22)
+    - title: Beban koordinasi lintas situs
+      side: left
+      children:
+        - title: Bahasa dan zona waktu
+          children:
+            - text: Diskusi teknis didominasi bahasa Mandarin; sebagian konteks tidak tertangkap (N1-06)
+            - text: Waktu rapat tidak sesuai zona waktu (N1-07); fitur pernah mundur beberapa hari karena kendala komunikasi (N1-08)
+        - title: Informasi dan pengetahuan
+          children:
+            - text: Perubahan PRD di Confluence tidak selalu diberitahukan (N1-10)
+            - text: \f{Tribal knowledge} pada satu tim atau satu orang (N1-11)
+            - text: Pustaka populer di satu negara tidak di negara lain; pendekatan harus didiskusikan dulu (N1-12)
+    # ---------------------------------------------------------------- right
+    - title: Komposisi tim lintas situs
+      side: right
+      children:
+        - title: Berbeda antarproyek
+          children:
+            - text: Satu proyek dikerjakan lintas negara, misalnya BE di Tiongkok dan FE di Indonesia (N1-09)
+            - text: 24,9\% proyek OKR sampel utama lintas situs, pada 13 dari 17 tim (data PMP)
+        - title: Tidak terlihat oleh penyusun estimasi
+          children:
+            - text: Terbentuk pada alokasi tugas, sesudah estimasi OKR dikunci (dokumentasi proses)
+            - text: Pekerjaan lintas situs lebih dari 2,5 kali lebih lama dan butuh lebih banyak orang
+              cite: [herbsleb2001]
+              inline_cite: true
+            - text: Kebutuhan lintas situs melampaui estimasi lebih jauh; enam kasus, umumnya besar
+              cite: [usman2018]
+              inline_cite: true
+    - title: Tidak ada umpan balik estimasi--\allowbreak realisasi
+      side: right
+      style: key
+      children:
+        - text: Tidak ada langkah yang membandingkan estimasi awal proyek dengan realisasinya (dokumentasi proses)
+        - text: Pemantauan berupa rata-rata penggunaan tenaga kerja pada tingkat tim (N1-19)
+        - text: 'Agregat hanya 2,2\% di atas estimasi: 43,8\% proyek melampaui dan 51,9\% di bawah estimasi saling menutup (data PMP)'
+        - text: Tanpa umpan balik tentang kaitan variabel dengan \f{effort} terpakai, pengalaman tidak memperbaiki akurasi
           cite: [jorgensen2004]
           inline_cite: true
-          style: key
-        - text: 'Estimasi dikunci sebelum alokasi tugas:\ komposisi situs belum diketahui (N1-09)'
-        - text: Akibatnya, faktor GSD tidak dikonversi menjadi angka estimasi (N1-22)
-          cite: [ali2021]
-          inline_cite: true
-        - text: Kurang komitmen dan dukungan manajemen atas
-          cite: [shameem2018, kamal2020]
-          inline_cite: true
-    - title: Manajemen Sumber Daya Manusia
-      side: left
-      children:
-        - title: Perhitungan tenaga kerja
-          children:
-            - text: Sulit dihitung tiap triwulan; proyek belum matang (N1-15)
-            - text: Perencanaan kapasitas sering meleset (N1-19); 43,8\% proyek melampaui estimasi awal (data PMP)
-        - title: Kepercayaan dan kebersamaan
-          children:
-            - text: Jarak mengurangi kebersamaan dan empati (N1-13)
-            - text: Moral tim dan kepercayaan pemangku kepentingan turun (N1-16)
-        - text: Pengembang kurang berpengalaman
-          cite: [shameem2018]
-          inline_cite: true
-        - text: \f{Communities of practice} sebagai faktor keberhasilan penskalaan \f{agile}
-          cite: [khan2021agile]
-          inline_cite: true
-        - text: Perbedaan bahasa dan budaya; kemampuan bahasa bisnis lemah
-          cite: [javed2023]
-          inline_cite: true
-    # ---------------------------------------------------------------- right
-    - title: Komunikasi
-      side: right
-      children:
-        - title: Hambatan budaya dan bahasa
-          children:
-            - text: Gaya komunikasi berbeda (N1-05)
-            - text: Diskusi teknis dalam bahasa Mandarin; konteks hilang (N1-06)
-        - title: Informasi tidak selaras
-          children:
-            - text: Perubahan PRD tidak selalu dikomunikasikan (N1-10)
-            - text: \f{Tribal knowledge} pada satu tim atau satu orang (N1-11)
-        - text: Penundaan rilis, \f{rollback}, \f{hotfix} mendadak (N1-14)
-        - text: Kurang komunikasi efektif, berbagi pengetahuan, pelatihan komunikasi
-          cite: [shameem2018]
-          inline_cite: true
-    - title: Koordinasi
-      side: right
-      children:
-        - title: Geografis dan temporal
-          children:
-            - text: Waktu rapat tidak sesuai bagi semua situs (N1-07)
-            - text: Satu proyek dikerjakan lintas situs, misalnya BE di Tiongkok, FE di Indonesia (N1-09)
-        - text: Ketergantungan antartugas tidak terdefinisi; pilihan \f{library} berbeda antarnegara (N1-12)
-        - text: Alokasi tugas tidak tepat; sumber daya teknologi kurang
-          cite: [shameem2018]
-          inline_cite: true
-    - title: Teknologi
-      side: right
-      children:
-        - text: Sistem internal belum membantu memprediksi kebutuhan tim (N1-21)
-        - text: Kakas kolaboratif dan struktur sistem dapat melanggengkan bias
-          cite: [matthiesen2023]
+        - text: Ukuran selisih yang sesuai jenis estimasi belum ditetapkan; ukuran yang keliru menyesatkan
+          cite: [jorgensen2023, jorgensen2022mmre]
           inline_cite: true
 
 styles:
@@ -102,4 +91,4 @@ styles:
   branch: {fill: black!12, draw: black!45}
   group:  {fill: black!4, draw: black!35}
   leaf:   {fill: white, draw: black!25, align: left}
-  key:    {fill: Orange!35, draw: Orange!80!black, line width: 0.8pt, align: left}
+  key:    {fill: Orange!35, draw: Orange!80!black, line width: 0.8pt}

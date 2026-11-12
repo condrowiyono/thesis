@@ -1,5 +1,5 @@
 %-----------------------------------------------------------------------------%
-\begin{lampiranBab}{Wawancara Research Question dan Faktor-Faktor}
+\begin{lampiranBab}{Transkrip Wawancara Identifikasi Masalah}
 \label{appendix:wawancara}
 %-----------------------------------------------------------------------------%
 
@@ -100,28 +100,55 @@
 \begin{lampiranBab}{Ringkasan Estimasi dan Realisasi Effort Proyek OKR per Triwulan}
 \label{appendix:laporanEffort}
 %-----------------------------------------------------------------------------%
-Tabel~\ref{tab:laporanEffort} merangkum estimasi awal dan realisasi \f{effort} proyek OKR per triwulan dari ekspor PMP/Jira, dalam satuan orang-hari.
-Data berasal dari sampel utama, yaitu setelah penerapan kriteria inklusi (Subbab~\ref{sec:tahapPembersihanData}), menurut definisi A (Subbab~\ref{sec:dataTiket}); T3 berarti triwulan ketiga, dan seterusnya.
-Selisih agregat dihitung sebagai jumlah realisasi dibagi jumlah estimasi dikurangi satu, sedangkan kedua kolom median dihitung hanya atas proyek yang memiliki \f{effort} tambahan.
+Tabel~\ref{tab:laporanEffort} merangkum jumlah proyek OKR, estimasi awal, dan realisasi \f{effort} per triwulan dari ekspor PMP/Jira dalam satuan orang-hari.
+Tabel~\ref{tab:sebaranRealisasi} merangkum sebaran realisasi terhadap estimasi awal pada proyek yang sama.
+Data berasal dari sampel utama, yaitu 1.536 proyek OKR dari 17 tim pada triwulan ketiga 2024 hingga triwulan kedua 2026 yang memenuhi sepuluh kriteria inklusi (Subbab~\ref{sec:tahapPembersihanData}); T3 berarti triwulan ketiga, dan seterusnya.
+Estimasi awal suatu proyek adalah jumlah estimasi per peran pengembang dan penguji pada halaman OKR, dan realisasinya adalah \f{effort} terjadwal seluruh \f{Epic} proyek itu pada PMP (Subbab~\ref{sec:dataTiket}).
+Selisih agregat adalah jumlah realisasi dibagi jumlah estimasi awal dikurangi satu.
 
-\begin{UIlandscape}
-\UIlongtablecaption{Ringkasan Estimasi dan Realisasi Effort Proyek OKR per Triwulan (satuan: orang-hari)}
+Pada Tabel~\ref{tab:sebaranRealisasi}, tiga kolom proporsi membagi proyek menurut kedudukan realisasinya terhadap estimasi awal: di atas estimasi, yaitu proyek dengan \f{effort} tambahan, sama dengan estimasi, dan di bawah estimasi.
+Jumlah ketiga proporsi dapat berbeda dari 100\% karena pembulatan.
+Median rasio realisasi terhadap estimasi dihitung atas seluruh proyek pada triwulan yang bersangkutan.
+Dua kolom terakhir dihitung hanya atas proyek dengan \f{effort} tambahan, yaitu median \f{effort} tambahan dalam orang-hari dan median \f{effort} tambahan relatif terhadap estimasi awal dalam persen.
+Nilai yang terakhir sama dengan median rasio realisasi terhadap estimasi pada proyek-proyek itu dikurangi satu.
+
+\UIlongtablecaption{Jumlah Proyek OKR, Estimasi Awal, dan Realisasi Effort per Triwulan (satuan: orang-hari)}
 \UIlongtablelabel{tab:laporanEffort}
-\UIlongtablecols{8}
-\UIlongtablefirsthead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi awal} & \bo{Realisasi} & \bo{Selisih agregat (\%)} & \bo{Proyek dengan \f{effort} tambahan (\%)} & \bo{Median \f{effort} tambahan} & \bo{Median terhadap estimasi (\%)} \\ \hline}
-\UIlongtablehead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi awal} & \bo{Realisasi} & \bo{Selisih agregat (\%)} & \bo{Proyek dengan \f{effort} tambahan (\%)} & \bo{Median \f{effort} tambahan} & \bo{Median terhadap estimasi (\%)} \\ \hline}
+\UIlongtablecols{5}
+\UIlongtablefirsthead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi awal} & \bo{Realisasi} & \bo{Selisih agregat (\%)} \\ \hline}
+\UIlongtablehead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi awal} & \bo{Realisasi} & \bo{Selisih agregat (\%)} \\ \hline}
 \UIlongtabletail{\hline}
 \UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.10\linewidth}|E{0.08\linewidth}|E{0.105\linewidth}|E{0.105\linewidth}|E{0.10\linewidth}|E{0.12\linewidth}|E{0.11\linewidth}|E{0.105\linewidth}|}
-	2024 T3 & 130 & 2.796,5 & 2.397,5 & $-$14,3 & 36,2 & 6,5 & 60,0 \\ \hline
-	2024 T4 & 216 & 3.811,5 & 3.860,9 & 1,3 & 44,0 & 6,0 & 75,0 \\ \hline
-	2025 T1 & 73 & 1.330,0 & 1.110,0 & $-$16,5 & 43,8 & 5,8 & 57,1 \\ \hline
-	2025 T2 & 213 & 3.042,2 & 2.969,7 & $-$2,4 & 44,6 & 4,0 & 70,0 \\ \hline
-	2025 T3 & 202 & 2.566,0 & 3.042,0 & 18,6 & 51,0 & 5,5 & 62,5 \\ \hline
-	2025 T4 & 273 & 2.852,8 & 3.292,6 & 15,4 & 48,0 & 4,0 & 60,0 \\ \hline
-	2026 T1 & 237 & 2.912,1 & 3.149,8 & 8,2 & 43,0 & 5,1 & 71,8 \\ \hline
-	2026 T2 & 192 & 2.184,5 & 2.136,8 & $-$2,2 & 35,4 & 5,8 & 70,7 \\ \hline
-	\bo{Seluruh periode} & \bo{1.536} & \bo{21.495,6} & \bo{21.959,5} & \bo{2,2} & \bo{43,8} & \bo{5,0} & \bo{66,7} \\ \hline
+\begin{UIlongtable}{|P{0.16\linewidth}|E{0.14\linewidth}|E{0.18\linewidth}|E{0.18\linewidth}|E{0.17\linewidth}|}
+	2024 T3 & 130 & 2.796,5 & 2.397,5 & $-$14,3 \\ \hline
+	2024 T4 & 216 & 3.811,5 & 3.860,9 & 1,3 \\ \hline
+	2025 T1 & 73 & 1.330,0 & 1.110,0 & $-$16,5 \\ \hline
+	2025 T2 & 213 & 3.042,2 & 2.969,7 & $-$2,4 \\ \hline
+	2025 T3 & 202 & 2.566,0 & 3.042,0 & 18,6 \\ \hline
+	2025 T4 & 273 & 2.852,8 & 3.292,6 & 15,4 \\ \hline
+	2026 T1 & 237 & 2.912,1 & 3.149,8 & 8,2 \\ \hline
+	2026 T2 & 192 & 2.184,5 & 2.136,8 & $-$2,2 \\ \hline
+	\bo{Seluruh periode} & \bo{1.536} & \bo{21.495,6} & \bo{21.959,5} & \bo{2,2} \\ \hline
+\end{UIlongtable}
+
+\begin{UIlandscape}
+\UIlongtablecaption{Sebaran Realisasi terhadap Estimasi Awal Proyek OKR per Triwulan}
+\UIlongtablelabel{tab:sebaranRealisasi}
+\UIlongtablecols{7}
+\UIlongtablefirsthead{\hline \bo{Triwulan} & \bo{Di atas estimasi (\%)} & \bo{Sama dengan estimasi (\%)} & \bo{Di bawah estimasi (\%)} & \bo{Median rasio realisasi terhadap estimasi} & \bo{Median \f{effort} tambahan (orang-hari)} & \bo{Median \f{effort} tambahan terhadap estimasi (\%)} \\ \hline}
+\UIlongtablehead{\hline \bo{Triwulan} & \bo{Di atas estimasi (\%)} & \bo{Sama dengan estimasi (\%)} & \bo{Di bawah estimasi (\%)} & \bo{Median rasio realisasi terhadap estimasi} & \bo{Median \f{effort} tambahan (orang-hari)} & \bo{Median \f{effort} tambahan terhadap estimasi (\%)} \\ \hline}
+\UIlongtabletail{\hline}
+\UIlongtablelasttail{\hline}
+\begin{UIlongtable}{|P{0.10\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.13\linewidth}|E{0.14\linewidth}|E{0.14\linewidth}|}
+	2024 T3 & 36,2 & 4,6 & 59,2 & 0,833 & 6,5 & 60,0 \\ \hline
+	2024 T4 & 44,0 & 1,9 & 54,2 & 0,873 & 6,0 & 75,0 \\ \hline
+	2025 T1 & 43,8 & 5,5 & 50,7 & 0,973 & 5,8 & 57,1 \\ \hline
+	2025 T2 & 44,6 & 2,3 & 53,1 & 0,931 & 4,0 & 70,0 \\ \hline
+	2025 T3 & 51,0 & 5,0 & 44,1 & 1,058 & 5,5 & 62,5 \\ \hline
+	2025 T4 & 48,0 & 4,8 & 47,3 & 1,000 & 4,0 & 60,0 \\ \hline
+	2026 T1 & 43,0 & 4,2 & 52,7 & 0,909 & 5,1 & 71,8 \\ \hline
+	2026 T2 & 35,4 & 7,3 & 57,3 & 0,833 & 5,8 & 70,7 \\ \hline
+	\bo{Seluruh periode} & \bo{43,8} & \bo{4,3} & \bo{51,9} & \bo{0,929} & \bo{5,0} & \bo{66,7} \\ \hline
 \end{UIlongtable}
 \end{UIlandscape}
 
