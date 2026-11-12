@@ -1,569 +1,605 @@
 [
-  {
-    "kode": "T1",
-    "prioritas": "Tinggi",
-    "terkait": "K9; Bab 2 (2.1.5, 2.4)",
-    "temuan": "Klaim Lamersdorf dan Münch (2010) tidak ada di sumber.",
-    "bukti": "Naskah menyebutnya survei yang menemukan jumlah situs sebagai pendorong overhead yang lemah dibandingkan kematangan proses. Makalah 2010 adalah model alokasi tugas multikriteria; yang ada: 'most of the influences were not direct but via some intermediate factors (e.g., cultural differences causing communication overhead, which impacts productivity and thus development time)' (hlm. 105). Survei Lamersdorf dkk. (2009) juga tidak memuat klaim itu.",
-    "perubahan": "Kalimat di Subbab 2.1.5 dan 2.4 dirumuskan ulang sesuai temuan hlm. 105; kalimat penutup Subbab 2.1.5 disesuaikan (status lintas situs sebagai proksi beberapa dimensi dispersi).",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T2",
-    "prioritas": "Tinggi",
-    "terkait": "K6; Bab 1",
-    "temuan": "Klaim 'communities of practice dan akuisisi pengetahuan' berasal dari makalah Khan dkk. (2021) yang lain.",
-    "bukti": "Kunci khan2021 = makalah estimasi biaya GSD (IEEE Access). Frasa ada di Khan, Shameem, Nadeem & Akbar (2021), Applied Soft Computing: 'Communities of practices (SF5), knowledge acquisition (SF2) … are associated with the process category'. Dua klaim khan2021 lain di Bab 1 (ketiadaan kakas perencanaan; ketiadaan sumber daya teknologi) tidak ditemukan di kedua makalah.",
-    "perubahan": "Entri bib khan2021agile ditambahkan (Crossref); rujukan Bab 1 (akar masalah SDM) diganti; K6 kini merujuk Zahedi dkk. (2016). Dua klaim khan2021 lain di Bab 1 ditangani di T21.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T3",
-    "prioritas": "Sedang",
-    "terkait": "K5, K6; Bab 3 (Tabel 3.12)",
-    "temuan": "Daftar 'lima dimensi GSD (Alqahtani dkk., 2024)' tidak konsisten antarbab.",
-    "bukti": "Alqahtani dkk. (Tabel 1, hlm. 22350): Komunikasi, Koordinasi, SDM, Teknologi, Manajemen Proyek. Zona waktu dan berbagi pengetahuan adalah CSF di dalam dimensi Manajemen Proyek. Tabel 3.12 memakai Zona Waktu dan Kesenjangan Pengetahuan sebagai dimensi.",
-    "perubahan": "Kalimat pengantar Tabel 3.12 disesuaikan dan ditambah catatan sumber bahwa tabel diadaptasi; zona waktu dan kesenjangan pengetahuan dinyatakan sebagai faktor dalam dimensi manajemen proyek.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T4",
-    "prioritas": "Sedang",
-    "terkait": "K4; Bab 1",
-    "temuan": "Klaim Ijaz dkk. (2022) melampaui sumber.",
-    "bukti": "Sumber membahas konteks alokasi tugas, bukan estimasi (hlm. 6); angka 'lebih dari 40% proyek di Tiongkok gagal' dikutip Ijaz dkk. dari sumber lain ([4], hlm. 2).",
-    "perubahan": "Klaim dibatasi pada alokasi tugas; kalimat angka 40% (kutipan sekunder) dihapus dari Bab 1 pada penyelarasan fokus (2026-10-27).",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T5",
-    "prioritas": "Rendah",
-    "terkait": "K8; Bab 3 (3.7)",
-    "temuan": "K8 tidak berlandaskan literatur.",
-    "bukti": "Herbsleb dkk. (2001): 'given all other factors, multi-site MRs do not have significantly longer intervals' (hlm. 85); 'splitting work across sites slows the work down primarily because it requires the involvement of more people' (hlm. 86).",
-    "perubahan": "Herbsleb dkk. (2001) ditambahkan ke kolom Referensi K8 dan ke butir validitas internal Subbab 3.7.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T6",
-    "prioritas": "Rendah",
-    "terkait": "K9; Bab 3 (3.3.7)",
-    "temuan": "K9 merujuk ke analisis yang belum dijelaskan di Bab 3.",
-    "bukti": "K9 mengandaikan perbandingan antarkombinasi situs (gambar 06-site-combinations), tetapi Tahap 7 tidak menjelaskan analisis tersebut.",
-    "perubahan": "Belum diubah (perlu keputusan peneliti).",
-    "status": "Terbuka"
-  },
-  {
-    "kode": "T7",
-    "prioritas": "Sedang",
-    "terkait": "K3; Bab 2 (2.1.2)",
-    "temuan": "Klaim Herbsleb dkk. (2001) memuat hal yang tidak ada di sumber.",
-    "bukti": "Terverifikasi: MR lintas situs 12,7 hari, lebih dari 2,5 kali MR satu situs (hlm. 85), dan setelah dikendalikan perbedaannya dijelaskan oleh jumlah orang (hlm. 86). Tidak ada: 'kakas kolaborasi terbaik' dan klasifikasi komunikasi–koordinasi–kontrol.",
-    "perubahan": "Kalimat dirumuskan ulang sesuai temuan; klausa kakas dan klasifikasi tiga dimensi tidak lagi diatribusikan ke studi ini.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T8",
-    "prioritas": "Tinggi",
-    "terkait": "K2; Bab 2 (2.1.3)",
-    "temuan": "Klaim Ebert dan De Neve (2001) keliru faktanya.",
-    "bukti": "Studi kasusnya Alcatel, bukan Philips; tidak ada '200 proyek selama satu dekade' maupun 'empat area kritis'. Yang ada: efisiensi tim satu lokasi >50% (hlm. 63); build stabil dan build berkelanjutan global sebagai faktor keberhasilan (hlm. 67); aturan CM dan build (hlm. 69).",
-    "perubahan": "Kalimat dirumuskan ulang sesuai isi makalah.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T9",
-    "prioritas": "Tinggi",
-    "terkait": "K4; Bab 2 (2.1.1)",
-    "temuan": "Angka 'overrun 30–40%' tidak ada di Jørgensen (2004).",
-    "bukti": "Tidak ditemukan pada seluruh teks. Pengganti terverifikasi: Britto dkk. (2015): 54,90% kasus underestimated, jawaban terbanyak 'underestimated by 25% or more' (33,33%) (hlm. 42); Usman dkk. (2018): underestimation tren dominan, kebutuhan multi-situs mengalami overrun lebih besar (hlm. 21).",
-    "perubahan": "Kalimat diganti dengan angka Britto dkk. (2015) dan Usman dkk. (2018).",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T10",
-    "prioritas": "Tinggi",
-    "terkait": "K5, K6; Bab 2 (2.1.3, Tabel 2.3)",
-    "temuan": "Alqahtani dkk. (2024) tidak membahas estimasi; label prioritas Tabel 2.3 tidak sesuai.",
-    "bukti": "Kata 'estimat*' tidak muncul di makalah. Bobot FAHP (Tabel 12, hlm. 22355): Komunikasi 0,3715; Manajemen Proyek 0,3063; Koordinasi 0,1887; SDM 0,0970; Teknologi 0,0364 (terendah, padahal Tabel 2.3 menulis 'Sedang'). Kolom CSF Tabel 2.3 tidak memuat CSF asli (Tabel 1, hlm. 22350).",
-    "perubahan": "Klaim estimasi diganti dengan temuan terverifikasi (praktik PM satu lokasi tidak memadai untuk proyek global); Tabel 2.3 memakai CSF asli serta peringkat dan bobot FAHP; kolom implikasi dinyatakan sebagai penafsiran peneliti.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T11",
-    "prioritas": "Rendah",
-    "terkait": "K2; Bab 2 (2.1.5)",
-    "temuan": "Cataldo dkk. (2008): 'hingga 32%' seharusnya rata-rata.",
-    "bukti": "'… the resolution time of modification requests was, on average, reduced by 32% when considering the collective effect of all four measures of congruence' (hlm. 9).",
-    "perubahan": "Rumusan disesuaikan (rata-rata 32% lebih singkat bila kongruen).",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T12",
-    "prioritas": "Sedang",
-    "terkait": "K1; Bab 3 (3.1)",
-    "temuan": "Klaim Usman dkk. (2018) di Subbab 3.1 tidak ada di sumber.",
-    "bukti": "Yang ada: pengumpulan data melalui riset arsip dan wawancara semi-terstruktur (hlm. 21); wawancara dipakai untuk membahas hasil dengan partisipan (hlm. 32).",
-    "perubahan": "Dirumuskan ulang sebagai preseden metodologis.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T13",
-    "prioritas": "Rendah",
-    "terkait": "K7; Bab 2 (2.3.5)",
-    "temuan": "Klaim Britto dkk. (2015) tentang 'mekanisme penyesuaian' sedikit lebih luas dari sumber.",
-    "bukti": "Sumber: overhead komunikasi tidak diperhitungkan sehingga effort diestimasi terlalu rendah; perlu riset untuk menghitung dampak overhead komunikasi (hlm. 44).",
-    "perubahan": "Kalimat PS5 di Subbab 2.3.5 dipersempit ke overhead komunikasi dan seruan riset lanjutan (hlm. 44); sel Summarize dan Synthesis PS5 pada Tabel 3C2S disesuaikan.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T14",
-    "prioritas": "Rendah",
-    "terkait": "K7",
-    "temuan": "Souidi dkk. (2024) belum dapat diperiksa.",
-    "bukti": "PDF belum dapat diunduh; abstrak tidak tersedia.",
-    "perubahan": "—",
-    "status": "Terbuka"
-  },
-  {
-    "kode": "T15",
-    "prioritas": "Rendah",
-    "terkait": "K1",
-    "temuan": "Creswell dan Creswell (2018) belum dicatat halamannya.",
-    "bukti": "Buku teks; isi standar.",
-    "perubahan": "—",
-    "status": "Terbuka"
-  },
-  {
-    "kode": "T16",
-    "prioritas": "Rendah",
-    "terkait": "Bab 1 (1.1)",
-    "temuan": "Bab 1 menyebut isu kepercayaan, komunikasi, dan koordinasi sebagai persoalan 'paling sering muncul' menurut Alqahtani dkk. (2024).",
-    "bukti": "Sumber hanya menyatakan isu tersebut 'affect the performance of distributed teams' (hlm. 22345), tanpa urutan frekuensi.",
-    "perubahan": "Kalimat diubah: isu kepercayaan, komunikasi, dan koordinasi dari jarak jauh memengaruhi kinerja tim terdistribusi.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T17",
-    "prioritas": "Tinggi",
-    "terkait": "K1; Bab 2 (2.3.4, Tabel 3C2S)",
-    "temuan": "Ringkasan PS4 Usman dkk. (2018) memuat klaim yang tidak ada di sumber.",
-    "bukti": "Tidak ada: 'akurasi terbaik dicapai melalui kombinasi expert judgment berbasis data historis dengan penyesuaian kontekstual', 'kompleksitas dependensi antar tim, tingkat komunikasi informal', 'observasi'. Yang ada: studi kasus longitudinal eksploratori, riset arsip + wawancara (hlm. 21); 188 karyawan, 24 tim di enam negara (hlm. 23); 60 PC, 18 tim, 2013–2016; estimasi dua tahap berbasis expert judgment; underestimation dominan; faktor: ukuran PC, kematangan tim, prioritas pelanggan, multi-situs (hlm. 23, 34); hanya enam PC multi-situs (hlm. 34).",
-    "perubahan": "Paragraf Subbab 2.3.4 serta sel Contrast dan Summarize PS4 pada Tabel 3C2S ditulis ulang sesuai fakta terverifikasi.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T18",
-    "prioritas": "Sedang",
-    "terkait": "Bab 1 (1.2)",
-    "temuan": "Bab 1 menyebut komunikasi dan koordinasi memperoleh bobot tertinggi.",
-    "bukti": "Bobot dimensi FAHP: komunikasi 0,3715 (1), manajemen proyek 0,3063 (2), koordinasi 0,1887 (3) (Tabel 12, hlm. 22355); kesimpulan penulis: 'the most significant factors among the twenty are communication and coordination' (hlm. 22357).",
-    "perubahan": "Kalimat diubah: komunikasi berbobot dimensi tertinggi; penulis menyimpulkan faktor komunikasi dan koordinasi paling penting di antara 20 faktor.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T19",
-    "prioritas": "Rendah",
-    "terkait": "Bab 2 (judul 2.3.3)",
-    "temuan": "Judul Subbab 2.3.3 memuat '(Khan dkk., 2021)' yang kini ambigu.",
-    "bukti": "Ada dua makalah Khan dkk. (2021) dengan penulis pertama berbeda; biblatex mencetak 'J. A. Khan dkk. (2021)' dan 'A. A. Khan dkk. (2021)'.",
-    "perubahan": "Judul menjadi '(J. A. Khan dkk., 2021)'.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T20",
-    "prioritas": "Sedang",
-    "terkait": "K1, K7; Bab 2 (2.3.4, 2.3.5), Bab 3 (3.1)",
-    "temuan": "Sumber data Usman dkk. (2018) dan rumusan Britto dkk. (2015) di PS5 kurang tepat.",
-    "bukti": "Usman dkk. menganalisis dokumen manajerial (rencana, laporan kemajuan, laporan waktu, lembar estimasi) dari 60 PC dan 18 tim, 9 di antaranya di India (hlm. 23), bukan sistem pelacakan seperti Jira; maka 'tim Asia tidak terwakili' keliru. Britto dkk.: 'it is common to underestimate the impact of the communication overhead' (hlm. 44), bukan 'secara konsisten'.",
-    "perubahan": "Bab 3 Subbab 3.1: 'sistem pelacakan proyek' dihapus; PS4 (Subbab 2.3.4): sumber data disebut dokumen manajerial, Jira/PMP dinyatakan sebagai catatan sebanding pada penelitian ini; sel Criticize PS4: 'konteks Asia Tenggara tidak terwakili'; PS5 (Subbab 2.3.5): 'lazim diremehkan' menggantikan 'secara konsisten'.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T21",
-    "prioritas": "Sedang",
-    "terkait": "Bab 1 (1.2)",
-    "temuan": "Dua klaim khan2021 di Bab 1 tidak ditemukan di kedua makalah Khan dkk. (2021).",
-    "bukti": "'ketiadaan kakas yang sesuai untuk perencanaan tim GSD' dan 'ketiadaan sumber daya teknologi memengaruhi kinerja tim GSD' tidak ada di J. A. Khan dkk. (2021) maupun A. A. Khan dkk. (2021).",
-    "perubahan": "Atribusi khan2021 dihapus dari kedua kalimat Bab 1 (sumber lain dipertahankan) beserta penanda TODO-nya (2026-10-27).",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T22",
-    "prioritas": "Rendah",
-    "terkait": "Bab 3 (Tabel 3.3, Subbab 3.3.3)",
-    "temuan": "Lamersdorf dan Münch (2010) disebut 'model overhead GSD'.",
-    "bukti": "Makalahnya model alokasi tugas multikriteria yang memodelkan overhead distribusi sebagai kenaikan persentase biaya eksekusi (jaringan Bayes biaya transmisi, REQ 1.4).",
-    "perubahan": "Tidak diubah: sebutan itu masih sesuai isi makalah.",
-    "status": "Tidak perlu diubah"
-  },
-  {
-    "kode": "T23",
-    "prioritas": "Tinggi",
-    "terkait": "PS3; Bab 2 (2.3.3, Tabel 3C2S)",
-    "temuan": "Ringkasan PS3 J. A. Khan dkk. (2021) memuat fakta yang tidak ada di sumber.",
-    "bukti": "Sumber: SLR 23 artikel → 41 pendorong biaya (8 kritikal >50%, 16 moderat, 17 rendah; hlm. 22280–22281); survei menyasar 175 manajer proyek di lebih dari 20 negara (hlm. 22283). Naskah menulis 'sekitar 100 organisasi', '24 faktor rendah', daftar faktor kritikal yang berbeda, dan klaim driver SITE COCOMO II yang tidak ditemukan.",
-    "perubahan": "Paragraf Subbab 2.3.3 dan baris PS3 Tabel 3C2S ditulis ulang: SLR 23 artikel, 41 faktor (8/16/17), survei 175 manajer proyek di >20 negara, korelasi Spearman; klaim driver SITE dihapus.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T24",
-    "prioritas": "Tinggi",
-    "terkait": "PS3 → kerangka (Subbab 2.4, Gambar 2.1)",
-    "temuan": "Peran PS3 sebagai 'dasar pemilihan kandidat mekanisme' tidak tampak di kerangka teoretis.",
-    "bukti": "Delapan pendorong biaya kritikal (zona waktu; perbedaan bahasa dan budaya; infrastruktur komunikasi; dll., Tabel 7, hlm. 22280) sejalan dengan mekanisme komunikasi dan zona waktu, tetapi khan2021 tidak dikutip di Subbab 2.4 maupun Gambar 2.1.",
-    "perubahan": "khan2021 kini dikutip sebagai bukti empiris mekanisme komunikasi dan zona waktu di Subbab 2.4 dan Gambar 2.1; sel Synthesis PS3 disesuaikan.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T25",
-    "prioritas": "Sedang",
-    "terkait": "PS1; Bab 2 (2.3.1, Tabel 3C2S, 2.3.6)",
-    "temuan": "Kontribusi PS1 bersifat metodologis dan teks masih menggambarkan penelitian ini pada tingkat tiket.",
-    "bukti": "Unit analisis penelitian ini proyek OKR (Subbab 3.2.2); Ersoy dkk. (2024) belum ada teks lengkapnya sehingga klaim 'membuktikan … andal' tidak dapat diverifikasi.",
-    "perubahan": "PS1 diposisikan sebagai preseden metodologis Bab 3 ('menunjukkan', bukan 'membuktikan'); deskripsi penelitian ini di sel PS1 dan pola 1 memakai proyek OKR/PMP-Jira; aturan gate unit-analisis-bab2 ditambahkan.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T26",
-    "prioritas": "Sedang",
-    "terkait": "PS4, PS5 → kerangka",
-    "temuan": "PS4 dan PS5 mendukung mekanisme dan kontrol tetapi tidak dikaitkan.",
-    "bukti": "Usman dkk. (2018): narasumber mengaitkan overrun multi-situs dengan komunikasi dan koordinasi; ukuran PC dan kematangan tim memengaruhi akurasi (hlm. 34). Britto dkk. (2015): perbedaan zona waktu dipilih 59% responden sebagai pendorong biaya (hlm. 42).",
-    "perubahan": "usman2018 dikaitkan ke kontrol (ukuran tugas, efek tetap tim) dan mekanisme komunikasi/koordinasi; britto2015 ke mekanisme zona waktu, di teks Subbab 2.4 dan Gambar 2.1.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T27",
-    "prioritas": "Rendah",
-    "terkait": "Bab 2 (2.3.6)",
-    "temuan": "Sintesis 3C2S melebih-lebihkan dua hal.",
-    "bukti": "Tidak ada PS dari Amerika Utara (Ersoy: Turki; Usman: Swedia dengan tim India; Britto: survei multinegara); Usman dkk. (2018) menguji faktor multi-situs pada data historis meski hanya enam PC.",
-    "perubahan": "Pola 3: 'Eropa dan Amerika Utara' diganti lokasi nyata (Paycell, Turki; Ericsson, Swedia dengan tim India); pola 2 menyebut Usman dkk. (2018) sebagai pengecualian terbatas.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T28",
-    "prioritas": "Sedang",
-    "terkait": "Bab 1 (1.1)",
-    "temuan": "Daftar manfaat GSD diatribusikan ke Herbsleb dan Moitra (2001), padahal berasal dari Alqahtani dkk. (2024).",
-    "bukti": "Alqahtani dkk. (2024, hlm. 22345): 'round-the-clock development, attractive cost structures, reduced time to market, innovation, and shared best practices'. Herbsleb dan Moitra hanya menyebut tekanan biaya dan time-to-market (hlm. 16–17).",
-    "perubahan": "Sitasi diganti ke alqahtani2024.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T29",
-    "prioritas": "Sedang",
-    "terkait": "Bab 1, Bab 2 (2.1.2, 2.4)",
-    "temuan": "Herbsleb dan Moitra (2001) disebut memberi 'definisi yang paling banyak diacu'.",
-    "bukti": "Sumber: 'software development is increasingly a multisite, multicultural, globally distributed undertaking' (hlm. 17), gambaran tren, bukan definisi formal; klaim 'paling banyak diacu' tidak dapat diverifikasi.",
-    "perubahan": "Dirumuskan ulang sebagai gambaran tren (Bab 2 Subbab 2.1.2 dan 2.4).",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T30",
-    "prioritas": "Sedang",
-    "terkait": "Bab 2 (Tabel 2.2)",
-    "temuan": "Dimensi Tabel 2.2 tidak seluruhnya dari Herbsleb dan Moitra (2001).",
-    "bukti": "Kategori asli: strategic, cultural, inadequate communication, knowledge management, project and process management, technical (hlm. 17–18). Zona waktu hanya disebut sebagai potensi manfaat; 'trust' dan estimasi tidak disebut.",
-    "perubahan": "Catatan sumber Tabel 2.2 memisahkan kategori Herbsleb dan Moitra, faktor Alqahtani, dan penafsiran peneliti.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T31",
-    "prioritas": "Tinggi",
-    "terkait": "Bab 2 (2.1.1, Tabel 2.1)",
-    "temuan": "Jørgensen dan Shepperd (2007) tidak memakai lima kategori.",
-    "bukti": "304 makalah di 76 jurnal (hlm. 33); 13 kategori pendekatan estimasi (Tabel 2, hlm. 34): regression, analogy, expert judgment, work break-down, function points, CART, simulation, neural network, theory, Bayesian, combination of estimates, other, not relevant.",
-    "perubahan": "Teks dan Tabel 2.1 kini menyebut 304 makalah di 76 jurnal dan 13 kategori; lima kelompok dinyatakan sebagai pengelompokan peneliti.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T32",
-    "prioritas": "Sedang",
-    "terkait": "PS1; Bab 2 (2.3.1, 3C2S, 2.3.6)",
-    "temuan": "Ersoy dkk. (2024) disebut meneliti 'tim kolokasi'.",
-    "bukti": "Makalah tidak melaporkan lokasi tim; hanya 'a single organization and … a specific software system' (hlm. 533). Fakta lain (330 tugas, 26 pengembang, r = 0,82/0,76/0,75) terverifikasi (hlm. 530–532).",
-    "perubahan": "'Tim kolokasi' diganti 'satu organisasi dan satu sistem, lokasi tim tidak dilaporkan' (paragraf PS1, 3C2S, pola 1).",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T33",
-    "prioritas": "Tinggi",
-    "terkait": "PS2; Bab 2 (2.3.2, 3C2S, 2.4)",
-    "temuan": "'Empat celah' Kasastra dkk. (2024) tidak ada di makalah.",
-    "bukti": "Tiga dari empat celah tidak ditemukan (kalibrasi data historis, validasi konsensus pakar lintas negara, Asia Tenggara); yang ada hanya kebutuhan mempertimbangkan faktor komunikasi, koordinasi, budaya, dan temporal (hlm. 343). 'Asia' tidak muncul sama sekali.",
-    "perubahan": "Daftar empat celah dihapus dari Subbab 2.3.2, Tabel 3C2S, dan Subbab 2.4; diganti temuan terverifikasi (hlm. 340–344).",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T34",
-    "prioritas": "Sedang",
-    "terkait": "PS2; Bab 2 (2.3.2, 3C2S)",
-    "temuan": "Klaim lain tentang Kasastra dkk. (2024) bertentangan dengan sumber.",
-    "bukti": "'tanpa memasukkan faktor overhead GSD secara eksplisit' bertentangan dengan hlm. 342 (studi [29] menambahkan cost driver khusus GSD ke COCOMO-II); kritik 'basis data dan kriteria inklusi/eksklusi tidak dirinci' bertentangan dengan hlm. 341 (lima basis data, string pencarian, 3+3 kriteria, snowballing).",
-    "perubahan": "Kalimat yang bertentangan dihapus; kritik 3C2S diganti kritik yang sahih.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T35",
-    "prioritas": "Tinggi",
-    "terkait": "Bab 1 (akar masalah); Gambar 1.1",
-    "temuan": "Shameem dkk. (2018) tidak memuat klaim tentang kakas perencanaan.",
-    "bukti": "Kata 'tool', 'planning', 'competence' tidak ada. Yang ada: kategori manajemen paling penting (bobot 0,533, Tabel 10) dan kurangnya komitmen manajemen di peringkat pertama (Tabel 12); improper task allocation (CH10); lack of technological resources (CH14); inexperienced developers (CH9).",
-    "perubahan": "Bab 1 dan Gambar 1.1: kategori manajemen terpenting, komitmen manajemen peringkat pertama; alokasi tugas dan sumber daya teknologi; pengembang kurang berpengalaman.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T36",
-    "prioritas": "Sedang",
-    "terkait": "Bab 1; Gambar 1.1",
-    "temuan": "Javed dkk. (2023) tidak melaporkan kurangnya pelatihan sebagai masalah.",
-    "bukti": "Isu: perbedaan budaya dan bahasa, kurangnya kemampuan bahasa bisnis (Tabel 5, hlm. 99507); pelatihan budaya dan bahasa Inggris adalah strategi mitigasi (hlm. 99504, 99509).",
-    "perubahan": "javed2023 dihapus dari klaim pelatihan; isu bahasa/budaya dan pelatihan sebagai mitigasi.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T37",
-    "prioritas": "Tinggi",
-    "terkait": "Bab 1 (Teknologi); Gambar 1.1",
-    "temuan": "Klaim Matthiesen dkk. (2023) terbalik.",
-    "bukti": "Sumber: 'Collaborative tools and system structures maintain existing biases and hierarchies' (§4.3.3) dan 'There is no technical fix that can solve group dynamic issues in global work' (hlm. 3 dari 27).",
-    "perubahan": "Kalimat dibalik sesuai sumber: kakas dan struktur sistem dapat melanggengkan bias; tidak ada perbaikan teknis.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T38",
-    "prioritas": "Info",
-    "terkait": "Bab 1 (1.2); Gambar 1.1",
-    "temuan": "Ali dan Lai (2021) terverifikasi.",
-    "bukti": "'The existing techniques of effort estimation do not consider cultural, lingual, temporal, social and geographical aspects' (hlm. 106).",
-    "perubahan": "Tidak perlu diubah.",
-    "status": "Tidak perlu diubah"
-  },
-  {
-    "kode": "T39",
-    "prioritas": "Sedang",
-    "terkait": "Bab 2 (2.1.2)",
-    "temuan": "Ågren dkk. (2022) dan Calefato dkk. (2021) disebut membuktikan tantangan GSD 'pascapandemi'.",
-    "bukti": "Ågren: praktisi agile yang dipaksa bekerja jarak jauh, satu tahun SELAMA pandemi, bukan GSD (hlm. 1–2, 26, 28). Calefato: editorial dua halaman; hanya 'distances are still causing severe breakdowns in cooperation' (hlm. 1).",
-    "perubahan": "'Pascapandemi' → masa pandemi; tiga hambatan dikreditkan ke Ågren sebagai bukti kerja jarak jauh; Calefato hanya untuk gangguan kerja sama akibat jarak.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T40",
-    "prioritas": "Tinggi",
-    "terkait": "Bab 2 (2.1.3)",
-    "temuan": "Saleem (2019) dikreditkan dengan temuan yang tidak ada.",
-    "bukti": "Makalah ICGSE 4 halaman berupa rencana riset: 'This research will identify critical success factors…' (hlm. 70); tidak ada data atau peringkat CSF.",
-    "perubahan": "Ditulis ulang sebagai rencana riset; inferensi dinyatakan sebagai penafsiran peneliti.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T41",
-    "prioritas": "Sedang",
-    "terkait": "Bab 2 (Tabel 2.1)",
-    "temuan": "Contoh metode Tabel 2.1 hanya sebagian dari Carbonera dkk. (2020).",
-    "bukti": "Carbonera mengklasifikasikan 120 studi per cost driver (multiple 71,67%, COCOMO 11,66%; Tabel 4 dan 7); contoh hibrida (COCOMO II + ANN) berasal dari Kasastra dkk. (2024); kolom keunggulan/keterbatasan tidak bersumber.",
-    "perubahan": "Contoh hibrida dari kasastra2024; amplified COCOMO II dipindah ke baris algoritmik; kolom keunggulan/keterbatasan dinyatakan sintesis peneliti.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T42",
-    "prioritas": "Sedang",
-    "terkait": "Bab 2 (2.1.4)",
-    "temuan": "Klaim Arnuphaptrairong (2021) dilebih-lebihkan.",
-    "bukti": "Delphi dengan tiga estimasi algoritmik lebih akurat secara signifikan daripada estimasi individual (p = 0,007/0,003; hlm. 14) tetapi tidak dibanding kombinasi statistik (p = 0,48/0,22; hlm. 13); tanpa kelompok kontrol.",
-    "perubahan": "Ditulis ulang dengan hasil uji yang sebenarnya dan keterbatasan desain.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T43",
-    "prioritas": "Sedang",
-    "terkait": "Bab 1 (1.2)",
-    "temuan": "Kamal dkk. (2020) tidak menyebut keberlanjutan tim.",
-    "bukti": "Dukungan manajemen puncak berkelanjutan adalah faktor keberhasilan ARCM peringkat 5 dari 21 (Tabel 13, hlm. 44723), kategori administrasi proyek berbobot tertinggi (0,426).",
-    "perubahan": "Ditulis ulang: faktor keberhasilan peringkat 5 dari 21; butir Gambar 1.1 disesuaikan.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T44",
-    "prioritas": "Rendah",
-    "terkait": "Bab 3 (3.1)",
-    "temuan": "Studi kasus disebut eksploratori, padahal menguji proposisi.",
-    "bukti": "Runeson dan Höst (2009): studi yang menguji hipotesis tergolong eksplanatori/positivis (hlm. 135); kombinasi eksploratori–eksplanatori dicontohkan (hlm. 147).",
-    "perubahan": "Studi kasus eksploratori–eksplanatori (Bab 3); alasan proposisi di Subbab 2.4 disesuaikan.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T45",
-    "prioritas": "Rendah",
-    "terkait": "Bab 3 (3.3.7, 3.5)",
-    "temuan": "belotti2015 dikutip untuk rasio odds dan LPM.",
-    "bukti": "Belotti mendukung probit/logit bagian 1, OLS pada ln(y) bagian 2, dan margins (hlm. 6, 12); rasio odds dan LPM pembanding adalah pilihan peneliti.",
-    "perubahan": "Sitasi belotti2015 dibatasi pada bagian yang didukung; nol sejati dijelaskan.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T46",
-    "prioritas": "Sedang",
-    "terkait": "Bab 3 (3.3.7)",
-    "temuan": "Inferensi logit memakai uji z dengan 17 klaster.",
-    "bukti": "Cameron dan Miller (2015): 'few' = kurang dari 20–50 klaster, lebih banyak jika tidak seimbang (hlm. 342); minimal T(G−1) (hlm. 340); wild bootstrap tidak mungkin untuk model nonlinear (hlm. 356) sehingga p bootstrap LPM menjadi pemeriksaan P1.",
-    "perubahan": "T(G−1) dikutip ke cameron2015; p wild bootstrap LPM dinyatakan sebagai pemeriksaan klaster sedikit bagi P1.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T47",
-    "prioritas": "Rendah",
-    "terkait": "Bab 3 (3.5)",
-    "temuan": "Uji permutasi diatribusikan ke Cameron dan Miller (2015).",
-    "bukti": "Makalah mendukung wild bootstrap (hlm. 341–345), bukan uji permutasi.",
-    "perubahan": "Uji permutasi tidak lagi diatribusikan.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T48",
-    "prioritas": "Rendah",
-    "terkait": "Bab 3 (3.3.7, 3.5)",
-    "temuan": "Bobot Webb disebut 'dirancang untuk klaster sedikit'.",
-    "bukti": "Cameron dkk. (2008) memakai bobot dua titik; enam titik 'preferred … if G < 10' (Cameron dan Miller 2015, hlm. 345); B = 999 (hlm. 343).",
-    "perubahan": "Dirumuskan ulang: bobot enam titik sebagai kehati-hatian; B = 999 dari cameron2015.",
-    "status": "Diperbaiki"
-  },
-  {
-    "kode": "T49",
-    "prioritas": "Rendah",
-    "terkait": "Bab 3 (3.3.7); notebook 06",
-    "temuan": "Interval efek gabungan dari bootstrap klaster dengan 17 tim.",
-    "bukti": "Bootstrap klaster biasa tidak memperbaiki inferensi dengan klaster sedikit (Cameron dkk. 2008, hlm. 423). Catatan analisis: notebook 06 tidak memberi ID baru pada tim yang terambil dua kali meski ada efek tetap tim (Cameron dan Miller 2015, hlm. 331).",
-    "perubahan": "Interval dinyatakan aproksimatif di Bab 3. Penanganan ID tim pada bootstrap notebook 06 belum diubah (keputusan analisis).",
-    "status": "Terbuka"
-  },
-  {
-    "kode": "T50",
-    "prioritas": "Tinggi",
-    "temuan": "Temuan lintas situs usman2018 dinyatakan sebagai efek yang mapan (bab2 2.3.4, l.44, P2; bab3 l.16).",
-    "bukti": "Enam PC lintas situs vs 44 PC satu lokasi; Mann-Whitney tidak signifikan (hlm. 32); tidak masuk regresi karena tercampur ukuran (hlm. 28); 'a too small number to perform a generalizable quantitative analysis' (hlm. 34).",
-    "perubahan": "Dirumuskan sebagai pola deskriptif yang tidak signifikan dan tercampur ukuran; P2 dinyatakan sugestif dan lebih tentatif daripada P1.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 2 (2.3.4, 2.4 P2); Bab 3 (3.1)"
-  },
-  {
-    "kode": "T51",
-    "prioritas": "Sedang",
-    "temuan": "usman2016 disebut menyatakan distribusi tim sebagai pendorong biaya 'dalam perencanaan kapasitas triwulanan'.",
-    "bukti": "Abstrak dan Bagian IV: pengalaman dan keterampilan tim pendorong biaya utama; praktisi terdistribusi menyebut pendorong tambahan terkait jarak geografis; estimasi terutama pada perencanaan iterasi (82%/89%) dan rilis; estimasi terlalu rendah dominan.",
-    "perubahan": "Kalimat ditulis ulang sesuai isi makalah; 'perencanaan kapasitas triwulanan' dihapus.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 2 (2.1)"
-  },
-  {
-    "kode": "T52",
-    "prioritas": "Rendah",
-    "temuan": "Angka 54,90% britto2015 disebut sebagai 'kasus'.",
-    "bukti": "Survei; 54,90% adalah total jawaban responden yang melaporkan estimasi terlalu rendah (Tabel V).",
-    "perubahan": "Diubah menjadi '54,90% jawaban responden'.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 2 (2.1)"
-  },
-  {
-    "kode": "T53",
-    "prioritas": "Sedang",
-    "temuan": "nguyenduc2015 dipakai sebagai pembenaran ukuran dispersi dikotomis.",
-    "bukti": "Ukuran dikotomis merangkum beberapa dimensi dispersi sekaligus; ini keterbatasan, bukan pembenaran.",
-    "perubahan": "Dirumuskan sebagai keterbatasan yang diterima (Bab 2 2.1.5, 2.4; Bab 3 validitas konstruk).",
-    "status": "Diperbaiki",
-    "terkait": "Bab 2 (2.1.5, 2.4); Bab 3 (3.7)"
-  },
-  {
-    "kode": "T54",
-    "prioritas": "Sedang",
-    "temuan": "'Lima dimensi' bermakna empat hal berbeda di Bab 1–3; Tabel 3.12 memuat baris Manajemen SDM.",
-    "bukti": "Kerangka alqahtani2024 hanya untuk diagnosis Bab 1; Subbab 2.4 merumuskan lima mekanisme kandidat.",
-    "perubahan": "Di luar diagnosis dipakai 'mekanisme kandidat'; Tabel 3.12 dibangun ulang (mekanisme → K-kode → pemeriksaan kuantitatif); baris SDM dihapus; kolom Tabel 3.15 'Mekanisme / fokus'.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 2 (2.1.3); Bab 3 (3.3, 3.5, 3.6)"
-  },
-  {
-    "kode": "T55",
-    "prioritas": "Sedang",
-    "temuan": "Bab 3 tidak sejalan dengan notebook 02–07 (QP pada I2/I7, duplikat I3, interval persentil, AME interaksi, cakupan uji ketahanan, model kombinasi situs, aturan pencocokan, perangkat, tim kecil, S5, uji spesifisitas).",
-    "bukti": "Sel markdown notebook 02, 03, 06 (§7), 07 (§5, §6).",
-    "perubahan": "Prosa metode Bab 3 diselaraskan; angka tidak berubah.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 3 (3.3–3.5); notebook 02–07"
-  },
-  {
-    "kode": "T56",
-    "prioritas": "Rendah",
-    "temuan": "Konteks kasus disebut 'Asia Tenggara' padahal mencakup Shenzhen, Tiongkok.",
-    "bukti": "Situs XYZ: Indonesia, Singapura, Shenzhen.",
-    "perubahan": "Diubah menjadi 'Asia' (Bab 1 manfaat; Bab 2 3C2S PS4 dan sintesis).",
-    "status": "Diperbaiki",
-    "terkait": "Bab 1 (1.5); Bab 2 (2.3)"
-  },
-  {
-    "kode": "T57",
-    "prioritas": "Sedang",
-    "temuan": "Bab 1 mengkritik story points/Planning Poker, padahal XYZ mengestimasi dalam orang-hari dengan penilaian pakar.",
-    "bukti": "jorgensen2004: estimasi pakar rentan optimisme; usman2018: estimasi terlalu rendah dominan.",
-    "perubahan": "Kritik diarahkan ke estimasi berbasis penilaian pakar; laju rilis dipindah ke kolom Dampak Tabel 1.1.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 1 (1.1, Tabel 1.1)"
-  },
-  {
-    "kode": "T58",
-    "prioritas": "Tinggi",
-    "temuan": "Angka overrun 6% (Bab 1, Tabel 1.1, Bab 3 Tahap 1, Gambar 1.1) berasal dari potret tenaga kerja satu tim pada triwulan kedua 2025 dan mencampur pekerjaan OKR dengan non-OKR.",
-    "bukti": "Lampiran lama: baris OKR 1.259,5 dianggarkan vs 1.011,36 terpakai (di bawah anggaran); overrun berasal dari BUF/Maintain. Penulis mengonfirmasi itu satu tim (2026-10-27).",
-    "perubahan": "Diganti data PMP sampel utama (notebook 05 bagian 10): 43,8% proyek OKR melampaui estimasi awal, median 66,7% dari estimasi, agregat hanya +2,2%. Lampiran diganti tabel per triwulan. Aturan gerbang overrun-6-persen.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 1 (1.1, Tabel 1.1, 1.2); Bab 3 (Tahap 1); Gambar 1.1, 3.1; Lampiran 2"
-  },
-  {
-    "kode": "T59",
-    "prioritas": "Sedang",
-    "temuan": "Naskah menyebut QP di banyak tempat, padahal data bersih tidak memuat QP.",
-    "bukti": "Keputusan penulis (2026-10-27).",
-    "perubahan": "Seluruh penyebutan QP dihapus; I2/I7 dinyatakan diperiksa pada ekspor sebelum pembersihan. Aturan gerbang tanpa-qp.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 3 (3.2.2, 3.3, 3.4, 3.7)"
-  },
-  {
-    "kode": "T60",
-    "prioritas": "Tinggi",
-    "temuan": "Bab 3 menyatakan kriteria keputusan 'ditetapkan sebelum data diolah', padahal beberapa pilihan didasarkan pada data.",
-    "bukti": "S5 ditambahkan setelah notebook 05; ukuran uji spesifisitas dan aturan gabungan ditetapkan setelah hasil awal.",
-    "perubahan": "Dirumuskan jujur: dirancang sebelum model diestimasi, setelah eksplorasi deskriptif; pilihan pascaanalisis ditandai pada tabel.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 3 (3.5, 3.7)"
-  },
-  {
-    "kode": "T61",
-    "prioritas": "Tinggi",
-    "temuan": "Tidak ada aturan bila uji berbasis klaster dan uji permutasi tidak sejalan.",
-    "bukti": "Notebook 07: p klaster 0,061, wild bootstrap 0,112, permutasi 0,007 (indikator lintas situs, P1). cameron2015 hlm. 341–345.",
-    "perubahan": "Aturan gabungan (didukung/indikasi/tidak didukung) dari uji berbasis klaster; permutasi pelengkap; diterapkan di notebook 07 bagian 8 (LOTO bagian 2 ditambahkan). Rujukan ditambahkan: mackinnon2023 (hlm. 282, 289, 291), ernst2004 (hlm. 677, 683), wasserstein2016 (hlm. 131–132). abadie2023 menunggu unduhan (TODO revisi).",
-    "status": "Sebagian",
-    "terkait": "Bab 3 (Tabel kriteria keputusan, 3.7); notebook 07"
-  },
-  {
-    "kode": "T62",
-    "prioritas": "Sedang",
-    "temuan": "PS1 (Ersoy) tidak memenuhi kriteria inklusi 4 dan PS2 (Kasastra) kriteria inklusi 1, tetapi disajikan sebagai hasil SLR biasa.",
-    "bukti": "Ersoy: tidak ada konteks terdistribusi; Kasastra: SLR (studi sekunder).",
-    "perubahan": "Opsi B: keduanya dinyatakan sebagai pengecualian dan tidak dipakai sebagai bukti proposisi; Subbab baru 'Studi Terkait Utama di Luar SLR' (herbsleb2001, usman2016, kula2022).",
-    "status": "Diperbaiki",
-    "terkait": "Bab 2 (2.2.3, 2.3, 2.4)"
-  },
-  {
-    "kode": "T63",
-    "prioritas": "Rendah",
-    "temuan": "kula2022 disebut 'studi kasus 185 tim'.",
-    "bukti": "185 tim pada data repositori (hlm. 3574, 3578); ING TECH 295 tim di Eropa, Asia, Amerika Utara (hlm. 3575); survei 635 pakar.",
-    "perubahan": "Diperbaiki; temuan persepsi vs data repositori (jarak global tidak termasuk variabel terpenting, hlm. 3589) dipakai sebagai alasan P1/P2 tentatif.",
-    "status": "Diperbaiki",
-    "terkait": "Bab 2 (2.1.5, 2.3, 2.4)"
-  }
+ {
+  "kode": "T1",
+  "prioritas": "Tinggi",
+  "terkait": "K9; Bab 2 (2.1.5, 2.4)",
+  "temuan": "Klaim Lamersdorf dan Münch (2010) tidak ada di sumber.",
+  "bukti": "Naskah menyebutnya survei yang menemukan jumlah situs sebagai pendorong overhead yang lemah dibandingkan kematangan proses. Makalah 2010 adalah model alokasi tugas multikriteria; yang ada: 'most of the influences were not direct but via some intermediate factors (e.g., cultural differences causing communication overhead, which impacts productivity and thus development time)' (hlm. 105). Survei Lamersdorf dkk. (2009) juga tidak memuat klaim itu.",
+  "perubahan": "Kalimat di Subbab 2.1.5 dan 2.4 dirumuskan ulang sesuai temuan hlm. 105; kalimat penutup Subbab 2.1.5 disesuaikan (status lintas situs sebagai proksi beberapa dimensi dispersi).",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T2",
+  "prioritas": "Tinggi",
+  "terkait": "K6; Bab 1",
+  "temuan": "Klaim 'communities of practice dan akuisisi pengetahuan' berasal dari makalah Khan dkk. (2021) yang lain.",
+  "bukti": "Kunci khan2021 = makalah estimasi biaya GSD (IEEE Access). Frasa ada di Khan, Shameem, Nadeem & Akbar (2021), Applied Soft Computing: 'Communities of practices (SF5), knowledge acquisition (SF2) … are associated with the process category'. Dua klaim khan2021 lain di Bab 1 (ketiadaan kakas perencanaan; ketiadaan sumber daya teknologi) tidak ditemukan di kedua makalah.",
+  "perubahan": "Entri bib khan2021agile ditambahkan (Crossref); rujukan Bab 1 (akar masalah SDM) diganti; K6 kini merujuk Zahedi dkk. (2016). Dua klaim khan2021 lain di Bab 1 ditangani di T21.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T3",
+  "prioritas": "Sedang",
+  "terkait": "K5, K6; Bab 3 (Tabel 3.12)",
+  "temuan": "Daftar 'lima dimensi GSD (Alqahtani dkk., 2024)' tidak konsisten antarbab.",
+  "bukti": "Alqahtani dkk. (Tabel 1, hlm. 22350): Komunikasi, Koordinasi, SDM, Teknologi, Manajemen Proyek. Zona waktu dan berbagi pengetahuan adalah CSF di dalam dimensi Manajemen Proyek. Tabel 3.12 memakai Zona Waktu dan Kesenjangan Pengetahuan sebagai dimensi.",
+  "perubahan": "Kalimat pengantar Tabel 3.12 disesuaikan dan ditambah catatan sumber bahwa tabel diadaptasi; zona waktu dan kesenjangan pengetahuan dinyatakan sebagai faktor dalam dimensi manajemen proyek.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T4",
+  "prioritas": "Sedang",
+  "terkait": "K4; Bab 1",
+  "temuan": "Klaim Ijaz dkk. (2022) melampaui sumber.",
+  "bukti": "Sumber membahas konteks alokasi tugas, bukan estimasi (hlm. 6); angka 'lebih dari 40% proyek di Tiongkok gagal' dikutip Ijaz dkk. dari sumber lain ([4], hlm. 2).",
+  "perubahan": "Klaim dibatasi pada alokasi tugas; kalimat angka 40% (kutipan sekunder) dihapus dari Bab 1 pada penyelarasan fokus (2026-10-27).",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T5",
+  "prioritas": "Rendah",
+  "terkait": "K8; Bab 3 (3.7)",
+  "temuan": "K8 tidak berlandaskan literatur.",
+  "bukti": "Herbsleb dkk. (2001): 'given all other factors, multi-site MRs do not have significantly longer intervals' (hlm. 85); 'splitting work across sites slows the work down primarily because it requires the involvement of more people' (hlm. 86).",
+  "perubahan": "Herbsleb dkk. (2001) ditambahkan ke kolom Referensi K8 dan ke butir validitas internal Subbab 3.7.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T6",
+  "prioritas": "Rendah",
+  "terkait": "K9; Bab 3 (3.3.7)",
+  "temuan": "K9 merujuk ke analisis yang belum dijelaskan di Bab 3.",
+  "bukti": "K9 mengandaikan perbandingan antarkombinasi situs (gambar 06-site-combinations), tetapi Tahap 7 tidak menjelaskan analisis tersebut.",
+  "perubahan": "Belum diubah (perlu keputusan peneliti).",
+  "status": "Terbuka"
+ },
+ {
+  "kode": "T7",
+  "prioritas": "Sedang",
+  "terkait": "K3; Bab 2 (2.1.2)",
+  "temuan": "Klaim Herbsleb dkk. (2001) memuat hal yang tidak ada di sumber.",
+  "bukti": "Terverifikasi: MR lintas situs 12,7 hari, lebih dari 2,5 kali MR satu situs (hlm. 85), dan setelah dikendalikan perbedaannya dijelaskan oleh jumlah orang (hlm. 86). Tidak ada: 'kakas kolaborasi terbaik' dan klasifikasi komunikasi–koordinasi–kontrol.",
+  "perubahan": "Kalimat dirumuskan ulang sesuai temuan; klausa kakas dan klasifikasi tiga dimensi tidak lagi diatribusikan ke studi ini.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T8",
+  "prioritas": "Tinggi",
+  "terkait": "K2; Bab 2 (2.1.3)",
+  "temuan": "Klaim Ebert dan De Neve (2001) keliru faktanya.",
+  "bukti": "Studi kasusnya Alcatel, bukan Philips; tidak ada '200 proyek selama satu dekade' maupun 'empat area kritis'. Yang ada: efisiensi tim satu lokasi >50% (hlm. 63); build stabil dan build berkelanjutan global sebagai faktor keberhasilan (hlm. 67); aturan CM dan build (hlm. 69).",
+  "perubahan": "Kalimat dirumuskan ulang sesuai isi makalah.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T9",
+  "prioritas": "Tinggi",
+  "terkait": "K4; Bab 2 (2.1.1)",
+  "temuan": "Angka 'overrun 30–40%' tidak ada di Jørgensen (2004).",
+  "bukti": "Tidak ditemukan pada seluruh teks. Pengganti terverifikasi: Britto dkk. (2015): 54,90% kasus underestimated, jawaban terbanyak 'underestimated by 25% or more' (33,33%) (hlm. 42); Usman dkk. (2018): underestimation tren dominan, kebutuhan multi-situs mengalami overrun lebih besar (hlm. 21).",
+  "perubahan": "Kalimat diganti dengan angka Britto dkk. (2015) dan Usman dkk. (2018).",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T10",
+  "prioritas": "Tinggi",
+  "terkait": "K5, K6; Bab 2 (2.1.3, Tabel 2.3)",
+  "temuan": "Alqahtani dkk. (2024) tidak membahas estimasi; label prioritas Tabel 2.3 tidak sesuai.",
+  "bukti": "Kata 'estimat*' tidak muncul di makalah. Bobot FAHP (Tabel 12, hlm. 22355): Komunikasi 0,3715; Manajemen Proyek 0,3063; Koordinasi 0,1887; SDM 0,0970; Teknologi 0,0364 (terendah, padahal Tabel 2.3 menulis 'Sedang'). Kolom CSF Tabel 2.3 tidak memuat CSF asli (Tabel 1, hlm. 22350).",
+  "perubahan": "Klaim estimasi diganti dengan temuan terverifikasi (praktik PM satu lokasi tidak memadai untuk proyek global); Tabel 2.3 memakai CSF asli serta peringkat dan bobot FAHP; kolom implikasi dinyatakan sebagai penafsiran peneliti.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T11",
+  "prioritas": "Rendah",
+  "terkait": "K2; Bab 2 (2.1.5)",
+  "temuan": "Cataldo dkk. (2008): 'hingga 32%' seharusnya rata-rata.",
+  "bukti": "'… the resolution time of modification requests was, on average, reduced by 32% when considering the collective effect of all four measures of congruence' (hlm. 9).",
+  "perubahan": "Rumusan disesuaikan (rata-rata 32% lebih singkat bila kongruen).",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T12",
+  "prioritas": "Sedang",
+  "terkait": "K1; Bab 3 (3.1)",
+  "temuan": "Klaim Usman dkk. (2018) di Subbab 3.1 tidak ada di sumber.",
+  "bukti": "Yang ada: pengumpulan data melalui riset arsip dan wawancara semi-terstruktur (hlm. 21); wawancara dipakai untuk membahas hasil dengan partisipan (hlm. 32).",
+  "perubahan": "Dirumuskan ulang sebagai preseden metodologis.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T13",
+  "prioritas": "Rendah",
+  "terkait": "K7; Bab 2 (2.3.5)",
+  "temuan": "Klaim Britto dkk. (2015) tentang 'mekanisme penyesuaian' sedikit lebih luas dari sumber.",
+  "bukti": "Sumber: overhead komunikasi tidak diperhitungkan sehingga effort diestimasi terlalu rendah; perlu riset untuk menghitung dampak overhead komunikasi (hlm. 44).",
+  "perubahan": "Kalimat PS5 di Subbab 2.3.5 dipersempit ke overhead komunikasi dan seruan riset lanjutan (hlm. 44); sel Summarize dan Synthesis PS5 pada Tabel 3C2S disesuaikan.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T14",
+  "prioritas": "Rendah",
+  "terkait": "K7",
+  "temuan": "Souidi dkk. (2024) belum dapat diperiksa.",
+  "bukti": "PDF belum dapat diunduh; abstrak tidak tersedia.",
+  "perubahan": "—",
+  "status": "Terbuka"
+ },
+ {
+  "kode": "T15",
+  "prioritas": "Rendah",
+  "terkait": "K1",
+  "temuan": "Creswell dan Creswell (2018) belum dicatat halamannya.",
+  "bukti": "Buku teks; isi standar.",
+  "perubahan": "—",
+  "status": "Terbuka"
+ },
+ {
+  "kode": "T16",
+  "prioritas": "Rendah",
+  "terkait": "Bab 1 (1.1)",
+  "temuan": "Bab 1 menyebut isu kepercayaan, komunikasi, dan koordinasi sebagai persoalan 'paling sering muncul' menurut Alqahtani dkk. (2024).",
+  "bukti": "Sumber hanya menyatakan isu tersebut 'affect the performance of distributed teams' (hlm. 22345), tanpa urutan frekuensi.",
+  "perubahan": "Kalimat diubah: isu kepercayaan, komunikasi, dan koordinasi dari jarak jauh memengaruhi kinerja tim terdistribusi.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T17",
+  "prioritas": "Tinggi",
+  "terkait": "K1; Bab 2 (2.3.4, Tabel 3C2S)",
+  "temuan": "Ringkasan PS4 Usman dkk. (2018) memuat klaim yang tidak ada di sumber.",
+  "bukti": "Tidak ada: 'akurasi terbaik dicapai melalui kombinasi expert judgment berbasis data historis dengan penyesuaian kontekstual', 'kompleksitas dependensi antar tim, tingkat komunikasi informal', 'observasi'. Yang ada: studi kasus longitudinal eksploratori, riset arsip + wawancara (hlm. 21); 188 karyawan, 24 tim di enam negara (hlm. 23); 60 PC, 18 tim, 2013–2016; estimasi dua tahap berbasis expert judgment; underestimation dominan; faktor: ukuran PC, kematangan tim, prioritas pelanggan, multi-situs (hlm. 23, 34); hanya enam PC multi-situs (hlm. 34).",
+  "perubahan": "Paragraf Subbab 2.3.4 serta sel Contrast dan Summarize PS4 pada Tabel 3C2S ditulis ulang sesuai fakta terverifikasi.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T18",
+  "prioritas": "Sedang",
+  "terkait": "Bab 1 (1.2)",
+  "temuan": "Bab 1 menyebut komunikasi dan koordinasi memperoleh bobot tertinggi.",
+  "bukti": "Bobot dimensi FAHP: komunikasi 0,3715 (1), manajemen proyek 0,3063 (2), koordinasi 0,1887 (3) (Tabel 12, hlm. 22355); kesimpulan penulis: 'the most significant factors among the twenty are communication and coordination' (hlm. 22357).",
+  "perubahan": "Kalimat diubah: komunikasi berbobot dimensi tertinggi; penulis menyimpulkan faktor komunikasi dan koordinasi paling penting di antara 20 faktor.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T19",
+  "prioritas": "Rendah",
+  "terkait": "Bab 2 (judul 2.3.3)",
+  "temuan": "Judul Subbab 2.3.3 memuat '(Khan dkk., 2021)' yang kini ambigu.",
+  "bukti": "Ada dua makalah Khan dkk. (2021) dengan penulis pertama berbeda; biblatex mencetak 'J. A. Khan dkk. (2021)' dan 'A. A. Khan dkk. (2021)'.",
+  "perubahan": "Judul menjadi '(J. A. Khan dkk., 2021)'.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T20",
+  "prioritas": "Sedang",
+  "terkait": "K1, K7; Bab 2 (2.3.4, 2.3.5), Bab 3 (3.1)",
+  "temuan": "Sumber data Usman dkk. (2018) dan rumusan Britto dkk. (2015) di PS5 kurang tepat.",
+  "bukti": "Usman dkk. menganalisis dokumen manajerial (rencana, laporan kemajuan, laporan waktu, lembar estimasi) dari 60 PC dan 18 tim, 9 di antaranya di India (hlm. 23), bukan sistem pelacakan seperti Jira; maka 'tim Asia tidak terwakili' keliru. Britto dkk.: 'it is common to underestimate the impact of the communication overhead' (hlm. 44), bukan 'secara konsisten'.",
+  "perubahan": "Bab 3 Subbab 3.1: 'sistem pelacakan proyek' dihapus; PS4 (Subbab 2.3.4): sumber data disebut dokumen manajerial, Jira/PMP dinyatakan sebagai catatan sebanding pada penelitian ini; sel Criticize PS4: 'konteks Asia Tenggara tidak terwakili'; PS5 (Subbab 2.3.5): 'lazim diremehkan' menggantikan 'secara konsisten'.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T21",
+  "prioritas": "Sedang",
+  "terkait": "Bab 1 (1.2)",
+  "temuan": "Dua klaim khan2021 di Bab 1 tidak ditemukan di kedua makalah Khan dkk. (2021).",
+  "bukti": "'ketiadaan kakas yang sesuai untuk perencanaan tim GSD' dan 'ketiadaan sumber daya teknologi memengaruhi kinerja tim GSD' tidak ada di J. A. Khan dkk. (2021) maupun A. A. Khan dkk. (2021).",
+  "perubahan": "Atribusi khan2021 dihapus dari kedua kalimat Bab 1 (sumber lain dipertahankan) beserta penanda TODO-nya (2026-10-27).",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T22",
+  "prioritas": "Rendah",
+  "terkait": "Bab 3 (Tabel 3.3, Subbab 3.3.3)",
+  "temuan": "Lamersdorf dan Münch (2010) disebut 'model overhead GSD'.",
+  "bukti": "Makalahnya model alokasi tugas multikriteria yang memodelkan overhead distribusi sebagai kenaikan persentase biaya eksekusi (jaringan Bayes biaya transmisi, REQ 1.4).",
+  "perubahan": "Tidak diubah: sebutan itu masih sesuai isi makalah.",
+  "status": "Tidak perlu diubah"
+ },
+ {
+  "kode": "T23",
+  "prioritas": "Tinggi",
+  "terkait": "PS3; Bab 2 (2.3.3, Tabel 3C2S)",
+  "temuan": "Ringkasan PS3 J. A. Khan dkk. (2021) memuat fakta yang tidak ada di sumber.",
+  "bukti": "Sumber: SLR 23 artikel → 41 pendorong biaya (8 kritikal >50%, 16 moderat, 17 rendah; hlm. 22280–22281); survei menyasar 175 manajer proyek di lebih dari 20 negara (hlm. 22283). Naskah menulis 'sekitar 100 organisasi', '24 faktor rendah', daftar faktor kritikal yang berbeda, dan klaim driver SITE COCOMO II yang tidak ditemukan.",
+  "perubahan": "Paragraf Subbab 2.3.3 dan baris PS3 Tabel 3C2S ditulis ulang: SLR 23 artikel, 41 faktor (8/16/17), survei 175 manajer proyek di >20 negara, korelasi Spearman; klaim driver SITE dihapus.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T24",
+  "prioritas": "Tinggi",
+  "terkait": "PS3 → kerangka (Subbab 2.4, Gambar 2.1)",
+  "temuan": "Peran PS3 sebagai 'dasar pemilihan kandidat mekanisme' tidak tampak di kerangka teoretis.",
+  "bukti": "Delapan pendorong biaya kritikal (zona waktu; perbedaan bahasa dan budaya; infrastruktur komunikasi; dll., Tabel 7, hlm. 22280) sejalan dengan mekanisme komunikasi dan zona waktu, tetapi khan2021 tidak dikutip di Subbab 2.4 maupun Gambar 2.1.",
+  "perubahan": "khan2021 kini dikutip sebagai bukti empiris mekanisme komunikasi dan zona waktu di Subbab 2.4 dan Gambar 2.1; sel Synthesis PS3 disesuaikan.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T25",
+  "prioritas": "Sedang",
+  "terkait": "PS1; Bab 2 (2.3.1, Tabel 3C2S, 2.3.6)",
+  "temuan": "Kontribusi PS1 bersifat metodologis dan teks masih menggambarkan penelitian ini pada tingkat tiket.",
+  "bukti": "Unit analisis penelitian ini proyek OKR (Subbab 3.2.2); Ersoy dkk. (2024) belum ada teks lengkapnya sehingga klaim 'membuktikan … andal' tidak dapat diverifikasi.",
+  "perubahan": "PS1 diposisikan sebagai preseden metodologis Bab 3 ('menunjukkan', bukan 'membuktikan'); deskripsi penelitian ini di sel PS1 dan pola 1 memakai proyek OKR/PMP-Jira; aturan gate unit-analisis-bab2 ditambahkan.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T26",
+  "prioritas": "Sedang",
+  "terkait": "PS4, PS5 → kerangka",
+  "temuan": "PS4 dan PS5 mendukung mekanisme dan kontrol tetapi tidak dikaitkan.",
+  "bukti": "Usman dkk. (2018): narasumber mengaitkan overrun multi-situs dengan komunikasi dan koordinasi; ukuran PC dan kematangan tim memengaruhi akurasi (hlm. 34). Britto dkk. (2015): perbedaan zona waktu dipilih 59% responden sebagai pendorong biaya (hlm. 42).",
+  "perubahan": "usman2018 dikaitkan ke kontrol (ukuran tugas, efek tetap tim) dan mekanisme komunikasi/koordinasi; britto2015 ke mekanisme zona waktu, di teks Subbab 2.4 dan Gambar 2.1.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T27",
+  "prioritas": "Rendah",
+  "terkait": "Bab 2 (2.3.6)",
+  "temuan": "Sintesis 3C2S melebih-lebihkan dua hal.",
+  "bukti": "Tidak ada PS dari Amerika Utara (Ersoy: Turki; Usman: Swedia dengan tim India; Britto: survei multinegara); Usman dkk. (2018) menguji faktor multi-situs pada data historis meski hanya enam PC.",
+  "perubahan": "Pola 3: 'Eropa dan Amerika Utara' diganti lokasi nyata (Paycell, Turki; Ericsson, Swedia dengan tim India); pola 2 menyebut Usman dkk. (2018) sebagai pengecualian terbatas.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T28",
+  "prioritas": "Sedang",
+  "terkait": "Bab 1 (1.1)",
+  "temuan": "Daftar manfaat GSD diatribusikan ke Herbsleb dan Moitra (2001), padahal berasal dari Alqahtani dkk. (2024).",
+  "bukti": "Alqahtani dkk. (2024, hlm. 22345): 'round-the-clock development, attractive cost structures, reduced time to market, innovation, and shared best practices'. Herbsleb dan Moitra hanya menyebut tekanan biaya dan time-to-market (hlm. 16–17).",
+  "perubahan": "Sitasi diganti ke alqahtani2024.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T29",
+  "prioritas": "Sedang",
+  "terkait": "Bab 1, Bab 2 (2.1.2, 2.4)",
+  "temuan": "Herbsleb dan Moitra (2001) disebut memberi 'definisi yang paling banyak diacu'.",
+  "bukti": "Sumber: 'software development is increasingly a multisite, multicultural, globally distributed undertaking' (hlm. 17), gambaran tren, bukan definisi formal; klaim 'paling banyak diacu' tidak dapat diverifikasi.",
+  "perubahan": "Dirumuskan ulang sebagai gambaran tren (Bab 2 Subbab 2.1.2 dan 2.4).",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T30",
+  "prioritas": "Sedang",
+  "terkait": "Bab 2 (Tabel 2.2)",
+  "temuan": "Dimensi Tabel 2.2 tidak seluruhnya dari Herbsleb dan Moitra (2001).",
+  "bukti": "Kategori asli: strategic, cultural, inadequate communication, knowledge management, project and process management, technical (hlm. 17–18). Zona waktu hanya disebut sebagai potensi manfaat; 'trust' dan estimasi tidak disebut.",
+  "perubahan": "Catatan sumber Tabel 2.2 memisahkan kategori Herbsleb dan Moitra, faktor Alqahtani, dan penafsiran peneliti.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T31",
+  "prioritas": "Tinggi",
+  "terkait": "Bab 2 (2.1.1, Tabel 2.1)",
+  "temuan": "Jørgensen dan Shepperd (2007) tidak memakai lima kategori.",
+  "bukti": "304 makalah di 76 jurnal (hlm. 33); 13 kategori pendekatan estimasi (Tabel 2, hlm. 34): regression, analogy, expert judgment, work break-down, function points, CART, simulation, neural network, theory, Bayesian, combination of estimates, other, not relevant.",
+  "perubahan": "Teks dan Tabel 2.1 kini menyebut 304 makalah di 76 jurnal dan 13 kategori; lima kelompok dinyatakan sebagai pengelompokan peneliti.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T32",
+  "prioritas": "Sedang",
+  "terkait": "PS1; Bab 2 (2.3.1, 3C2S, 2.3.6)",
+  "temuan": "Ersoy dkk. (2024) disebut meneliti 'tim kolokasi'.",
+  "bukti": "Makalah tidak melaporkan lokasi tim; hanya 'a single organization and … a specific software system' (hlm. 533). Fakta lain (330 tugas, 26 pengembang, r = 0,82/0,76/0,75) terverifikasi (hlm. 530–532).",
+  "perubahan": "'Tim kolokasi' diganti 'satu organisasi dan satu sistem, lokasi tim tidak dilaporkan' (paragraf PS1, 3C2S, pola 1).",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T33",
+  "prioritas": "Tinggi",
+  "terkait": "PS2; Bab 2 (2.3.2, 3C2S, 2.4)",
+  "temuan": "'Empat celah' Kasastra dkk. (2024) tidak ada di makalah.",
+  "bukti": "Tiga dari empat celah tidak ditemukan (kalibrasi data historis, validasi konsensus pakar lintas negara, Asia Tenggara); yang ada hanya kebutuhan mempertimbangkan faktor komunikasi, koordinasi, budaya, dan temporal (hlm. 343). 'Asia' tidak muncul sama sekali.",
+  "perubahan": "Daftar empat celah dihapus dari Subbab 2.3.2, Tabel 3C2S, dan Subbab 2.4; diganti temuan terverifikasi (hlm. 340–344).",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T34",
+  "prioritas": "Sedang",
+  "terkait": "PS2; Bab 2 (2.3.2, 3C2S)",
+  "temuan": "Klaim lain tentang Kasastra dkk. (2024) bertentangan dengan sumber.",
+  "bukti": "'tanpa memasukkan faktor overhead GSD secara eksplisit' bertentangan dengan hlm. 342 (studi [29] menambahkan cost driver khusus GSD ke COCOMO-II); kritik 'basis data dan kriteria inklusi/eksklusi tidak dirinci' bertentangan dengan hlm. 341 (lima basis data, string pencarian, 3+3 kriteria, snowballing).",
+  "perubahan": "Kalimat yang bertentangan dihapus; kritik 3C2S diganti kritik yang sahih.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T35",
+  "prioritas": "Tinggi",
+  "terkait": "Bab 1 (akar masalah); Gambar 1.1",
+  "temuan": "Shameem dkk. (2018) tidak memuat klaim tentang kakas perencanaan.",
+  "bukti": "Kata 'tool', 'planning', 'competence' tidak ada. Yang ada: kategori manajemen paling penting (bobot 0,533, Tabel 10) dan kurangnya komitmen manajemen di peringkat pertama (Tabel 12); improper task allocation (CH10); lack of technological resources (CH14); inexperienced developers (CH9).",
+  "perubahan": "Bab 1 dan Gambar 1.1: kategori manajemen terpenting, komitmen manajemen peringkat pertama; alokasi tugas dan sumber daya teknologi; pengembang kurang berpengalaman.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T36",
+  "prioritas": "Sedang",
+  "terkait": "Bab 1; Gambar 1.1",
+  "temuan": "Javed dkk. (2023) tidak melaporkan kurangnya pelatihan sebagai masalah.",
+  "bukti": "Isu: perbedaan budaya dan bahasa, kurangnya kemampuan bahasa bisnis (Tabel 5, hlm. 99507); pelatihan budaya dan bahasa Inggris adalah strategi mitigasi (hlm. 99504, 99509).",
+  "perubahan": "javed2023 dihapus dari klaim pelatihan; isu bahasa/budaya dan pelatihan sebagai mitigasi.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T37",
+  "prioritas": "Tinggi",
+  "terkait": "Bab 1 (Teknologi); Gambar 1.1",
+  "temuan": "Klaim Matthiesen dkk. (2023) terbalik.",
+  "bukti": "Sumber: 'Collaborative tools and system structures maintain existing biases and hierarchies' (§4.3.3) dan 'There is no technical fix that can solve group dynamic issues in global work' (hlm. 3 dari 27).",
+  "perubahan": "Kalimat dibalik sesuai sumber: kakas dan struktur sistem dapat melanggengkan bias; tidak ada perbaikan teknis.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T38",
+  "prioritas": "Info",
+  "terkait": "Bab 1 (1.2); Gambar 1.1",
+  "temuan": "Ali dan Lai (2021) terverifikasi.",
+  "bukti": "'The existing techniques of effort estimation do not consider cultural, lingual, temporal, social and geographical aspects' (hlm. 106).",
+  "perubahan": "Tidak perlu diubah.",
+  "status": "Tidak perlu diubah"
+ },
+ {
+  "kode": "T39",
+  "prioritas": "Sedang",
+  "terkait": "Bab 2 (2.1.2)",
+  "temuan": "Ågren dkk. (2022) dan Calefato dkk. (2021) disebut membuktikan tantangan GSD 'pascapandemi'.",
+  "bukti": "Ågren: praktisi agile yang dipaksa bekerja jarak jauh, satu tahun SELAMA pandemi, bukan GSD (hlm. 1–2, 26, 28). Calefato: editorial dua halaman; hanya 'distances are still causing severe breakdowns in cooperation' (hlm. 1).",
+  "perubahan": "'Pascapandemi' → masa pandemi; tiga hambatan dikreditkan ke Ågren sebagai bukti kerja jarak jauh; Calefato hanya untuk gangguan kerja sama akibat jarak.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T40",
+  "prioritas": "Tinggi",
+  "terkait": "Bab 2 (2.1.3)",
+  "temuan": "Saleem (2019) dikreditkan dengan temuan yang tidak ada.",
+  "bukti": "Makalah ICGSE 4 halaman berupa rencana riset: 'This research will identify critical success factors…' (hlm. 70); tidak ada data atau peringkat CSF.",
+  "perubahan": "Ditulis ulang sebagai rencana riset; inferensi dinyatakan sebagai penafsiran peneliti.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T41",
+  "prioritas": "Sedang",
+  "terkait": "Bab 2 (Tabel 2.1)",
+  "temuan": "Contoh metode Tabel 2.1 hanya sebagian dari Carbonera dkk. (2020).",
+  "bukti": "Carbonera mengklasifikasikan 120 studi per cost driver (multiple 71,67%, COCOMO 11,66%; Tabel 4 dan 7); contoh hibrida (COCOMO II + ANN) berasal dari Kasastra dkk. (2024); kolom keunggulan/keterbatasan tidak bersumber.",
+  "perubahan": "Contoh hibrida dari kasastra2024; amplified COCOMO II dipindah ke baris algoritmik; kolom keunggulan/keterbatasan dinyatakan sintesis peneliti.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T42",
+  "prioritas": "Sedang",
+  "terkait": "Bab 2 (2.1.4)",
+  "temuan": "Klaim Arnuphaptrairong (2021) dilebih-lebihkan.",
+  "bukti": "Delphi dengan tiga estimasi algoritmik lebih akurat secara signifikan daripada estimasi individual (p = 0,007/0,003; hlm. 14) tetapi tidak dibanding kombinasi statistik (p = 0,48/0,22; hlm. 13); tanpa kelompok kontrol.",
+  "perubahan": "Ditulis ulang dengan hasil uji yang sebenarnya dan keterbatasan desain.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T43",
+  "prioritas": "Sedang",
+  "terkait": "Bab 1 (1.2)",
+  "temuan": "Kamal dkk. (2020) tidak menyebut keberlanjutan tim.",
+  "bukti": "Dukungan manajemen puncak berkelanjutan adalah faktor keberhasilan ARCM peringkat 5 dari 21 (Tabel 13, hlm. 44723), kategori administrasi proyek berbobot tertinggi (0,426).",
+  "perubahan": "Ditulis ulang: faktor keberhasilan peringkat 5 dari 21; butir Gambar 1.1 disesuaikan.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T44",
+  "prioritas": "Rendah",
+  "terkait": "Bab 3 (3.1)",
+  "temuan": "Studi kasus disebut eksploratori, padahal menguji proposisi.",
+  "bukti": "Runeson dan Höst (2009): studi yang menguji hipotesis tergolong eksplanatori/positivis (hlm. 135); kombinasi eksploratori–eksplanatori dicontohkan (hlm. 147).",
+  "perubahan": "Studi kasus eksploratori–eksplanatori (Bab 3); alasan proposisi di Subbab 2.4 disesuaikan.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T45",
+  "prioritas": "Rendah",
+  "terkait": "Bab 3 (3.3.7, 3.5)",
+  "temuan": "belotti2015 dikutip untuk rasio odds dan LPM.",
+  "bukti": "Belotti mendukung probit/logit bagian 1, OLS pada ln(y) bagian 2, dan margins (hlm. 6, 12); rasio odds dan LPM pembanding adalah pilihan peneliti.",
+  "perubahan": "Sitasi belotti2015 dibatasi pada bagian yang didukung; nol sejati dijelaskan.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T46",
+  "prioritas": "Sedang",
+  "terkait": "Bab 3 (3.3.7)",
+  "temuan": "Inferensi logit memakai uji z dengan 17 klaster.",
+  "bukti": "Cameron dan Miller (2015): 'few' = kurang dari 20–50 klaster, lebih banyak jika tidak seimbang (hlm. 342); minimal T(G−1) (hlm. 340); wild bootstrap tidak mungkin untuk model nonlinear (hlm. 356) sehingga p bootstrap LPM menjadi pemeriksaan P1.",
+  "perubahan": "T(G−1) dikutip ke cameron2015; p wild bootstrap LPM dinyatakan sebagai pemeriksaan klaster sedikit bagi P1.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T47",
+  "prioritas": "Rendah",
+  "terkait": "Bab 3 (3.5)",
+  "temuan": "Uji permutasi diatribusikan ke Cameron dan Miller (2015).",
+  "bukti": "Makalah mendukung wild bootstrap (hlm. 341–345), bukan uji permutasi.",
+  "perubahan": "Uji permutasi tidak lagi diatribusikan.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T48",
+  "prioritas": "Rendah",
+  "terkait": "Bab 3 (3.3.7, 3.5)",
+  "temuan": "Bobot Webb disebut 'dirancang untuk klaster sedikit'.",
+  "bukti": "Cameron dkk. (2008) memakai bobot dua titik; enam titik 'preferred … if G < 10' (Cameron dan Miller 2015, hlm. 345); B = 999 (hlm. 343).",
+  "perubahan": "Dirumuskan ulang: bobot enam titik sebagai kehati-hatian; B = 999 dari cameron2015.",
+  "status": "Diperbaiki"
+ },
+ {
+  "kode": "T49",
+  "prioritas": "Rendah",
+  "terkait": "Bab 3 (3.3.7); notebook 06",
+  "temuan": "Interval efek gabungan dari bootstrap klaster dengan 17 tim.",
+  "bukti": "Bootstrap klaster biasa tidak memperbaiki inferensi dengan klaster sedikit (Cameron dkk. 2008, hlm. 423). Catatan analisis: notebook 06 tidak memberi ID baru pada tim yang terambil dua kali meski ada efek tetap tim (Cameron dan Miller 2015, hlm. 331).",
+  "perubahan": "Interval dinyatakan aproksimatif di Bab 3. Penanganan ID tim pada bootstrap notebook 06 belum diubah (keputusan analisis).",
+  "status": "Terbuka"
+ },
+ {
+  "kode": "T50",
+  "prioritas": "Tinggi",
+  "temuan": "Temuan lintas situs usman2018 dinyatakan sebagai efek yang mapan (bab2 2.3.4, l.44, P2; bab3 l.16).",
+  "bukti": "Enam PC lintas situs vs 44 PC satu lokasi; Mann-Whitney tidak signifikan (hlm. 32); tidak masuk regresi karena tercampur ukuran (hlm. 28); 'a too small number to perform a generalizable quantitative analysis' (hlm. 34).",
+  "perubahan": "Dirumuskan sebagai pola deskriptif yang tidak signifikan dan tercampur ukuran; P2 dinyatakan sugestif dan lebih tentatif daripada P1.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 2 (2.3.4, 2.4 P2); Bab 3 (3.1)"
+ },
+ {
+  "kode": "T51",
+  "prioritas": "Sedang",
+  "temuan": "usman2016 disebut menyatakan distribusi tim sebagai pendorong biaya 'dalam perencanaan kapasitas triwulanan'.",
+  "bukti": "Abstrak dan Bagian IV: pengalaman dan keterampilan tim pendorong biaya utama; praktisi terdistribusi menyebut pendorong tambahan terkait jarak geografis; estimasi terutama pada perencanaan iterasi (82%/89%) dan rilis; estimasi terlalu rendah dominan.",
+  "perubahan": "Kalimat ditulis ulang sesuai isi makalah; 'perencanaan kapasitas triwulanan' dihapus.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 2 (2.1)"
+ },
+ {
+  "kode": "T52",
+  "prioritas": "Rendah",
+  "temuan": "Angka 54,90% britto2015 disebut sebagai 'kasus'.",
+  "bukti": "Survei; 54,90% adalah total jawaban responden yang melaporkan estimasi terlalu rendah (Tabel V).",
+  "perubahan": "Diubah menjadi '54,90% jawaban responden'.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 2 (2.1)"
+ },
+ {
+  "kode": "T53",
+  "prioritas": "Sedang",
+  "temuan": "nguyenduc2015 dipakai sebagai pembenaran ukuran dispersi dikotomis.",
+  "bukti": "Ukuran dikotomis merangkum beberapa dimensi dispersi sekaligus; ini keterbatasan, bukan pembenaran.",
+  "perubahan": "Dirumuskan sebagai keterbatasan yang diterima (Bab 2 2.1.5, 2.4; Bab 3 validitas konstruk).",
+  "status": "Diperbaiki",
+  "terkait": "Bab 2 (2.1.5, 2.4); Bab 3 (3.7)"
+ },
+ {
+  "kode": "T54",
+  "prioritas": "Sedang",
+  "temuan": "'Lima dimensi' bermakna empat hal berbeda di Bab 1–3; Tabel 3.12 memuat baris Manajemen SDM.",
+  "bukti": "Kerangka alqahtani2024 hanya untuk diagnosis Bab 1; Subbab 2.4 merumuskan lima mekanisme kandidat.",
+  "perubahan": "Di luar diagnosis dipakai 'mekanisme kandidat'; Tabel 3.12 dibangun ulang (mekanisme → K-kode → pemeriksaan kuantitatif); baris SDM dihapus; kolom Tabel 3.15 'Mekanisme / fokus'.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 2 (2.1.3); Bab 3 (3.3, 3.5, 3.6)"
+ },
+ {
+  "kode": "T55",
+  "prioritas": "Sedang",
+  "temuan": "Bab 3 tidak sejalan dengan notebook 02–07 (QP pada I2/I7, duplikat I3, interval persentil, AME interaksi, cakupan uji ketahanan, model kombinasi situs, aturan pencocokan, perangkat, tim kecil, S5, uji spesifisitas).",
+  "bukti": "Sel markdown notebook 02, 03, 06 (§7), 07 (§5, §6).",
+  "perubahan": "Prosa metode Bab 3 diselaraskan; angka tidak berubah.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 3 (3.3–3.5); notebook 02–07"
+ },
+ {
+  "kode": "T56",
+  "prioritas": "Rendah",
+  "temuan": "Konteks kasus disebut 'Asia Tenggara' padahal mencakup Shenzhen, Tiongkok.",
+  "bukti": "Situs XYZ: Indonesia, Singapura, Shenzhen.",
+  "perubahan": "Diubah menjadi 'Asia' (Bab 1 manfaat; Bab 2 3C2S PS4 dan sintesis).",
+  "status": "Diperbaiki",
+  "terkait": "Bab 1 (1.5); Bab 2 (2.3)"
+ },
+ {
+  "kode": "T57",
+  "prioritas": "Sedang",
+  "temuan": "Bab 1 mengkritik story points/Planning Poker, padahal XYZ mengestimasi dalam orang-hari dengan penilaian pakar.",
+  "bukti": "jorgensen2004: estimasi pakar rentan optimisme; usman2018: estimasi terlalu rendah dominan.",
+  "perubahan": "Kritik diarahkan ke estimasi berbasis penilaian pakar; laju rilis dipindah ke kolom Dampak Tabel 1.1.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 1 (1.1, Tabel 1.1)"
+ },
+ {
+  "kode": "T58",
+  "prioritas": "Tinggi",
+  "temuan": "Angka overrun 6% (Bab 1, Tabel 1.1, Bab 3 Tahap 1, Gambar 1.1) berasal dari potret tenaga kerja satu tim pada triwulan kedua 2025 dan mencampur pekerjaan OKR dengan non-OKR.",
+  "bukti": "Lampiran lama: baris OKR 1.259,5 dianggarkan vs 1.011,36 terpakai (di bawah anggaran); overrun berasal dari BUF/Maintain. Penulis mengonfirmasi itu satu tim (2026-10-27).",
+  "perubahan": "Diganti data PMP sampel utama (notebook 05 bagian 10): 43,8% proyek OKR melampaui estimasi awal, median 66,7% dari estimasi, agregat hanya +2,2%. Lampiran diganti tabel per triwulan. Aturan gerbang overrun-6-persen.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 1 (1.1, Tabel 1.1, 1.2); Bab 3 (Tahap 1); Gambar 1.1, 3.1; Lampiran 2"
+ },
+ {
+  "kode": "T59",
+  "prioritas": "Sedang",
+  "temuan": "Naskah menyebut QP di banyak tempat, padahal data bersih tidak memuat QP.",
+  "bukti": "Keputusan penulis (2026-10-27).",
+  "perubahan": "Seluruh penyebutan QP dihapus; I2/I7 dinyatakan diperiksa pada ekspor sebelum pembersihan. Aturan gerbang tanpa-qp.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 3 (3.2.2, 3.3, 3.4, 3.7)"
+ },
+ {
+  "kode": "T60",
+  "prioritas": "Tinggi",
+  "temuan": "Bab 3 menyatakan kriteria keputusan 'ditetapkan sebelum data diolah', padahal beberapa pilihan didasarkan pada data.",
+  "bukti": "S5 ditambahkan setelah notebook 05; ukuran uji spesifisitas dan aturan gabungan ditetapkan setelah hasil awal.",
+  "perubahan": "Dirumuskan jujur: dirancang sebelum model diestimasi, setelah eksplorasi deskriptif; pilihan pascaanalisis ditandai pada tabel.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 3 (3.5, 3.7)"
+ },
+ {
+  "kode": "T61",
+  "prioritas": "Tinggi",
+  "temuan": "Tidak ada aturan bila uji berbasis klaster dan uji permutasi tidak sejalan.",
+  "bukti": "Notebook 07: p klaster 0,061, wild bootstrap 0,112, permutasi 0,007 (indikator lintas situs, P1). cameron2015 hlm. 341–345.",
+  "perubahan": "Aturan gabungan (didukung/indikasi/tidak didukung) dari uji berbasis klaster; permutasi pelengkap; diterapkan di notebook 07 bagian 8 (LOTO bagian 2 ditambahkan). Rujukan ditambahkan: mackinnon2023 (hlm. 282, 289, 291), ernst2004 (hlm. 677, 683), wasserstein2016 (hlm. 131–132). abadie2023 menunggu unduhan (TODO revisi).",
+  "status": "Sebagian",
+  "terkait": "Bab 3 (Tabel kriteria keputusan, 3.7); notebook 07"
+ },
+ {
+  "kode": "T62",
+  "prioritas": "Sedang",
+  "temuan": "PS1 (Ersoy) tidak memenuhi kriteria inklusi 4 dan PS2 (Kasastra) kriteria inklusi 1, tetapi disajikan sebagai hasil SLR biasa.",
+  "bukti": "Ersoy: tidak ada konteks terdistribusi; Kasastra: SLR (studi sekunder).",
+  "perubahan": "Opsi B: keduanya dinyatakan sebagai pengecualian dan tidak dipakai sebagai bukti proposisi; Subbab baru 'Studi Terkait Utama di Luar SLR' (herbsleb2001, usman2016, kula2022).",
+  "status": "Diperbaiki",
+  "terkait": "Bab 2 (2.2.3, 2.3, 2.4)"
+ },
+ {
+  "kode": "T63",
+  "prioritas": "Rendah",
+  "temuan": "kula2022 disebut 'studi kasus 185 tim'.",
+  "bukti": "185 tim pada data repositori (hlm. 3574, 3578); ING TECH 295 tim di Eropa, Asia, Amerika Utara (hlm. 3575); survei 635 pakar.",
+  "perubahan": "Diperbaiki; temuan persepsi vs data repositori (jarak global tidak termasuk variabel terpenting, hlm. 3589) dipakai sebagai alasan P1/P2 tentatif.",
+  "status": "Diperbaiki",
+  "terkait": "Bab 2 (2.1.5, 2.3, 2.4)"
+ },
+ {
+  "kode": "T64",
+  "prioritas": "Rendah",
+  "terkait": "K7; Bab 3 (Tabel panduan wawancara, kolom Sumber)",
+  "temuan": "Kolom Sumber K7 menautkan Herbsleb dan Moitra (2001) ke Subbab 2.1.5, padahal rujukan itu hanya dikutip di Subbab 2.1.4 (bab2.tex baris 52) dan Bab 1.",
+  "bukti": "Klaim yang dipakai: definisi GSD dan 'jarak tidak harus global untuk berarti' (Subbab 2.1.4); sumber hlm. 17.",
+  "perubahan": "Belum diubah (di luar cakupan pemeriksaan telusur). Usul: tulis 'Subbab 2.1.4' untuk herbslebmoitra2001 pada kolom Sumber K7, atau kutip rujukan itu di Subbab 2.1.5.",
+  "status": "Terbuka"
+ },
+ {
+  "kode": "T65",
+  "prioritas": "Rendah",
+  "terkait": "K12; Bab 3 (Tabel panduan wawancara, kolom Sumber)",
+  "temuan": "Kolom Sumber K12 menempatkan Jørgensen (2004) di bawah Subbab 2.3.5, padahal jorgensen2004 tidak dikutip di Subbab 2.3.5; dasarnya ada di Subbab 2.1.1 dan 2.4.",
+  "bukti": "Umpan balik berorientasi relasi tugas (hlm. 54) dikutip di bab2.tex baris 24 (Subbab 2.1.1) dan baris 404 (Subbab 2.4).",
+  "perubahan": "Belum diubah. Usul: tulis '\\textcite{jorgensen2004} (Subbab 2.1.1)' terpisah dari '\\textcite{jorgensen2023} (Subbab 2.3.5)'.",
+  "status": "Terbuka"
+ },
+ {
+  "kode": "T66",
+  "prioritas": "Sedang",
+  "terkait": "K7; Bab 2 (2.1.5)",
+  "temuan": "Kedua rujukan K7 tidak mendukung bagian 'hambatan bahasa' dan 'perubahan PRD yang tidak diberitahukan' melalui klaim yang ada di naskah: klaim Herbsleb dkk. (2001) di Subbab 2.1.5 menyangkut keterlambatan dan jumlah orang, klaim Herbsleb dan Moitra (2001) menyangkut definisi GSD dan jarak.",
+  "bukti": "Herbsleb dkk. (2001) hanya menyebut hambatan bahasa di pendahuluan dengan mengutip studi lain (hlm. 81) dan menyatakan berita perubahan kebutuhan menyebar secara informal (hlm. 82). Herbsleb dan Moitra (2001, hlm. 18): 'The need to control product changes and to ensure that all concerned hear about them is much greater in GSD.' Tidak ada sumber yang membahas hambatan bahasa sebagai temuan.",
+  "perubahan": "Belum diubah; kedua baris tetap 'Mendukung langsung' untuk klaimnya dengan keterkaitan 'Sedang'. Usul (penulis): tambahkan kalimat perubahan kebutuhan/produk ke Subbab 2.1.5, atau biarkan K7 bertumpu pada N1-06, N1-08, N1-10.",
+  "status": "Terbuka"
+ },
+ {
+  "kode": "T67",
+  "prioritas": "Rendah",
+  "terkait": "K9; Bab 2 (2.1.5)",
+  "temuan": "Bagian kedua K9 (perbedaan pustaka yang lazim di tiap negara) tidak punya dasar literatur; Zahedi dkk. (2016) hanya mendukung bagian pengetahuan tasit/tribal knowledge.",
+  "bukti": "Zahedi dkk. (2016) hlm. 1004–1005, 1013 membahas biaya berbagi pengetahuan dan pengetahuan tasit; tidak ada pembahasan pustaka atau teknologi per negara.",
+  "perubahan": "Tidak perlu diubah: bagian itu sudah ditautkan ke N1-12 pada kolom Sumber.",
+  "status": "Tidak perlu diubah"
+ }
 ]
