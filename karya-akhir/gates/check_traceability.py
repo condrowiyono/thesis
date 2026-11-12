@@ -4,7 +4,7 @@
 Checks, across the whole document (chapters, appendix, generated-figure specs):
 1. every cited key exists in config/references.bib (error);
 2. every cited key has a full text in references/md/ (warn otherwise: its claim cannot be checked);
-3. every reference in the Referensi column of Tabel 3.15 has a row in the traceability workbook
+3. every reference in the Referensi column of Tabel panduan wawancara (tab:panduanKonfirmasi) has a row in the traceability workbook
    (notes/traceability/...xlsx, built by traceability/build_workbook.py) whose verdict is not "Tidak ditemukan"
    (error) or "Belum dapat diperiksa" (warn).
 
@@ -89,10 +89,10 @@ def main():
         FIND.append(("warn", "teks-lengkap", cited[key][0],
                      f"\"{key}\" ({len(cited[key])}x dikutip) belum punya teks lengkap di references/md/; klaimnya belum dapat diverifikasi"))
 
-    # Tabel 3.15 references vs the workbook
+    # Tabel panduan wawancara (tab:panduanKonfirmasi) references vs the workbook
     bab3 = (KA / "src/01-body/bab3.tex").read_text()
     pairs = set()
-    for m in re.finditer(r"^\s*(K\d+) & .*? & .*? & (.*?) \\\\ \\hline", bab3, re.M):
+    for m in re.finditer(r"^\s*(K\d+) & .*? & .*? & (.*?) \\\\(?: \\hline)?\s*$", bab3, re.M):   # last row has no \hline
         for g in re.findall(r"\\textcite\{([^}]*)\}", m.group(2)):
             for k in g.split(","):
                 pairs.add((m.group(1), k.strip()))
@@ -108,7 +108,7 @@ def main():
         FIND.append(("error", "workbook", str(WORKBOOK.relative_to(ROOT)), "workbook telusur belum dibangun"))
     for k, key in sorted(pairs):
         v = rows.get((k, key))
-        where = "karya-akhir/src/01-body/bab3.tex (Tabel 3.15)"
+        where = "karya-akhir/src/01-body/bab3.tex (Tabel panduan wawancara (tab:panduanKonfirmasi))"
         if v is None:
             FIND.append(("error", "tabel-3.15", where, f"{k} merujuk \"{key}\" tetapi belum ada baris di workbook telusur"))
         elif v[0] == "Tidak ditemukan":

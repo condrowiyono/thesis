@@ -52,6 +52,18 @@ terms:
     use: 'cluster-robust standard error (miring, lewat \f{})'
     why: 'Penulis (2026-10-28): padanan Indonesia untuk clustered/cluster-robust belum mapan ("terkelompok" dan "dikelompokkan" sama-sama dipakai), jadi istilah Inggris dipakai seperti wild cluster bootstrap.'
     severity: error
+  - id: peran-tech-lead
+    find: '\\f\{lead\} (pengembang|QA)|\\f\{tech lead\}|\\f\{lead\}(?! QA)|[Ll]ead [Pp]engembang|Engineering Lead'
+    in: [thesis, settings, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: '\f{Tech Lead} (pemimpin tim pengembang: estimasi kasar dan penjadwalan tugas); \f{QA Lead} untuk lead penguji'
+    why: 'Penulis (2026-11-03): "tech lead" dan "lead pengembang" rancu; satu istilah per peran. Dokumentasi proses menyebut Dev lead dan Tech Lead untuk peran yang sama.'
+    severity: error
+  - id: peran-manajer
+    find: '[Mm]anajer (proyek|produk)'
+    in: [thesis, settings, bab1, bab3, bab4, bab5, diagrams]
+    use: '\f{Project Manager} / \f{Product Manager} (peran di XYZ, sama dengan Tabel narasumber)'
+    why: 'Penulis (2026-11-03): satu istilah per peran; Bab 2 boleh memakai "manajer proyek" untuk responden studi lain.'
+    severity: error
   - id: triwulan
     find: '\bkuartal\b'
     in: all
@@ -111,7 +123,7 @@ terms:
     why: 'Penulis (2026-10-27): seluruh penyebutan QP dihapus dari naskah; data bersih tidak memuat QP sama sekali.'
     severity: error
   - id: overrun-6-persen
-    find: '6\\?%|6 persen'
+    find: '(?<![\d,.])6\\?%|(?<![\d,.])6 persen'
     in: [thesis, bab1, bab3, diagrams]
     use: 'angka dari data PMP proyek OKR (Lampiran laporan effort, notebook 05 bagian 10)'
     why: 'Angka 6% berasal dari potret satu tim pada triwulan kedua 2025 (N1-19) dan tidak berlaku untuk proyek OKR; penulis (2026-10-27) memutuskan memakai data baru.'
@@ -171,9 +183,10 @@ alignment:
   rq_tujuan_concepts:            # a concept named in RQ i must also be named in Tujuan i (and vice versa)
     - 'komposisi tim lintas situs'
     - 'keselarasan'
+    - 'konsistensi'
     - 'bias estimasi'
     - 'umpan balik'
-    - 'ukuran selisih estimasi--realisasi'
+    - 'ukuran selisih estimasi'   # without the dash: the gate's plain() turns -- into an en dash
     - 'effort estimation'
     - 'perencanaan kapasitas'
   association_word: keterkaitan  # title, RQ and tujuan describe the relationship with this word

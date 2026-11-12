@@ -133,6 +133,8 @@ committed.
   Since 2026-11-03: "keselarasan estimasi–realisasi" (alignment) and "bias estimasi" (estimation bias)
   name the two outcomes; *effort* tambahan is the under-estimation side of bias estimasi; the title names
   alignment and bias, not *effort* tambahan; "kemunculan dan besaran" and two-part jargon are retired.
+  Roles at XYZ (2026-11-03), one term each, italic English titles: *Tech Lead* (= "Dev lead" in the process
+  documentation; never "lead pengembang"), *QA Lead*, *Project Manager*, *Product Manager*, *Senior Engineer*.
 - **Bab 2 is literature only** (author, 2026-10-28): theory, SLR, previous studies, synthesis and a literature-only
   Kerangka Teoretis (constructs, propositions P1/P2, candidate mechanisms). Case and method material (PMP/Jira, OKR,
   XYZ, assignee, interview codes, model and tests, references to Bab 3–5) belongs in Bab 3 onward; the consistency

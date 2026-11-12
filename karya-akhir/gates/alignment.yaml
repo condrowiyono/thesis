@@ -1,0 +1,744 @@
+# Gate 3 keselarasan: the map of Bab 1 problems, research questions, Bab 2 theory and Bab 3 method elements.
+# Read by gates/check_alignment.py (docs: gates/README.md, section "Gate 3"). Built 2026-11-03 from the NEW Bab 1-3
+# (rewritten from zero after notes/fresh/blueprint.md). Every link below is one the chapter text makes; the `why`
+# of each item cites the chapter lines (babN:line) that make it. Do not add a link the text does not make: the
+# gate exists to show where the text does NOT make it.
+#
+# Item fields
+#   where:  LaTeX label or [labels]; the item's text is that label's scope (a sec:/bab: label covers its unit up to
+#           the next unit of the same or higher level; a tab:/fig: label covers its float or longtable).
+#   para:   optional regex or [regexes]; narrows the scope to the paragraphs (blank-line blocks) or table rows
+#           (lines with ' & ') that match, so several items can live in one subsection.
+#   anchor: regex that must match in the (narrowed) scope, on de-macro'd text (\f{x} -> x, -- -> en dash).
+#   fig:    optional {file: <diagrams/*.yaml stem>, anchor: regex}: the item must also appear in that figure spec.
+#   keys:   bib keys; for T/C they must be cited in the item's scope. Evidence of use elsewhere.
+#   terms:  regexes (case-insensitive); evidence of use elsewhere. Keep them specific to the concept.
+#   links:  pp (-> PP), resolved_by (M -> T/C), addresses (E/K -> M), uses (E/K/P -> T/C, P: derived_from),
+#           tests (E -> P), probes (K -> E).
+#   no_theory_ok / context_ok / mixed_only: deliberate exceptions, shown in the report.
+#
+# "Used in Bab 3" is checked on the text, not on this file: a T/C counts as used only when some Bab 3 element that
+# declares it cites one of its keys, uses one of its terms or \ref's its label. A declared link without that evidence
+# is a warning; a T/C with no evidence anywhere in Bab 3 is an error (orphan theory).
+
+pp_label: sec:pertanyaanPenelitian
+tujuan_label: sec:tujuanPenelitian
+
+# Bab 2 units that hold no theory of their own (overview sections; SLR procedure subsections are covered by T13).
+bab2_structural_labels: [sec:teoriTerkait, sec:penelitianSebelumnya]
+# Bab 2 citations that belong to the SLR procedure, not to a theory (QGS papers, excluded papers, kappa).
+bab2_background_keys: [cohen1960, iqbal2022, ghatak2025, ersoy2024, kula2023]
+# Bab 3 units that are administrative, not method elements answering a PP.
+bab3_structural_labels: [sec:metodologiAnalisis, sec:dataset, sec:etikaPenelitian, sec:jadwalPenelitian]
+# A Bab 3 text that refers to the mechanisms only as a family ("mekanisme kandidat pada kerangka teoretis") is
+# weaker evidence than naming one: it counts as use, is marked (kolektif) in the report and listed as info.
+group_terms:
+  mekanisme: ['mekanisme kandidat']
+# Pure method / statistics references that Bab 3 may cite without Bab 2 introducing them.
+method_keys: [runeson2009, creswell2018, kerby2014, wasserstein2016, hsieh2005]
+# The nine studies included by the SLR (Bab 2 Tabel Ringkasan Studi): each must be cited in Bab 2 and belong to a T.
+slr_included: [tawosi2022, pasuksmit2022, ahmed2026, jorgensen2022mmre, jorgensen2023, jorgensen2025,
+               jorgensen2021, sami2025, alghamdi2025]
+
+# ============================================================================================================
+masalah:                     # Bab 1: rumusan masalah, Tabel 1.1 perumusan masalah, Gambar 1.1 core and branches
+  M0:
+    title: "Masalah inti: estimasi OKR tidak akurat pada tingkat proyek dan tidak terlihat karena tidak pernah dibandingkan dengan realisasi"
+    where: tab:perumusanMasalah
+    para: '^\s*Masalah &'
+    anchor: 'tidak akurat pada tingkat proyek'
+    fig: {file: analisis-akar-masalah, anchor: 'tidak akurat pada tingkat proyek'}
+    terms: ['akura', 'meleset', 'dibandingkan dengan realisasi']
+    pp: [PP1, PP2]
+    resolved_by: [T1, T3, T6, T7, T8]
+    why: >-
+      bab1:84,98 state it. bab1:40-46: the numbers "belum menjelaskan sifat estimasinya" -> the three properties of
+      tawosi2022 (T6-T8). bab1:112-113: expert judgment is not the problem, lack of calibration is (T1, T3).
+      bab1:146-148: intervention point is feedback; PP1 provides it for komposisi, PP2 turns it into feedback.
+  M1:
+    title: "Kenyataan/gejala: realisasi di atas estimasi pada 43,8% dan di bawah pada 51,9% proyek; agregat +2,2% menutupinya"
+    where: tab:perumusanMasalah
+    para: '^\s*Kenyataan &'
+    anchor: '43,8'
+    fig: {file: analisis-akar-masalah, anchor: '43,8'}
+    terms: ['di atas estimasi|melampaui estimasi', 'di bawah estimasi', 'median rasio']
+    pp: [PP1]
+    resolved_by: [T6, T8]
+    why: >-
+      bab1:97 (table), bab1:32-36. bab1:44-46 names the direction of error "bias estimasi" (T8) and the correlation
+      side "keselarasan" (T6). bab1:167 (lead-in to PP): "meleset pada tingkat proyek" -> PP1.
+  M2:
+    title: "Dampak: laju rilis 50%, carry-over, perencanaan kapasitas sering meleset, penundaan rilis, moral tim"
+    where: tab:perumusanMasalah
+    para: '^\s*Dampak &'
+    anchor: 'carry-over'
+    terms: ['perencanaan kapasitas']
+    pp: [PP2]
+    resolved_by: [T1]
+    why: >-
+      bab1:99. bab1:12-13 (estimation is the basis of planning; low estimates overrun) matches bab2:18 (T1: estimates
+      are the basis of capacity planning, misses propagate). PP2 and Tujuan 2 target "perencanaan kapasitas tim"
+      (bab1:172,183). bab1:14 cites flyvbjerg2022 for this, a key Bab 2 does not present.
+  M3:
+    title: "Cabang proses estimasi OKR: penilaian pakar dalam orang-hari, dikunci sebelum alokasi tugas, memuat penyangga, jenis estimasi tidak dinyatakan"
+    where: sec:rumusanMasalah
+    para: 'Proses estimasi OKR\.'
+    anchor: 'jenis estimasinya'
+    fig: {file: analisis-akar-masalah, anchor: 'Proses estimasi OKR'}
+    terms: ['jenis estimasi', 'penyangga', 'dikunci']
+    pp: [PP2]
+    resolved_by: [T1, T5]
+    why: >-
+      bab1:107-113. bab1:109 cites jorgensen2023 for "jenis itulah yang menentukan ukuran selisih" (T5);
+      bab1:112 cites jorgensen2004 for expert judgment (T1). PP2 asks for the measure that fits the estimate type
+      (bab1:172).
+  M4:
+    title: "Akar masalah: tidak ada umpan balik estimasi-realisasi per proyek"
+    where: sec:rumusanMasalah
+    para: 'Tidak ada umpan balik estimasi–realisasi\.'
+    anchor: 'akar masalah'
+    fig: {file: analisis-akar-masalah, anchor: 'Tidak ada umpan balik'}
+    terms: ['umpan balik']
+    pp: [PP1, PP2]
+    resolved_by: [T3, T18, T5]
+    why: >-
+      bab1:115-121. bab1:119 cites jorgensen2004 (T3: feedback); bab1:120 cites jorgensen2023, jorgensen2022mmre
+      (T18 measurement; T5 estimate type). bab1:146-148: PP1 provides the feedback for komposisi, PP2 turns it into
+      feedback for capacity planning.
+  M5:
+    title: "Cabang komposisi tim lintas situs: berbeda antarproyek, terbentuk sesudah estimasi dikunci; ukuran proyek ikut diperiksa"
+    where: sec:rumusanMasalah
+    para: 'Komposisi tim lintas situs\.'
+    anchor: 'sesudah estimasi OKR dikunci'
+    fig: {file: analisis-akar-masalah, anchor: 'Komposisi tim lintas situs'}
+    terms: ['lintas situs', 'ukuran (proyek|pekerjaan|estimasi)']
+    pp: [PP1]
+    resolved_by: [T9, T10, T11, T12, T20, C4]
+    why: >-
+      bab1:123-130. bab1:124 GSD factors (T9); bab1:129 herbsleb2001 "lebih banyak orang" (T11, C4) and usman2018 (T12); bab1:130 project
+      size checked so it is not confounded with composition, tawosi2022 (T20). bab1:147: PP1 is about komposisi.
+  M6:
+    title: "Cabang beban koordinasi lintas situs: bahasa, zona waktu, PRD tak diberitahukan, tribal knowledge, pustaka; tidak tercatat per proyek"
+    where: sec:rumusanMasalah
+    para: 'Beban koordinasi lintas situs\.'
+    anchor: 'mekanisme kandidat'
+    fig: {file: analisis-akar-masalah, anchor: 'Beban koordinasi lintas situs'}
+    terms: ['koordinasi', 'komunikasi', 'zona waktu', 'pengetahuan', 'bahasa']
+    pp: [PP2]
+    resolved_by: [C1, C2, C3, T11]
+    why: >-
+      bab1:132-139: N1-06/N1-08/N1-10 communication (C1), N1-11/N1-12 knowledge (C2), N1-07 time zone (C3);
+      bab1:139 "beban koordinasi menjadi mekanisme kandidat yang dikonfirmasi melalui wawancara". No citation in
+      that paragraph; the link to Bab 2 is by concept (bab2:57-68, bab2:400). Interviews serve PP2
+      (Tujuan 2, bab1:183 "ditafsirkan melalui wawancara konfirmasi").
+  M7:
+    title: "Celah literatur: tidak ada studi SI/RPL 2021-2026 yang mengaitkan sebaran tim dengan hubungan estimasi-realisasi"
+    where: sec:latarBelakang
+    para: 'Literatur mutakhir pun belum mengisi celah'
+    anchor: 'tidak satu pun mengaitkan sebaran tim'
+    terms: ['celah', 'tidak ada pada studi|belum ada yang', 'sumber terbuka']
+    pp: [PP1]
+    resolved_by: [T13, T19, T14, T15, T16, T2]
+    why: >-
+      bab1:59-64. bab1:60 kitchenham2007 (T13 SLR); bab1:61 nine studies, none relates team distribution (T19);
+      bab1:63 tawosi2022, ahmed2026, pasuksmit2022 (T14-T16); bab1:64 "estimasi proyek dalam satuan orang-hari"
+      vs story point per isu (T2). bab1:74 aim -> PP1.
+  M8:
+    title: "Masalah pengukuran: ukuran selisih yang sesuai dengan jenis estimasi OKR belum ditetapkan; galat teramati bercampur unsur lain"
+    where: sec:latarBelakang
+    para: 'Cara mengukur selisih'
+    anchor: 'belum ditetapkan'
+    fig: {file: analisis-akar-masalah, anchor: 'Ukuran selisih yang sesuai jenis estimasi'}
+    terms: ['ukuran (bias|selisih)', 'jenis estimasi', 'MMRE', 'pembagi']
+    pp: [PP2]
+    resolved_by: [T5, T18, T4]
+    why: >-
+      bab1:66-72: jorgensen2022mmre, jorgensen2023 (T18, T5 at bab1:70), jorgensen2025 measurement error of actuals
+      (T4, bab1:71). PP2 names "ukuran selisih estimasi-realisasi yang sesuai dengan jenis estimasi" (bab1:172).
+
+# ============================================================================================================
+pp:
+  PP1:
+    concepts: ['keterkaitan', 'komposisi tim lintas situs', 'keselarasan estimasi', 'konsistensi estimasi', 'bias estimasi']
+  PP2:
+    concepts: ['umpan balik estimasi', 'ukuran selisih estimasi', 'jenis estimasi', 'effort estimation',
+               'perencanaan kapasitas', 'komposisi tim lintas situs']
+
+# ============================================================================================================
+teori:                       # Bab 2: one item per concept of each subsection
+  T1:
+    title: "Effort estimation dan penilaian pakar (dasar perencanaan kapasitas)"
+    where: sec:effortEstimation
+    para: ['^Effort estimation adalah', '^Di industri, estimasi umumnya']
+    anchor: 'penilaian pakar'
+    keys: [jorgensen2004, flyvbjerg2022, jorgensen2007]
+    terms: ['penilaian pakar', 'expert judgment']
+  T2:
+    title: "Satuan estimasi: story point relatif vs satuan waktu (selisih bertanda per butir)"
+    where: sec:effortEstimation
+    para: '^Satuan estimasi menentukan'
+    anchor: 'selisih bertanda per butir'
+    keys: [tawosi2022]
+    terms: ['satuan (waktu|estimasi)', 'orang-hari', 'selisih bertanda', 'skala yang sama']
+  T3:
+    title: "Umpan balik estimasi berorientasi relasi tugas (Jørgensen 2004)"
+    where: sec:effortEstimation
+    para: '^Keterampilan estimasi sulit'
+    anchor: 'umpan balik berorientasi relasi tugas'
+    fig: {file: kerangka-teoretis, anchor: 'Umpan balik estimasi'}
+    keys: [jorgensen2004]
+    terms: ['umpan balik']
+  T4:
+    title: "Pencatatan realisasi: proksi pelacak isu dan galat pengukuran realisasi"
+    where: sec:pencatatanRealisasi
+    anchor: 'galat pengukuran realisasi'
+    keys: [tawosi2022, jorgensen2025]
+    terms: ['galat pengukuran realisasi', 'catatan waktu|timesheet|waktu tercatat', 'proksi waktu|proksi ini']
+  T5:
+    title: "Jenis estimasi (modus, median, rerata) dan kriteria kecocokan"
+    where: sec:kesalahanBias
+    para: '^Ukuran mana pun hanya bermakna'
+    anchor: 'kriteria kecocokan'
+    keys: [jorgensen2023, jorgensen2022mmre]
+    terms: ['jenis estimasi', 'modus', 'kriteria kecocokan']
+  T6:
+    title: "Keselarasan estimasi-realisasi (korelasi peringkat per unit, patokan Cohen)"
+    where: [sec:kesalahanBias, sec:kerangkaTeoretis]
+    para: ['^Selain kesalahan dan bias', '^Ketiga sifat itu saling bebas', '^Konstruk luaran\.']
+    anchor: 'keselarasan estimasi–realisasi'
+    fig: {file: kerangka-teoretis, anchor: 'Keselarasan estimasi'}
+    keys: [tawosi2022, ahmed2026]
+    terms: ['keselarasan', 'Spearman', 'korelasi peringkat']
+  T7:
+    title: "Konsistensi estimasi (realisasi per kelas estimasi, dideskripsikan)"
+    where: [sec:kesalahanBias, sec:kerangkaTeoretis]
+    para: ['^Selain kesalahan dan bias', '^P1 \(keselarasan\)\.']
+    anchor: 'Konsistensi tidak diberi proposisi'
+    fig: {file: kerangka-teoretis, anchor: 'Konsistensi estimasi'}
+    keys: [tawosi2022]
+    terms: ['konsistensi', 'kelas (ukuran )?estimasi']
+  T8:
+    title: "Bias estimasi (arah, konvensi tanda realisasi - estimasi; effort tambahan = sisi terlalu rendah)"
+    where: [sec:kesalahanBias, sec:kerangkaTeoretis]
+    para: ['^Literatur membedakan kesalahan', '^Selain kesalahan dan bias', '^Konstruk luaran\.']
+    anchor: 'effort tambahan adalah sisi estimasi terlalu rendah'
+    fig: {file: kerangka-teoretis, anchor: 'Bias estimasi'}
+    keys: [jorgensen2023, jorgensen2021]
+    terms: ['bias estimasi', 'terlalu rendah', 'effort tambahan', 'bias bertanda']
+  T9:
+    title: "GSD dan taksonomi pengaturannya (insourcing/outsourcing, onshore/offshore/nearshore)"
+    where: [sec:gsdKomposisi, sec:kerangkaTeoretis]
+    para: ['^Pengembangan perangkat lunak global \(global software development', '^P1 \(keselarasan\)\.']
+    anchor: 'nearshore'
+    keys: [herbslebmoitra2001, smite2014, alqahtani2024]
+    terms: ['pengembangan perangkat lunak global|\bGSD\b', 'nearshore|insourcing|outsourcing|offshore']
+  T10:
+    title: "Komposisi tim lintas situs sebagai konstruk dikotomis dan kasar (proksi semua dimensi dispersi)"
+    where: [sec:gsdKomposisi, sec:kerangkaTeoretis]
+    para: ['^Komposisi tim lintas situs pada tingkat konsep', '^Konstruk penjelas\.']
+    anchor: 'dikotomis'
+    fig: {file: kerangka-teoretis, anchor: 'Komposisi tim lintas situs'}
+    keys: [nguyenduc2015]
+    terms: ['komposisi tim lintas situs', 'dikotomis', 'dimensi (dispersi|geografis)']
+  T11:
+    title: "Koordinasi lintas situs: jumlah orang, kesesuaian sosioteknis, faktor antara, dispersi, pengetahuan, persepsi vs data"
+    where: sec:koordinasiLintasSitus
+    anchor: 'kesesuaian sosioteknis'
+    keys: [herbsleb2001, cataldo2008, lamersdorf2010, nguyenduc2015, zahedi2016, kula2022]
+    terms: ['koordinasi', 'faktor antara', 'kesesuaian sosioteknis']
+  T12:
+    title: "Bukti estimasi pada tim terdistribusi sebelum 2021 (akhir 2.1.5) (persepsi; enam kasus lintas situs terkacaukan ukuran)"
+    where: sec:koordinasiLintasSitus
+    para: '^Bukti empiris tentang estimasi'
+    anchor: 'Ericsson'
+    keys: [britto2015, usman2016, usman2018, khan2021]
+    terms: ['pendorong biaya', 'sebelum 2021']
+  T13:
+    title: "Tinjauan literatur sistematis (Kitchenham), 2021-2026, PICOC, QA, tiga penilai"
+    where: sec:slr
+    anchor: 'tinjauan literatur sistematis'
+    keys: [kitchenham2007]
+    terms: ['tinjauan literatur sistematis', '\bSLR\b']
+  T14:
+    title: "Tawosi dkk. 2022: preseden korelasi peringkat per unit, konsistensi per kelas, ketergantungan pada ukuran"
+    where: sec:psTawosi
+    anchor: 'preseden untuk tiga hal'
+    keys: [tawosi2022]
+    terms: ['lintasan ideal', 'pagar Tukey', 'waktu in-progress']
+  T15:
+    title: "Pasuksmit dkk. 2022: estimasi berubah setelah perencanaan, perubahan lingkup"
+    where: sec:psPasuksmit
+    anchor: 'perubahan lingkup'
+    keys: [pasuksmit2022]
+    terms: ['estimasi ulang|diestimasi ulang', 'perubahan lingkup', 'revisi estimasi']
+  T16:
+    title: "Ahmed 2026: perbandingan dua kelompok di dalam unit, Wilcoxon signed-rank lintas unit, kuasa uji rendah"
+    where: sec:psAhmed
+    anchor: 'di dalam unit yang sama'
+    keys: [ahmed2026]
+    terms: ['di dalam (unit|tim) yang sama', 'Wilcoxon', 'kuasa uji']
+  T17:
+    title: "Jørgensen dan Grov 2021: bias dua kelompok proyek (kontrak per jam vs harga tetap), estimasi sebagai anggaran"
+    where: sec:ringkasanStudi
+    para: 'jorgensen2021'
+    anchor: 'harga tetap'
+    keys: [jorgensen2021]
+    terms: ['dua kelompok proyek', 'harga tetap|kontrak']
+  T18:
+    title: "Pengukuran kesalahan dan bias (MMRE menghargai estimasi rendah; pembagi estimasi; unsur galat teramati)"
+    where: sec:pengukuranBias
+    anchor: 'MMRE'
+    keys: [jorgensen2022mmre, jorgensen2023, jorgensen2025, jorgensen2023tem]
+    terms: ['MMRE', 'pembagi', 'membagi dengan (estimasi|realisasi)', 'ketidakpastian inheren']
+  T19:
+    title: "Sintesis 3C2S dan celah penelitian (kelompok A kosong; industri satuan waktu belum dikaji)"
+    where: sec:sintesis
+    anchor: 'Celah penelitian dirumuskan'
+    keys: []
+    terms: ['celah penelitian', '3C2S']
+  T20:
+    title: "Penjelasan tandingan: ukuran estimasi (pekerjaan besar lebih sering terlalu rendah; kasus lintas situs besar)"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'per kelas ukuran'
+    fig: {file: kerangka-teoretis, anchor: 'Penjelasan tandingan: ukuran estimasi'}
+    keys: [tawosi2022, usman2018]
+    terms: ['kelas ukuran', 'ukuran (estimasi|pekerjaan)', 'penjelasan tandingan']
+  T21:
+    title: "Sifat dan batas kerangka: keterkaitan bukan sebab-akibat, proposisi tentatif, komposisi = proksi; insourcing nearshore"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'bukan sebab-akibat'
+    keys: []
+    terms: ['bukan sebab-akibat', 'tidak (dibagikan|ditentukan) .{0,30}acak', 'nearshore insourcing']
+  T22:
+    title: "Faktor penjelas lain hasil SLR (PT-B2): pengalaman dan homogenitas tim; masalah manajemen dan sumber daya"
+    where: [sec:ringkasanStudi, sec:sintesis]
+    para: ['sami2025', 'alghamdi2025', '^Untuk PT-B1']
+    anchor: 'homogenitas tim'
+    keys: [sami2025, alghamdi2025]
+    terms: ['homogen', 'pengalaman (dan|tim)', 'masalah manajemen']
+  T23:
+    title: "Penjelasan tandingan kedua: jenis pekerjaan (dicatat, tidak dijadikan konstruk)"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'Jenis pekerjaan'
+    keys: [ahmed2026]
+    terms: ['jenis (pekerjaan|isu)', '\bbug\b']
+
+mekanisme:                   # Bab 2 kerangka, "Mekanisme kandidat" (bab2:400) and Gambar 2.1 bottom row
+  C1:
+    title: "Komunikasi dan koordinasi (ketergantungan, integrasi antarsitus)"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'komunikasi dan koordinasi'
+    fig: {file: kerangka-teoretis, anchor: 'Komunikasi dan koordinasi'}
+    keys: [cataldo2008]
+    terms: ['komunikasi', 'koordinasi', 'integrasi', 'ketergantungan']
+  C2:
+    title: "Pengetahuan (biaya berbagi pengetahuan tidak diketahui sejak awal)"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'pengetahuan'
+    fig: {file: kerangka-teoretis, anchor: 'title: Pengetahuan'}
+    keys: [zahedi2016]
+    terms: ['pengetahuan']
+  C3:
+    title: "Zona waktu (keputusan tertunda, tumpang tindih jam kerja berkurang)"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'zona waktu'
+    fig: {file: kerangka-teoretis, anchor: 'Zona waktu'}
+    keys: [nguyenduc2015, britto2015]
+    terms: ['zona waktu']
+  C4:
+    title: "Jumlah orang yang terlibat"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'jumlah orang'
+    fig: {file: kerangka-teoretis, anchor: 'Jumlah orang'}
+    keys: [herbsleb2001]
+    terms: ['jumlah orang', 'jumlah assignee', 'dua assignee', 'menambah pelaksana']
+  C5:
+    title: "Estimasi ulang dan perubahan lingkup setelah perencanaan"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'estimasi ulang'
+    fig: {file: kerangka-teoretis, anchor: 'Estimasi ulang dan perubahan lingkup'}
+    keys: [pasuksmit2022, ahmed2026]
+    terms: ['estimasi ulang|diestimasi ulang', 'perubahan lingkup', 'revisi estimasi']
+  C6:
+    title: "Estimasi sebagai anggaran (pekerjaan menyesuaikan diri dengan estimasi)"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'estimasi yang berlaku sebagai anggaran'
+    fig: {file: kerangka-teoretis, anchor: 'Estimasi sebagai anggaran'}
+    keys: [jorgensen2025]
+    terms: ['anggaran']
+
+proposisi:
+  P1:
+    title: "P1 (keselarasan): keselarasan lebih rendah pada proyek lintas situs"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'P1 \(keselarasan\)\. Keselarasan estimasi–realisasi lebih rendah'
+    fig: {file: kerangka-teoretis, anchor: 'P1: keselarasan lebih rendah'}
+    pp: [PP1]
+    uses: [T6, T10, T11, T12]
+    why: "bab2:392 cites herbsleb2001, cataldo2008, lamersdorf2010 (T11) and britto2015 (T12); bab2:379 'proposisi pertama bertumpu pada teori koordinasi lintas situs'; bab2:404 -> PP1."
+  P2:
+    title: "P2 (bias): estimasi lebih sering dan lebih besar terlalu rendah pada proyek lintas situs"
+    where: sec:kerangkaTeoretis
+    para: '^P1 \(keselarasan\)\.'
+    anchor: 'P2 \(bias\)\. Pada proyek dengan komposisi tim lintas situs'
+    fig: {file: kerangka-teoretis, anchor: 'P2: lebih sering dan lebih besar terlalu rendah'}
+    pp: [PP1]
+    uses: [T8, T10, T12]
+    why: "bab2:394 cites britto2015, usman2016, usman2018 (T12); bab2:379 'proposisi kedua bertumpu pada bukti sebelum 2021'; bab2:404 -> PP1."
+
+# ============================================================================================================
+metode:                      # Bab 3 method elements
+  E1:
+    title: "Desain: studi kasus satu organisasi, metode campuran explanatory sequential; wawancara menggali tiga hal"
+    where: sec:desainPenelitian
+    para: ['^Penelitian ini adalah studi kasus', '^Strategi penelitiannya']
+    anchor: 'explanatory sequential'
+    pp: [PP1, PP2]
+    uses: [T5, T15, T3, C1, C2, C3, C4, C5, C6]
+    addresses: [M0, M4]
+    mixed_only: false
+    why: >-
+      bab3:12 PP1 and PP2 named; bab3:18 interviews interpret through the candidate mechanisms (C1-C6) and collect
+      jenis estimasi (T5), revisi estimasi (T15) and praktik umpan balik (T3), needed for PP2.
+  E2:
+    title: "Rancangan empiris mengikuti Tawosi, perbandingan dalam unit Ahmed, dua kelompok Jørgensen dan Grov, ukuran bias Jørgensen 2023"
+    where: sec:desainPenelitian
+    para: '^Rancangan analisis kuantitatif mengikuti'
+    anchor: 'menambahkan satu faktor'
+    pp: [PP1]
+    uses: [T6, T7, T8, T14, T16, T17, T18]
+    addresses: [M7]
+    why: "bab3:14: three sides of tawosi2022 (\\ref sec:kesalahanBias), ahmed2026 within-unit Wilcoxon, jorgensen2021 two groups, jorgensen2023 divisor; adds the factor no study had (M7)."
+  E3:
+    title: "Penyesuaian: tim sebagai padanan proyek Jira; selisih bertanda langsung karena satuan orang-hari"
+    where: sec:desainPenelitian
+    para: '^Dua penyesuaian dilakukan'
+    anchor: 'Padanannya di sini adalah tim'
+    pp: [PP1]
+    uses: [T2, T14, T16]
+    why: "bab3:16 refers to sec:effortEstimation (T2) and to 'kedua studi story point' (T14, T16)."
+  E4:
+    title: "Observasional: keterkaitan bukan sebab-akibat; ukuran estimasi diperiksa sebagai penjelasan tandingan; rancangan ditetapkan lebih dahulu"
+    where: sec:desainPenelitian
+    para: '^Penelitian ini observasional'
+    anchor: 'bukan sebab-akibat'
+    pp: [PP1]
+    uses: [T21, T20]
+    why: "bab3:20 restates the first note of the kerangka (bab2:402) and the rival explanation, \\ref sec:kerangkaTeoretis."
+  E5:
+    title: "Operasionalisasi konstruk dan prediksi operasional P1/P2 (Tabel Operasionalisasi Konstruk)"
+    where: sec:operasionalisasi
+    anchor: 'Operasionalisasi Konstruk'
+    pp: [PP1, PP2]
+    tests: [P1, P2]
+    uses: [T10, T6, T8, T7, T20, C4, T5, T16, T17, T12]
+    addresses: [M5]
+    why: "bab3:49-74; table rows cite nguyenduc2015, ahmed2026, tawosi2022, jorgensen2023, jorgensen2021, usman2018, herbsleb2001; jenis estimasi row -> PP2 (bab3:71)."
+  E6:
+    title: "Ukuran keselarasan: Spearman rho per tim terkoreksi nilai kembar, Kendall tau-b, label kekuatan Cohen"
+    where: [tab:ukuran, sec:ukuran]
+    para: ['^\s*Keselarasan &', '^\s*Label kekuatan &', '^Keselarasan diukur dengan korelasi peringkat']
+    anchor: 'Spearman'
+    pp: [PP1]
+    uses: [T6, T14, T16]
+    why: "bab3:96-97,104 cite tawosi2022, ahmed2026."
+  E7:
+    title: "Ukuran bias: ln(realisasi/estimasi), pembagi estimasi, proporsi di atas estimasi, median rasio; MMRE tidak dipakai; pencilan tidak dibuang"
+    where: [tab:ukuran, sec:ukuran]
+    para: ['^\s*Bias bertanda relatif &', '^\s*Arah &', '^\s*Median rasio &', '^Bias diukur relatif', '^Pencilan tidak dibuang']
+    anchor: 'pembaginya estimasi, bukan realisasi'
+    pp: [PP1]
+    uses: [T8, T18, T5, T17, T14]
+    addresses: [M1, M8]
+    why: "bab3:98-100,106-108 cite jorgensen2023, jorgensen2022mmre, jorgensen2021, tawosi2022."
+  E8:
+    title: "Analisis keselarasan (P1): rho per tim per kelompok, ambang 10 proyek, Wilcoxon signed-rank eksak lintas tim, r_rb, kuasa uji"
+    where: sec:analisisKeselarasan
+    anchor: 'Wilcoxon'
+    pp: [PP1]
+    tests: [P1]
+    uses: [T6, T14, T16]
+    addresses: [M0, M5]
+    why: "bab3:114-118 cite tawosi2022, ahmed2026 (ambang 40, '11 dari 14 proyek', low power precedent)."
+  E9:
+    title: "Analisis bias (P2): uji t Welch dan dua proporsi tingkat proyek; Wilcoxon di dalam tim"
+    where: sec:analisisBias
+    para: ['^Uji utama P2', '^Pemeriksaan di dalam tim']
+    anchor: 'Welch'
+    pp: [PP1]
+    tests: [P2]
+    uses: [T17, T16, T8]
+    addresses: [M0, M1, M5]
+    why: "bab3:124-126 cite jorgensen2021 (two groups, t test) and ahmed2026 (within team)."
+  E10:
+    title: "Pemeriksaan kelas ukuran (tertil estimasi) sebagai penjelasan tandingan"
+    where: sec:analisisBias
+    para: '^Pemeriksaan kelas ukuran'
+    anchor: 'tertil'
+    pp: [PP1]
+    tests: [P1, P2]
+    uses: [T20, T14]
+    addresses: [M5]
+    why: "bab3:128 cites tawosi2022 ('pekerjaan yang lebih besar lebih sering diestimasi terlalu rendah'), names P1 and P2."
+  E11:
+    title: "Deskripsi konsistensi per kelas ukuran dan kelompok (tanpa uji)"
+    where: sec:analisisKonsistensi
+    anchor: 'Konsistensi dideskripsikan'
+    pp: [PP1]
+    uses: [T7, T14]
+    addresses: [M0]
+    why: "bab3:134 cites tawosi2022 (third question, ideal trajectory)."
+  E12:
+    title: "Jenis estimasi dan pemetaan ke ukuran bias utama (Tabel Pemetaan), dipilih lewat K2"
+    where: [sec:jenisEstimasi, tab:petaUkuranBias]
+    anchor: 'Pemetaan Jenis Estimasi ke Ukuran Bias Utama'
+    pp: [PP2]
+    uses: [T5, T18]
+    addresses: [M3, M8]
+    why: "bab3:140-153 cite jorgensen2023, jorgensen2022mmre and jorgensen2023tem (not in Bab 2); 'Pertanyaan penelitian kedua memerlukan ukuran bias yang cocok dengan jenis estimasi OKR'."
+  E13:
+    title: "Aturan keputusan per proposisi: didukung / indikasi / tidak didukung"
+    where: [sec:aturanKeputusan, tab:kriteriaKeputusan]
+    anchor: 'P1 didukung'
+    pp: [PP1]
+    tests: [P1, P2]
+    uses: [T20, T7]
+    why: "bab3:161-188: rows for P1, P2 (theory reaches the rule through P1/P2), konsistensi (no conclusion) and the size-class condition."
+  E15:
+    title: "Pengungkapan urutan perancangan dan analisis (apa yang sudah diketahui)"
+    where: sec:pengungkapan
+    anchor: 'sudah diketahui'
+    pp: [PP1]
+    no_theory_ok: true
+    why: "bab3:203-205; about P2 blindness; procedural, no theory expected."
+  E16:
+    title: "Profil organisasi dan proses estimasi: nearshore insourcing, tiga estimasi penilaian pakar, tidak ada perbandingan, jenis tidak dinyatakan"
+    where: sec:profilOrganisasi
+    anchor: 'nearshore insourcing'
+    pp: [PP2]
+    context_ok: true
+    uses: [T9, T1, T5]
+    addresses: [M3, M4]
+    why: "bab3:218 cites smite2014 (T9); bab3:222 'semuanya melalui penilaian pakar' (T1), 'tidak ada langkah yang membandingkan' (M4), 'Jenis estimasi OKR ... tidak dinyatakan' (T5, M3; referenced by sec:jenisEstimasi, bab3:140)."
+  E17:
+    title: "Ekspor PMP/Jira: estimasi awal OKR, realisasi = effort terjadwal (bukan timesheet), effort tambahan; dekomposisi Epic sebagai bahan tafsir"
+    where: sec:dataTiket
+    anchor: 'bukan catatan waktu'
+    pp: [PP1]
+    uses: [T4, T2, T8, C5, C1]
+    why: "bab3:230 orang-hari (man-day), not a timesheet, effort tambahan definition; bab3:232 Epic decomposition 'bahan tafsir mekanisme estimasi ulang dan koordinasi'. No citation in this subsection."
+  E18:
+    title: "Indikator komposisi tim lintas situs dari assignee (dua situs atau lebih); 188 proyek satu assignee"
+    where: sec:dataKeanggotaan
+    anchor: 'dua situs atau lebih'
+    pp: [PP1]
+    uses: [T10, C4]
+    addresses: [M5]
+    why: "bab3:240 cites nguyenduc2015 (T10) and names 'jumlah orang' as rival explanation (C4)."
+  E19:
+    title: "Kriteria inklusi I1-I10 dan sampel utama"
+    where: sec:tahapPembersihanData
+    anchor: 'Sampel utama berisi 1\.536'
+    pp: [PP1]
+    uses: [T14, T16]
+    why: "bab3:246 'sepadan dengan penyaringan tawosi2022 dan ahmed2026'."
+  E20:
+    title: "Instrumen penelitian dan narasumber purposif (empat peran)"
+    where: [sec:instrumenPenelitian, tab:instrumen, tab:narasumber]
+    para: ['^Instrumen penelitian terdiri', '^Narasumber dipilih secara purposif', '&']
+    anchor: 'purposif'
+    pp: [PP2]
+    mixed_only: true
+    uses: [T5, T6, T7, T8, C1, C2, C3, C4, C5, C6]   # bab3:300 names the three properties, six mechanisms and estimate types (2026-11-03)
+    why: "bab3:300 cites alqahtani2024 (not in Bab 2) for the problem-identification guide; the confirmation guide is 'disusun ... dari kerangka teoretis' without naming a concept."
+  E21:
+    title: "Analisis konten kualitatif terarah (kodebuku dari enam mekanisme kandidat), triangulasi, jenis estimasi memilih baris Tabel Pemetaan"
+    where: sec:instrumenPenelitian
+    para: '^Wawancara konfirmasi dilakukan'
+    anchor: 'analisis konten kualitatif terarah'
+    pp: [PP2]
+    mixed_only: true
+    uses: [C1, C2, C3, C4, C5, C6, T5]
+    addresses: [M6]
+    why: "bab3:356 'kodebuku awal diturunkan dari enam mekanisme kandidat pada kerangka teoretis' (by reference, no mechanism named), cites hsieh2005; jenis estimasi -> tab:petaUkuranBias."
+  E22:
+    title: "Alur penelitian sembilan tahap (Gambar 3.1, Tabel tahap)"
+    where: [sec:alurPenelitian, tab:tahapPenelitian]
+    anchor: 'sembilan tahap'
+    pp: [PP1, PP2]
+    context_ok: true
+    uses: [T13, T19]
+    addresses: [M4, M7]
+    why: "bab3:388 cites kitchenham2007, luaran 'celah penelitian'; bab3:398 'Akar masalahnya adalah ketiadaan umpan balik'."
+  E23:
+    title: "Validitas konstruk (dibingkai unsur galat Jørgensen 2025): jenis estimasi, realisasi terjadwal, indikator kasar, Spearman bukan ketepatan"
+    where: sec:ancamanValiditas
+    para: ['^Ancaman dibahas menurut', '^Validitas konstruk\.']
+    anchor: 'Validitas konstruk'
+    pp: [PP1]
+    uses: [T18, T5, T4, T10, T6, T14]
+    addresses: [M8]
+    why: "bab3:405-407 cite runeson2009, tawosi2022, ahmed2026, jorgensen2025, jorgensen2023, nguyenduc2015."
+  E24:
+    title: "Validitas internal: tiga penjelasan tandingan (jumlah orang, ukuran, seleksi); lingkup dan anggaran ditafsirkan lewat K2, K3"
+    where: sec:ancamanValiditas
+    para: '^Validitas internal\.'
+    anchor: 'Tiga penjelasan tandingan'
+    pp: [PP1]
+    uses: [T21, C4, T20, T12, C5, C6, T22, T23]
+    addresses: [M5]
+    why: "bab3:409 cites herbsleb2001, tawosi2022, usman2018, pasuksmit2022, jorgensen2025, jorgensen2021."
+  E25:
+    title: "Validitas simpulan: tim sebagai unit uji, kuasa rendah, nilai kembar, pengungkapan"
+    where: sec:ancamanValiditas
+    para: '^Validitas simpulan\.'
+    anchor: 'kuasa uji rendah'
+    pp: [PP1]
+    uses: [T16]
+    why: "bab3:411 cites only wasserstein2016 (method key). Low power and the team as test unit echo bab2:324 (Ahmed: 'sedikitnya unit berarti kuasa uji yang rendah') without citing it."
+  E26:
+    title: "Validitas eksternal: satu organisasi nearshore insourcing, enam tim, preseden sumber terbuka"
+    where: sec:ancamanValiditas
+    para: '^Validitas eksternal\.'
+    anchor: 'nearshore insourcing'
+    pp: [PP1]
+    uses: [T9, T21, T14, T16]
+    why: "bab3:413 'nearshore insourcing' (T9/T21 boundary), cites tawosi2022, ahmed2026."
+  E27:
+    title: "Reliabilitas: checksum, kriteria tercatat, penetapan aturan; pertanyaan ditelusur, pengodean sendiri"
+    where: sec:ancamanValiditas
+    para: '^Reliabilitas\.'
+    anchor: 'Reliabilitas'
+    pp: [PP1, PP2]
+    no_theory_ok: true
+    why: "bab3:415; procedural."
+
+# ============================================================================================================
+probe:                       # Bab 3 Tabel Panduan Wawancara Konfirmasi (tab:panduanKonfirmasi), one row each
+  K1:
+    title: "Konfirmasi pola keselarasan, konsistensi, bias lintas vs satu situs"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K1 &'
+    anchor: 'pola keselarasan, konsistensi, dan bias'
+    probes: [E21, E8, E9, E11]
+    pp: [PP2]
+    uses: [T6, T7, T8]
+    why: "bab3:332 'K1 mengonfirmasi pola itu'; source column \\ref sec:kesalahanBias, tawosi2022."
+  K2:
+    title: "Jenis estimasi OKR dan penyangga"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K2 &'
+    anchor: 'paling mungkin'
+    probes: [E12]
+    pp: [PP2]
+    uses: [T5, T18, T17, C6]
+    addresses: [M3]
+    why: "bab3:140 'wawancara konfirmasi (K2) menentukan baris mana'; bab3:409 budget behaviour 'ditafsirkan melalui K2 dan K3'; source \\ref sec:pengukuranBias, jorgensen2023, jorgensen2022mmre, jorgensen2021."
+  K3:
+    title: "Revisi estimasi setelah rencana OKR; perubahan lingkup"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K3 &'
+    anchor: 'diestimasi ulang'
+    probes: [E21, E17, E24]
+    pp: [PP2]
+    uses: [C5, T15, T16, T18]
+    why: "bab3:332 'revisi estimasi setelah rencana OKR'; bab3:409; source \\ref sec:psPasuksmit, sec:psAhmed, jorgensen2025."
+  K4:
+    title: "Praktik umpan balik estimasi-realisasi; ukuran sederhana yang berguna"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K4 &'
+    anchor: 'dibandingkan dengan realisasinya'
+    probes: [E1]
+    pp: [PP2]
+    uses: [T3, T18]
+    addresses: [M4, M2]
+    why: "bab3:18 (E1) lists 'praktik umpan balik estimasi-realisasi' as an interview target; source \\ref sec:effortEstimation, jorgensen2004, jorgensen2023, jorgensen2025; N1-19 (dampak)."
+  K5:
+    title: "Kecocokan effort terjadwal dengan effort terpakai"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K5 &'
+    anchor: 'terjadwal di PMP'
+    probes: [E17, E23]
+    pp: [PP1]
+    uses: [T4]
+    why: "bab3:407 'kecocokannya dengan pekerjaan nyata diperiksa melalui K5'; source \\ref sec:pencatatanRealisasi, tawosi2022, jorgensen2025."
+  K6:
+    title: "Sumber effort di atas estimasi pada proyek lintas situs (integrasi, code review, pengerjaan ulang, menunggu)"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K6 &'
+    anchor: 'integrasi antarsitus'
+    probes: [E21, E17]
+    pp: [PP2]
+    uses: [C1, T11]
+    addresses: [M6]
+    why: "bab3:332 K6-K9 'dipetakan ke empat mekanisme koordinasi lintas situs'; source \\ref sec:koordinasiLintasSitus, cataldo2008, kula2022; N1-09."
+  K7:
+    title: "Hambatan bahasa dan perubahan PRD yang tidak diberitahukan"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K7 &'
+    anchor: 'hambatan bahasa'
+    probes: [E21]
+    pp: [PP2]
+    uses: [C1, T11, T9]
+    addresses: [M6]
+    why: "bab3:332; source \\ref sec:koordinasiLintasSitus, herbsleb2001, herbslebmoitra2001; N1-06, N1-08, N1-10."
+  K8:
+    title: "Selisih zona waktu satu jam"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K8 &'
+    anchor: 'zona waktu'
+    probes: [E21]
+    pp: [PP2]
+    uses: [C3, T11, T12]
+    addresses: [M6]
+    why: "bab3:332; source \\ref sec:koordinasiLintasSitus, sec:koordinasiLintasSitus, nguyenduc2015, britto2015; N1-07."
+  K9:
+    title: "Pengetahuan satu tim/orang, perbedaan pustaka"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K9 &'
+    anchor: 'pengetahuan'
+    probes: [E21]
+    pp: [PP2]
+    uses: [C2, T11]
+    addresses: [M6]
+    why: "bab3:332; source \\ref sec:koordinasiLintasSitus, zahedi2016; N1-11, N1-12."
+  K10:
+    title: "Penambahan pelaksana; komposisi sebagai sebab atau akibat"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K10 &'
+    anchor: 'penyebab atau akibat'
+    probes: [E24]
+    pp: [PP1]
+    uses: [C4, T11, T21]
+    addresses: [M5]
+    why: "bab3:332 'K10 ke jumlah orang sekaligus arah keterkaitan'; bab3:409 'dan dengan K10'; source herbsleb2001, \\ref sec:ancamanValiditas."
+  K11:
+    title: "Cara estimasi proyek besar atau yang sejak awal lintas situs"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K11 &'
+    anchor: 'proyek yang lebih besar'
+    probes: [E10]
+    pp: [PP1]
+    uses: [T20, T14, T12]
+    addresses: [M3, M5]
+    why: "bab3:332 'K11 ke ukuran pekerjaan'; source \\ref sec:psTawosi, sec:koordinasiLintasSitus, tawosi2022, usman2018."
+  K12:
+    title: "Penyesuaian perencanaan kapasitas dan bentuk umpan balik"
+    where: tab:panduanKonfirmasi
+    para: '^\s*K12 &'
+    anchor: 'perencanaan kapasitas'
+    probes: [E21, E12]
+    pp: [PP2]
+    uses: [T3, T18]
+    addresses: [M2, M4]
+    why: "bab3:332 'K12 ke pertanyaan penelitian kedua'; tab:kriteriaKeputusan last row (interview content answers PP2); source jorgensen2004, jorgensen2023, \\ref sec:pengukuranBias; N1-15, N1-20-N1-22."
