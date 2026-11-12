@@ -89,9 +89,11 @@ measures how team distribution relates to the observed estimate-actual gap. This
 - Story-point studies relate estimates to actual time by rank correlation, not by a per-item error
   measure (Tawosi 2022; Ahmed 2026); Pasuksmit 2022 also compares changed and unchanged estimates.
 - MMRE is proper only for most-likely (mode) estimates and rewards under-estimation (Jørgensen 2022).
-- The common bias measure mean (actual - estimate)/actual signals overrun even for perfect mean
-  estimates; use (actual - estimate)/estimate or (actual - estimate) for mean estimates and median
-  measures for median estimates (Jørgensen 2023).
+- The common bias measure mean (actual - estimate)/actual shows a bias towards over-estimation even for
+  perfect estimates of the mean (of size Var(actual)/mean², Jørgensen 2023, §3.1), so systematic
+  under-estimators can look unbiased; use (actual - estimate)/estimate or (actual - estimate) for mean
+  estimates and median measures for median estimates (Jørgensen 2023). Corrected 2026-11-03 (an earlier
+  version said "signals overrun").
 - Observed error mixes skill, inherent uncertainty, scope dynamics, measure mismatch, selection bias
   and measurement error of actuals (Jørgensen 2025).
 - Bias defined as (actual - estimated)/actual in Jørgensen & Grov 2021.
