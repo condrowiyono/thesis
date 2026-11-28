@@ -4,7 +4,7 @@
     M (masalah, Bab 1) -> PP / Tujuan (Bab 1)
     M -resolved_by-> T (teori/konsep) / C (mekanisme kandidat)   [Bab 2]
     T/C -uses-> P1, P2 (kerangka, Bab 2) -tests-> E (elemen metode, Bab 3)
-    T/C -uses-> E / K (elemen metode, probe wawancara K1-K12, Bab 3) -pp-> PP ; E/K -addresses-> M
+    T/C -uses-> E / K (elemen metode, probe wawancara K1-K10, Bab 3) -pp-> PP ; E/K -addresses-> M
 
 The map of items and links is karya-akhir/gates/alignment.yaml (schema in its header). Every item names the LaTeX
 label where it lives (`where`, optionally narrowed by `para`) and a regex that must match there (`anchor`), so an
@@ -466,7 +466,7 @@ def report(mp, items, users, links, pp_of, usage, pp_text, args):
                   f"{', '.join(links(e, 'uses')) or '–'} | {', '.join(links(e, 'tests')) or '–'} | "
                   f"{', '.join(links(e, 'addresses')) or '–'} | {', '.join(users(e, 'probes', ['probe'])) or '–'} | {', '.join(flags)} |")
     if of("probe"):
-        md += ["", "## 7. Probe wawancara K1–K12", "",
+        md += ["", "## 7. Probe wawancara K1–K10", "",
                "| K | Fokus | Memeriksa elemen | Telusur Bab 2 | PP | Menangani M |", "|---|---|---|---|---|---|"]
         for k in of("probe"):
             md.append(f"| {k} | {esc(items[k].get('title', ''))} | {js(links(k, 'probes'))} | {js(links(k, 'uses'))} | "

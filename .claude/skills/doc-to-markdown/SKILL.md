@@ -59,6 +59,9 @@ After converting, skim the Markdown before relying on it:
 - **Theses / skripsi**: chapter hierarchy (BAB I…V / Chapter 1…, subbab 1.1, 1.1.1) maps to
   headings; front matter (abstrak, kata pengantar, daftar isi) is noise and can be skipped when
   summarizing; *daftar pustaka* / bibliography is at the end.
+- **DOCX bibliographies**: Docling can silently drop entries from a Word reference list (seen
+  2026-11-13: 5 of 36 missing). To check what a .docx cites or lists, read it with python-docx,
+  not the Markdown.
 - **Technical documents**: code blocks fenced, tables preserved, numbered steps kept as lists.
 - **Slides**: one `## Slide N` section per slide separated by `---`; speaker notes (PPTX) appear as
   `> **Speaker notes:**`. Terse bullet text is expected — don't treat it as a conversion error.

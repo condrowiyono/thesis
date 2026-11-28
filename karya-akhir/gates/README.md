@@ -63,7 +63,7 @@ report 0 errors and every remaining warning is explained.
 
 - **The map** (`alignment.yaml`) lists the items of the chain with an ID: M (problems of Bab 1: rumusan masalah,
   Tabel perumusan masalah, Gambar 1.1 core and branches), PP1/PP2, T (theory and concepts of Bab 2, one per concept
-  of each subsection), C (candidate mechanisms), P1/P2, E (method elements of Bab 3) and K (interview probes K1–K12).
+  of each subsection), C (candidate mechanisms), P1/P2, E (method elements of Bab 3) and K (interview probes K1–K10).
   Each item names its label (`where`, optionally narrowed to paragraphs or table rows by `para`), an `anchor` regex
   that must match there, figure anchors (`fig`), its bib `keys` and `terms`, and its links (`pp`, `resolved_by`,
   `uses`, `tests`, `addresses`, `probes`). Its `why` cites the chapter lines that make each link.
@@ -91,3 +91,24 @@ report 0 errors and every remaining warning is explained.
 Fix the manuscript, not the rule. Change a rule only when the author decides a term or fact differently;
 record that decision in `why` (and in CLAUDE.md if it is a project-wide convention). Indonesian prose fixes go
 through the `naskah-id` skill or the `penulis-naskah` agent.
+
+## Alat bantu: sorotan rujukan
+
+`sorot_rujukan.py` menyalin `thesis.pdf` ke `thesis-rujukan.pdf` (git-ignored) dan menyorot setiap sitasi:
+kuning untuk rujukan tidak langsung (parafrase), hijau untuk rujukan langsung (ada tanda petik atau nomor
+halaman). Catatan setiap sorotan memuat jenis rujukan, bentuk sitasi, letaknya di proposal (Bab dan Subbab
+bernomor), identitas sumber, dan bagian sumber yang dirujuk beserta halamannya.
+
+Bagian sumber itu berasal dari `references/annotated/`: `extract_citations.py` mendaftar setiap sitasi
+(kalimat, Bab/Subbab, halaman), `quotes-*.json` memuat kutipan verbatim dan putusan (didukung/sebagian/tidak
+ditemukan) yang dicocokkan dengan membaca PDF sumber, dan `annotate.py` menyorot kutipan itu di salinan PDF
+sumber (`references/rujukan-proposal/` → `references/annotated/<kunci> - ….pdf`). Urutan setelah `./build.sh`:
+
+```sh
+.venv/bin/python references/annotated/extract_citations.py
+.venv/bin/python references/annotated/annotate.py
+.venv/bin/python karya-akhir/gates/sorot_rujukan.py
+```
+
+Kalimat naskah yang berubah atau sitasi baru belum punya kutipan: annotate.py mendaftarkannya di halaman
+indeks PDF sumber sebagai "belum dicocokkan" sampai `quotes-*.json` dilengkapi.

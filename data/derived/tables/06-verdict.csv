@@ -1,7 +1,0 @@
-,,S2–S4 same sign,S2–S4 all p < 0.05,consistent (Bab 3 rule),S4 estimate,S4 p
-cross_site,1 logit AME,True,False,False,0.0919855304655154,0.06094864752542701
-cross_site,1 LPM,True,False,False,0.083398885901701,0.09088942997294476
-cross_site,2 OLS ln(extra),True,False,False,0.09860565523379816,0.40229176170958836
-site_entropy,1 logit AME,True,False,False,0.15344575043991346,0.021419561904713832
-site_entropy,1 LPM,True,False,False,0.14422168324058934,0.028531351734843512
-site_entropy,2 OLS ln(extra),True,False,False,0.28154394113783343,0.2944757096624175

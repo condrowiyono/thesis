@@ -21,6 +21,16 @@ files:
 
 # --- canonical terms -------------------------------------------------------------------------------------
 terms:
+  - id: confidence-interval
+    find: '[Ii]nterval kepercayaan|\bIK\b'
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams, figtext]
+    use: '\f{confidence interval} (CI) pada kemunculan pertama, lalu CI'
+    why: 'Penulis 2026-11-23: istilah Inggris dipakai, disingkat CI.'
+  - id: cadangan
+    find: '\bpenyangga'
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams, figtext]
+    use: 'cadangan'
+    why: 'Penulis 2026-11-23: satu istilah untuk angka tambahan pada estimasi; panduan wawancara dan Bab 3-4 memakai cadangan. Penulis 2026-11-28: klaim kasus "estimasi biasanya memuat cadangan" dihapus dari Bab 1; cadangan tinggal sebagai jenis estimasi PP2.'
   - id: unit-analisis
     find: '\btiket\b'
     in: [thesis, bab1, bab3, bab4, bab5, diagrams, figtext]
@@ -107,6 +117,18 @@ terms:
     use: 'effort estimation sebagai dasar perencanaan kapasitas'
     why: 'Objek penelitian adalah estimasi effort per proyek OKR yang menjadi dasar perencanaan kapasitas; "estimasi kapasitas" mencampur keduanya.'
     severity: warn
+  - id: estimasi-okr
+    find: '[Ee]stimasi \\f\{effort\} (OKR|proyek)\b|\\f\{effort estimation\} proyek|[Ee]stimasi OKR'
+    in: [thesis, bab1, bab3, bab4, bab5, lampiran, diagrams, figtext]
+    use: 'estimasi proyek OKR'
+    why: 'Penulis (2026-11-13): satu istilah satu makna. *effort estimation* = praktiknya (kata kunci, rekomendasi perbaikan); estimasi *effort* = estimasi secara umum dalam literatur (judul, Bab 1 paragraf pertama, Bab 2); penulis (2026-11-23, atas permintaan pembimbing): judul baru tanpa anak judul memakai "estimasi *effort*", bukan *effort estimation*; estimasi proyek OKR = estimasi satu proyek OKR di perusahaan XYZ (proyek OKR didefinisikan di Subbab 1.1).'
+    severity: error
+  - id: story-tidak-diterjemahkan
+    find: '\b[Cc]erita\b'
+    in: all
+    use: '\f{story} (istilah asing miring, tidak diterjemahkan)'
+    why: 'Penulis (2026-11-13): story pada story point tidak diterjemahkan menjadi "cerita".'
+    severity: error
   - id: tiongkok
     find: '\b(China|Cina)\b'
     in: all
@@ -114,6 +136,30 @@ terms:
     use: 'Tiongkok'
     why: 'Nama situs yang dipakai di seluruh naskah adalah Tiongkok.'
     severity: warn
+  - id: grey-literature
+    find: '(?i)\b(literatur (kelabu|abu-abu)|gray literature)\b'
+    in: all
+    use: '\f{grey literature}'
+    why: 'Penulis (2026-11-28): istilah Inggris dipakai, dimiringkan; tidak diterjemahkan.'
+    severity: error
+  - id: kode-narasumber
+    find: '\bF1\b'
+    in: all
+    use: 'N2 (Tech Lead); narasumber memakai satu skema kode N1-N4'
+    why: 'Penulis (2026-11-28): satu skema kode N1-N4; F1 tidak dipakai lagi. N1 Project Manager, N2 Tech Lead, N3 Product Manager, N4 Senior Engineer.'
+    severity: error
+  - id: wawancara-identifikasi
+    find: '(?i)wawancara (pendahuluan|awal)'
+    in: all
+    use: 'wawancara identifikasi masalah'
+    why: 'Penulis (2026-11-29): satu nama untuk wawancara pertama dengan N1.'
+    severity: error
+  - id: kode-kriteria-sampel
+    find: '\bI[1-5]\b'
+    in: [thesis, bab1, bab3, bab4, bab5, lampiran, diagrams, figtext]
+    use: 'S1-S5 untuk kriteria sampel; I1-I3 hanya untuk kriteria inklusi SLR di Bab 2'
+    why: 'Penulis (2026-11-29): kode kriteria sampel dibedakan dari kode kriteria SLR.'
+    severity: error
 
   # --- data decisions (author, 2026-10-27) ----------------------------------------------------------------
   - id: tanpa-qp
@@ -148,21 +194,21 @@ terms:
   - id: dua-bagian-pensiun
     find: '[Kk]emunculan dan besaran|[Kk]emunculan dan besarnya|dua-bagian|\bhurdle\b|two-part'
     in: [thesis, bab1, bab2, diagrams]
-    use: 'keselarasan estimasi--realisasi dan bias estimasi'
+    use: 'korelasi dan konsistensi estimasi'
     why: 'Penulis (2026-11-03): analisis mengikuti studi primer SLR (Tawosi dkk., Ahmed, Jørgensen dan Grov), bukan model dua-bagian; rumusan kemunculan dan besaran dibuang.'
     severity: error
   - id: dua-bagian-bab3
     find: '[Kk]emunculan dan besaran|dua-bagian|\bhurdle\b|two-part|\bAME\b|smearing'
     in: [bab3]
-    use: 'keselarasan estimasi--realisasi dan bias estimasi; rancangan regresi lama hanya disebut sebagai analisis pelengkap'
+    use: 'korelasi dan konsistensi estimasi; rancangan regresi lama hanya disebut sebagai analisis pelengkap'
     why: 'Bab 3 boleh menyebut rancangan regresi terdahulu secara singkat sebagai analisis pelengkap yang diungkapkan, tanpa istilah teknisnya.'
     severity: warn
-  - id: bias-estimasi
-    find: 'arah (selisih|deviasi|penyimpangan)'
+  - id: korelasi-konsistensi
+    find: '(?<!analisis)[Kk]eselarasan|[Tt]iga sifat|[Bb]ias estimasi'   # lookbehind: label sec:analisisKeselarasan tetap (label tidak diubah)
     in: all
-    use: 'bias estimasi'
-    why: 'Penulis (2026-11-03): istilah mengikuti rujukan (estimation bias; Jørgensen 2023).'
-    severity: warn
+    use: 'korelasi estimasi--realisasi; konsistensi estimasi (termasuk arah: estimasi terlalu rendah atau terlalu tinggi)'
+    why: 'Penulis (2026-11-12, opsi B): dua sifat mengikuti Tawosi dkk. (2022), korelasi (RQ2) dan konsistensi (RQ3); arah kesalahan estimasi dibaca di dalam konsistensi seperti pada Tawosi. "Keselarasan", "tiga sifat", dan "bias estimasi" sebagai konstruk tidak dipakai lagi; kata "bias" tetap boleh untuk ukuran bias Jørgensen.'
+    severity: error
   - id: emsa-jorgensen2022
     find: 'jorgensen2022(?!mmre)'
     in: all
@@ -170,25 +216,26 @@ terms:
     why: 'jorgensen2022 adalah versi prosiding EMSA dari Jørgensen (2023); SLR memakai versi jurnal.'
     severity: error
   - id: slr-lama
-    find: '\b398\b|\b393\b|lima studi primer|2015 hingga 2026|Parsifal'
+    find: '(?<![\d,.])398(?![\d,])|(?<![\d,.])393(?![\d,])|lima studi primer|2015 hingga 2026|Parsifal'
     in: all
-    use: 'angka SLR baru (5.655 -> 719 -> 9 studi; 2021-2026)'
+    use: 'angka SLR baru (identifikasi 5.937 -> penyaringan 1: 770 -> 2: 43 -> 3: 9 lolos teks lengkap -> diterima 6 (skor QA >= 12); 2021-2026)'
     why: 'Angka dan rentang tahun SLR lama tidak berlaku lagi.'
+    severity: error
+  - id: garis-ideal
+    find: '\b[Ll]intasan\b'
+    in: all
+    use: 'garis ideal'
+    why: 'Penulis (2026-11-28): "lintasan ideal" (terjemahan harfiah ideal trajectory, Tawosi dkk. 2022) terdengar janggal; Bab 2–4 memakai "garis ideal".'
     severity: error
 
 # --- alignment checks (implemented in the script; listed here so they can be switched off) ---------------
 alignment:
-  title_constructs: ['komposisi tim lintas situs', 'bias estimasi']   # author 2026-11-03: title names alignment and bias, not effort tambahan
+  title_constructs: ['komposisi tim lintas situs', 'korelasi', 'konsistensi']   # author 2026-11-12, opsi B: judul menyebut korelasi dan konsistensi
   keywords_from_title: ['effort estimation', 'komposisi tim lintas situs']
   rq_tujuan_concepts:            # a concept named in RQ i must also be named in Tujuan i (and vice versa)
     - 'komposisi tim lintas situs'
-    - 'keselarasan'
+    - 'korelasi'
     - 'konsistensi'
-    - 'bias estimasi'
-    - 'umpan balik'
-    - 'ukuran selisih estimasi'   # without the dash: the gate's plain() turns -- into an en dash
-    - 'effort estimation'
-    - 'perencanaan kapasitas'
   association_word: keterkaitan  # title, RQ and tujuan describe the relationship with this word
   forbidden_relation_words: ['pengaruh', 'memengaruhi', 'dampak']
   unit_of_analysis: proyek OKR

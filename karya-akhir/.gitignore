@@ -41,3 +41,14 @@
 build-*.txt
 **/build-*.txt
 thesis.pdf
+thesis.docx
+thesis-rujukan.pdf
+word/build/
+
+# Ringkasan wawancara konfirmasi: hasil build
+ringkasan-wawancara/*.pdf
+ringkasan-wawancara/*.docx
+ringkasan-wawancara/formulir-*.tex
+ringkasan-wawancara/lampiran-*.tex
+ringkasan-wawancara/borang-k-*.tex
+ringkasan-wawancara/daftar-k-*.tex

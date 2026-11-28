@@ -1,10 +1,11 @@
 # Analisis akar masalah (Gambar 1.1, Subbab 1.2) -- source of assets/diagrams/analisis-akar-masalah.tex.
-# Ditulis ulang dari nol pada 2026-11-03 mengikuti blueprint (notes/fresh/blueprint.md): masalah inti adalah
-# estimasi effort OKR yang tidak akurat pada tingkat proyek dan tidak terlihat karena estimasi tidak pernah
-# dibandingkan dengan realisasi (akar masalah, penulis 2026-10-28). Empat cabang mengikuti rantai sebab; setiap
-# daun bersandar pada bukti: kode N1-xx (transkrip Lampiran 1), "dokumentasi proses" (dokumentasi proses internal
-# mengenai alur estimasi, dinyatakan di Bab 1 dan Bab 3), "data PMP" (sampel utama proyek OKR, Lampiran 2),
-# atau sitasi (kunci references.bib yang juga disitir di teks Bab 1).
+# Masalah inti: estimasi proyek OKR tidak akurat pada tingkat proyek; inti tidak memuat akar masalahnya.
+# Keputusan penulis 2026-11-23: akar masalah hanya satu dan menjadi DAUN TERAKHIR (style: key) pada cabang
+# "Selisih per proyek tidak terlihat": tidak ada langkah yang membandingkan estimasi dengan realisasi per proyek
+# sehingga penyusun estimasi tidak mendapat umpan balik (penulis 2026-10-28). Cabang tidak diberi style: key.
+# Rantai sebab: inti -> cabang -> kelompok -> daun. Setiap daun bersandar pada bukti: kode N1-xx (transkrip
+# Lampiran 1), "dokumentasi proses" (dokumentasi proses internal mengenai alur estimasi), "data PMP" (sampel
+# utama proyek OKR, Lampiran 2), atau sitasi (kunci references.bib yang juga disitir di teks Bab 1).
 # Sisi kiri dan kanan dibagi agar tingginya seimbang (halaman landscape sekitar 13,5 cm), bukan menurut urutan
 # rantai sebab; urutan itu ada di teks Subbab 1.2.
 # Edit, then run (repo root):
@@ -26,35 +27,31 @@ mindmap:
   group_gap: 0.12
   branch_gap: 0.3
   root:
-    title: "Estimasi \\f{effort} OKR tidak akurat pada tingkat proyek dan tidak terlihat: realisasi melampaui estimasi awal pada 43,8\\% proyek, tetapi estimasi tidak pernah dibandingkan dengan realisasi (data PMP)"
+    title: "Estimasi proyek OKR tidak akurat pada tingkat proyek (43,8\\% proyek di atas estimasi, 51,9\\% di bawah; data PMP)"
     font: \footnotesize
   branches:
     # ---------------------------------------------------------------- left
-    - title: Proses estimasi OKR
+    - title: Proses estimasi proyek OKR
       side: left
       children:
-        - title: Dikunci sebelum alokasi tugas
+        - title: Dikunci sebelum pembagian tugas
           children:
-            - text: Penilaian pakar \f{Tech Lead} dan \f{QA Lead} dalam orang-hari pada penyelarasan OKR, sebelum alokasi tugas (dokumentasi proses)
-            - text: Memuat penyangga, tetapi jenis estimasinya tidak dinyatakan (dokumentasi proses)
+            - text: Penilaian pakar \f{Tech Lead} dan \f{QA Lead} pada penyelarasan OKR (dokumentasi proses)
+            - text: Jenis estimasinya tidak dinyatakan (dokumentasi proses)
               cite: [jorgensen2023]
               inline_cite: true
-        - title: Masukan perencanaan belum matang
-          children:
-            - text: Perhitungan tenaga kerja sulit tiap triwulan; proyek belum matang saat masuk triwulan (N1-15)
-            - text: Angka yang dikunci saat perencanaan optimis dan kembali meleset (N1-22)
     - title: Beban koordinasi lintas situs
       side: left
       children:
         - title: Bahasa dan zona waktu
           children:
             - text: Diskusi teknis didominasi bahasa Mandarin; sebagian konteks tidak tertangkap (N1-06)
-            - text: Waktu rapat tidak sesuai zona waktu (N1-07); fitur pernah mundur beberapa hari karena kendala komunikasi (N1-08)
+            - text: Waktu rapat beberapa kali ditetapkan dengan zona waktu yang keliru (N1-07); fitur pernah mundur beberapa hari karena kendala komunikasi (N1-08)
         - title: Informasi dan pengetahuan
           children:
             - text: Perubahan PRD di Confluence tidak selalu diberitahukan (N1-10)
             - text: \f{Tribal knowledge} pada satu tim atau satu orang (N1-11)
-            - text: Pustaka populer di satu negara tidak di negara lain; pendekatan harus didiskusikan dulu (N1-12)
+            - text: Pustaka perangkat lunak (\f{library}) yang populer di satu negara belum tentu dipakai di negara lain; pendekatan teknis harus disepakati dulu (N1-12)
     # ---------------------------------------------------------------- right
     - title: Komposisi tim lintas situs
       side: right
@@ -62,33 +59,37 @@ mindmap:
         - title: Berbeda antarproyek
           children:
             - text: Satu proyek dikerjakan lintas negara, misalnya BE di Tiongkok dan FE di Indonesia (N1-09)
-            - text: 24,9\% proyek OKR sampel utama lintas situs, pada 13 dari 17 tim (data PMP)
-        - title: Tidak terlihat oleh penyusun estimasi
+            - text: 24,9\% proyek OKR lintas situs, pada 13 dari 17 tim (data PMP)
+        - title: Luput dari estimasi
           children:
-            - text: Terbentuk pada alokasi tugas, sesudah estimasi OKR dikunci (dokumentasi proses)
+            - text: Kebutuhan tenaga kerja sulit dihitung karena tim lintas negara dan proyek belum matang saat triwulan dimulai (N1-15)
+            - text: Terbentuk pada pembagian tugas, sesudah estimasi dikunci (dokumentasi proses)
+        - title: Penjelasan tandingan
+          children:
             - text: Pekerjaan lintas situs lebih dari 2,5 kali lebih lama dan butuh lebih banyak orang
               cite: [herbsleb2001]
               inline_cite: true
             - text: Kebutuhan lintas situs melampaui estimasi lebih jauh; enam kasus, umumnya besar
               cite: [usman2018]
               inline_cite: true
-    - title: Tidak ada umpan balik estimasi--\allowbreak realisasi
+    - title: Selisih per proyek tidak terlihat
       side: right
-      style: key
       children:
-        - text: Tidak ada langkah yang membandingkan estimasi awal proyek dengan realisasinya (dokumentasi proses)
-        - text: Pemantauan berupa rata-rata penggunaan tenaga kerja pada tingkat tim (N1-19)
-        - text: 'Agregat hanya 2,2\% di atas estimasi: 43,8\% proyek melampaui dan 51,9\% di bawah estimasi saling menutup (data PMP)'
-        - text: Tanpa umpan balik tentang kaitan variabel dengan \f{effort} terpakai, pengalaman tidak memperbaiki akurasi
-          cite: [jorgensen2004]
-          inline_cite: true
-        - text: Ukuran selisih yang sesuai jenis estimasi belum ditetapkan; ukuran yang keliru menyesatkan
-          cite: [jorgensen2023, jorgensen2022mmre]
-          inline_cite: true
+        - title: Pemantauan berupa rata-rata tenaga kerja tim (N1-19)
+          children:
+            - text: 'Tidak menunjukkan proyek mana yang meleset; pada seluruh periode, kelebihan dan kekurangan saling menutup menjadi 2,2\% (data PMP)'
+            - text: Ukuran selisih yang sesuai jenis estimasi belum ditetapkan
+              cite: [jorgensen2023, jorgensen2022mmre]
+              inline_cite: true
+            # Akar masalah (keputusan penulis 2026-11-23): daun terakhir.
+            - text: Tidak ada langkah yang membandingkan estimasi dengan realisasi per proyek sehingga penyusun estimasi tidak mendapat umpan balik (dokumentasi proses)
+              cite: [jorgensen2004]
+              inline_cite: true
+              style: key
 
 styles:
   root:   {fill: RoyalBlue!10, draw: RoyalBlue!70!black, line width: 1pt}
   branch: {fill: black!12, draw: black!45}
   group:  {fill: black!4, draw: black!35}
   leaf:   {fill: white, draw: black!25, align: left}
-  key:    {fill: Orange!35, draw: Orange!80!black, line width: 0.8pt}
+  key:    {fill: Orange!35, draw: Orange!80!black, line width: 0.8pt, align: left}

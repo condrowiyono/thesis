@@ -1,6 +1,6 @@
-"""Gate 1 (telusur): build the traceability workbook for the interview guide (Tabel 3.15).
+"""Gate 1 (telusur): build the traceability workbook for the interview guide (tab:panduanKonfirmasi, K1–K10).
 
-Rows come straight from the Referensi column of Tabel 3.15 in bab3.tex: question -> reference -> the claim and its
+Rows come straight from the Sumber column of tab:panduanKonfirmasi in bab3.tex: question -> reference -> the claim and its
 line in the current chapters -> verbatim evidence with printed page from the full text (Markdown in
 references/md/classified/ or references/md/candidates/slr-2026/, page checked against the PDF).
 Evidence and verdicts live in the EV table below (verified by hand against the PDFs); findings in temuan.json;
@@ -116,17 +116,19 @@ def section_range(label):
     raise KeyError(label)
 
 
-def claim(label, key):
+def claim(label, key, frasa=()):
     name, a, b = section_range(label)
     sents, rows = [], []
     for i in range(a, b):
         ln = TEX[name][i]
-        if ln.lstrip().startswith("%") or key not in ln:
+        if ln.lstrip().startswith("%") or re.match(r"\s*K\d+ & ", ln):  # skip the interview-guide rows themselves
+            continue
+        if key not in ln and not any(f in ln for f in frasa):
             continue
         parts = re.split(r"(?<=[.!?])\s+(?=[A-Z\\])", ln.strip())
         j = 0
         while j < len(parts):
-            if re.search(r"\{[^}]*\b" + key + r"\b[^}]*\}", parts[j]):
+            if re.search(r"\{[^}]*\b" + key + r"\b[^}]*\}", parts[j]) or any(f in parts[j] for f in frasa):
                 sents.append(plain(parts[j])); rows.append(i + 1)
                 extra = 0
                 while j + 1 < len(parts) and extra < 3 and not re.search(r"\\(text|paren)cite", parts[j + 1]):
@@ -139,7 +141,7 @@ def claim(label, key):
     return " ".join(sents), loc
 
 
-# --- questions and their references, straight from Tabel 3.15 -------------------------------------------
+# --- questions and their references, straight from tab:panduanKonfirmasi -----------------------------------------
 _, a, b = section_range("tab:panduanKonfirmasi")
 Q = {}
 for ln in TEX["bab3"][a:b + 1]:
@@ -147,7 +149,7 @@ for ln in TEX["bab3"][a:b + 1]:
     if m:
         Q[m.group(1)] = dict(q=plain(m.group(2)), dim=plain(m.group(3)), ref=plain(m.group(4)),
                              keys=re.findall(r"\\textcite\{([^}]*)\}", m.group(4)))
-assert len(Q) == 12, sorted(Q)  # K1–K12; update when the interview guide gains or loses a question
+assert len(Q) == 10, sorted(Q)  # K1–K10; update when the interview guide gains or loses a question
 
 LANGSUNG, SEBAGIAN, TIDAK, BELUM, TANPA = ("Mendukung langsung", "Mendukung sebagian", "Tidak ditemukan",
                                            "Belum dapat diperiksa", "Tanpa rujukan literatur")
@@ -156,206 +158,236 @@ TABNO = ref_label("tab:panduanKonfirmasi")
 
 # (K, key) -> where the claim lives, why it matters for the question, evidence, verdict, notes
 EV = {
-    # Versi 3 (3 November 2026): panduan wawancara baru K1–K12 setelah Bab 1–3 ditulis ulang. Setiap kutipan disalin
-    # dari Markdown teks lengkap (references/md/classified/ atau references/md/candidates/slr-2026/); halaman adalah
-    # nomor tercetak yang dicocokkan dengan PDF.
+    # Versi 4 (23 November 2026): panduan sepuluh pertanyaan K1–K10. Kutipan disalin verbatim dari
+    # notes/rework/matriks-sumber-pertanyaan.md (diperiksa ulang terhadap PDF) atau dari Markdown teks lengkap
+    # (references/md/classified/ atau references/md/candidates/slr-2026/); halaman adalah nomor tercetak yang
+    # dicocokkan dengan PDF. Penilaian mengikuti matriks: SEBAGIAN bila matriks menilai dukungan rujukan itu untuk
+    # topik pertanyaannya sedang atau lemah. 'frasa' (opsional) menambahkan kalimat tanpa sitasi ulang ke kolom klaim.
+    ("K1", "tawosi2022"): dict(
+        where="sec:psTawosi", kait="Kuat", bahan=FULL,
+        frasa=["Hanya pada 7 dari 32 proyek", "pada 21 proyek median berada jauh di atas lintasan"],
+        alasan="K1 meminta narasumber menilai ringkasan temuan tentang korelasi estimasi–realisasi dan arah selisihnya; Tawosi dkk. mengukur korelasi per proyek dan membaca konsistensi beserta arahnya, dengan estimasi terlalu rendah pada sebagian besar proyek.",
+        lsum="§4.2 RQ2 (hlm. 189); §4.3 RQ3 (hlm. 190)",
+        kutip="As we can observe, the correlation denoted by Spearman's ρ for In-Progress time is low in six out of 32 cases, medium in 21 cases and strong for only five cases. [hlm. 189]\n\nSpecifically, only for seven projects out of the 32 under study, the median development time per SP class (depicted by median line inside each boxplot) falls in the vicinity of the ideal projected value … [hlm. 190]\n\nFor four other projects, the projection line falls well above the actual median development time (e.g., the BE project in Figure 2), indicating an over-estimation. While for the remaining 21 projects, the projection line falls well below the actual median development time … This high number shows the tendency for human-experts to generally underestimate the time required to complete a certain task. [hlm. 190]",
+        nilai=LANGSUNG,
+        catatan="Kalimat tentang 7, 4, dan 21 proyek ada di paragraf kedua Subbab 2.3.2 tanpa sitasi ulang dan disertakan pada kolom klaim. Data Tawosi dkk. adalah story point proyek sumber terbuka; kutipan mendukung cara membaca pola, bukan kesamaan konteks dengan XYZ.",
+        lanjut="—"),
     ("K1", "creswell2018"): dict(
         where="sec:desainPenelitian", kait="Kuat", bahan="Belum tersedia (buku)",
         alasan="K1 adalah langkah konfirmasi kualitatif atas temuan kuantitatif, yaitu fase kedua rancangan explanatory sequential.",
         lsum="—", kutip="", nilai=BELUM,
-        catatan="Buku teks; isinya standar, tetapi teks lengkap dan nomor halaman belum ada di repo.",
+        catatan="Buku teks; isinya standar, tetapi teks lengkap dan nomor halaman belum ada di repo. Tidak dibahas di Bab 2; klaim diambil dari Subbab 3.1 (Tabel 3.1).",
         lanjut="Pinjam buku edisi ke-5 (2018); catat halaman bab rancangan explanatory sequential."),
-    ("K1", "tawosi2022"): dict(
-        where="sec:kesalahanBias", kait="Kuat", bahan=FULL,
-        alasan="K1 meminta konfirmasi atas pola keselarasan, konsistensi, dan bias; ketiga sifat itu, beserta patokan Cohen dan lintasan ideal per kelas, didefinisikan mengikuti Tawosi dkk.",
-        lsum="§3.2 (hlm. 186); §4.3 (hlm. 190)",
-        kutip="We use the Cohen's standard [11, 25] for interpreting the correlation coefficients to determine the strength of the relationship. Based on this, correlation coefficients between 0.10 and 0.29 represent a small association, coefficients between 0.30 and 0.49 represent a medium association, and coefficients equal to or greater than 0.50 represent a large association. [hlm. 186]\n\nIn an ideal scenario, the median of the distribution of the development time in story point classes should have a linear relationship with the value of the story point. For instance, the median of the development time for issues assigned with story point five should be five times larger than the median of the development time for issues assigned with story point one. [hlm. 186]\n\nFor four other projects, the projection line falls well above the actual median development time (e.g., the BE project in Figure 2), indicating an over-estimation. While for the remaining 21 projects, the projection line falls well below the actual median development time (e.g., the APIKIT, XD and MULE projects in Figure 2). This high number shows the tendency for human-experts to generally underestimate the time required to complete a certain task. [hlm. 190]",
+    ("K1", "runeson2009"): dict(
+        where="sec:instrumenPenelitian", kait="Sedang", bahan=FULL,
+        alasan="K1 membuka wawancara dengan memaparkan ringkasan temuan dan meminta tanggapan narasumber; Runeson dan Höst menyatakan pemaparan hasil analisis kepada partisipan menambah validitas, dan panduan wawancaranya menjadi dasar bentuk wawancara konfirmasi.",
+        lsum="§3.3 (hlm. 143); §4.2 (hlm. 145–146)",
+        kutip="Secondly, analyses should be presented to them in order to maintain their trust in the research. Participants must not necessarily agree in the outcome of the analysis, but feeding back the analysis results increases the validity of the study. [hlm. 143]\n\nThat is, the interview questions are based on the formulated research questions (but they are of course not formulated in the same way). [hlm. 145]\n\nThe funnel model begins with open questions and moves towards more specific ones. [hlm. 146]\n\nIt is recommended that the major findings are summarized by the researcher towards the end of the interview, in order to get feedback and avoid misunderstandings. [hlm. 146]",
         nilai=LANGSUNG,
-        catatan="Nama 'keselarasan', 'konsistensi', dan 'bias' adalah istilah penelitian ini; Tawosi dkk. menyebutnya korelasi (RQ2), konsistensi (RQ3), dan arah salah estimasi. Kendall disebut bersama Spearman pada §3.2 (hlm. 186).",
-        lanjut="—"),
+        catatan="Klaim naskah (bentuk wawancara: diturunkan dari pertanyaan penelitian tanpa dirumuskan sama, dari terbuka ke spesifik, temuan dirangkum menjelang akhir) didukung langsung oleh §4.2. Dasar khusus K1, pemaparan hasil analisis kepada partisipan (§3.3, hlm. 143), tidak dinyatakan di naskah: kalimat bahwa wawancara dibuka dengan ringkasan temuan (bab3.tex baris 110) tidak bersitasi. Rujukan metode; tidak dibahas di Bab 2, klaim diambil dari Subbab 3.3.",
+        lanjut="Opsional (penulis): sitasi runeson2009 pada kalimat pembuka wawancara dengan ringkasan temuan (bab3.tex baris 110) bila §3.3 dipakai sebagai dasar K1."),
     ("K2", "jorgensen2023"): dict(
-        where="sec:pengukuranBias", kait="Kuat", bahan=FULL,
-        alasan="K2 menanyakan jenis estimasi OKR (paling mungkin, median, target, atau anggaran); Jørgensen menyatakan ukuran bias hanya dapat dipilih setelah jenis estimasi diketahui, dan bila jenisnya tidak dinyatakan evaluator harus menebak dari tujuan atau instruksi estimasi.",
-        lsum="§1–2 (hlm. 1); §3.1 (hlm. 2); §4 (hlm. 3)",
-        kutip="This implies that a person who systematically underestimates the mean effort may be evaluated as giving less biased estimates than a person with much more realistic estimates of the mean effort. [hlm. 1]\n\nThis implies that we should, for a perfect estimate of the mean effort, expect a bias towards over-estimation of effort of the size Var(acti) μi 2 , when using the mean REact as our measure of bias … [hlm. 2]\n\nPerhaps the most commonly used effort estimation bias, i.e. the Mean RelEstBiasact, does not result in zero bias for perfect estimates of any of the common types of estimates. [hlm. 3]\n\nWhen estimating the effort of software development work, we should specify which point of the effort outcome distribution, e.g. the mean effort, we are trying to estimate. [hlm. 1]\n\nProject estimation quality assurance schemes may prescribe the use of the median (P50) effort [5] and software de­ velopers may frequently be instructed to give the most likely (mode) effort [3]. [hlm. 1]\n\nIn many estimation bias evaluation contexts, the type of estimates to be evaluated may not have been explicitly described but are, instead, simply presented as 'effort estimates'. In those contexts, to enable fair and meaningful bias evaluations, one may have to make qualified guesses about what the estimates are meant to represent. Such qualified guesses may be derived from the optimization function used to derive the estimation model in use, the purpose of the estimate, or the esti­ mation instructions. [hlm. 3]\n\nIn order to evaluate the bias of estimates of the mean effort, use the measures Mean RelEstBiasest or Mean EstBias. [hlm. 3]",
+        where="sec:kesalahanBias", kait="Kuat", bahan=FULL,
+        alasan="K2 menanyakan arti angka estimasi OKR; Jørgensen menyatakan estimasi seharusnya menyebut titik sebaran effort yang diestimasi (modus, median, atau rerata), dan bila jenisnya tidak dinyatakan, evaluator harus menebaknya dari tujuan atau instruksi estimasi.",
+        lsum="§1 (hlm. 1); §4 (hlm. 3)",
+        kutip="When estimating the effort of software development work, we should specify which point of the effort outcome distribution, e.g. the mean effort, we are trying to estimate. [hlm. 1]\n\nThe points of the effort probability distribution typically used as estimates are the mean, the median and the mode. Estimates from linear regression-based (Optimized Linear Square) estimation models or the PERT (Program Evaluation and Review Technique) method aim at giv­ ing the mean effort [4]. Project estimation quality assurance schemes may prescribe the use of the median (P50) effort [5] and software de­ velopers may frequently be instructed to give the most likely (mode) effort [3]. [hlm. 1]\n\nIn many estimation bias evaluation contexts, the type of estimates to be evaluated may not have been explicitly described but are, instead, simply presented as 'effort estimates'. In those contexts, to enable fair and meaningful bias evaluations, one may have to make qualified guesses about what the estimates are meant to represent. Such qualified guesses may be derived from the optimization function used to derive the estimation model in use, the purpose of the estimate, or the esti­ mation instructions. [hlm. 3]",
         nilai=LANGSUNG,
-        catatan="Rumus Var(act)/μ² rusak di Markdown ('Var(acti) μi 2'); bentuknya dicocokkan dengan PDF hlm. 2. Tanda '­ ' (tanda hubung lunak dari PDF) dipertahankan sebagaimana di Markdown. Klaim yang sama dipakai K4 dan K12; bukti lengkapnya di baris ini. Pilihan 'target' dan 'anggaran dengan penyangga' pada K2 adalah tambahan peneliti; Jørgensen (2023) hanya membahas rerata, median, dan modus.",
+        catatan="Tanda '­ ' (tanda hubung lunak dari PDF) dipertahankan sebagaimana di Markdown. Pilihan 'target' dan 'anggaran yang sudah diberi cadangan' pada lanjutan K2 adalah tambahan peneliti; Jørgensen (2023) hanya membahas rerata, median, dan modus (padanan anggaran ada pada pembanding Jørgensen dkk., 2023). Klaim tentang tebakan dari tujuan estimasi dinyatakan di Subbab 2.3.5.",
         lanjut="—"),
     ("K2", "jorgensen2022mmre"): dict(
-        where="sec:pengukuranBias", kait="Kuat", bahan=FULL,
-        alasan="Jawaban K2 menentukan ukuran yang adil: MMRE hanya cocok untuk estimasi modus dan menghargai estimasi terlalu rendah bila estimasi menyasar median atau rerata; makalah ini juga menyebut median sebagai estimasi rencana atau anggaran.",
-        lsum="Abstrak dan §1 (hlm. 1); §2 (hlm. 2); §3 (hlm. 3)",
-        kutip="Results: We show that the MMRE is a proper error measure for estimates of the most likely (mode) effort, but not for estimates of the median or mean effort, provided that the effort usage is approximately log-normally distributed … [hlm. 1]\n\nFor example, effort estimates by software developers of smaller tasks may frequently give what they believe is the mode (most likely) effort [3], the median effort may be prescribed as estimates for the planned or budgeted efforts [4] … [hlm. 1]\n\nInstead of rewarding accurate estimates of the median or the mode, MMRE will reward the under-estimation of these types of estimates, as pointed out in previous, simulation-based research [7]. [hlm. 2]\n\nWhile the estimates of the mode, the median and mean effort in Table 1 tend to be quite different (the mode is for example on average only 66% of the mean effort) … [hlm. 3]\n\nThe use of the estimates of the mode gave in this case a reduction of the MMRE as high as 33%. [catatan kaki 2, §3]",
+        where="sec:kesalahanBias", kait="Kuat", bahan=FULL,
+        alasan="K2 menawarkan pilihan arti angka estimasi; Jørgensen dkk. mencatat bahwa pengembang lazim memberi modus, sedangkan median dipakai untuk rencana atau anggaran, dan ketiga jenis estimasi berbeda jauh sehingga jawabannya mengubah besar selisih.",
+        lsum="Abstrak dan §1 (hlm. 1); §3 dan catatan kaki 2 (hlm. 3)",
+        kutip="Results: We show that the MMRE is a proper error measure for estimates of the most likely (mode) effort, but not for estimates of the median or mean effort, provided that the effort usage is approximately log-normally distributed … [hlm. 1]\n\nFor example, effort estimates by software developers of smaller tasks may frequently give what they believe is the mode (most likely) effort [3], the median effort may be prescribed as estimates for the planned or budgeted efforts [4] … [hlm. 1]\n\nWhile the estimates of the mode, the median and mean effort in Table 1 tend to be quite different (the mode is for example on average only 66% of the mean effort) … [hlm. 3]\n\nAs an illustration of a situation where the MMRE may differ more, we applied the Cocomo81-dataset and built an OLS-based linear regression model (which aims at estimating the mean effort). [catatan kaki 2, §3]",
         nilai=LANGSUNG,
-        catatan="Angka 20 pengembang, lima tugas, 66%, dan Cocomo81 33% terverifikasi. Halaman catatan kaki 2 (Cocomo81) tidak dapat dipastikan dari teks PDF; tercantum di §3.",
+        catatan="Klaim bahwa rerata dihasilkan model regresi didukung catatan kaki 2 makalah ini dan Jørgensen (2023, hlm. 1). Halaman catatan kaki 2 tidak dapat dipastikan dari teks PDF; tercantum di §3.",
         lanjut="—"),
-    ("K2", "jorgensen2021"): dict(
+    ("K2", "jorgensen2023tem"): dict(
         where="sec:pengukuranBias", kait="Sedang", bahan=FULL,
-        alasan="Studi ini memberi contoh estimasi yang ditafsirkan pelaksana sebagai jam kerja yang boleh dipakai (anggaran), bukan tebakan terbaik, yaitu salah satu pilihan jawaban K2; ukuran biasnya membagi dengan realisasi.",
-        lsum="§3.3 dan catatan kaki 4 (hlm. 3)",
-        kutip="Estimation bias is measured as (actual effort - estimated effort)/actual effort, while estimation accuracy is the absolute value of the bias. [catatan kaki 4, hlm. 3]\n\nThis may have been a consequence of that many of the developers who were hourly paid seemed to have interpreted their effort estimates (which formed part of their project proposal) as the work-hours they were allowed to use, not just as a best guess on how much effort they would need. [hlm. 3]",
+        alasan="Pembanding untuk K2: Jørgensen dkk. menunjukkan estimasi dapat dinyatakan sebagai persentil, P50 untuk rencana proyek dan P85 untuk anggaran portofolio, sehingga pilihan 'anggaran yang sudah diberi cadangan' pada lanjutan K2 punya padanan di literatur.",
+        lsum="§I (hlm. 3482); §II.A (hlm. 3482); §III.A (hlm. 3487); §III.B (hlm. 3488)",
+        kutip="Specifically, we advocate for the adoption of probabilistic estimation, and we describe how the evaluation measures can be matched to a given type of cost estimate. [hlm. 3482]\n\nWe may, for example, attempt to estimate the P50 (the median of the cost outcome distribution), which can be used as input to a project plan, or we could estimate the P85 (85% chance of no overrun) for the purpose of obtaining a portfolio level budget. [hlm. 3482]\n\n… the actual cost of 69 of these projects, which consisted of 35 road construction projects, eight railway construction projects, fourteen building construction projects, seven information system development projects, and five procurement projects. [hlm. 3487]\n\nIn addition, as pointed out earlier, most earlier studies do not describe what is meant by cost estimates, for example whether the cost estimates represent the most likely cost, the P50 cost, the P85 cost, or a mix of different types of estimates. [hlm. 3488]",
         nilai=LANGSUNG,
-        catatan="Definisi ukuran bias terverifikasi. Penilaian bahwa ukuran ini 'disarankan untuk dihindari' berasal dari Jørgensen (2023, hlm. 3), bukan dari makalah ini; naskah sudah menyatakannya sebagai catatan pengukuran. Tafsiran estimasi sebagai anggaran (yang paling relevan untuk K2) dikutip di mekanisme keenam Subbab 2.4 (bab2.tex baris 400), bukan di Subbab 2.3.5.",
+        catatan="Pembanding luar, ditolak SLR dengan kode E3; alasan penolakan di naskah (7 dari 69 proyek adalah proyek sistem informasi) sesuai dengan hlm. 3487. Halaman ditentukan dari lapisan teks PDF (halaman pertama artikel = 3481).",
         lanjut="—"),
-    ("K3", "pasuksmit2022"): dict(
-        where="sec:psPasuksmit", kait="Kuat", bahan=FULL,
-        alasan="K3 menanyakan kapan dan bagaimana effort diestimasi ulang setelah estimasi dikunci, termasuk karena perubahan lingkup; Pasuksmit dkk. mengukur perubahan story point setelah perencanaan sprint dan kaitannya dengan perubahan lingkup.",
-        lsum="§1 (hlm. 3 dan 4 dari 55); §4.1 (hlm. 26 dari 55); §4.3.2 (hlm. 31 dari 55)",
-        kutip="Findings: On average, 10% of the work items in the studied projects have SP changes after they were assigned to a sprint. 88% of them have SP changed only once. An average of 57% of them have their SP increased by at least 58% relative to the SP values when they were assigned to the sprint. [hlm. 26]\n\nKey findings: The unchanged SP share a stronger relationship with the development time than the changed SP (either the original SP values or their last values). This result indicates that the stable (unchanged) SP can better reflect the effort of a work item than the unstable (changed) SP. [hlm. 3]\n\nThe odds that a work item with changed SP will have information changes is 2.25-4.35 times higher than that of a work item with unchanged SP. [hlm. 4]\n\nFigure 10 shows that 14%(TI)- 64%(DM) of the work items with changed SP have information changes for Changing scope, while only 3%(TI)-21%(MU) of the work items with unchanged SP have information changes for Changing scope. [hlm. 31]",
-        nilai=LANGSUNG,
-        catatan="Artikel bernomor 156 (Empir Software Eng 27); halaman 'x dari 55'. Sumber sendiri tidak konsisten: ringkasan di §1 menyebut 33%–60% vs 9%–17% pekerjaan dengan perubahan informasi, sedangkan hasil §4.3.1 menyebut 33%–93% vs 9%–29%; naskah memakai angka hasil. Satuan kasus adalah story point per sprint, bukan estimasi triwulanan.",
-        lanjut="—"),
-    ("K3", "ahmed2026"): dict(
-        where="sec:psAhmed", kait="Sedang", bahan=FULL,
-        alasan="K3 menanyakan revisi estimasi; Ahmed menemukan isu yang story point-nya diestimasi ulang di tengah sprint lebih selaras dengan effort, sehingga praktik revisi memengaruhi cara membaca keselarasan.",
-        lsum="§5 RQ1 (hlm. 17–18)",
-        kutip="Out of 14 projects, 11 (78.6% ) showed higher Spearman's ρ values for the user stories whose SPs changed during the sprint than for those whose story points did not change. [hlm. 17]\n\nResults showed that the improvements were statistically significant across both Spearman's ρ (Z = -2.542, p = 0.011) and Kendall's τ (Z = -2.166, p = 0.030). This suggests that mid-sprint SP updates by the agile team tend to better reflect actual development effort. [hlm. 18]",
-        nilai=LANGSUNG,
-        catatan="Revisi pada studi ini terjadi di tengah sprint (story point), bukan setelah rencana OKR dikunci; kaitan dengan K3 karena itu sedang.",
-        lanjut="—"),
-    ("K3", "jorgensen2025"): dict(
-        where="sec:pengukuranBias", kait="Kuat", bahan=FULL,
-        alasan="K3 menggali perubahan lingkup setelah estimasi; Jørgensen memasukkan perbedaan hasil kerja yang diestimasi dan yang diserahkan sebagai unsur 'dinamika estimasi' yang harus disesuaikan sebelum kesalahan dibaca sebagai keterampilan.",
-        lsum="§II.C (hlm. 1); §III.A–C (hlm. 3–4); §III.D (hlm. 4)",
-        kutip="This element covers a set of events and behaviors that make the estimated and actual costs hard to compare, such as that the actual cost represents more or fewer deliverables than those estimated and that the software development work is conducted so that the actual cost gets close to the estimated cost. [hlm. 1]\n\nWhen the estimated and the actual features deviate, the observed cost estimation errors should not be attributed to bad or good estimation skills without proper adjustments. [hlm. 3]\n\nThis simulation gives an inherent cost estimation error (MMRE) of 9%, 1.e., even with pertect estimates of the mean (perfect estimation skills), we should expect an estimation error of 9%. [hlm. 3]\n\nWhile the average cost overrun was 14% of a set of 20 developers, selecting the one with the lowest cost estimate would give a cost overrun of about 40% … [hlm. 4]",
-        nilai=LANGSUNG,
-        catatan="Markdown hasil OCR penuh; salah ketik '1.e.' dan 'pertect' berasal dari OCR, bukan dari makalah. Halaman ditentukan dari citra PDF (teks PDF tidak dapat diekstrak). Angka MMRE 16%, 9%, dan 0,38→0,44 serta tujuh unsur model terverifikasi.",
-        lanjut="—"),
-    ("K4", "jorgensen2004"): dict(
-        where="sec:effortEstimation", kait="Kuat", bahan=FULL,
-        alasan="K4 menanyakan apakah estimasi pernah dibandingkan dengan realisasi, yaitu akar masalah (tidak adanya umpan balik estimasi–realisasi); Jørgensen menyatakan keterampilan estimasi sulit membaik tanpa umpan balik dan membedakan umpan balik hasil dari umpan balik berorientasi relasi tugas.",
-        lsum="Abstrak (hlm. 37); §6 (hlm. 53); §6.1 (hlm. 54)",
-        kutip="The review results suggest that expert estimation is the most frequently applied estimation strategy for software projects, that there is no substantial evidence in favour of use of estimation models, and that there are situations where we can expect expert estimates to be more accurate than formal estimation models. [hlm. 37]\n\nIt is hard to improve estimation skills without feedback and training. Lack of estimation feedback and training may, however, be a common situation in software organizations (Hughes, 1996; Jørgensen and Sjøberg, 2002b). The observed lack of feedback of software organizations means that it is no large surprise that increased experience did not lead to improved estimation accuracy in the studies … [hlm. 53]\n\nThis is no large surprise, since there is little estimation accuracy improvement possible from the feedback that, for example, the effort estimate was 30% too low. … In spite of the poor improvement in estimation accuracy, outcome feedback is useful, since it improves the assessment of the uncertainty of an estimate … [hlm. 54]\n\nTo improve the estimation accuracy, several studies from various domains suggest that ''task relation oriented feedback'', i.e., feedback on how different events and variables were related to the actual use of effort, are required … A possible method to provide this type of feedback is the use ''experience reports'' or ''post mortem'' review processes. [hlm. 54]",
-        nilai=LANGSUNG,
-        catatan="Seluruh rincian klaim Subbab 2.1.1 (umpan balik hasil 30%, ketidakpastian, laporan pengalaman/tinjauan pascaproyek) terverifikasi.",
-        lanjut="—"),
-    ("K4", "jorgensen2023"): dict(
-        where="sec:pengukuranBias", kait="Sedang", bahan=FULL,
-        alasan="K4 menanyakan ukuran sederhana untuk umpan balik (proporsi di atas estimasi, rasio realisasi terhadap estimasi); Jørgensen menunjukkan bahwa angka overrun tidak bermakna tanpa ukuran yang dicocokkan dengan jenis estimasi, dan merekomendasikan ukuran relatif terhadap estimasi.",
-        lsum="§1 (hlm. 1); §4 (hlm. 3)",
-        kutip="As a consequence, it is difficult to know what, for example, a 30% effort overrun really means. [hlm. 1]\n\nIn order to evaluate the bias of estimates of the mean effort, use the measures Mean RelEstBiasest or Mean EstBias.\nIn order to evaluate the bias of estimates of the median effort, use the measures Median RelEstBiasact, Median RelEstBiasest, or Median EstBias. [hlm. 3]",
-        nilai=LANGSUNG,
-        catatan="Makalah ini membahas ukuran bias, bukan praktik umpan balik; kaitannya dengan K4 adalah pemilihan ukuran yang akan disajikan sebagai umpan balik.",
-        lanjut="—"),
-    ("K4", "jorgensen2025"): dict(
-        where="sec:pengukuranBias", kait="Sedang", bahan=FULL,
-        alasan="K4 menanyakan siapa yang akan memakai perbandingan estimasi–realisasi; Jørgensen memperingatkan bahwa kesalahan teramati bukan ukuran keterampilan estimasi dan bahwa kesalahan rendah dapat menyembunyikan estimasi terlalu tinggi, sehingga umpan balik harus ditafsirkan bersama unsur lain.",
-        lsum="§IV Kesimpulan (hlm. 4–5)",
-        kutip="Despite these analysis challenges, it may be essential to be aware of the elements. Ignoring them may lead to incorrect judgements of the reasons for cost estimation errors, including the attribution of high (low) estimation error to lack of (good) estimation skills. [hlm. 4–5]\n\nOur results also imply that a very low estimation error should not automatically be thought of as if no cost estimation improvement is needed. A low observed estimation error may, for example, hide low estimation ability and a strategy of excessive cost overestimation combined with \"gold plating\" lowering productivity, or other means to make the actual cost fit the estimated cost. [hlm. 5]",
-        nilai=LANGSUNG,
-        catatan="Kalimat pertama berawal di hlm. 4 dan berlanjut ke hlm. 5 (dicocokkan dengan citra PDF).",
-        lanjut="—"),
-    ("K5", "tawosi2022"): dict(
-        where="sec:pencatatanRealisasi", kait="Kuat", bahan=FULL,
-        alasan="K5 menanyakan apakah effort terjadwal mencerminkan effort yang benar-benar terpakai; Tawosi dkk. menunjukkan waktu tercatat jarang diisi di Jira dan proksi dari riwayat status jauh lebih besar daripada waktu tercatat karena memuat waktu menganggur.",
-        lsum="§2.2 (hlm. 184); §3.3 (hlm. 187); §4.1 (hlm. 188–189)",
-        kutip="Although Jira Software has provided teams with specific fields to record the actual effort (i.e., time) spent on an issue, usually the developers do not use this feature to log their work. [hlm. 184]\n\nThis resulted in a sample of 9,806 issues from 15 projects. [hlm. 187]\n\nThe proxies obtained from the TAWOS dataset are the aggregation of the duration between points in the timeline for an issue's status change, so they take into account the idle time that a developer might pause working but not change the status. … However, this difference in magnitude does not affect the correlation results. [hlm. 188]\n\nAs revealed by the results, the difference in the distributions of Timespent and In-Progress is significant in eight out of 15 projects … However, the difference between Timespent and the Effort time proxy is significant in 14 out of 15 cases … Moreover, the difference is significant for all the cases when comparing Timespent with the Resolution time. [hlm. 188]",
-        nilai=LANGSUNG,
-        catatan="Kalimat 'In-Progress Time has the smallest error for all projects' terpotong oleh pergantian halaman di Markdown (baris 172 dan 225); isinya terverifikasi.",
-        lanjut="—"),
-    ("K5", "jorgensen2025"): dict(
-        where="sec:pencatatanRealisasi", kait="Kuat", bahan=FULL,
-        alasan="K5 menanyakan pekerjaan yang tidak tercatat (lembur, pekerjaan tak terjadwal, effort yang diisi di Jira); Jørgensen menempatkan galat pengukuran realisasi sebagai unsur kesalahan teramati, termasuk pencatatan waktu yang tidak lengkap dan biaya yang dibagi antarproyek.",
-        lsum="§II.F (hlm. 2); §III.E (hlm. 4)",
-        kutip="Sometimes, the actual work effort of a software development project is not known accurately, and it is unclear to what extent the work effort belongs to the current project or other projects, and/or the project \"adapts\" the registration of project cost to gain a better fit between the estimated and actual cost. To our knowledge, this element has not reached any attention in the cost estimation literature, and the actual cost is always treated as an accurate, single-point value. [hlm. 2]\n\nThere are potentially many reasons for not being able or willing to measure the actual cost accurately. This includes shortcomings with the time logging process, challenges regarding where to allocate cost shared between projects, and deliberate incorrect logging of cost to avoid budget overruns … [hlm. 4]",
-        nilai=LANGSUNG,
-        catatan="Halaman ditentukan dari citra PDF (teks PDF tidak dapat diekstrak).",
-        lanjut="—"),
-    ("K6", "cataldo2008"): dict(
+    ("K3", "britto2015"): dict(
         where="sec:koordinasiLintasSitus", kait="Kuat", bahan=FULL,
-        alasan="K6 menanyakan asal effort di atas estimasi (integrasi antarsitus, code review, menunggu pihak lain); kesesuaian sosioteknis menjelaskan bahwa ketergantungan teknis tanpa koordinasi yang sepadan memperpanjang penyelesaian.",
-        lsum="§1 (hlm. 2); §7 Kesimpulan (hlm. 9)",
-        kutip="A growing body of research shows that work dependencies - i.e., engineering decisions constraining other engineering decisions - is a fundamental challenge in software development organizations, particularly in those that are geographically distributed (e.g., [11][16][25][28]). [§1, hlm. 2]\n\nThe statistical analyses showed that when developers' coordination patterns are congruent with their coordination needs, the resolution time of modification requests was, on average, reduced by 32% when considering the collective effect of all four measures of congruence. [hlm. 9]",
+        alasan="K3 menanyakan apakah kerja sama dengan situs lain ikut diperhitungkan saat estimasi disusun; praktisi agile GSD menyatakan overhead komunikasi antarsitus jarang diperhitungkan sehingga estimasi terlalu rendah, dan menyebut model komunikasi serta selisih zona waktu sebagai pendorong biaya.",
+        lsum="§IV (hlm. 42); §V.D (hlm. 44)",
+        kutip="The participants of the survey also pointed out that the communication overhead, which is bigger in globally distributed projects, is not properly accounted most of the time by practitioners. It affects the accuracy of the effort estimates, leading to underestimated effort. [hlm. 44]\n\nResults show that \"team's skill level\" (71%) was the most selected cost driver, followed by \"communication model\" (65%), \"time zone difference\" (59%) … [hlm. 42]\n\nThe results show that \"underestimated by 25% or more\" was the most common answer (33.33%) … In 54.90% of the cases the effort estimates were underestimated (see Total in Table V). [hlm. 42]\n\nOnly 24 respondents (47%) answered this optional open-ended question. [hlm. 42]",
         nilai=LANGSUNG,
-        catatan="Kalimat penutup paragraf naskah ('Ketergantungan teknis yang melintasi situs … memperpanjang pekerjaan') adalah inferensi peneliti; studi Cataldo mengukur waktu penyelesaian, bukan effort, dan tidak membandingkan lintas situs dengan satu situs.",
+        catatan="Bukti berupa persepsi praktisi dari survei, bukan pengukuran selisih estimasi–realisasi; pertanyaan terbuka tentang sebab estimasi meleset hanya dijawab 24 responden.",
         lanjut="—"),
-    ("K6", "kula2022"): dict(
+    ("K3", "usman2016"): dict(
         where="sec:koordinasiLintasSitus", kait="Kuat", bahan=FULL,
-        alasan="Ketergantungan antartim adalah mekanisme koordinasi yang digali K6 ('menunggu pihak lain'); Kula dkk. menemukannya penting menurut persepsi dan data repositori.",
-        lsum="§1 (hlm. 3574); §3.2 (hlm. 3578); §4.1 (hlm. 3581)",
-        kutip="Our survey results show that requirements refinement, task dependencies, organizational alignment, organizational politics and the geographic distribution of teams are the factors that are perceived to have the greatest impact on timely delivery. … Our data analysis reveals that the project size, number of task dependencies, historical delivery performance, team familiarity and developer experience are the most important proxy measures that explain the schedule deviations in deliveries. [hlm. 3574]\n\nAfter linking and cleaning the data, the final dataset decreased to 2,208 epics from 185 teams for which all data are present. [hlm. 3578]\n\nBased on the weighted average of impact scores, requirements refinement (order #1), task dependencies (order #2), organizational alignment (order #3), organizational politics (order #4) and geographic distribution (order #5) are the top 5 rated factors. [hlm. 3581]",
+        alasan="K3 menanyakan apakah koordinasi antarsitus masuk ke estimasi; Usman dan Britto menyatakan hambatan budaya, geografis, dan temporal adalah pendorong effort yang harus dimasukkan agar estimasi tidak terlalu rendah, dan responden konteks terdistribusi menyebutnya sebagai alasan estimasi meleset.",
+        lsum="Abstrak (hlm. 219); §III.E dan §III.F (hlm. 222); §IV (hlm. 223)",
+        kutip="Global barriers due to cultural, geographical and temporal differences are important cost and effort drivers for distributed ASD. These additional cost drivers should be considered when estimating effort of a distributed agile project to avoid gross underestimation. [hlm. 219]\n\nThe results show a similar pattern for the respondents of both contexts, i.e. underestimating the development effort is the dominant trend. [hlm. 222]\n\nThese include differences related to time zone, geographical distance and culture. Understandably 13 respondents from the distributed agile context cited these differences as one of the main reasons for inaccurate estimates. [hlm. 222]\n\nThese global cost drivers should be considered explicitly by project managers while estimating effort in a globally distributed agile project to avoid grossly underestimating the development effort. [hlm. 223]",
         nilai=LANGSUNG,
-        catatan="Luaran studi adalah deviasi jadwal epik, bukan effort.",
+        catatan="Data gabungan dua survei praktisi. Estimasi terlalu rendah dominan pada konteks terkolokasi maupun terdistribusi (hlm. 222), jadi kecenderungan itu tidak khas tim terdistribusi; yang khas adalah pendorong biaya global. Pernyataan 'overhead komunikasi tidak diperhitungkan' paling langsung didukung Britto dkk. (2015).",
         lanjut="—"),
-    ("K7", "herbsleb2001"): dict(
-        where="sec:koordinasiLintasSitus", kait="Sedang", bahan=FULL,
-        alasan="K7 menanyakan hambatan bahasa dan perubahan PRD yang tidak diberitahukan; klaim Herbsleb dkk. di Subbab 2.1.5 menyangkut keterlambatan lintas situs dan jumlah orang, sedangkan bahasa dan perubahan kebutuhan hanya disinggung di pendahuluan studi itu.",
-        lsum="§1 (hlm. 81–82); §3.2 (hlm. 85–86)",
-        kutip="The average single-site MR took about 5 days to complete, from the time the work actually began until the last change was made (work interval). In contrast, MRS which involved more than one site took 12.7 days, more than 2.5 times as long, to complete. … The differences in interval are statistically significant (p < 0.001) using a t-test. [hlm. 85]\n\nSurprisingly, given all other factors, multi-site MRs do not have significantly longer intervals than single-site MRs. [hlm. 85]\n\nIncreasingly, engineers and managers must add the challenges of coordinating work across sites, spanning national, language, and cultural barriers (see, e.g., [6]). [hlm. 81]\n\nFor example, as requirements change, it is hard for the formal mechanisms of communication, such as specification documents to react quickly enough. Often news of change, its significance, and its potential impact, is propagated informally and very quickly among the development staff. [hlm. 82]",
-        nilai=LANGSUNG,
-        catatan="Klaim naskah (5 hari vs 12,7 hari, p < 0,001, tidak signifikan setelah dikendalikan) terverifikasi. Namun klaim itu tidak menyangkut bahasa atau perubahan PRD: hambatan bahasa hanya disebut di pendahuluan dengan mengutip studi lain (hlm. 81), dan perubahan kebutuhan yang menyebar secara informal (hlm. 82) tidak dikutip di naskah.",
-        lanjut="Opsional (penulis): bila K7 tetap merujuk studi ini, tambahkan kalimat tentang perubahan kebutuhan yang menyebar secara informal (hlm. 82) ke Subbab 2.1.5."),
-    ("K7", "herbslebmoitra2001"): dict(
-        where="sec:gsdKomposisi", kait="Sedang", bahan=FULL,
-        alasan="K7 menanyakan hambatan komunikasi lintas situs; Herbsleb dan Moitra menyatakan jarak, bahkan antargedung, mengurangi komunikasi secara tajam.",
-        lsum="hlm. 17–18",
-        kutip="As a result, software development is increasingly a multisite, multicultural, globally distributed undertaking. [hlm. 17]\n\nMoreover, we probably think of \"distributed\" work in much too limited a way. Distances need not be global to be important. 4-5 In fact, being in another building or on a different floor of the same building, or even at the other end of a long corridor, severely reduces communication. Solutions that help globally distributed colleagues work together more effectively will often help those in the same zip code as well. [hlm. 17]\n\nThe need to control product changes and to ensure that all concerned hear about them is much greater in GSD. [hlm. 18]",
-        nilai=LANGSUNG,
-        catatan="Kolom Sumber Tabel panduan menautkan rujukan ini ke Subbab 2.1.5 (sec:koordinasiLintasSitus), tetapi herbslebmoitra2001 hanya dikutip di Subbab 2.1.4 (bab2.tex baris 52) dan Bab 1; klaim diambil dari Subbab 2.1.4. Sumber tidak memberi definisi formal GSD; rumusan 'tersebar di lebih dari satu lokasi, lintas negara dan budaya' adalah parafrasa yang sejalan (hlm. 17). Sumber tidak membahas hambatan bahasa; kalimat tentang perubahan produk (hlm. 18) paling dekat dengan bagian PRD pada K7 tetapi tidak dikutip di naskah.",
-        lanjut="Penulis: perbaiki rujukan subbab pada kolom Sumber K7 (Subbab 2.1.4 untuk herbslebmoitra2001) atau tambahkan kutipannya ke Subbab 2.1.5."),
-    ("K8", "nguyenduc2015"): dict(
+    ("K7", "cataldo2008"): dict(
         where="sec:koordinasiLintasSitus", kait="Kuat", bahan=FULL,
-        alasan="K8 meminta narasumber menilai bobot zona waktu dibandingkan faktor lain; dampak dispersi temporal pada kinerja tim tidak konsisten dan dipersepsikan lebih negatif daripada ukuran objektifnya, dan dispersi temporal menyulitkan penjadwalan rapat (sejalan dengan N1-07).",
-        lsum="Abstrak (hlm. 277); §4.2 (hlm. 284); §5 (hlm. 288)",
-        kutip="Overall, geographical dispersion tends to have a negative impact on team performance and software quality. Temporal dispersion tends to have a negative impact on software quality, but its impact on team performance is inconsistent and can be explained by type of performance. [hlm. 277]\n\nTemporal dispersion leads to time lag in communicating tasks (S06, S07, S16, S21, S28), difficulty in scheduling meetings (S32, S33) and limited ability to communicate synchronously (S12, S19, S32). [hlm. 284]\n\nThe primary studies also revealed a trend that temporal dispersion has a positive impact on objective team performance while it has a negative impact on perceived team performance. [hlm. 288]",
+        alasan="K7 menanyakan pekerjaan yang membuat realisasi proyek lintas situs melampaui estimasi, termasuk integrasi; kesesuaian sosioteknis menjelaskan bahwa ketergantungan kerja tanpa koordinasi yang sepadan memperpanjang penyelesaian.",
+        lsum="§1 (hlm. 2); §6 (hlm. 9)",
+        kutip="A growing body of research shows that work dependencies - i.e., engineering decisions constraining other engineering decisions - is a fundamental challenge in software development organizations, particularly in those that are geographically distributed (e.g., [11][16][25][28]). [hlm. 2]\n\nThe statistical analyses showed that when developers' coordination patterns are congruent with their coordination needs, the resolution time of modification requests was, on average, reduced by 32% when considering the collective effect of all four measures of congruence. [hlm. 9]",
+        nilai=SEBAGIAN,
+        catatan="Matriks sumber menilai dukungan sedang (T4): Cataldo dkk. mengukur waktu penyelesaian permintaan modifikasi, bukan effort, dan tidak membandingkan lintas situs dengan satu situs. Kalimat penutup paragraf naskah ('Ketergantungan teknis yang melintasi situs … memperpanjang pekerjaan') adalah inferensi peneliti.",
+        lanjut="Jawaban K7 tentang tambahan effort dicatat sebagai temuan wawancara, bukan konfirmasi literatur (catatan peneliti K7)."),
+    ("K7", "nguyenduc2015"): dict(
+        where="sec:koordinasiLintasSitus", kait="Kuat", bahan=FULL,
+        alasan="K7 lanjutan 2 menanyakan apakah perbedaan bahasa atau selisih zona waktu menunda atau mengulang pekerjaan; Nguyen-Duc dkk. menemukan dispersi temporal menimbulkan jeda komunikasi tugas dan menyulitkan penjadwalan rapat, dan mendefinisikan dispersi budaya mencakup perbedaan bahasa.",
+        lsum="Abstrak (hlm. 277); §4.1 dan §4.2 (hlm. 284); §5 (hlm. 288)",
+        kutip="Overall, geographical dispersion tends to have a negative impact on team performance and software quality. Temporal dispersion tends to have a negative impact on software quality, but its impact on team performance is inconsistent and can be explained by type of performance. [hlm. 277]\n\nTemporal dispersion leads to time lag in communicating tasks (S06, S07, S16, S21, S28), difficulty in scheduling meetings (S32, S33) and limited ability to communicate synchronously (S12, S19, S32). [hlm. 284]\n\nCultural dispersion is commonly referred as cultural, linguistic and background differences among team members. [hlm. 284]\n\nThe primary studies also revealed a trend that temporal dispersion has a positive impact on objective team performance while it has a negative impact on perceived team performance. [hlm. 288]",
         nilai=LANGSUNG,
-        catatan="Rumusan naskah 'dipersepsikan lebih pesimistis daripada dampak aktualnya' adalah parafrasa kalimat hlm. 288 (kecenderungan pada studi primer, bukan temuan yang mapan).",
+        catatan="Klaim naskah didukung langsung; rumusan 'dipersepsikan lebih pesimistis daripada dampak aktualnya' adalah parafrasa kecenderungan pada studi primer (hlm. 288). Matriks menilai topik hambatan koordinasi sedang (T5): zona waktu didukung langsung, bahasa hanya lewat definisi dispersi budaya, dan tidak ada sumber tentang selisih zona waktu sebesar satu jam (asalnya N1-07).",
         lanjut="—"),
-    ("K8", "britto2015"): dict(
+    ("K7", "zahedi2016"): dict(
         where="sec:koordinasiLintasSitus", kait="Kuat", bahan=FULL,
-        alasan="K8 menanyakan apakah selisih zona waktu menambah effort; praktisi agile GSD menyebut perbedaan zona waktu sebagai pendorong biaya ketiga dan overhead komunikasi antarsitus sebagai sebab estimasi terlalu rendah.",
-        lsum="§IV (hlm. 41–42); §V (hlm. 44)",
-        kutip="Results show that \"Planning poker\" (72.55%) was the effort estimation technique selected most frequently, followed by \"Expert judgment\" (47.06%). [hlm. 41]\n\nResults show that \"team's skill level\" (71%) was the most selected cost driver, followed by \"communication model\" (65%), \"time zone difference\" (59%) … [hlm. 42]\n\nThe results show that \"underestimated by 25% or more\" was the most common answer (33.33%) … In 54.90% of the cases the effort estimates were underestimated (see Total in Table V). [hlm. 42]\n\nOnly 24 respondents (47%) answered this optional open-ended question. [hlm. 42]\n\nThe participants of the survey also pointed out that the communication overhead, which is bigger in globally distributed projects, is not properly accounted most of the time by practitioners. It affects the accuracy of the effort estimates, leading to underestimated effort. [hlm. 44]",
-        nilai=LANGSUNG,
-        catatan="Naskah (akhir Subbab 2.1.5) kini hanya meringkas: estimasi cenderung terlalu rendah dan overhead komunikasi antarsitus tidak diperhitungkan; rincian angka dibuang (penulis, 2026-11-03).",
-        lanjut="—"),
-    ("K9", "zahedi2016"): dict(
-        where="sec:koordinasiLintasSitus", kait="Kuat", bahan=FULL,
-        alasan="K9 menanyakan pengetahuan yang hanya dikuasai satu tim atau satu orang (tribal knowledge, N1-11); Zahedi dkk. menunjukkan berbagi pengetahuan di GSD berbiaya tinggi yang mungkin tidak diketahui sejak awal dan bahwa pengetahuan tasit sulit diartikulasikan.",
-        lsum="§2 (hlm. 996); Tabel (hlm. 1004); §6.1.1 (hlm. 1005); §10 (hlm. 1013)",
+        alasan="K7 lanjutan 3 menanyakan pengetahuan yang hanya dikuasai satu tim atau satu orang (N1-11); Zahedi dkk. menunjukkan berbagi pengetahuan antarsitus berbiaya tinggi, termasuk effort tambahan untuk mendokumentasikan pengetahuan, dan pengetahuan tasit sulit diartikulasikan.",
+        lsum="§1 (hlm. 996); Tabel (hlm. 1004); §6.1.1 (hlm. 1005); §10 (hlm. 1013)",
         kutip="Knowledge sharing in distributed settings is associated with high cost (P2, P8, P9, P12, P48, P42, P61) that might not be known beforehand (P8, P48). The knowledge sharing cost can fall under different categories such as the budget for travelling between sites (P2, P8, P9, P48), cost of virtual communication (P8, P61) and extra effort for codifying knowledge (P12, P2, P42). [hlm. 1005]\n\nCh9: Contextual Difference | • Difficulty to identify knowledge to transfer (P30, P8, P46, P5) • Difficulty to articulate tacit knowledge (P5, P6, P49) • Difficulty to mobilize and apply knowledge in other context (P32) [tabel, hlm. 1004]\n\nTime zone differences also decrease the mechanisms of ad-hoc knowledge sharing by answering on-the-spot questions. [hlm. 996]\n\nOur review also suggests that one of the major challenges of GSD teams is to deal with the context specific tacit knowledge. [hlm. 1013]",
         nilai=LANGSUNG,
-        catatan="Kalimat tentang zona waktu berasal dari latar belakang (§2, hlm. 996), bukan dari sintesis tinjauan. Bagian kedua K9 (perbedaan pustaka yang lazim di tiap negara, N1-12) tidak dibahas Zahedi dkk.; dasarnya hanya pernyataan N1-12.",
+        catatan="Kalimat tentang zona waktu berasal dari pendahuluan (hlm. 996), bukan dari sintesis tinjauan. Effort untuk mendokumentasikan pengetahuan adalah satu-satunya kaitan eksplisit dengan effort di antara sumber K7.",
         lanjut="—"),
-    ("K10", "herbsleb2001"): dict(
+    ("K7", "herbsleb2001"): dict(
+        where="sec:koordinasiLintasSitus", kait="Lemah", bahan=FULL,
+        alasan="K7 lanjutan 2 menanyakan perbedaan bahasa; Herbsleb dkk. menyebut hambatan bahasa hanya sebagai latar di pendahuluan, sedangkan klaim naskah di Subbab 2.1.5 menyangkut keterlambatan lintas situs dan jumlah orang.",
+        lsum="§1 (hlm. 81); §3.2 (hlm. 85–86)",
+        kutip="Increasingly, engineers and managers must add the challenges of coordinating work across sites, spanning national, language, and cultural barriers (see, e.g., [6]). [hlm. 81]\n\nThe average single-site MR took about 5 days to complete, from the time the work actually began until the last change was made (work interval). In contrast, MRS which involved more than one site took 12.7 days, more than 2.5 times as long, to complete. … The differences in interval are statistically significant (p < 0.001) using a t-test. [hlm. 85]\n\nSurprisingly, given all other factors, multi-site MRs do not have significantly longer intervals than single-site MRs. [hlm. 85]",
+        nilai=SEBAGIAN,
+        catatan="Klaim naskah (5 hari vs 12,7 hari; tidak signifikan setelah ukuran dan jumlah orang dikendalikan) didukung langsung oleh §3.2. Matriks menilai dukungan untuk bahasa lemah (T5): hambatan bahasa hanya pernyataan latar yang mengutip studi lain (hlm. 81) dan tidak dikutip di naskah. Luaran studi adalah lama penyelesaian, bukan effort.",
+        lanjut="—"),
+    ("K7", "kula2022"): dict(
+        where="sec:koordinasiLintasSitus", kait="Sedang", bahan=FULL,
+        alasan="Pembanding untuk K7: ketergantungan antartim, yang digali lewat integrasi antarsitus, menurut persepsi dan data repositori Kula dkk. termasuk faktor terpenting ketepatan waktu penyerahan.",
+        lsum="§1 (hlm. 3574); §3.2 (hlm. 3578); §4.1 (hlm. 3581)",
+        kutip="Our survey results show that requirements refinement, task dependencies, organizational alignment, organizational politics and the geographic distribution of teams are the factors that are perceived to have the greatest impact on timely delivery. … Our data analysis reveals that the project size, number of task dependencies, historical delivery performance, team familiarity and developer experience are the most important proxy measures that explain the schedule deviations in deliveries. [hlm. 3574]\n\nAfter linking and cleaning the data, the final dataset decreased to 2,208 epics from 185 teams for which all data are present. [hlm. 3578]\n\nBased on the weighted average of impact scores, requirements refinement (order #1), task dependencies (order #2), organizational alignment (order #3), organizational politics (order #4) and geographic distribution (order #5) are the top 5 rated factors. [hlm. 3581]",
+        nilai=SEBAGIAN,
+        catatan="Pembanding luar (dibahas di Subbab 2.1.5, tidak di Tabel 3C2S atau Subbab 2.4). Klaim naskah (urutan faktor, data 185 tim) terverifikasi, tetapi matriks menilai dukungan untuk K7 sedang (T4): luaran studi adalah deviasi jadwal epik dan persepsi, bukan effort.",
+        lanjut="—"),
+    ("K7", "herbslebmoitra2001"): dict(
         where="sec:koordinasiLintasSitus", kait="Kuat", bahan=FULL,
-        alasan="K10 menggali penambahan pelaksana dan arah keterkaitan; Herbsleb dkk. menemukan keterlambatan lintas situs terutama berjalan melalui jumlah orang yang terlibat.",
+        alasan="Pembanding untuk K7: Herbsleb dan Moitra menyatakan pengembang di situs berbeda hampir tidak bercakap informal, sehingga masalah dapat luput dan kejutan dari situs jauh dapat berujung pada pengerjaan ulang, yaitu salah satu sumber pekerjaan tambahan yang digali K7.",
+        lsum="hlm. 17; Inadequate communication (hlm. 18)",
+        kutip="developers not located together have very little informal, spontaneous conversation across sites. … One result is that the issues, big and small, that crop up on a nearly daily basis in any software project can go unrecognized or lie dormant and unresolved for extended periods. The absence of ongoing conversation can also lead to surprises from distant sites, potentially resulting in misalignment and rework. [hlm. 18]\n\nHowever, we have strong evidence, 2 based both on statistical modeling of development interval and on survey results, that multisite development tasks take much longer than comparable colocated tasks and that communication and coordination play major roles in this delay. [hlm. 17]",
+        nilai=SEBAGIAN,
+        catatan="Pembanding luar (dibahas di Subbab 2.1.4–2.1.5, tidak di Tabel 3C2S atau Subbab 2.4); tulisan pengantar edisi khusus IEEE Software, bukan studi empiris. Sumber menulis kejutan dari situs jauh 'potentially resulting in misalignment and rework' dan menyebut masalah 'big and small', sedangkan naskah menulis masalah kecil yang 'berujung pada pengerjaan ulang'; rumusan naskah lebih tegas daripada sumber. Bukti hlm. 17 menyangkut lama pengerjaan, bukan effort.",
+        lanjut="Opsional (penulis): ubah 'berujung pada pengerjaan ulang' menjadi 'dapat berujung pada pengerjaan ulang' di Subbab 2.1.5 (bab2.tex baris 76)."),
+    ("K8", "herbsleb2001"): dict(
+        where="sec:koordinasiLintasSitus", kait="Kuat", bahan=FULL,
+        alasan="K8 menanyakan apa yang dilakukan tim saat proyek tertinggal, termasuk menambah orang dari situs lain; Herbsleb dkk. menemukan keterlambatan lintas situs terutama berjalan melalui jumlah orang yang terlibat.",
         lsum="§3.2 (hlm. 85–86)",
         kutip="The coefficients indicate that number of people, size, and diffusion significantly increase interval. … Surprisingly, given all other factors, multi-site MRs do not have significantly longer intervals than single-site MRs. [hlm. 85]\n\nMultisite changes are strongly related to the number of people who work on an MR, a variable that, in turn, is strongly related to interval. It appears that splitting work across sites slows the work down primarily because it requires the involvement of more people than comparable work accomplished all at one site. [hlm. 86]",
         nilai=LANGSUNG,
-        catatan="Arah sebab (penambahan orang sebagai akibat keterlambatan) tidak diuji Herbsleb dkk.; K10 menanyakannya kepada narasumber, dan Subbab 3.7 mencatatnya sebagai ancaman validitas.",
+        catatan="Bagian 'jumlah orang' didukung kuat (matriks T6). Bagian 'kapan orang dari situs lain bergabung' tidak didukung sumber mana pun; asalnya ringkasan temuan dan pernyataan Subbab 2.4 bahwa kerangka merumuskan keterkaitan, bukan sebab-akibat. Arah sebab (penambahan orang sebagai akibat keterlambatan) tidak diuji Herbsleb dkk.; luarannya lama penyelesaian, bukan effort.",
         lanjut="—"),
-    ("K11", "tawosi2022"): dict(
+    ("K5", "pasuksmit2022"): dict(
+        where="sec:psPasuksmit", kait="Kuat", bahan=FULL,
+        alasan="K5 menanyakan apa yang terjadi pada estimasi setelah dikunci dan kapan estimasi diubah, termasuk karena PRD berubah; Pasuksmit dkk. mengukur perubahan story point setelah perencanaan dan kaitannya dengan perubahan lingkup.",
+        lsum="§1 (hlm. 3 dan 4 dari 55); §4.1 (hlm. 26 dari 55); §4.3.2 (hlm. 31 dari 55)",
+        kutip="Findings: On average, 10% of the work items in the studied projects have SP changes after they were assigned to a sprint. 88% of them have SP changed only once. An average of 57% of them have their SP increased by at least 58% relative to the SP values when they were assigned to the sprint. [hlm. 26]\n\nKey findings: The unchanged SP share a stronger relationship with the development time than the changed SP (either the original SP values or their last values). This result indicates that the stable (unchanged) SP can better reflect the effort of a work item than the unstable (changed) SP. [hlm. 3]\n\nThe odds that a work item with changed SP will have information changes is 2.25-4.35 times higher than that of a work item with unchanged SP. [hlm. 4]\n\nFigure 10 shows that 14%(TI)- 64%(DM) of the work items with changed SP have information changes for Changing scope, while only 3%(TI)-21%(MU) of the work items with unchanged SP have information changes for Changing scope. [hlm. 31]",
+        nilai=LANGSUNG,
+        catatan="Artikel bernomor 156 (Empir Software Eng 27); halaman 'x dari 55'. Satuan kasus adalah story point per sprint, bukan estimasi triwulanan. Perubahan PRD yang tidak sampai ke semua situs (lanjutan 2) tidak dibahas sumber; asalnya N1-10.",
+        lanjut="—"),
+    ("K5", "ahmed2026"): dict(
+        where="sec:psAhmed", kait="Sedang", bahan=FULL,
+        frasa=["Korelasi lebih tinggi untuk isu yang diestimasi ulang"],
+        alasan="K5 menanyakan revisi estimasi setelah dikunci; Ahmed menemukan isu yang story point-nya diestimasi ulang di tengah sprint lebih berkorelasi dengan effort, sehingga praktik revisi memengaruhi cara membaca korelasi.",
+        lsum="§5 RQ1 (hlm. 17–18)",
+        kutip="Out of 14 projects, 11 (78.6% ) showed higher Spearman's ρ values for the user stories whose SPs changed during the sprint than for those whose story points did not change. [hlm. 17]\n\nResults showed that the improvements were statistically significant across both Spearman's ρ (Z = -2.542, p = 0.011) and Kendall's τ (Z = -2.166, p = 0.030). This suggests that mid-sprint SP updates by the agile team tend to better reflect actual development effort. [hlm. 18]",
+        nilai=LANGSUNG,
+        catatan="Revisi pada studi ini terjadi di tengah sprint (story point), bukan setelah rencana OKR dikunci; kaitan dengan K5 karena itu sedang.",
+        lanjut="—"),
+    ("K6", "jorgensen2025"): dict(
+        where="sec:pengukuranBias", kait="Kuat", bahan=FULL,
+        alasan="K6 menanyakan apakah estimasi dipakai sebagai jatah effort dan pekerjaan disesuaikan dengannya; Jørgensen memasukkan pekerjaan yang diatur agar realisasi mendekati estimasi ke dalam dinamika estimasi dan mengingatkan bahwa akurasi tinggi dapat berasal dari pengendalian biaya.",
+        lsum="§II.C (hlm. 1); §III.B (hlm. 3); §IV (hlm. 5)",
+        kutip="This element covers a set of events and behaviors that make the estimated and actual costs hard to compare, such as that the actual cost represents more or fewer deliverables than those estimated and that the software development work is conducted so that the actual cost gets close to the estimated cost. [hlm. 1]\n\nThe awareness of this element may nevertheless be essential as it reminds us that high (low) cost estimation accuracy may often be a consequence of good (bad) cost control rather than good (bad) estimation skills. [hlm. 3]\n\nThere is, to my knowledge, only anecdotal documentation of this, see for example [15]. [hlm. 3]\n\nA low observed estimation error may, for example, hide low estimation ability and a strategy of excessive cost overestimation combined with \"gold plating\" lowering productivity, or other means to make the actual cost fit the estimated cost. [hlm. 5]",
+        nilai=SEBAGIAN,
+        catatan="Matriks sumber menilai dukungan sedang (T8): penulisnya sendiri menyatakan perilaku ini baru terdokumentasi secara anekdotal (hlm. 3), dan rujukan [15] adalah Jørgensen dan Grov (2021). Klaim naskah tentang tujuh unsur dan dinamika estimasi terverifikasi. Markdown hasil OCR penuh; halaman ditentukan dari citra PDF.",
+        lanjut="—"),
+    ("K6", "jorgensen2021"): dict(
+        where="sec:pengukuranBias", kait="Kuat", bahan=FULL,
+        alasan="K6 menanyakan apakah estimasi dianggap jatah effort yang boleh dipakai; Jørgensen dan Grov mencatat pengembang berbayar per jam menafsirkan estimasinya sebagai jam kerja yang boleh dipakai, bukan tebakan terbaik.",
+        lsum="§3.3 dan catatan kaki 4 (hlm. 3)",
+        kutip="This may have been a consequence of that many of the developers who were hourly paid seemed to have interpreted their effort estimates (which formed part of their project proposal) as the work-hours they were allowed to use, not just as a best guess on how much effort they would need. [hlm. 3]\n\nEstimation bias is measured as (actual effort - estimated effort)/actual effort, while estimation accuracy is the absolute value of the bias. [catatan kaki 4, hlm. 3]",
+        nilai=SEBAGIAN,
+        catatan="Klaim yang mengutip studi ini di Subbab 2.3.5 menyangkut ukuran biasnya (pembagi realisasi), bukan perilaku anggaran; penilaian 'disarankan untuk dihindari' berasal dari Jørgensen (2023, hlm. 3). Tafsiran estimasi sebagai jam yang boleh dipakai, yang menjadi dasar K6, hanya tercantum sebagai peran 'mekanisme estimasi sebagai anggaran' di Tabel 2.7 (Subbab 2.3.1). Matriks menilai dukungan sedang (T8): buktinya dari pengembang lepas berkontrak per jam, bukan tim internal.",
+        lanjut="Penulis: tambahkan Subbab 2.3.1 (Tabel 2.7) pada kolom Sumber K6 untuk jorgensen2021, atau tambahkan satu kalimat tentang tafsiran estimasi sebagai jam yang boleh dipakai di Subbab 2.3.5."),
+    ("K4", "tawosi2022"): dict(
         where="sec:psTawosi", kait="Kuat", bahan=FULL,
-        alasan="K11 menanyakan apakah pekerjaan besar diestimasi dengan cara berbeda; Tawosi dkk. menemukan pekerjaan berpoin besar diestimasi pada skala yang tidak konsisten dengan pekerjaan kecil dan cenderung diestimasi terlalu rendah.",
-        lsum="§4.3 (hlm. 190)",
-        kutip="Specifically, only for seven projects out of the 32 under study, the median development time per SP class (depicted by median line inside each boxplot) falls in the vicinity of the ideal projected value … This high number shows the tendency for human-experts to generally underestimate the time required to complete a certain task. [hlm. 190]\n\nWe can observe that the angle between the two lines is wider than 12.5 ◦ for more than half the projects (53% of the cases). … Thus, the scale in which the issues in the higher SP classes are estimated is not consistent with the issues estimated to be in the smaller SP classes. Therefore, based on these observations, we recommend that development teams consider breaking down bigger issues into smaller ones before they attempt to estimate the story point. [hlm. 190]",
+        frasa=["Pekerjaan besar juga diestimasi pada skala yang berbeda"],
+        alasan="K4 menanyakan apakah proyek besar diestimasi dengan cara berbeda; Tawosi dkk. menemukan pekerjaan berpoin besar diestimasi pada skala yang tidak konsisten dengan pekerjaan kecil dan menyarankan pekerjaan besar dipecah sebelum diestimasi.",
+        lsum="§4.3 RQ3 (hlm. 190)",
+        kutip="We can observe that the angle between the two lines is wider than 12.5 ◦ for more than half the projects (53% of the cases). … Thus, the scale in which the issues in the higher SP classes are estimated is not consistent with the issues estimated to be in the smaller SP classes. Therefore, based on these observations, we recommend that development teams consider breaking down bigger issues into smaller ones before they attempt to estimate the story point. [hlm. 190]",
         nilai=LANGSUNG,
-        catatan="Angka 37.440 isu, 28.608 isu dari 32 proyek, ρ rerata 0,40 (0,18–0,62), 6/21/5 proyek, dan 697 isu pada Subbab 2.3.2 tercantum di sumber (abstrak, §3.3, §4.2).",
+        catatan="Kalimat naskah tentang skala pekerjaan besar ada di paragraf kedua Subbab 2.3.2 tanpa sitasi ulang dan disertakan pada kolom klaim; ambang 'di atas lima poin' sesuai dengan sumber. Data story point sumber terbuka.",
         lanjut="—"),
-    ("K11", "usman2018"): dict(
+    ("K4", "usman2018"): dict(
         where="sec:koordinasiLintasSitus", kait="Kuat", bahan=FULL,
-        alasan="K11 menanyakan apakah pekerjaan besar atau lintas situs diestimasi berbeda; Usman dkk. menemukan kasus lintas situs hampir semuanya besar sehingga pengaruh ukuran dan lintas situs tidak dapat dipisahkan.",
-        lsum="Abstrak (hlm. 21); §4.3 (hlm. 28); §4.4.4 (hlm. 32); §5 (hlm. 34)",
-        kutip="… 2) underestimation is the dominant trend; 3) less mature teams incur larger effort overruns; 4) requirements with larger size/scope incur larger effort overruns; 5) requirements developed in multi-site settings incur larger effort overruns as compared to requirements developed in a co-located setting … [hlm. 21]\n\nHowever, we decided not to include this factor in our regression analysis for two reasons: 1) Very few PCs were in this category, and 2) the multi-site PCs were particularly large. It would therefore not be possible to differentiate the impact of PC size and multi-site setting. [hlm. 28]\n\nThe six multi-site development PCs have mainly large sizes (very large: three, large: two, medium: one) … To make a fair comparison, we excluded all small PCs, leaving behind 44 PCs of medium, large and very large size for the co-located case. Table 12 summarizes effort estimation accuracies for co-located and multi-site PCs and shows that both mean and median BREbias are higher for multi-site PCs. [hlm. 32]\n\nHowever, a Mann-Whitney test did not find the differences in the distribution of the BREbias for both QEs and AEs (44 co-located PCs and six multi-site PCs) to be statistically significant across two types of PCs, i.e., co-located and multi-site. This may be due to the very small number of the PCs in the multi-site category. [hlm. 32]\n\nThe interviewees attribute this to the inherent difficulties related to communication and coordination present in multi-site arrangements. [hlm. 34]",
+        alasan="K4 lanjutan 3 menanyakan apakah proyek lintas situs umumnya lebih besar; Usman dkk. menemukan kasus lintas situs hampir semuanya besar sehingga pengaruh ukuran dan lintas situs tidak dapat dipisahkan.",
+        lsum="Abstrak (hlm. 21); §4.3 (hlm. 28); §4.4.4 (hlm. 32)",
+        kutip="… 2) underestimation is the dominant trend; 3) less mature teams incur larger effort overruns; 4) requirements with larger size/scope incur larger effort overruns; 5) requirements developed in multi-site settings incur larger effort overruns as compared to requirements developed in a co-located setting … [hlm. 21]\n\nHowever, we decided not to include this factor in our regression analysis for two reasons: 1) Very few PCs were in this category, and 2) the multi-site PCs were particularly large. It would therefore not be possible to differentiate the impact of PC size and multi-site setting. [hlm. 28]\n\nThe six multi-site development PCs have mainly large sizes (very large: three, large: two, medium: one) … To make a fair comparison, we excluded all small PCs, leaving behind 44 PCs of medium, large and very large size for the co-located case. Table 12 summarizes effort estimation accuracies for co-located and multi-site PCs and shows that both mean and median BREbias are higher for multi-site PCs. [hlm. 32]\n\nHowever, a Mann-Whitney test did not find the differences in the distribution of the BREbias for both QEs and AEs (44 co-located PCs and six multi-site PCs) to be statistically significant across two types of PCs, i.e., co-located and multi-site. This may be due to the very small number of the PCs in the multi-site category. [hlm. 32]",
         nilai=LANGSUNG,
-        catatan="Kalimat hlm. 28 terpotong pergantian halaman di Markdown ('in this' / 'category'); digabung di sini. Ringkasan naskah (60 kustomisasi, hampir tiga tahun) sesuai §3 (hlm. 23–24).",
+        catatan="Kalimat hlm. 28 terpotong pergantian halaman di Markdown ('in this' / 'category'); digabung di sini.",
         lanjut="—"),
-    ("K12", "jorgensen2004"): dict(
-        where="sec:kerangkaTeoretis", kait="Kuat", bahan=FULL,
-        alasan="K12 menanyakan bentuk umpan balik estimasi–realisasi bagi penyusun estimasi; Jørgensen menganjurkan umpan balik berorientasi relasi tugas melalui laporan pengalaman atau tinjauan pascaproyek, ditambah umpan balik akurasi untuk menilai ketidakpastian.",
-        lsum="§6.1 (hlm. 54)",
-        kutip="In spite of the poor improvement in estimation accuracy, outcome feedback is useful, since it improves the assessment of the uncertainty of an estimate (Stone and Opel, 2000; Jørgensen and Teigen, 2002). Feedback on estimation accuracy should, for that reason, be included in the estimation feedback. [hlm. 54]\n\nTo improve the estimation accuracy, several studies from various domains suggest that ''task relation oriented feedback'', i.e., feedback on how different events and variables were related to the actual use of effort, are required … A possible method to provide this type of feedback is the use ''experience reports'' or ''post mortem'' review processes. [hlm. 54]",
+    ("K4", "ahmed2026"): dict(
+        where="sec:psAhmed", kait="Sedang", bahan=FULL,
+        frasa=["Korelasi lebih tinggi untuk isu yang diestimasi ulang"],
+        alasan="K4 lanjutan 2 menanyakan apakah estimasi perbaikan bug lebih sering meleset; Ahmed menemukan korelasi estimasi–realisasi lebih tinggi pada isu bukan bug dan menjelaskan bahwa bug lebih sulit diestimasi.",
+        lsum="§5 RQ2 (hlm. 19–20)",
+        kutip="Specifically, 18 out of 20 projects (90%) exhibited higher Spearman's ρ values for non-bug issues compared to bugs, and 19 out of 20 projects (95%) showed the same pattern for Kendall's τ. [hlm. 19]\n\nFeatures usually follow predictable workflows, whereas bugs generally involve higher uncertainty, exploratory debugging, and hidden dependencies. As a result, effort estimation for bugs is more difficult. Agile teams should apply different estimation strategies for bugs compared to other types of work. [hlm. 20]",
         nilai=LANGSUNG,
-        catatan="Kolom Sumber K12 menautkan jorgensen2004 ke Subbab 2.3.5 (sec:pengukuranBias), tetapi jorgensen2004 tidak dikutip di sana; klaim diambil dari Subbab 2.4 (bab2.tex baris 404) yang memakai umpan balik berorientasi relasi tugas untuk pertanyaan penelitian kedua (dasar yang sama juga di Subbab 2.1.1).",
-        lanjut="Penulis: perbaiki rujukan subbab pada kolom Sumber K12 (Subbab 2.1.1 atau 2.4 untuk jorgensen2004)."),
-    ("K12", "jorgensen2023"): dict(
+        catatan="Dukungan kuat untuk bug dibandingkan bukan bug (matriks T10). Ahmed memasukkan semua isu selain bug ke kelompok bukan bug; pemeliharaan tidak dipisahkan dari fitur baru, dan datanya story point sumber terbuka.",
+        lanjut="—"),
+    ("K9", "tawosi2022"): dict(
+        where="sec:pencatatanRealisasi", kait="Kuat", bahan=FULL,
+        alasan="K9 menanyakan seberapa dekat effort terjadwal di PMP dengan effort yang benar-benar terpakai; Tawosi dkk. menunjukkan waktu tercatat jarang diisi di Jira sehingga realisasi harus didekati dengan proksi dari riwayat status.",
+        lsum="§2.2 (hlm. 184); §3.3 (hlm. 187); §4.1 (hlm. 188)",
+        kutip="Although Jira Software has provided teams with specific fields to record the actual effort (i.e., time) spent on an issue, usually the developers do not use this feature to log their work. Thus, identifying the actual time spent to develop an issue might be challenging. [hlm. 184]\n\nThis resulted in a sample of 9,806 issues from 15 projects. [hlm. 187]\n\nThe proxies obtained from the TAWOS dataset are the aggregation of the duration between points in the timeline for an issue's status change, so they take into account the idle time that a developer might pause working but not change the status. … However, this difference in magnitude does not affect the correlation results. [hlm. 188]\n\nAs revealed by the results, the difference in the distributions of Timespent and In-Progress is significant in eight out of 15 projects … However, the difference between Timespent and the Effort time proxy is significant in 14 out of 15 cases … Moreover, the difference is significant for all the cases when comparing Timespent with the Resolution time. [hlm. 188]",
+        nilai=LANGSUNG,
+        catatan="Kalimat 'In-Progress Time has the smallest error for all projects' terpotong oleh pergantian halaman di Markdown; isinya terverifikasi. Realisasi XYZ adalah effort terjadwal, bukan proksi riwayat status; kaitannya pada masalah yang sama, yaitu realisasi yang tidak tercatat langsung.",
+        lanjut="—"),
+    ("K9", "jorgensen2025"): dict(
+        where="sec:pencatatanRealisasi", kait="Kuat", bahan=FULL,
+        alasan="K9 menanyakan pekerjaan yang tidak tercermin pada effort terjadwal dan proyek yang tidak selesai; Jørgensen menempatkan galat pengukuran realisasi dan bias seleksi sebagai unsur kesalahan teramati.",
+        lsum="§II.E dan §II.F (hlm. 2); §III.D dan §III.E (hlm. 4)",
+        kutip="Sometimes, the actual work effort of a software development project is not known accurately, and it is unclear to what extent the work effort belongs to the current project or other projects, and/or the project \"adapts\" the registration of project cost to gain a better fit between the estimated and actual cost. To our knowledge, this element has not reached any attention in the cost estimation literature, and the actual cost is always treated as an accurate, single-point value. [hlm. 2]\n\nThere are potentially many reasons for not being able or willing to measure the actual cost accurately. This includes shortcomings with the time logging process, challenges regarding where to allocate cost shared between projects, and deliberate incorrect logging of cost to avoid budget overruns … [hlm. 4]\n\nIn particular, I believe there has sometimes been a problem that not all the relevant costs have been registered and that the true cost overrun is substantially higher than the registered one. [hlm. 4]\n\nA third example is the cost estimates of stopped projects. Common for all three examples is that the actual costs of the non-started projects are not known, and the estimated cost of them will consequently not be evaluated. This may result in a biased picture of the estimation ability of those giving the cost estimates unless adjusting for the effect of selection bias. [hlm. 4]",
+        nilai=LANGSUNG,
+        catatan="Klaim naskah tentang galat pengukuran realisasi (Subbab 2.1.2) didukung langsung. Bagian bias seleksi (lanjutan 3) didukung sedang (matriks T12): sumber hanya menyebut proyek yang dihentikan, dan bias seleksi di naskah hanya disebut sebagai salah satu unsur di Subbab 2.3.5. Proyek yang terbawa ke triwulan berikutnya tidak dibahas sumber mana pun; asalnya kriteria I4 dan N1-18. Halaman ditentukan dari citra PDF.",
+        lanjut="—"),
+    ("K10", "jorgensen2004"): dict(
+        where="sec:effortEstimation", kait="Kuat", bahan=FULL,
+        alasan="K10 menanyakan apakah penyusun estimasi pernah menerima perbandingan estimasi dengan realisasi dan dalam bentuk apa; Jørgensen menyatakan keterampilan estimasi sulit membaik tanpa umpan balik dan menganjurkan umpan balik berorientasi relasi tugas lewat laporan pengalaman atau tinjauan pascaproyek.",
+        lsum="Abstrak (hlm. 37); §6 (hlm. 53); §6.1 (hlm. 54)",
+        kutip="The review results suggest that expert estimation is the most frequently applied estimation strategy for software projects, that there is no substantial evidence in favour of use of estimation models, and that there are situations where we can expect expert estimates to be more accurate than formal estimation models. [hlm. 37]\n\nIt is hard to improve estimation skills without feedback and training. Lack of estimation feedback and training may, however, be a common situation in software organizations (Hughes, 1996; Jørgensen and Sjøberg, 2002b). The observed lack of feedback of software organizations means that it is no large surprise that increased experience did not lead to improved estimation accuracy in the studies … [hlm. 53]\n\nThis is no large surprise, since there is little estimation accuracy improvement possible from the feedback that, for example, the effort estimate was 30% too low. … In spite of the poor improvement in estimation accuracy, outcome feedback is useful, since it improves the assessment of the uncertainty of an estimate (Stone and Opel, 2000; Jørgensen and Teigen, 2002). Feedback on estimation accuracy should, for that reason, be included in the estimation feedback. [hlm. 54]\n\nTo improve the estimation accuracy, several studies from various domains suggest that ''task relation oriented feedback'', i.e., feedback on how different events and variables were related to the actual use of effort, are required … A possible method to provide this type of feedback is the use ''experience reports'' or ''post mortem'' review processes. [hlm. 54]",
+        nilai=LANGSUNG,
+        catatan="Seluruh rincian klaim Subbab 2.1.1 (umpan balik hasil 30%, umpan balik berorientasi relasi tugas) terverifikasi. Perencanaan kapasitas triwulanan tidak dibahas sumber inti mana pun (matriks T14); asalnya N1-15, N1-19, dan N1-20–N1-22.",
+        lanjut="—"),
+    ("K10", "jorgensen2023"): dict(
         where="sec:pengukuranBias", kait="Sedang", bahan=FULL,
-        alasan="K12 menanyakan bentuk penyajian umpan balik; ukuran bias yang dicocokkan dengan jenis estimasi menentukan angka apa yang dapat disajikan sebagai umpan balik.",
-        lsum="§4 (hlm. 3)",
-        kutip="When evaluating bias of effort estimates, one should first identify the type of estimates to be evaluated. Then, a measure of bias among the bias measures that give zero bias for perfect estimates of the selected type of estimate should be selected. [hlm. 3]\n\nTo continue as before, with little or no reflection on the type of es­ timate or concerns about matching the type of estimate and evaluation measure, will result in continuing difficulties in interpreting how large the effort and cost overruns in software development really are. [hlm. 3]",
+        alasan="K10 lanjutan 2 menanyakan bentuk penyajian perbandingan estimasi dengan realisasi; ukuran bias yang dicocokkan dengan jenis estimasi menentukan angka yang dapat disajikan sebagai umpan balik.",
+        lsum="§1 (hlm. 1); §4 (hlm. 3)",
+        kutip="As a consequence, it is difficult to know what, for example, a 30% effort overrun really means. [hlm. 1]\n\nWhen evaluating bias of effort estimates, one should first identify the type of estimates to be evaluated. Then, a measure of bias among the bias measures that give zero bias for perfect estimates of the selected type of estimate should be selected. [hlm. 3]\n\nIn order to evaluate the bias of estimates of the mean effort, use the measures Mean RelEstBiasest or Mean EstBias.\nIn order to evaluate the bias of estimates of the median effort, use the measures Median RelEstBiasact, Median RelEstBiasest, or Median EstBias. [hlm. 3]",
         nilai=LANGSUNG,
-        catatan="Makalah ini tidak membahas umpan balik atau perencanaan kapasitas; kaitannya dengan K12 melalui pemilihan ukuran.",
+        catatan="Makalah ini membahas ukuran bias, bukan praktik umpan balik atau perencanaan kapasitas; kaitannya dengan K10 melalui pemilihan ukuran yang disajikan.",
+        lanjut="—"),
+    ("K10", "runeson2009"): dict(
+        where="sec:instrumenPenelitian", kait="Sedang", bahan=FULL,
+        alasan="Penutup K10 (lanjutan 3) merangkum jawaban narasumber lalu meminta koreksi; Runeson dan Höst menganjurkan temuan utama dirangkum menjelang akhir wawancara untuk mendapat umpan balik.",
+        lsum="§4.2 (hlm. 145–146)",
+        kutip="That is, the interview questions are based on the formulated research questions (but they are of course not formulated in the same way). [hlm. 145]\n\nThe funnel model begins with open questions and moves towards more specific ones. [hlm. 146]\n\nIt is recommended that the major findings are summarized by the researcher towards the end of the interview, in order to get feedback and avoid misunderstandings. [hlm. 146]",
+        nilai=LANGSUNG,
+        catatan="Mendukung bentuk penutup K10, bukan isi perencanaan kapasitas. Rujukan metode; tidak dibahas di Bab 2, klaim diambil dari Subbab 3.3.",
+        lanjut="—"),
+    ("K10", "jorgensen2023tem"): dict(
+        where="sec:pengukuranBias", kait="Lemah", bahan=FULL,
+        alasan="Pembanding untuk K10: tidak ada sumber inti tentang perencanaan kapasitas; yang paling dekat adalah anjuran Jørgensen dkk. agar estimasi dinyatakan sebagai persentil, P50 untuk rencana proyek dan P85 untuk anggaran portofolio.",
+        lsum="§I (hlm. 3482); §II.A (hlm. 3482); §III.A (hlm. 3487)",
+        kutip="Specifically, we advocate for the adoption of probabilistic estimation, and we describe how the evaluation measures can be matched to a given type of cost estimate. [hlm. 3482]\n\nWe may, for example, attempt to estimate the P50 (the median of the cost outcome distribution), which can be used as input to a project plan, or we could estimate the P85 (85% chance of no overrun) for the purpose of obtaining a portfolio level budget. [hlm. 3482]\n\nThe P50 estimates of cost are used as input to the plans and budgets at the project level, while the P85 estimates produced are used as input to budgets at the portfolio level. [hlm. 3487]",
+        nilai=SEBAGIAN,
+        catatan="Klaim naskah di Subbab 2.3.5 (P50 untuk rencana, P85 untuk anggaran) didukung langsung, tetapi matriks menilai dukungan untuk perencanaan kapasitas sedang (T14): makalah ini pembanding luar yang ditolak SLR (E3), datanya proyek pemerintah Norwegia, dan tidak membahas perencanaan kapasitas tim.",
         lanjut="—"),
 }
 
@@ -414,11 +446,11 @@ ws = wb.active
 ws.title = "Petunjuk"
 B = Font(bold=True)
 lines = [
-    (f"Uji Telusur Literatur: Pertanyaan Wawancara Konfirmasi (Tabel {TABNO}, K1–K12)", Font(bold=True, size=14)),
-    ("Versi 3, 3 November 2026, untuk panduan wawancara baru setelah Bab 1–3 ditulis ulang. Setiap rujukan diperiksa pada teks lengkap (Markdown di references/md/classified/ atau references/md/candidates/slr-2026/; halaman dicocokkan dengan PDF), kecuali Creswell dan Creswell (2018).", None),
+    (f"Uji Telusur Literatur: Pertanyaan Wawancara Konfirmasi (Tabel {TABNO}, K1–K10)", Font(bold=True, size=14)),
+    ("Versi 4, 23 November 2026, panduan sepuluh pertanyaan. Setiap rujukan diperiksa pada teks lengkap (Markdown di references/md/classified/ atau references/md/candidates/slr-2026/; halaman dicocokkan dengan PDF), kecuali Creswell dan Creswell (2018).", None),
     ("", None),
     ("Tujuan", B),
-    ("Menguji apakah setiap rujukan pada kolom Referensi Tabel 3.15 benar-benar mendukung klaim yang dikutip di naskah dan relevan dengan pertanyaan wawancara yang dilandasinya. Arah penelusuran: pertanyaan wawancara → rujukan → klaim di naskah → bukti di sumber (kutipan verbatim dan halaman).", None),
+    (f"Menguji apakah setiap rujukan pada kolom Sumber Tabel {TABNO} benar-benar mendukung klaim yang dikutip di naskah dan relevan dengan pertanyaan wawancara yang dilandasinya. Arah penelusuran: pertanyaan wawancara → rujukan → klaim di naskah → bukti di sumber (kutipan verbatim dan halaman).", None),
     ("", None),
     ("Cara memakai", B),
     (f"1. Sheet 'Matriks Telusur': satu baris = satu pasangan pertanyaan–rujukan, diturunkan langsung dari kolom Sumber Tabel {TABNO}. Kolom klaim dan nomor baris diambil dari naskah terkini.", None),
@@ -465,7 +497,7 @@ for k in sorted(Q, key=lambda k: int(k[1:])):
                  " | ".join(re.sub(r"\s*\\\\\s*$", "", plain(TEX[name][i - 1])).replace(" & ", " | ") for i in ln if "&" in TEX[name][i - 1])
             lok = f"Tabel {ref_label('tab:limaDimensiCsf')} ({name}.tex baris {', '.join(map(str, ln))})"
         else:
-            kl, lok = claim(e["where"], key)
+            kl, lok = claim(e["where"], key, e.get("frasa", ()))
         rows.append([len(rows) + 1, k, Q[k]["q"], Q[k]["dim"], key, SHORT.get(key) or bib_short(key), doi(key), kl or "(klaim tidak ditemukan di bagian ini)",
                      lok, e["alasan"], e["kait"], e["bahan"], e["lsum"], e["kutip"], e["nilai"], e["catatan"], e["lanjut"],
                      "", "Belum diuji", "", ""])
@@ -474,7 +506,8 @@ for k in sorted(Q, key=lambda k: int(k[1:])):
                      Q[k]["ref"], "", "—", "—", "—", "", TANPA, "", "", "", "Belum diuji", "", ""])
 assert not missing, missing
 stale = sorted(set(EV) - {(k, key) for k in Q for key in Q[k]["keys"]})
-assert not stale, f"EV rows for pairs no longer in the interview guide: {stale}"
+if stale:  # evidence kept for history; not written to the workbook
+    print(f"warning: EV rows for pairs no longer in the interview guide (skipped): {stale}", file=sys.stderr)
 table(ws, headers, rows, [5, 7, 40, 18, 15, 20, 34, 55, 26, 40, 13, 20, 24, 70, 17, 50, 34, 30, 16, 15, 14],
       input_cols=(18, 19, 20, 21))
 last = len(rows) + 1

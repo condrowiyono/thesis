@@ -114,3 +114,13 @@ measures how team distribution relates to the observed estimate-actual gap. This
   patterns vs dependencies and workload. Excluded at full text (E2), citable as method background.
 - Jørgensen, Welde & Halkjelsvik 2023 (IEEE TEM): guidelines matching estimate type and error measure.
   Excluded (E3, mostly non-IS projects), citable for the deviation measure.
+
+## Synthesis threshold (author decision, 2026-11-28)
+
+After the 2026-11-27 supervisor review the author asked for a shorter Bab 2 (5-6 studies). Snowballing is kept
+(removing it would drop Pasuksmit 2022, QA 17.5, in-depth study and source of mechanism 2 / K6). The nine
+included studies are still reported as passing full-text screening; only the six with mean QA >= 12 (60% of
+20) are synthesised in Bab 2: Tawosi 2022, Pasuksmit 2022, Ahmed 2026, Jørgensen 2022, 2023, 2025. Jørgensen &
+Grov 2021 (11.0), Sami 2025 (10.0) and Alghamdi 2025 (6.0) are listed in a lampiran only. The >= 12 threshold
+was set after QA scoring, not in `plan.md`; the manuscript states the rule without claiming it was pre-declared.
+The pre-declared in-depth rule (QA >= 14) is unchanged.

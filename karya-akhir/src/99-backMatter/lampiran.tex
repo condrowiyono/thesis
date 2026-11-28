@@ -100,23 +100,28 @@
 \begin{lampiranBab}{Ringkasan Estimasi dan Realisasi Effort Proyek OKR per Triwulan}
 \label{appendix:laporanEffort}
 %-----------------------------------------------------------------------------%
-Tabel~\ref{tab:laporanEffort} merangkum jumlah proyek OKR, estimasi awal, dan realisasi \f{effort} per triwulan dari ekspor PMP/Jira dalam satuan orang-hari.
-Tabel~\ref{tab:sebaranRealisasi} merangkum sebaran realisasi terhadap estimasi awal pada proyek yang sama.
-Data berasal dari sampel utama, yaitu 1.536 proyek OKR dari 17 tim pada triwulan ketiga 2024 hingga triwulan kedua 2026 yang memenuhi sepuluh kriteria inklusi (Subbab~\ref{sec:tahapPembersihanData}); T3 berarti triwulan ketiga, dan seterusnya.
-Estimasi awal suatu proyek adalah jumlah estimasi per peran pengembang dan penguji pada halaman OKR, dan realisasinya adalah \f{effort} terjadwal seluruh \f{Epic} proyek itu pada PMP (Subbab~\ref{sec:dataTiket}).
-Selisih agregat adalah jumlah realisasi dibagi jumlah estimasi awal dikurangi satu.
+Tabel~\ref{tab:laporanEffort} merangkum jumlah proyek OKR, estimasi, dan realisasi \f{effort} per triwulan dari ekspor PMP/Jira dalam satuan orang-hari.
+Tabel~\ref{tab:sebaranRealisasi} merangkum sebaran realisasi terhadap estimasi pada proyek yang sama.
+Data berasal dari sampel utama, yaitu 1.536 proyek OKR dari 17 tim pada triwulan ketiga 2024 hingga triwulan kedua 2026 yang memenuhi lima kriteria inklusi (Subbab~\ref{sec:tahapPembersihanData}); T3 berarti triwulan ketiga, dan seterusnya.
+Estimasi proyek OKR adalah jumlah estimasi per peran pengembang dan penguji pada halaman OKR, dan realisasinya adalah \f{effort} terjadwal seluruh \f{Epic} proyek itu pada PMP (Subbab~\ref{sec:dataTiket}).
+Selisih agregat adalah jumlah realisasi dibagi jumlah estimasi dikurangi satu.
 
-Pada Tabel~\ref{tab:sebaranRealisasi}, tiga kolom proporsi membagi proyek menurut kedudukan realisasinya terhadap estimasi awal: di atas estimasi, yaitu proyek dengan \f{effort} tambahan, sama dengan estimasi, dan di bawah estimasi.
+Selisih agregat juga dihitung untuk setiap pasangan tim--triwulan, hanya atas proyek sampel utama.
+Pada 91 pasangan tim--triwulan, median besar selisihnya, tanpa memperhatikan arah, adalah 25,6\%.
+Selisih itu melebihi 10\% pada 78,0\% pasangan dan melebihi 20\% pada 58,2\% pasangan.
+Realisasi berada di atas estimasi pada 50,5\% pasangan.
+
+Pada Tabel~\ref{tab:sebaranRealisasi}, tiga kolom proporsi membagi proyek menurut kedudukan realisasinya terhadap estimasi: di atas estimasi, yaitu proyek dengan \f{effort} tambahan, sama dengan estimasi, dan di bawah estimasi.
 Jumlah ketiga proporsi dapat berbeda dari 100\% karena pembulatan.
 Median rasio realisasi terhadap estimasi dihitung atas seluruh proyek pada triwulan yang bersangkutan.
-Dua kolom terakhir dihitung hanya atas proyek dengan \f{effort} tambahan, yaitu median \f{effort} tambahan dalam orang-hari dan median \f{effort} tambahan relatif terhadap estimasi awal dalam persen.
+Dua kolom terakhir dihitung hanya atas proyek dengan \f{effort} tambahan, yaitu median \f{effort} tambahan dalam orang-hari dan median \f{effort} tambahan relatif terhadap estimasi dalam persen.
 Nilai yang terakhir sama dengan median rasio realisasi terhadap estimasi pada proyek-proyek itu dikurangi satu.
 
-\UIlongtablecaption{Jumlah Proyek OKR, Estimasi Awal, dan Realisasi Effort per Triwulan (satuan: orang-hari)}
+\UIlongtablecaption{Jumlah Proyek OKR, Estimasi, dan Realisasi Effort per Triwulan (satuan: orang-hari)}
 \UIlongtablelabel{tab:laporanEffort}
 \UIlongtablecols{5}
-\UIlongtablefirsthead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi awal} & \bo{Realisasi} & \bo{Selisih agregat (\%)} \\ \hline}
-\UIlongtablehead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi awal} & \bo{Realisasi} & \bo{Selisih agregat (\%)} \\ \hline}
+\UIlongtablefirsthead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi} & \bo{Realisasi} & \bo{Selisih agregat (\%)} \\ \hline}
+\UIlongtablehead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi} & \bo{Realisasi} & \bo{Selisih agregat (\%)} \\ \hline}
 \UIlongtabletail{\hline}
 \UIlongtablelasttail{\hline}
 \begin{UIlongtable}{|P{0.16\linewidth}|E{0.14\linewidth}|E{0.18\linewidth}|E{0.18\linewidth}|E{0.17\linewidth}|}
@@ -132,7 +137,7 @@ Nilai yang terakhir sama dengan median rasio realisasi terhadap estimasi pada pr
 \end{UIlongtable}
 
 \begin{UIlandscape}
-\UIlongtablecaption{Sebaran Realisasi terhadap Estimasi Awal Proyek OKR per Triwulan}
+\UIlongtablecaption{Sebaran Realisasi terhadap Estimasi Proyek OKR per Triwulan}
 \UIlongtablelabel{tab:sebaranRealisasi}
 \UIlongtablecols{7}
 \UIlongtablefirsthead{\hline \bo{Triwulan} & \bo{Di atas estimasi (\%)} & \bo{Sama dengan estimasi (\%)} & \bo{Di bawah estimasi (\%)} & \bo{Median rasio realisasi terhadap estimasi} & \bo{Median \f{effort} tambahan (orang-hari)} & \bo{Median \f{effort} tambahan terhadap estimasi (\%)} \\ \hline}
@@ -152,4 +157,86 @@ Nilai yang terakhir sama dengan median rasio realisasi terhadap estimasi pada pr
 \end{UIlongtable}
 \end{UIlandscape}
 
+\end{lampiranBab}
+
+
+%-----------------------------------------------------------------------------%
+\begin{lampiranBab}{Studi Lolos Teks Lengkap dengan Skor QA di Bawah 12}
+\label{appendix:studiQaRendah}
+%-----------------------------------------------------------------------------%
+Tabel~\ref{tab:studiQaRendah} memuat tiga studi yang lolos teks lengkap pada SLR (Subbab~\ref{sec:hasilSlr}), tetapi tidak disintesis karena skor QA-nya di bawah 12. Skor QA rerata ditulis di belakang nama studi.
+
+\UIlongtablecaption{Studi Lolos Teks Lengkap dengan Skor QA di Bawah 12}
+\UIlongtablelabel{tab:studiQaRendah}
+\UIlongtablecols{4}
+\UIlongtablefirsthead{%
+	\hline
+	\bo{Studi (skor QA)} & \bo{Data dan Unit} & \bo{Ukuran Selisih dan Analisis} & \bo{Temuan Utama} \\
+	\hline}
+\UIlongtablehead{%
+	\hline
+	\bo{Studi (skor QA)} & \bo{Data dan Unit} & \bo{Ukuran Selisih dan Analisis} & \bo{Temuan Utama} \\
+	\hline}
+\UIlongtabletail{\hline}
+\UIlongtablelasttail{\hline}
+\begin{UIlongtable}{|P{0.15\linewidth}|P{0.21\linewidth}|P{0.22\linewidth}|P{0.28\linewidth}|}
+	\textcite{jorgensen2021} (11,0) & Eksperimen lapangan: 16 proyek alih daya pengembang lepas, 8 kontrak per jam dan 8 harga tetap; unit: proyek & Bias = (realisasi $-$ estimasi) dibagi realisasi; akurasi = nilai mutlaknya; rerata kelompok; uji perbedaan rerata satu sisi & Kontrak per jam hampir tanpa bias (1\% terlalu rendah) dibandingkan 71\% terlalu tinggi pada harga tetap ($p = 0{,}07$); biaya harga tetap sekitar 50\% lebih tinggi ($p = 0{,}15$) \\ \hline
+	\textcite{sami2025} (10,0) & Eksperimen: 10 tim beranggotakan 4 praktisi mengestimasi 20 proyek industri yang telah selesai dengan \f{planning poker}; unit: pasangan tim--proyek & MRE dan MMRE, tak bertanda; deskriptif dan visual pada kelompok tim yang serupa; tanpa uji statistik & Tim yang lebih berpengalaman dan lebih homogen cenderung memiliki MMRE lebih rendah (0,048--0,193); satu kelompok menyimpang dari pola \\ \hline
+	\textcite{alghamdi2025} (6,0) & 4 proyek teknologi informasi sektor kesehatan; unit: proyek & Keterlambatan (\%) = (durasi aktual $-$ rencana) dibagi rencana; indeks keterlambatan tertimbang (CDDE); deskriptif; kecocokan indeks terhadap keterlambatan aktual; analisis Pareto & Keempat proyek terlambat 49,7--102,8\%; indeks tidak mereproduksi keterlambatan aktual ($R^2 = 0{,}21$); masalah manajemen dan kekurangan sumber daya mendominasi \\
+\end{UIlongtable}
+\end{lampiranBab}
+
+
+%-----------------------------------------------------------------------------%
+\begin{lampiranBab}{Masukan, Proses, dan Luaran Tahap Penelitian}
+\label{appendix:tahapPenelitian}
+%-----------------------------------------------------------------------------%
+Tabel~\ref{tab:tahapPenelitian} merinci masukan, proses, dan luaran sebelas tahap penelitian pada Subbab~\ref{sec:alurPenelitian}; kolom terakhir menyebut pertanyaan penelitian (PP) yang disiapkan atau dijawab tiap tahap.
+
+\UIlongtablecaption{Masukan, Proses, dan Luaran Tiap Tahap Penelitian}
+\UIlongtablelabel{tab:tahapPenelitian}
+\UIlongtablecols{5}
+\UIlongtablefirsthead{%
+	\hline
+	\bo{Tahap} & \bo{Masukan} & \bo{Proses} & \bo{Luaran} & \bo{PP} \\
+	\hline}
+\UIlongtablehead{%
+	\hline
+	\bo{Tahap} & \bo{Masukan} & \bo{Proses} & \bo{Luaran} & \bo{PP} \\
+	\hline}
+\UIlongtabletail{\hline}
+\UIlongtablelasttail{\hline}
+\begin{UIlongtable}{|P{0.12\linewidth}|P{0.21\linewidth}|P{0.24\linewidth}|P{0.20\linewidth}|P{0.07\linewidth}|}
+	1. Identifikasi Masalah & Wawancara identifikasi masalah N1; dokumentasi proses internal; data PMP proyek OKR; literatur & Analisis akar masalah dengan diagram \f{mindmap} dari bukti yang tersedia & Rumusan masalah, akar masalah, dan pertanyaan penelitian (Bab~\ref{bab:1}) & PP1, PP2 \\ \hline
+	2. Tinjauan Literatur Sistematis & Kerangka PICOC; lima basis data dan Semantic Scholar; 12 benih penelusuran sitasi & Protokol \textcite{kitchenham2007}; penyaringan oleh dua penilai berbantuan AI; penilaian kualitas; satu putaran \f{snowballing} & Enam studi primer yang disintesis; celah penelitian; ukuran selisih estimasi--realisasi (Bab~\ref{bab:2}) & PP1, PP2 \\ \hline
+	3. Penyusunan Kerangka Teoretis & Hasil SLR; teori koordinasi lintas situs; bukti sebelum 2021 & Sintesis konstruk, proposisi P1 (korelasi) dan P2 (konsistensi), dan mekanisme kandidat & Kerangka teoretis (Gambar~\ref{fig:kerangkaTeoretis}) & PP1, PP2 \\ \hline
+	4. Perancangan Analisis dan Aturan Keputusan & Kerangka teoretis; struktur pencatatan \f{effort} pada PMP; metode studi hasil SLR & Operasionalisasi ukuran, pengelompokan, kelas ukuran, dan ambang jumlah proyek minimum; penetapan aturan keputusan & Rancangan analisis dan aturan keputusan (Subbab~\ref{sec:metodologiAnalisis}) & PP1, PP2 \\ \hline
+	5. Penyusunan Instrumen Penelitian & Rancangan analisis; mekanisme kandidat; tiga hal yang tidak terekam pada ekspor & Penyusunan panduan wawancara konfirmasi yang ditelusur ke Bab 2; penyusunan skrip pengolahan data & Draf panduan wawancara konfirmasi (Subbab~\ref{sec:instrumenPenelitian}); skrip pengolahan data terdokumentasi & PP1, PP2 \\ \hline
+	6. Penggabungan dan Pembersihan Data PMP/Jira & Ekspor proyek OKR PMP/Jira; data keanggotaan tim & Penyelarasan ekspor; pencocokan \f{assignee} ke situs; kriteria inklusi S1--S5; penyamaran & Dataset proyek OKR tersamar; alur seleksi sampel & PP1 \\ \hline
+	7. Analisis Korelasi dan Konsistensi & Dataset proyek OKR; aturan keputusan & $\rho$ Spearman dan median rasio per tim; uji Wilcoxon \f{signed-rank} lintas tim; deskripsi per tim dan per kelas & Koefisien korelasi, ukuran konsistensi, deskripsi per tim dan per kelas, serta simpulan per proposisi & PP1 \\ \hline
+	8. Uji Keterbacaan Panduan Wawancara & Draf panduan wawancara K1--K10; ringkasan temuan tahap 7 & Pembacaan ringkasan temuan dan panduan oleh satu atau dua orang di luar narasumber; revisi rumusan yang belum jelas & Ringkasan temuan dan panduan wawancara final & PP2 \\ \hline
+	9. Wawancara Konfirmasi dan Triangulasi & Temuan tahap 7; ringkasan temuan dan panduan wawancara final; daftar kode dari kerangka teoretis & Wawancara empat peran; pengodean manual; analisis konten terarah; pencocokan temuan dengan pernyataan narasumber & Tafsir temuan yang terkonfirmasi; jenis estimasi proyek OKR; praktik revisi estimasi dan perbandingan estimasi dengan realisasi & PP2 \\ \hline
+	10. Penyusunan dan Konfirmasi Rekomendasi & Temuan terkonfirmasi; akar masalah (Bab~\ref{bab:1}); \textcite{pasuksmit2024}; jenis estimasi & Temuan terkonfirmasi dan akar masalah dipetakan ke kategori alasan dan pendekatan perbaikan; ukuran selisih yang sesuai dengan jenis estimasi sebagai isi umpan balik; konfirmasi kepada N1 dan N2 & Rekapitulasi status konfirmasi dan prioritas rekomendasi (Bab~\ref{bab:4}) & PP2 \\ \hline
+	11. Penarikan Kesimpulan & Temuan dan rekomendasi terkonfirmasi; pertanyaan penelitian & Perumusan jawaban kedua pertanyaan penelitian; keterbatasan dan saran & Bab~\ref{bab:4} dan Bab~\ref{bab:5} & PP1, PP2 \\
+\end{UIlongtable}
+\end{lampiranBab}
+
+
+%-----------------------------------------------------------------------------%
+\begin{lampiranBab}{Rincian Uji Statistik}
+\label{appendix:rincianUji}
+%-----------------------------------------------------------------------------%
+Lampiran ini merinci pilihan teknis di balik ukuran dan uji pada Subbab~\ref{sec:metodologiAnalisis}; angka sampel berasal dari sampel pembanding (Subbab~\ref{sec:tahapPembersihanData}).
+
+\section*{Nilai Kembar}
+Pada sampel pembanding, 1.183 dari 1.348 estimasi proyek OKR adalah bilangan bulat sehingga nilai kembar banyak; karena itu $\rho$ Spearman dihitung dengan koreksi nilai kembar.
+
+\section*{Ambang Tim yang Memenuhi Syarat}
+Ambang utama adalah 10 proyek pada tiap kelompok. Ambang ini dipenuhi enam tim dengan 729 proyek, 362 di antaranya lintas situs. Ambang 5 proyek dipenuhi delapan tim, ambang 20 proyek empat tim, dan ambang 40 proyek yang dipakai \textcite{ahmed2026} hanya satu tim. Di bawah 10 proyek, sebuah korelasi bergeser oleh satu proyek saja. Pada 10 proyek sebuah $\rho$ baru signifikan di atas sekitar 0,63, pada 20 proyek 0,44, dan pada 40 proyek 0,31 sehingga tabel per tim dibaca bersama jumlah proyeknya. Klasifikasi arah estimasi per tim memakai ambang yang sama, yaitu 10 proyek per kelompok.
+
+\section*{Uji Wilcoxon dan Besar Efek}
+Selisih per tim, baik $\Delta\rho$ maupun selisih median rasio, diuji dengan uji Wilcoxon \f{signed-rank} eksak, dua sisi, $\alpha = 0{,}05$. Selisih bernilai nol dibuang dari uji dan jumlahnya dilaporkan. Besar efeknya adalah korelasi \f{rank-biserial} berpasangan $r_{rb} = (T^{+} - T^{-})/(T^{+} + T^{-})$, dengan $T^{+}$ dan $T^{-}$ jumlah peringkat selisih positif dan negatif, yang bernilai $-1$ sampai $+1$ \parencite{kerby2014}. Dengan enam tim, uji eksak hanya mencapai $p < 0{,}05$ bila keenam selisih bertanda sama; nilai $p$ terkecil yang mungkin adalah 0,031, yaitu 2 dari 64 kemungkinan pola tanda.
+
+\section*{Deskripsi Proporsi dan Kelas}
+Titik potong kelas ukuran diambil dari sebaran estimasi pada sampel pembanding saja, tanpa melihat realisasi. Ketiga kelasnya adalah $\le 7$ orang-hari (520 proyek), lebih dari 7 sampai 14 orang-hari (405 proyek), dan lebih dari 14 orang-hari (423 proyek). Kelas jumlah orang diambil dengan cara yang sama dari jumlah \f{assignee}: 2--3 orang (627 proyek), 4--5 orang (416 proyek), dan 6 orang atau lebih (305 proyek). Proporsi proyek di atas, sama dengan, dan di bawah estimasi dilaporkan dengan interval Wilson 95\%.
 \end{lampiranBab}

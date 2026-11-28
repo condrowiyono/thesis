@@ -2,201 +2,90 @@
 # Edit this file, then run (from the repo root):
 #   .venv/bin/python karya-akhir/diagrams/build_diagrams.py kerangka-teoretis --preview
 # and rebuild the thesis. Lengths in cm, y grows upwards; the text block is 15 cm wide.
-# Text is LaTeX (\f{}, \textcite{} work). Every citation must also be argued in Bab 2; the claim each key
-# supports is recorded in notes/traceability/.
+# Text is LaTeX (\f{}, \textcite{}, \parencite{} work). Every citation must also be argued in Bab 2.
 #
-# Reading order: komposisi tim lintas situs (left, konstruk penjelas) -> P1 / konsistensi / P2 (arrows) ->
-# three outcome constructs keselarasan, konsistensi, bias (right); penjelasan tandingan ukuran estimasi (top);
-# umpan balik estimasi--realisasi (top right, what the measures feed); mekanisme kandidat in two families
-# (bottom): teori koordinasi lintas situs (white) and dinamika estimasi from the SLR (goldenrod).
-# Composition -> dinamika estimasi is deliberately not drawn: the literature does not link them.
-# Bab 2 is literature only: no method row, no interview codes, no case-specific terms (gates/consistency.yaml).
+# Pola disamakan dengan kerangka Karya Akhir MTI lain, terutama Corry (contoh pada slide kuliah Formulating
+# Research Design, slide 18), Amanda, dan Farzana (penulis 2026-11-12): setiap kotak adalah teori beserta
+# rujukannya; kotak tengah = PP1 dan "terdiri dari" komponennya; kotak atas = PP2 dan "dipengaruhi" hasil PP1
+# serta teori lain; panah hanya berlabel "memengaruhi" atau "terdiri dari"; tanpa legenda.
+# Bab 2 is literature only: no case names, no interview codes.
 
 width: 15
 font: \scriptsize
 
 styles:
-  construct:   {fill: RoyalBlue!8, draw: RoyalBlue!70!black, line width: 0.8pt}
-  outcome:     {fill: RoyalBlue!8, draw: RoyalBlue!70!black, line width: 0.8pt}
-  mechanism:   {fill: white, draw: black!55}
-  alternative: {fill: black!4, draw: black!50, dashed: true}
-  strand:      {fill: Goldenrod!12, draw: Goldenrod!70!black}
-  aim:         {fill: ForestGreen!8, draw: ForestGreen!70!black}
+  teori:  {fill: white, draw: black!60, line width: 0.6pt}
+  inti:   {fill: RoyalBlue!8, draw: RoyalBlue!70!black, line width: 0.9pt}
+  luaran: {fill: ForestGreen!8, draw: ForestGreen!70!black, line width: 0.9pt}
 
 edge_styles:
-  tested:      {line width: 1.1pt, draw: RoyalBlue!70!black}
-  described:   {line width: 0.8pt, draw: RoyalBlue!70!black, dashed: true}
-  mechanism:   {dashed: true}
-  alternative: {densely dotted: true, line width: 0.8pt}
-  feedback:    {draw: ForestGreen!60!black, line width: 0.8pt}
+  rel: {draw: black!70}
 
 nodes:
-  # --- konstruk penjelas (kiri) --------------------------------------------------------------------
+  # --- baris atas: PP2 dan teori yang memengaruhinya ------------------------------------------------
+  - id: umpanbalik
+    at: [1.8, 4.4]
+    width: 3.3
+    style: teori
+    title: Alasan estimasi tidak akurat dan pendekatan perbaikannya
+    cite: [pasuksmit2024]
+  - id: rekomendasi
+    at: [7.5, 4.4]
+    width: 4.0
+    style: luaran
+    title: Rekomendasi perbaikan \f{effort estimation}
+  - id: ukuranselisih
+    at: [13.2, 4.4]
+    width: 3.3
+    style: teori
+    title: Jenis estimasi dan ukuran selisih
+    cite: [jorgensen2022mmre, jorgensen2023]
+
+  # --- baris tengah: PP1 dan teori yang memengaruhinya ----------------------------------------------
   - id: komposisi
-    at: [1.5, 2.0]
-    width: 2.7
-    style: construct
+    at: [1.8, 1.2]
+    width: 3.3
+    style: teori
     title: Komposisi tim lintas situs
     text: |
-      (konstruk penjelas)
-      anggota proyek berada di lebih dari satu situs
-    cite: [herbslebmoitra2001, nguyenduc2015]
+      Pengembangan perangkat lunak global \parencite{herbslebmoitra2001}
+      Koordinasi lintas situs \parencite{herbsleb2001,cataldo2008}
+  - id: inti
+    at: [7.5, 1.2]
+    width: 4.0
+    style: inti
+    title: Korelasi dan konsistensi estimasi \f{effort}
+    cite: [tawosi2022]
+  - id: ukuran
+    at: [13.2, 1.2]
+    width: 3.3
+    style: teori
+    title: Ukuran estimasi dan jumlah orang
+    text: |
+      Konsistensi menurun pada pekerjaan yang lebih besar \parencite{tawosi2022}
+      Keterlambatan lintas situs berjalan melalui jumlah orang \parencite{herbsleb2001}
 
-  # --- tiga sifat estimasi (kanan, konstruk luaran) ---------------------------------------------------
-  - id: keselarasan
-    at: [13.3, 4.3]
-    width: 2.7
-    style: outcome
-    title: Keselarasan estimasi--realisasi
-    text: estimasi lebih besar diikuti realisasi lebih besar
+  # --- baris bawah: komponen PP1 ----------------------------------------------------------------------
+  - id: korelasi
+    at: [4.6, -2.2]
+    width: 3.8
+    style: teori
+    title: Korelasi (P1)
+    text: estimasi yang lebih besar diikuti realisasi yang lebih besar
     cite: [tawosi2022, ahmed2026]
   - id: konsistensi
-    at: [13.3, 2.0]
-    width: 2.7
-    style: outcome
-    title: Konsistensi estimasi
-    text: realisasi tiap kelas estimasi serupa dan sebanding
-    cite: [tawosi2022]
-  - id: bias
-    at: [13.3, -0.2]
-    width: 2.7
-    style: outcome
-    title: Bias estimasi
-    text: realisasi di atas estimasi (\f{effort} tambahan) atau di bawahnya
-    cite: [jorgensen2023]
-
-  # --- penjelasan tandingan (atas) dan umpan balik (kanan atas) ----------------------------------------
-  - id: alternatif
-    at: [7.2, 6.8]
-    width: 5.4
-    style: alternative
-    title: "Penjelasan tandingan: ukuran estimasi"
-    text: pekerjaan besar cenderung diestimasi terlalu rendah dan lebih sering lintas situs
-    cite: [tawosi2022, usman2018]
-  - id: umpanbalik
-    at: [13.5, 7.0]
-    width: 2.5
-    style: aim
-    title: Umpan balik estimasi--realisasi
-    text: berorientasi relasi tugas
-    cite: [jorgensen2004]
-
-  # --- mekanisme kandidat (bawah): teori koordinasi lintas situs ---------------------------------------
-  - id: koordinasi
-    at: [1.25, -3.6]
-    width: 2.1
-    style: mechanism
-    title: Komunikasi dan koordinasi
-    text: ketergantungan dan integrasi antarsitus
-    cite: [cataldo2008, kula2022]
-  - id: pengetahuan
-    at: [3.75, -3.6]
-    width: 2.1
-    style: mechanism
-    title: Pengetahuan
-    text: biaya berbagi pengetahuan tidak diketahui sejak awal
-    cite: [zahedi2016]
-  - id: zonawaktu
-    at: [6.25, -3.6]
-    width: 2.1
-    style: mechanism
-    title: Zona waktu
-    text: keputusan tertunda; jam kerja tidak tumpang tindih
-    cite: [nguyenduc2015, britto2015]
-  - id: jumlahorang
-    at: [8.75, -3.6]
-    width: 2.1
-    style: mechanism
-    title: Jumlah orang
-    text: kerja lintas situs melibatkan lebih banyak orang
-    cite: [herbsleb2001]
-
-  # --- mekanisme kandidat (bawah): dinamika estimasi dari hasil SLR ------------------------------------
-  - id: estimasiulang
-    at: [11.2, -3.6]
-    width: 2.1
-    style: strand
-    title: Estimasi ulang dan perubahan lingkup
-    text: estimasi awal usang setelah lingkup berubah
-    cite: [pasuksmit2022, ahmed2026]
-  - id: anggaran
-    at: [13.7, -3.6]
-    width: 2.1
-    style: strand
-    title: Estimasi sebagai anggaran
-    text: pekerjaan menyesuaikan diri dengan estimasi
-    cite: [jorgensen2025, jorgensen2021]
-
-groups:
-  - id: terikat
-    members: [keselarasan, konsistensi, bias]
-    title: "Konstruk luaran"
-    title_width: 2.0
-    style: {draw: RoyalBlue!60!black, fill: RoyalBlue!3}
-    pad: 0.08
-  - id: mekGsd
-    members: [koordinasi, pengetahuan, zonawaktu, jumlahorang]
-    title: "Mekanisme koordinasi lintas situs (\\textcite{lamersdorf2010})"
-    style: {draw: black!45, dashed: true, fill: black!2}
-    pad: 0.08
-  - id: mekDinamika
-    members: [estimasiulang, anggaran]
-    title: "Dinamika estimasi (hasil SLR)"
-    style: {draw: Goldenrod!70!black, dashed: true, fill: Goldenrod!4}
-    pad: 0.08
+    at: [10.4, -2.2]
+    width: 3.8
+    style: teori
+    title: Konsistensi (P2)
+    text: realisasi mengikuti estimasi, termasuk arah terlalu rendah atau terlalu tinggi
+    cite: [tawosi2022, jorgensen2023]
 
 edges:
-  - from: "[yshift=4mm]komposisi.east"
-    to: keselarasan.west
-    style: tested
-    label: "P1: keselarasan lebih rendah\\\\ \\textcolor{black!65}{\\textcite{herbsleb2001}; \\textcite{cataldo2008}}"
-    label_at: "pos=0.45, yshift=1mm"
-  - from: komposisi.east
-    to: konsistensi.west
-    style: described
-    label: "dideskripsikan, tanpa proposisi"
-    label_pos: below
-    label_at: "pos=0.5, yshift=-0.5mm"
-  - from: "[yshift=-4mm]komposisi.east"
-    to: bias.west
-    style: tested
-    label: "P2: lebih sering dan lebih besar terlalu rendah\\\\ \\textcolor{black!65}{\\textcite{britto2015}; \\textcite{usman2018}}"
-    label_pos: below
-    label_at: "pos=0.45, yshift=-1mm"
-  - from: alternatif.east
-    to: terikat.north west
-    style: alternative
-    path: "-|"
-  - from: komposisi.south
-    to: mekGsd.north -| komposisi.south
-    style: mechanism
-    label: memunculkan
-    label_pos: right
-  - from: mekGsd.north -| jumlahorang.north
-    to: terikat.south west
-    style: mechanism
-    via: [[8.75, -1.45], [11.9, -1.45]]
-    label: menambah \f{effort}
-    label_seg: 1
-  - from: mekDinamika.north
-    to: terikat.south
-    style: mechanism
-    label: mengubah selisih
-    label_pos: right
-    label_at: "pos=0.3"
-  - from: "[xshift=10mm]terikat.north"
-    to: "[xshift=4mm]umpanbalik.south"
-    style: feedback
-
-legend:
-  at: [0.1, -5.4]
-  step: 4.9
-  per_row: 3
-  items:
-    - {edge: tested, text: "proposisi (P1, P2)"}
-    - {edge: described, text: "dideskripsikan, tanpa proposisi"}
-    - {edge: mechanism, text: "mekanisme kandidat (tidak diuji)"}
-    - {edge: alternative, text: "penjelasan tandingan"}
-    - {edge: feedback, text: "dasar umpan balik"}
-    - {node: mechanism, text: "teori koordinasi lintas situs"}
-    - {node: strand, text: "temuan SLR (dinamika estimasi)"}
+  - {from: umpanbalik.east, to: rekomendasi.west, style: rel, label: memengaruhi, label_pos: above}
+  - {from: ukuranselisih.west, to: rekomendasi.east, style: rel, label: memengaruhi, label_pos: above}
+  - {from: inti.north, to: rekomendasi.south, style: rel, label: memengaruhi, label_pos: right}
+  - {from: komposisi.east, to: inti.west, style: rel, label: memengaruhi, label_pos: above}
+  - {from: ukuran.west, to: inti.east, style: rel, label: memengaruhi, label_pos: above}
+  - {from: "[xshift=-10mm]inti.south", to: korelasi.north, style: rel, label: terdiri dari, label_pos: left}
+  - {from: "[xshift=10mm]inti.south", to: konsistensi.north, style: rel, label: terdiri dari, label_pos: right}

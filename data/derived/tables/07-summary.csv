@@ -1,7 +1,0 @@
-check,cross_site,site_entropy,rule
-S4 cluster-robust (notebook 06),0.06094864752542701,0.021419561904713832,"p < 0,05"
-"permutation, team × quarter",0.006993006993006993,0.003996003996003996,"p < 0,05"
-"permutation, team × quarter × assignee band",0.015984015984015984,0.011988011988011988,"p < 0,05"
-wild cluster bootstrap (LPM),0.11211211211211211,0.07207207207207207,"p < 0,05"
-leave-one-team-out: significant iterations,2,15,"≥ 15 of 17, sign never changes"
-leave-one-team-out: sign always the same,True,True,True

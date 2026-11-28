@@ -2618,7 +2618,7 @@
         Writer 3 / Study Program & : & \penulisTiga~/ \studyProgramTiga \\
       }{}%
       Title     & : & \judulInggris \\
-      \UI@abstrakCounselorRows{Counselor}%
+      \UI@abstrakCounselorRows{Supervisor}%
     \end{tabularx}\par
     \vspace*{\UI@abstractMonoMetaToBodyGap}%
   \else
