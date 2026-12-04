@@ -31,6 +31,7 @@ Spec format (all lengths in cm; y grows upwards; see kerangka-teoretis.yaml for 
         text: |                    # optional body (LaTeX); blank lines are ignored
           Indikator lintas situs
         cite: [herbsleb2001]       # optional; rendered as a last line with \\textcite
+        inline_cite: true          # optional: \\parencite after the text instead; "line" puts it on its own line
         font: \\scriptsize         # optional override (size goes in the TikZ font key)
     groups:                        # background frames fitted around member nodes
       - id: teori
@@ -71,7 +72,7 @@ KA = HERE.parent
 OUT_DIR = KA / "assets" / "diagrams"
 PREVIEW_DIR = HERE / "preview"
 DOCKER_IMAGE = "texlive/texlive:latest"
-LIBRARIES = "arrows.meta,fit,backgrounds,positioning,calc"
+LIBRARIES = "arrows.meta,fit,backgrounds,positioning,calc,shapes.geometric"
 
 NOHYPHEN = r"execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}"
 BASE_NODE = rf"rectangle, rounded corners=2pt, draw=black!70, align=center, inner sep=3pt, {NOHYPHEN}"
@@ -103,7 +104,9 @@ def node_body(n: dict) -> str:
         parts.extend(ln.strip() for ln in str(n["text"]).strip().splitlines() if ln.strip())
     if n.get("cite") and n.get("inline_cite"):
         cite = rf"\parencite{{{','.join(n['cite'])}}}"
-        if parts:
+        if n["inline_cite"] == "line":            # "(Author, Year)" on its own line, kept unbroken
+            parts.append(rf"\mbox{{{cite}}}")
+        elif parts:
             parts[-1] += " " + cite
         else:
             parts.append(cite)

@@ -1,12 +1,12 @@
 # Quality gates
 
-Three gates every revision of the Karya Akhir passes before it goes to the pembimbing. Both run across the
-whole document, not one chapter at a time: title, abstract and keywords, Bab 1–5, the appendix, the
-generated figures (`diagrams/*.yaml`) and the Bab 4 figure texts (`data/derived/figures/teks-gambar.json`).
+Three gates every revision of the Karya Akhir passes before it goes to the pembimbing. All run across the
+whole document, not one chapter at a time: title, abstract and keywords, Bab 1–5, the appendix and the
+generated figures (`diagrams/*.yaml`).
 
 | Gate | Question | Tooling | Report |
 |---|---|---|---|
-| 1. Telusur (traceability) | Is every claim backed by a source we have actually read, at a page we can show? | `check_traceability.py`, workbook from `traceability/build_workbook.py` | `notes/gates/telusur-<date>.md`, `notes/traceability/*.xlsx` |
+| 1. Telusur (traceability) | Is every claim backed by a source we have actually read, at a page we can show? | `check_traceability.py` with the workbook `notes/traceability/telusur-literatur-pertanyaan-wawancara.xlsx` | `notes/gates/telusur-<date>.md` |
 | 2. Konsistensi (consistency) | Does the document say the same thing everywhere: same object, same terms, same facts, same codes? | `check_consistency.py` with rules in `consistency.yaml` | `notes/gates/konsistensi-<date>.md` |
 | 3. Keselarasan (alignment) | Do Bab 1, 2 and 3 form one chain: every problem resolved by Bab 2 theory and addressed by a Bab 3 method element, every Bab 2 theory used in Bab 3, every method element and probe answering PP1 or PP2? | `check_alignment.py` with the map in `alignment.yaml` | `notes/gates/keselarasan-<date>.md` |
 
@@ -28,20 +28,19 @@ report 0 errors and every remaining warning is explained.
 - Every cited key exists in `config/references.bib` (biblatex would also fail).
 - Every cited key has a full text in `references/md/`; without it the claim cannot be checked (warning; the
   report lists the keys and how often each is cited, so you know which PDFs to fetch first).
-- Every reference in the Referensi column of the interview-guide table (tab:panduanKonfirmasi) (interview guide) has a row in the traceability
-  workbook with a verdict. "Tidak ditemukan" is an error; "Belum dapat diperiksa" a warning.
-- The workbook itself (question → reference → claim and line in the chapter → verbatim evidence and printed
-  page) is rebuilt with `traceability/build_workbook.py`; the evidence table in that script and
-  `traceability/temuan.json` are updated by hand after reading the PDF. Close the `.xlsx` in Excel before
-  rebuilding.
+- Every reference in the Sumber column of the interview-guide table (tab:panduanKonfirmasi) has a row in the traceability
+  workbook with a verdict (checked once the table cites references). "Tidak ditemukan" is an error; "Belum dapat diperiksa" a warning.
+- The workbook (sheet `Matriks Telusur`, columns Kode, Kunci Bib, Penilaian Claude, Status Uji: question →
+  reference → claim and line in the chapter → verbatim evidence and printed page) is kept by hand after reading
+  the PDF.
 - Manual part, not automatable: open the source at the cited page and confirm the claim says what the paper
   says (author, company, numbers, direction, scope). Record the result in the workbook's yellow columns.
 
 ## Gate 2: konsistensi
 
 - **Term rules** (`consistency.yaml` → `terms`): one canonical wording per concept, e.g. proyek OKR (not
-  tiket) as the unit of analysis, triwulan, kerangka teoretis, effort tambahan di luar estimasi awal, entropi
-  situs, proposisi (not hipotesis), Tiongkok, the hybrid non-Scrum process. Add a rule whenever the author
+  tiket) as the unit of analysis, triwulan, kerangka teoretis, garis ideal, proposisi (not hipotesis),
+  Tiongkok, the hybrid non-Scrum process. Add a rule whenever the author
   settles a term; give the reason in `why`.
 - **Cross-document checks** (in the script):
   - title ↔ keywords ↔ research questions ↔ tujuan (one tujuan per question, same concepts, the
@@ -54,7 +53,9 @@ report 0 errors and every remaining warning is explained.
   - open `% TODO` markers are counted;
   - chapter scope: Bab 2 is literature only, so it may not reference labels defined in Bab 3–5, and the rules
     `bab2-literatur-kasus` / `bab2-literatur-metode` keep case and method terms (PMP/Jira, OKR, XYZ, assignee,
-    interview codes, model and test names) out of Bab 2 and Gambar 2.1.
+    interview codes, model and test names) out of Bab 2 and Gambar 2.1;
+  - section scope (`section_scope`): Bab 1 may not `\ref` Subbab 2.2 (Metode Pemilihan Literatur) or anything in it,
+    nor cite a key cited there.
 - Manual part: read the chain judul → rumusan masalah → PP → tujuan → kerangka teoretis (P1, P2) → model
   analisis (Bab 3) → kriteria keputusan → (Bab 4 hasil per proposisi) → kesimpulan per PP (Bab 5); the gate
   report prints the first four links so the read starts from the same text.
@@ -63,7 +64,7 @@ report 0 errors and every remaining warning is explained.
 
 - **The map** (`alignment.yaml`) lists the items of the chain with an ID: M (problems of Bab 1: rumusan masalah,
   Tabel perumusan masalah, Gambar 1.1 core and branches), PP1/PP2, T (theory and concepts of Bab 2, one per concept
-  of each subsection), C (candidate mechanisms), P1/P2, E (method elements of Bab 3) and K (interview probes K1–K10).
+  of each subsection), C (candidate mechanisms), P1/P2, E (method elements of Bab 3) and K (interview probes K1–K9).
   Each item names its label (`where`, optionally narrowed to paragraphs or table rows by `para`), an `anchor` regex
   that must match there, figure anchors (`fig`), its bib `keys` and `terms`, and its links (`pp`, `resolved_by`,
   `uses`, `tests`, `addresses`, `probes`). Its `why` cites the chapter lines that make each link.
@@ -71,7 +72,7 @@ report 0 errors and every remaining warning is explained.
   a Bab 3 element or probe; every PP's concepts appear in the PP and its tujuan, and every PP has a problem and a
   method element; P1 and P2 are defined in Subbab 2.4, derived from cited theory and tested by an element that
   names them; every E and K answers a PP; every K row is mapped, probes an E and traces to Bab 2; every Bab 2/3
-  subsection and Bab 2 citation belongs to an item; the nine SLR studies belong to a T.
+  subsection and Bab 2 citation belongs to an item; the six synthesised SLR studies belong to a T.
 - **"Used in Bab 3" is read from the text**: a T/C counts only when a Bab 3 element that declares it cites one of its
   keys, uses one of its terms or `\ref`s its label. A T/C with no such evidence anywhere in Bab 3 is an error (orphan
   theory); a declared link without evidence is a warning (`E-T-bukti`), and a key Bab 2 presents but Bab 3 never
@@ -89,7 +90,8 @@ report 0 errors and every remaining warning is explained.
 ## When a gate fails
 
 Fix the manuscript, not the rule. Change a rule only when the author decides a term or fact differently;
-record that decision in `why` (and in CLAUDE.md if it is a project-wide convention). Indonesian prose fixes go
+record the decision in `DECISIONS.md` and the rule's `why`, stated as the current decision without dates or
+history. Indonesian prose fixes go
 through the `naskah-id` skill or the `penulis-naskah` agent.
 
 ## Alat bantu: sorotan rujukan

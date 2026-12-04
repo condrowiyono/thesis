@@ -1,0 +1,353 @@
+[
+ {
+  "id": "C018",
+  "page": 2,
+  "quote": "we conducted an empirical analysis of over 30,000 user stories of multiple agile software projects sourced from the TAWOS dataset version 1.0 [10] . For each user story, we utilized In-Progress Time and assessed its correlation with SP using two widely accepted non-parametric correlation techniques: Spearman’s ρ and Kendall’s τ.",
+  "verdict": "sebagian",
+  "note": "Sumber mendukung pemakaian korelasi estimasi–realisasi pada story point di proyek sumber terbuka, tetapi Ahmed tidak memakai ukuran konsistensi estimasi sehingga frasa \"kedua ukuran itu\" tidak berlaku untuk studi ini.",
+  "key": "ahmed2026",
+  "sentence": "Kedua ukuran itu selama ini dipakai pada estimasi story point per isu di proyek sumber terbuka (Ahmed, 2026)."
+ },
+ {
+  "id": "C023",
+  "page": 1,
+  "quote": "SP estimation is built upon group discussion and consensus, mostly using well known methods like planning poker [2].",
+  "verdict": "didukung",
+  "note": "Sumber menyatakan estimasi story point disusun melalui diskusi dan konsensus tim, umumnya dengan planning poker.",
+  "key": "ahmed2026",
+  "sentence": "Pada pengembangan agile, estimasi pakar berbentuk story point yang disepakati tim melalui planning poker (Ahmed, 2026)."
+ },
+ {
+  "id": "C029",
+  "page": 2,
+  "quote": "Following their approach, we used In-Progress Time as a practical and validated proxy for development effort in our study.",
+  "verdict": "didukung",
+  "note": "Sumber menyatakan memakai waktu in-progress sebagai proksi effort pengembangan, mengikuti Tawosi dkk.",
+  "key": "ahmed2026",
+  "sentence": "Proksi ini dipakai pula oleh Ahmed (2026)."
+ },
+ {
+  "id": "C044",
+  "page": 4,
+  "quote": "For each project, we calculate the correlation between story points and In-Progress Time across different groups of issues including issues with and without mid-sprint story point changes, bug and non-bug issues, and issues with different priority levels.",
+  "verdict": "didukung",
+  "note": "Sumber menghitung korelasi peringkat (Spearman dan Kendall) antara story point dan waktu in-progress per proyek.",
+  "key": "ahmed2026",
+  "sentence": "Korelasi Korelasi peringkat Spearman $ $ antara estimasi dan realisasi per unit Tawosi dkk. (2022); Ahmed (2026)"
+ },
+ {
+  "id": "C069",
+  "page": 1,
+  "quote": "Hence, to better understand the SP changes, we examine the prevalence, accuracy, and impact of information changes on SP changes.",
+  "verdict": "didukung",
+  "note": "Bagian yang diatribusikan hanyalah identitas studi; skor QA 17,5 adalah penilaian tesis sendiri dan tidak diharapkan ada di sumber.",
+  "key": "pasuksmit2022",
+  "sentence": "Menurut aturan yang ditetapkan sebelumnya, tiga studi mencapai skor QA 14, yaitu Tawosi dkk. (2022) (18,0), Pasuksmit dkk. (2022) (17,5), dan Ahmed (2026) (15,0)."
+ },
+ {
+  "id": "C070",
+  "page": 1,
+  "quote": "For that, we conducted an empirical study on more than 30,000 user stories from multiple agile development projects.",
+  "verdict": "didukung",
+  "note": "Bagian yang diatribusikan hanyalah identitas studi; skor QA 15,0 adalah penilaian tesis sendiri dan tidak diharapkan ada di sumber.",
+  "key": "ahmed2026",
+  "sentence": "Menurut aturan yang ditetapkan sebelumnya, tiga studi mencapai skor QA 14, yaitu Tawosi dkk. (2022) (18,0), Pasuksmit dkk. (2022) (17,5), dan Ahmed (2026) (15,0)."
+ },
+ {
+  "id": "C075",
+  "page": 3,
+  "quote": "Key findings: On average, only 10% of the studied work items have SP changes after they were assigned to a sprint, where 88% of them have SP changed only once. Moreover, an average of 57% of these work items have their SP increased by a typical size change of 58%-100% relative to the SP values when they were assigned to the sprint.",
+  "verdict": "didukung",
+  "note": "Sumber menyatakan 10%, 88%, 57%, dan kenaikan 58–100% (nilai median, halaman 25); model linear campuran, uji Fisher, dan rasio odds 2,25–4,35 ada di halaman 13–14 dan 4.",
+  "key": "pasuksmit2022",
+  "sentence": "Pasuksmit dkk. (2022) (17,5) 19.349 pekerjaan dari 7 proyek sumber terbuka pada pelacak isu Jira; unit: pekerjaan Perubahan story point setelah penugasan ke sprint (%); hubungan waktu pengembangan dengan story point melalui model statistik Deskriptif; model campuran linear; uji perbedaan proporsi; pengodean kualitatif 10% pekerjaan diestimasi ulang, 88% hanya sekali, 57% dinaikkan dengan median kenaikan 58–100%; story point yang tidak berubah lebih mencerminkan waktu pengembangan; rasio odds perubahan informasi 2,25–4,35 Dibahas mendalam"
+ },
+ {
+  "id": "C076",
+  "page": 10,
+  "quote": "We analyzed 31 open-source projects, of which 14, 20, and 10 projects satisﬁed the minimum threshold of 40 issues (Section 4) and were included in the analyses for RQ1, RQ2, and RQ3 respectively.",
+  "verdict": "didukung",
+  "note": "Sumber mendukung 31 proyek dan ambang 40 isu per kelompok; jumlah 30.639 isu ada di halaman 4, sedangkan 11 dari 14 (p = 0,011), 18 dari 20 (p = 0,001), dan p = 0,721 ada di halaman 6–9.",
+  "key": "ahmed2026",
+  "sentence": "Ahmed (2026) (15,0) 30.639 isu dari 31 proyek sumber terbuka pada pelacak isu Jira (dataset TAWOS); unit: isu Tidak ada ukuran bertanda; korelasi peringkat antara story point dan waktu in-progress Korelasi per proyek per kelompok; perbandingan berpasangan antarkelompok di dalam proyek; minimal 40 isu per kelompok Korelasi lebih tinggi untuk isu yang diestimasi ulang pada 11 dari 14 proyek ($p = 0 , 011$) dan untuk isu bukan bug pada 18 dari 20 proyek ($p = 0 , 001$); prioritas tanpa efek konsisten ($p = 0 , 721$) Dibahas mendalam"
+ },
+ {
+  "id": "C081",
+  "page": 2,
+  "quote": "Ten teams of four practitioners each were formed and each team was assigned four unique projects for effort estimation using Planning Poker.",
+  "verdict": "didukung",
+  "note": "Sumber mendukung rancangan 10 tim beranggotakan 4 praktisi dengan planning poker; MMRE 0,048–0,193 ada pada Tabel III–V, anomali satu klaster di halaman 4, dan ketiadaan uji statistik tersirat dari analisis visual per klaster.",
+  "key": "sami2025",
+  "sentence": "Sami dan Afzal Malik (2025) (10,0) Eksperimen: 10 tim beranggotakan 4 praktisi mengestimasi 20 proyek industri yang telah selesai dengan planning poker; unit: pasangan tim–proyek MRE dan MMRE, tak bertanda Deskriptif dan visual pada kelompok tim yang serupa; tanpa uji statistik Tim yang lebih berpengalaman dan lebih homogen cenderung memiliki MMRE lebih rendah (0,048–0,193); satu kelompok menyimpang dari pola Tabel ringkasan"
+ },
+ {
+  "id": "C082",
+  "page": 12,
+  "quote": "Significant differences between the CDDE values and the actual delay percentages were found by the quantitative analysis. With an R² of 0.21, MAE of 56.42%, and RMSE of 60.40%, the statistical indicators support this finding.",
+  "verdict": "didukung",
+  "note": "Sumber menyatakan CDDE tidak mereproduksi keterlambatan aktual (R² = 0,21); keterlambatan 49,7–102,8% ada pada Tabel 7 di halaman yang sama dan dominasi masalah manajemen di halaman 14.",
+  "key": "alghamdi2025",
+  "sentence": "Alghamdi dkk. (2025) (6,0) 4 proyek teknologi informasi rumah sakit; unit: proyek Keterlambatan (%) = (durasi aktual $-$ rencana) dibagi rencana; indeks keterlambatan tertimbang (CDDE) Deskriptif; kecocokan indeks terhadap keterlambatan aktual; analisis Pareto Keempat proyek terlambat 49,7–102,8%; indeks tidak mereproduksi keterlambatan aktual ($R^2 = 0 , 21$); masalah manajemen dan kekurangan sumber daya mendominasi Tabel ringkasan"
+ },
+ {
+  "id": "C084",
+  "page": 1,
+  "quote": "Through the analyses based on 19,349 work items spread across seven open-source projects, we find that on average, 10% of the work items have SP changes. These work items typically have SP value increased by 58%-100% relative to the initial SP value when they were assigned to a sprint.",
+  "verdict": "didukung",
+  "note": "Sumber menelaah perubahan story point setelah pekerjaan ditugaskan ke sprint pada 19.349 pekerjaan dari tujuh proyek sumber terbuka.",
+  "key": "pasuksmit2022",
+  "sentence": "Pasuksmit dkk. (2022) menelaah perubahan story point setelah pekerjaan ditugaskan ke sprint pada 19.349 pekerjaan dari tujuh proyek sumber terbuka."
+ },
+ {
+  "id": "C085",
+  "page": 27,
+  "quote": "Table 6 and Table 7 show that the changed SPlast have a significantly larger Wald χ2 value (p < 0.01) and achieved a higher SA than the changed SPsprint in four projects. These results indicate that the last value of changed SP tends to reflect the development time better than the changed SP value when the work item was assigned to a sprint.",
+  "verdict": "didukung",
+  "note": "Sumber menyatakan nilai terakhir story point yang berubah lebih mencerminkan waktu pengembangan daripada nilai saat penugasan pada empat proyek.",
+  "key": "pasuksmit2022",
+  "sentence": "Di antara pekerjaan yang berubah, nilai terakhir mencerminkan waktu pengembangan lebih baik daripada nilai saat penugasan pada empat proyek (Pasuksmit dkk., 2022)."
+ },
+ {
+  "id": "C086",
+  "page": 31,
+  "quote": "Figure 10 shows that 14%(TI)-64%(DM) of the work items with changed SP have information changes for Changing scope, while only 3%(TI)-21%(MU) of the work items with unchanged SP have information changes for Changing scope.",
+  "verdict": "didukung",
+  "note": "Sumber menyebut 14–64% berbanding 3–21%; definisi perubahan lingkup (penambahan, perubahan, penghapusan tugas) ada di Tabel 2 halaman 15, dan angkanya berasal dari sampel kualitatif empat proyek.",
+  "key": "pasuksmit2022",
+  "sentence": "Perubahan lingkup, yaitu penambahan, perubahan, atau penghapusan tugas, terjadi pada 14% sampai 64% pekerjaan yang estimasinya berubah dan hanya 3% sampai 21% pekerjaan yang estimasinya tidak berubah (Pasuksmit dkk., 2022)."
+ },
+ {
+  "id": "C087",
+  "page": 4,
+  "quote": "Later, we kept only the projects those have at least 100 issues each. This gave us a total of 30,639 issues from 31 projects.",
+  "verdict": "didukung",
+  "note": "Sumber menyatakan 30.639 isu dari 31 proyek yang diambil dari dataset TAWOS.",
+  "key": "ahmed2026",
+  "sentence": "Ahmed (2026) menelaah kapan story point mencerminkan effort pengembangan pada 30.639 isu dari 31 proyek sumber terbuka dalam dataset TAWOS yang sama."
+ },
+ {
+  "id": "C088",
+  "page": 8,
+  "quote": "The observed correlations for non-bug stories typically ranged from moderate to strong (e.g., ρ ≈0.40–0.70 ), while bug-related stories more often showed weak to moderate correlations (e.g., ρ ≈0.20–0.40).",
+  "verdict": "didukung",
+  "note": "Sumber menyebut rentang korelasi sekitar 0,40–0,70 untuk isu bukan bug dan 0,20–0,40 untuk bug.",
+  "key": "ahmed2026",
+  "sentence": "Korelasi isu bukan bug sekitar 0,40–0,70 dan isu bug sekitar 0,20–0,40 (Ahmed, 2026)."
+ },
+ {
+  "id": "C089",
+  "page": 3,
+  "quote": "Key findings: The unchanged SP share a stronger relationship with the development time than the changed SP (either the original SP values or their last values). This result indicates that the stable (unchanged) SP can better reflect the effort of a work item than the unstable (changed) SP.",
+  "verdict": "didukung",
+  "note": "Sumber menyatakan story point yang tidak berubah lebih mencerminkan waktu pengembangan, arah yang dibandingkan tesis dengan temuan Ahmed.",
+  "key": "pasuksmit2022",
+  "sentence": "Arah temuannya tentang estimasi ulang tampak berbeda dari Pasuksmit dkk. (2022), tetapi rancangannya berbeda."
+ },
+ {
+  "id": "C098",
+  "page": 4,
+  "quote": "The odds that a work item with changed SP will have information changes is 2.25-4.35 times higher than that of a work item with unchanged SP.",
+  "verdict": "didukung",
+  "note": "Sumber mendukung temuan rasio odds 2,25–4,35 (10% dan 58–100% di halaman 1 dan 3); tumpang tindih dengan TAWOS adalah pengamatan tesis, bukan pernyataan sumber.",
+  "key": "pasuksmit2022",
+  "sentence": "Pasuksmit dkk. (2022) Estimasi awal, estimasi revisi, dan realisasi dibandingkan; faktor yang menyertai perubahan estimasi ditelaah Pekerjaan tingkat sprint pada proyek sumber terbuka; penelitian ini: proyek utuh dengan estimasi tunggal saat perencanaan Data tumpang tindih dengan TAWOS; waktu penugasan sebagai proksi waktu perencanaan; waktu pengembangan memuat waktu menganggur Mekanisme estimasi ulang dan perubahan lingkup setelah perencanaan 10% pekerjaan diestimasi ulang, kebanyakan dinaikkan 58–100%; estimasi yang tidak berubah lebih mencerminkan realisasi; odds perubahan informasi 2,25–4,35"
+ },
+ {
+  "id": "C099",
+  "page": 8,
+  "quote": "Speciﬁcally, 18 out of 20 projects (90%) exhibited higher Spearman’s ρ values for non-bug issues compared to bugs, and 19 out of 20 projects (95%) showed the same pattern for Kendall’s τ.",
+  "verdict": "didukung",
+  "note": "Sumber mendukung perbandingan dua kelompok di dalam proyek yang sama dengan hasil 18 dari 20 proyek; 11 dari 14 untuk estimasi ulang ada di halaman 6 dan ketiadaan efek prioritas di halaman 9.",
+  "key": "ahmed2026",
+  "sentence": "Ahmed (2026) Korelasi dua kelompok pekerjaan dibandingkan di dalam unit yang sama Kelompok dibentuk dari konteks isu, bukan komposisi tim; sumber terbuka Ambang 40 isu per kelompok menyisakan sedikit proyek; dataset TAWOS yang sama; data hanya atas permintaan Rancangan perbandingan dalam unit untuk proposisi korelasi; jenis pekerjaan sebagai penjelasan tandingan Korelasi lebih tinggi untuk isu yang diestimasi ulang (11 dari 14) dan bukan bug (18 dari 20); prioritas tanpa efek"
+ },
+ {
+  "id": "C103",
+  "page": 3,
+  "quote": "After teams were formed, 4 different projects (from the set of 20 industrial projects collected earlier) were randomly assigned to each team in such a way that each project’s effort was estimated by exactly two different teams.",
+  "verdict": "didukung",
+  "note": "Sumber memakai data proyek industri; ketiadaan uji statistik tidak dinyatakan eksplisit tetapi tersirat karena analisisnya hanya grafik per klaster.",
+  "key": "sami2025",
+  "sentence": "Sami dan Afzal Malik (2025) memakai data industri tanpa uji statistik, dan Alghamdi dkk. (2025) hanya memiliki empat proyek."
+ },
+ {
+  "id": "C104",
+  "page": 1,
+  "quote": "The sample included four projects: an ERP implementation project as part of an overall implementation plan, a surveillance camera system, a web portal project, and an infant protection system project.",
+  "verdict": "didukung",
+  "note": "Sumber menyatakan sampelnya hanya empat proyek.",
+  "key": "alghamdi2025",
+  "sentence": "Sami dan Afzal Malik (2025) memakai data industri tanpa uji statistik, dan Alghamdi dkk. (2025) hanya memiliki empat proyek."
+ },
+ {
+  "id": "C116",
+  "page": 4,
+  "quote": "We conducted project level correlation analyses across multiple comparison groups to examine this relation under various issue context.",
+  "verdict": "didukung",
+  "note": "Sumber mengukur hubungan story point dan effort dengan korelasi peringkat di tingkat proyek (per unit).",
+  "key": "ahmed2026",
+  "sentence": "Korelasi estimasi–realisasi adalah sejauh mana estimasi yang lebih besar diikuti realisasi yang lebih besar di dalam satu unit, diukur dengan korelasi peringkat per unit (Tawosi dkk., 2022; Ahmed, 2026)."
+ },
+ {
+  "id": "C127",
+  "page": 9,
+  "quote": "Story points show a stronger correlation with development effort for non-bug issues than for bugs, indicating that estimation is more accurate for planned tasks than for reactive tasks.",
+  "verdict": "didukung",
+  "note": "Sumber menunjukkan jenis isu (bug atau bukan) memengaruhi korelasi; penggunaannya sebagai penjelasan tandingan adalah keputusan tesis.",
+  "key": "ahmed2026",
+  "sentence": "Jenis pekerjaan juga dicatat sebagai penjelasan tandingan (Ahmed, 2026)."
+ },
+ {
+  "id": "C132",
+  "page": 4,
+  "quote": "These results suggest that SP changes often occur along with information changes after the sprint planning. Moreover, the information changes for updating scope often occur in the work items with SP changes.",
+  "verdict": "didukung",
+  "note": "Sumber mengaitkan estimasi ulang dengan perubahan informasi, terutama perubahan lingkup, setelah perencanaan sprint.",
+  "key": "pasuksmit2022",
+  "sentence": "Mekanisme kedua adalah estimasi ulang dan perubahan lingkup (Pasuksmit dkk., 2022; Ahmed, 2026)."
+ },
+ {
+  "id": "C133",
+  "page": 7,
+  "quote": "Mid-sprint changes to story points improve their correlation with development time, indicating that adaptive estimation better captures actual effort.",
+  "verdict": "didukung",
+  "note": "Sumber mendukung bagian estimasi ulang; perubahan lingkup tidak ditelaah Ahmed dan berasal dari Pasuksmit dkk. yang dikutip bersamaan.",
+  "key": "ahmed2026",
+  "sentence": "Mekanisme kedua adalah estimasi ulang dan perubahan lingkup (Pasuksmit dkk., 2022; Ahmed, 2026)."
+ },
+ {
+  "id": "C139",
+  "page": 5,
+  "quote": "We also applied Wilcoxon signed-rank test to determine if contextual factors user stories consistently inﬂuence correlation strength across projects. This non-parametric test is well studied for comparing paired correlation coefﬁcients (e.g., SP-changed vs. unchanged) within the same projects.",
+  "verdict": "didukung",
+  "note": "Sumber memakai korelasi per kelompok dan uji Wilcoxon berpasangan di dalam proyek, yaitu rancangan yang diadaptasi tesis.",
+  "key": "ahmed2026",
+  "sentence": "Klasifikasi penelitian Studi kasus eksplanatori pada satu organisasi (Runeson dan H ö st, 2009); rancangan empiris diadaptasi dari Tawosi dkk. (2022), Ahmed (2026), dan Jørgensen dan Grov (2021)"
+ },
+ {
+  "id": "C160",
+  "page": 1,
+  "quote": "Although Agile embraces changes, SP changes after the sprint planning may negatively impact the sprint plan.",
+  "verdict": "didukung",
+  "note": "Sumber membahas perubahan estimasi setelah perencanaan, yang menjadi dasar pertanyaan K6.",
+  "key": "pasuksmit2022",
+  "sentence": "K6 Apa yang terjadi pada estimasi proyek OKR setelah dikunci pada awal triwulan? Estimasi ulang dan perubahan lingkup Pasuksmit dkk. (2022); Ahmed (2026) (Subbab, ); N1-10"
+ },
+ {
+  "id": "C161",
+  "page": 7,
+  "quote": "In an agile development environment, the team gains new insights into task complexity and technical challenges with the progress of the sprint. As a result, mid-sprint SP change can help them create more accurate estimates of development effort.",
+  "verdict": "didukung",
+  "note": "Sumber membahas estimasi ulang di tengah sprint sebagai dasar pertanyaan tentang perubahan estimasi setelah perencanaan.",
+  "key": "ahmed2026",
+  "sentence": "K6 Apa yang terjadi pada estimasi proyek OKR setelah dikunci pada awal triwulan? Estimasi ulang dan perubahan lingkup Pasuksmit dkk. (2022); Ahmed (2026) (Subbab, ); N1-10"
+ },
+ {
+  "id": "C166",
+  "page": 9,
+  "quote": "Features usually follow predictable workﬂows, whereas bugs generally involve higher uncertainty, exploratory debugging, and hidden dependencies. As a result, effort estimation for bugs is more difﬁcult.",
+  "verdict": "didukung",
+  "note": "Sumber mendukung bagian jenis pekerjaan; ukuran proyek tidak dibahas Ahmed dan berasal dari rujukan lain yang dikutip bersamaan.",
+  "key": "ahmed2026",
+  "sentence": "K8 Apakah proyek yang besar diestimasi dengan cara yang berbeda dari proyek yang kecil? Ukuran dan jenis pekerjaan Tawosi dkk. (2022); Usman dkk. (2018); Ahmed (2026) (Subbab, , )"
+ },
+ {
+  "id": "C175",
+  "page": 4,
+  "quote": "We extracted 31,024 issues form 39 open source agile projects present in TAWOS dataset. We only considered the issues with a SP value of 1 to 100.",
+  "verdict": "didukung",
+  "note": "Sumber menerapkan penyaringan data (rentang story point; waktu in-progress minimum dan sekurang-kurangnya 100 isu per proyek pada kalimat berikutnya); kesepadanan dengan sepuluh kriteria tesis adalah penilaian tesis.",
+  "key": "ahmed2026",
+  "sentence": "Kriteria ini sepadan dengan penyaringan pada kedua studi story point hasil SLR (Tawosi dkk., 2022; Ahmed, 2026)."
+ },
+ {
+  "id": "C177",
+  "page": 4,
+  "quote": "We ﬁrst grouped the issues based on whether their SPs were changed during a sprint or remained unchanged to address RQ1. For RQ2, we grouped the issues into bug and non-bug categories.",
+  "verdict": "sebagian",
+  "note": "Sumber hanya mendukung pembentukan dua kelompok dikotomis di dalam unit; komposisi tim lintas situs atau pemetaan anggota ke situs sama sekali tidak dibahas Ahmed.",
+  "key": "ahmed2026",
+  "sentence": "Komposisi tim lintas situs (konstruk penjelas) Indikator dikotomis: lintas situs atau satu situs Assignee dari seluruh Epic proyek dipetakan ke situsnya; lintas situs bila berasal dari dua situs atau lebih (Subbab) Nguyen-Duc dkk. (2015); Ahmed (2026)"
+ },
+ {
+  "id": "C179",
+  "page": 6,
+  "quote": "we computed Spearman’s ρ and Kendall’s τ to examine the relationship between story points (SP) and In-Progress Time for each group within a project.",
+  "verdict": "didukung",
+  "note": "Sumber menghitung korelasi Spearman per proyek, terpisah per kelompok, yang diadaptasi tesis menjadi per tim per kelompok.",
+  "key": "ahmed2026",
+  "sentence": "Korelasi estimasi–realisasi (P1) Korelasi Spearman $ $ antara estimasi dan realisasi per tim, terpisah per kelompok Dihitung pada tim dengan sekurang-kurangnya 10 proyek pada tiap kelompok; selisih per tim $ = _ satu - _ lintas $ Diadaptasi dari Tawosi dkk. (2022) dan Ahmed (2026)"
+ },
+ {
+  "id": "C189",
+  "page": 5,
+  "quote": "This non-parametric test is well studied for comparing paired correlation coefﬁcients (e.g., SP-changed vs. unchanged) within the same projects.",
+  "verdict": "sebagian",
+  "note": "Sumber memakai uji Wilcoxon signed-rank untuk selisih berpasangan antarunit, tetapi tidak menyebut varian eksak (sumber melaporkan nilai Z).",
+  "key": "ahmed2026",
+  "sentence": "Ketiga, selisih semua tim diuji dengan uji Wilcoxon signed-rank eksak, yaitu uji yang memeriksa apakah selisih berpasangan pada beberapa tim cenderung searah (Ahmed, 2026)."
+ },
+ {
+  "id": "C194",
+  "page": 5,
+  "quote": "We utilized it also to determine whether the observed differences in the relationship between SP estimates and development effort were statistically signiﬁcant.",
+  "verdict": "didukung",
+  "note": "Sumber membandingkan dua kelompok di dalam proyek yang sama dengan uji Wilcoxon; Ahmed membandingkan korelasi, sedangkan tesis menerapkannya pada median rasio sebagai adaptasi.",
+  "key": "ahmed2026",
+  "sentence": "Pemeriksaan di dalam tim diadaptasi dari Ahmed (2026)."
+ },
+ {
+  "id": "C201",
+  "page": 6,
+  "quote": "Out of 14 projects, 11 (78.6% ) showed higher Spearman’s ρ values for the user stories whose SPs changed during the sprint than for those whose story points did not change.",
+  "verdict": "didukung",
+  "note": "Sumber melaporkan jumlah unit yang searah, misalnya 11 dari 14 proyek.",
+  "key": "ahmed2026",
+  "sentence": "Mayoritas tim berarti lebih dari separuh tim yang memenuhi syarat searah dengan prediksi; hitungan ini mengikuti cara Ahmed (2026) melaporkan jumlah unit yang searah."
+ },
+ {
+  "id": "C204",
+  "page": 9,
+  "quote": "Agile teams should apply different estimation strategies for bugs compared to other types of work.",
+  "verdict": "didukung",
+  "note": "Sumber mendukung jenis pekerjaan (bug atau bukan) sebagai faktor yang memengaruhi estimasi.",
+  "key": "ahmed2026",
+  "sentence": "Kode baru juga menampung jenis pekerjaan, pengalaman dan homogenitas tim penyusun estimasi, serta masalah manajemen dan kekurangan sumber daya (Ahmed, 2026; Sami dan Afzal Malik, 2025; Alghamdi dkk., 2025), yang tidak tercatat per proyek OKR sehingga dilaporkan sebagai keterbatasan."
+ },
+ {
+  "id": "C205",
+  "page": 1,
+  "quote": "Experiment results reveal that, by and large, more experienced and more homogeneous teams come up with more accurate effort estimates.",
+  "verdict": "didukung",
+  "note": "Sumber mendukung pengalaman dan homogenitas tim sebagai faktor akurasi estimasi.",
+  "key": "sami2025",
+  "sentence": "Kode baru juga menampung jenis pekerjaan, pengalaman dan homogenitas tim penyusun estimasi, serta masalah manajemen dan kekurangan sumber daya (Ahmed, 2026; Sami dan Afzal Malik, 2025; Alghamdi dkk., 2025), yang tidak tercatat per proyek OKR sehingga dilaporkan sebagai keterbatasan."
+ },
+ {
+  "id": "C206",
+  "page": 14,
+  "quote": "In particular, the majority of cumulative delays are caused by management-related problems and resource shortages, which are followed by external dependencies like vendor performance and regulatory approvals.",
+  "verdict": "didukung",
+  "note": "Sumber menyatakan masalah manajemen dan kekurangan sumber daya menjadi penyebab utama keterlambatan.",
+  "key": "alghamdi2025",
+  "sentence": "Kode baru juga menampung jenis pekerjaan, pengalaman dan homogenitas tim penyusun estimasi, serta masalah manajemen dan kekurangan sumber daya (Ahmed, 2026; Sami dan Afzal Malik, 2025; Alghamdi dkk., 2025), yang tidak tercatat per proyek OKR sehingga dilaporkan sebagai keterbatasan."
+ },
+ {
+  "id": "C208",
+  "page": 4,
+  "quote": "In our study, we considered projects with at least 40 issues per comparison group.",
+  "verdict": "sebagian",
+  "note": "Ambang Ahmed adalah 40 isu per kelompok pembanding di dalam setiap proyek, bukan 40 proyek; padanan dengan proyek per tim adalah tafsiran tesis.",
+  "key": "ahmed2026",
+  "sentence": "Ambang 40 proyek yang dipakai Ahmed (2026) hanya menyisakan dua tim."
+ },
+ {
+  "id": "C226",
+  "page": 1,
+  "quote": "In our empirical investigation, we measured how closely story points aligned with actual development effort for different context of user stories.",
+  "verdict": "didukung",
+  "note": "Sumber mendukung konstruk korelasi estimasi–realisasi pada kerangka teoretis.",
+  "key": "ahmed2026",
+  "sentence": "Tawosi dkk. (2022); Ahmed (2026)"
+ }
+]

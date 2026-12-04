@@ -97,146 +97,118 @@
 
 
 %-----------------------------------------------------------------------------%
-\begin{lampiranBab}{Ringkasan Estimasi dan Realisasi Effort Proyek OKR per Triwulan}
-\label{appendix:laporanEffort}
+\begin{lampiranBab}{Tinjauan Literatur Sistematis}
+\label{appendix:slr}
 %-----------------------------------------------------------------------------%
-Tabel~\ref{tab:laporanEffort} merangkum jumlah proyek OKR, estimasi, dan realisasi \f{effort} per triwulan dari ekspor PMP/Jira dalam satuan orang-hari.
-Tabel~\ref{tab:sebaranRealisasi} merangkum sebaran realisasi terhadap estimasi pada proyek yang sama.
-Data berasal dari sampel utama, yaitu 1.536 proyek OKR dari 17 tim pada triwulan ketiga 2024 hingga triwulan kedua 2026 yang memenuhi lima kriteria inklusi (Subbab~\ref{sec:tahapPembersihanData}); T3 berarti triwulan ketiga, dan seterusnya.
-Estimasi proyek OKR adalah jumlah estimasi per peran pengembang dan penguji pada halaman OKR, dan realisasinya adalah \f{effort} terjadwal seluruh \f{Epic} proyek itu pada PMP (Subbab~\ref{sec:dataTiket}).
-Selisih agregat adalah jumlah realisasi dibagi jumlah estimasi dikurangi satu.
-
-Selisih agregat juga dihitung untuk setiap pasangan tim--triwulan, hanya atas proyek sampel utama.
-Pada 91 pasangan tim--triwulan, median besar selisihnya, tanpa memperhatikan arah, adalah 25,6\%.
-Selisih itu melebihi 10\% pada 78,0\% pasangan dan melebihi 20\% pada 58,2\% pasangan.
-Realisasi berada di atas estimasi pada 50,5\% pasangan.
-
-Pada Tabel~\ref{tab:sebaranRealisasi}, tiga kolom proporsi membagi proyek menurut kedudukan realisasinya terhadap estimasi: di atas estimasi, yaitu proyek dengan \f{effort} tambahan, sama dengan estimasi, dan di bawah estimasi.
-Jumlah ketiga proporsi dapat berbeda dari 100\% karena pembulatan.
-Median rasio realisasi terhadap estimasi dihitung atas seluruh proyek pada triwulan yang bersangkutan.
-Dua kolom terakhir dihitung hanya atas proyek dengan \f{effort} tambahan, yaitu median \f{effort} tambahan dalam orang-hari dan median \f{effort} tambahan relatif terhadap estimasi dalam persen.
-Nilai yang terakhir sama dengan median rasio realisasi terhadap estimasi pada proyek-proyek itu dikurangi satu.
-
-\UIlongtablecaption{Jumlah Proyek OKR, Estimasi, dan Realisasi Effort per Triwulan (satuan: orang-hari)}
-\UIlongtablelabel{tab:laporanEffort}
-\UIlongtablecols{5}
-\UIlongtablefirsthead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi} & \bo{Realisasi} & \bo{Selisih agregat (\%)} \\ \hline}
-\UIlongtablehead{\hline \bo{Triwulan} & \bo{Proyek OKR} & \bo{Estimasi} & \bo{Realisasi} & \bo{Selisih agregat (\%)} \\ \hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.16\linewidth}|E{0.14\linewidth}|E{0.18\linewidth}|E{0.18\linewidth}|E{0.17\linewidth}|}
-	2024 T3 & 130 & 2.796,5 & 2.397,5 & $-$14,3 \\ \hline
-	2024 T4 & 216 & 3.811,5 & 3.860,9 & 1,3 \\ \hline
-	2025 T1 & 73 & 1.330,0 & 1.110,0 & $-$16,5 \\ \hline
-	2025 T2 & 213 & 3.042,2 & 2.969,7 & $-$2,4 \\ \hline
-	2025 T3 & 202 & 2.566,0 & 3.042,0 & 18,6 \\ \hline
-	2025 T4 & 273 & 2.852,8 & 3.292,6 & 15,4 \\ \hline
-	2026 T1 & 237 & 2.912,1 & 3.149,8 & 8,2 \\ \hline
-	2026 T2 & 192 & 2.184,5 & 2.136,8 & $-$2,2 \\ \hline
-	\bo{Seluruh periode} & \bo{1.536} & \bo{21.495,6} & \bo{21.959,5} & \bo{2,2} \\ \hline
-\end{UIlongtable}
-
-\begin{UIlandscape}
-\UIlongtablecaption{Sebaran Realisasi terhadap Estimasi Proyek OKR per Triwulan}
-\UIlongtablelabel{tab:sebaranRealisasi}
-\UIlongtablecols{7}
-\UIlongtablefirsthead{\hline \bo{Triwulan} & \bo{Di atas estimasi (\%)} & \bo{Sama dengan estimasi (\%)} & \bo{Di bawah estimasi (\%)} & \bo{Median rasio realisasi terhadap estimasi} & \bo{Median \f{effort} tambahan (orang-hari)} & \bo{Median \f{effort} tambahan terhadap estimasi (\%)} \\ \hline}
-\UIlongtablehead{\hline \bo{Triwulan} & \bo{Di atas estimasi (\%)} & \bo{Sama dengan estimasi (\%)} & \bo{Di bawah estimasi (\%)} & \bo{Median rasio realisasi terhadap estimasi} & \bo{Median \f{effort} tambahan (orang-hari)} & \bo{Median \f{effort} tambahan terhadap estimasi (\%)} \\ \hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.10\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.13\linewidth}|E{0.14\linewidth}|E{0.14\linewidth}|}
-	2024 T3 & 36,2 & 4,6 & 59,2 & 0,833 & 6,5 & 60,0 \\ \hline
-	2024 T4 & 44,0 & 1,9 & 54,2 & 0,873 & 6,0 & 75,0 \\ \hline
-	2025 T1 & 43,8 & 5,5 & 50,7 & 0,973 & 5,8 & 57,1 \\ \hline
-	2025 T2 & 44,6 & 2,3 & 53,1 & 0,931 & 4,0 & 70,0 \\ \hline
-	2025 T3 & 51,0 & 5,0 & 44,1 & 1,058 & 5,5 & 62,5 \\ \hline
-	2025 T4 & 48,0 & 4,8 & 47,3 & 1,000 & 4,0 & 60,0 \\ \hline
-	2026 T1 & 43,0 & 4,2 & 52,7 & 0,909 & 5,1 & 71,8 \\ \hline
-	2026 T2 & 35,4 & 7,3 & 57,3 & 0,833 & 5,8 & 70,7 \\ \hline
-	\bo{Seluruh periode} & \bo{43,8} & \bo{4,3} & \bo{51,9} & \bo{0,929} & \bo{5,0} & \bo{66,7} \\ \hline
-\end{UIlongtable}
-\end{UIlandscape}
-
-\end{lampiranBab}
-
+% Sumber: notes/slr-metode/search-strings.md (string yang dijalankan) dan results.md (skor QA).
 
 %-----------------------------------------------------------------------------%
-\begin{lampiranBab}{Studi Lolos Teks Lengkap dengan Skor QA di Bawah 12}
-\label{appendix:studiQaRendah}
+\section*{\f{Search String} per Sumber}
 %-----------------------------------------------------------------------------%
-Tabel~\ref{tab:studiQaRendah} memuat tiga studi yang lolos teks lengkap pada SLR (Subbab~\ref{sec:hasilSlr}), tetapi tidak disintesis karena skor QA-nya di bawah 12. Skor QA rerata ditulis di belakang nama studi.
+Bagian ini memuat \f{search string} yang dijalankan pada setiap sumber untuk pertanyaan kelompok A dan kelompok B.
+Semua pencarian dibatasi pada artikel jurnal dan prosiding berbahasa Inggris yang terbit pada 2021--2026.
+Penyesuaian \f{search string} untuk sumber tertentu dicatat di bawah nama sumbernya.
 
-\UIlongtablecaption{Studi Lolos Teks Lengkap dengan Skor QA di Bawah 12}
-\UIlongtablelabel{tab:studiQaRendah}
-\UIlongtablecols{4}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Studi (skor QA)} & \bo{Data dan Unit} & \bo{Ukuran Selisih dan Analisis} & \bo{Temuan Utama} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Studi (skor QA)} & \bo{Data dan Unit} & \bo{Ukuran Selisih dan Analisis} & \bo{Temuan Utama} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.15\linewidth}|P{0.21\linewidth}|P{0.22\linewidth}|P{0.28\linewidth}|}
-	\textcite{jorgensen2021} (11,0) & Eksperimen lapangan: 16 proyek alih daya pengembang lepas, 8 kontrak per jam dan 8 harga tetap; unit: proyek & Bias = (realisasi $-$ estimasi) dibagi realisasi; akurasi = nilai mutlaknya; rerata kelompok; uji perbedaan rerata satu sisi & Kontrak per jam hampir tanpa bias (1\% terlalu rendah) dibandingkan 71\% terlalu tinggi pada harga tetap ($p = 0{,}07$); biaya harga tetap sekitar 50\% lebih tinggi ($p = 0{,}15$) \\ \hline
-	\textcite{sami2025} (10,0) & Eksperimen: 10 tim beranggotakan 4 praktisi mengestimasi 20 proyek industri yang telah selesai dengan \f{planning poker}; unit: pasangan tim--proyek & MRE dan MMRE, tak bertanda; deskriptif dan visual pada kelompok tim yang serupa; tanpa uji statistik & Tim yang lebih berpengalaman dan lebih homogen cenderung memiliki MMRE lebih rendah (0,048--0,193); satu kelompok menyimpang dari pola \\ \hline
-	\textcite{alghamdi2025} (6,0) & 4 proyek teknologi informasi sektor kesehatan; unit: proyek & Keterlambatan (\%) = (durasi aktual $-$ rencana) dibagi rencana; indeks keterlambatan tertimbang (CDDE); deskriptif; kecocokan indeks terhadap keterlambatan aktual; analisis Pareto & Keempat proyek terlambat 49,7--102,8\%; indeks tidak mereproduksi keterlambatan aktual ($R^2 = 0{,}21$); masalah manajemen dan kekurangan sumber daya mendominasi \\
-\end{UIlongtable}
-\end{lampiranBab}
+\subsection*{Scopus}
+Kelompok A:
+\begin{lstlisting}[numbers=none]
+TITLE-ABS-KEY ( "effort estimation" OR "cost estimation" OR "estimation error" OR "estimation accuracy" OR "estimation bias" OR "effort overrun" OR "cost overrun" OR "actual effort" ) AND TITLE-ABS-KEY ( software OR "information system*" ) AND TITLE-ABS-KEY ( "global software" OR distributed OR offshore OR "multi-site" OR multisite OR "time zone" OR "cross-team" OR "virtual team*" OR "geographically dispersed" ) AND PUBYEAR > 2020 AND PUBYEAR < 2027 AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) ) AND LIMIT-TO ( LANGUAGE , "English" )
+\end{lstlisting}
+Kelompok B:
+\begin{lstlisting}[numbers=none]
+TITLE-ABS-KEY ( "effort estimation" OR "cost estimation" OR "estimation error" OR "estimation accuracy" OR "estimation bias" OR "effort overrun" OR "cost overrun" OR "actual effort" ) AND TITLE-ABS-KEY ( software OR "information system*" ) AND TITLE-ABS-KEY ( regression OR correlation OR "statistical model*" OR "mixed-effects" OR multilevel OR "error measure*" OR "accuracy measure*" OR "bias measure*" OR "estimation bias" ) AND PUBYEAR > 2020 AND PUBYEAR < 2027 AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) ) AND LIMIT-TO ( LANGUAGE , "English" )
+\end{lstlisting}
 
+\subsection*{IEEE Xplore}
+Kelompok A:
+\begin{lstlisting}[numbers=none]
+("All Metadata":"effort estimation" OR "All Metadata":"cost estimation" OR "All Metadata":"estimation error" OR "All Metadata":"estimation accuracy" OR "All Metadata":"estimation bias" OR "All Metadata":"effort overrun" OR "All Metadata":"cost overrun" OR "All Metadata":"actual effort") AND ("All Metadata":software OR "All Metadata":"information system*") AND ("All Metadata":"global software" OR "All Metadata":distributed OR "All Metadata":offshore OR "All Metadata":"multi-site" OR "All Metadata":multisite OR "All Metadata":"time zone" OR "All Metadata":"cross-team" OR "All Metadata":"virtual team*" OR "All Metadata":"geographically dispersed")
+\end{lstlisting}
+Kelompok B:
+\begin{lstlisting}[numbers=none]
+("All Metadata":"effort estimation" OR "All Metadata":"cost estimation" OR "All Metadata":"estimation error" OR "All Metadata":"estimation accuracy" OR "All Metadata":"estimation bias" OR "All Metadata":"effort overrun" OR "All Metadata":"cost overrun" OR "All Metadata":"actual effort") AND ("All Metadata":software OR "All Metadata":"information system*") AND ("All Metadata":regression OR "All Metadata":correlation OR "All Metadata":"statistical model*" OR "All Metadata":"mixed-effects" OR "All Metadata":multilevel OR "All Metadata":"error measure*" OR "All Metadata":"accuracy measure*" OR "All Metadata":"bias measure*" OR "All Metadata":"estimation bias")
+\end{lstlisting}
+
+\subsection*{ACM Digital Library}
+Setiap kueri dijalankan tiga kali, yaitu pada abstrak, judul, dan kata kunci; yang ditampilkan adalah kueri pada abstrak.
+
+Kelompok A:
+\begin{lstlisting}[numbers=none]
+Abstract:("effort estimation" OR "cost estimation" OR "estimation error" OR "estimation accuracy" OR "estimation bias" OR "effort overrun" OR "cost overrun" OR "actual effort") AND Abstract:(software OR "information system" OR "information systems") AND Abstract:("global software" OR distributed OR offshore OR "multi-site" OR multisite OR "time zone" OR "cross-team" OR "virtual team" OR "geographically dispersed")
+\end{lstlisting}
+Kelompok B:
+\begin{lstlisting}[numbers=none]
+Abstract:("effort estimation" OR "cost estimation" OR "estimation error" OR "estimation accuracy" OR "estimation bias" OR "effort overrun" OR "cost overrun" OR "actual effort") AND Abstract:(software OR "information system" OR "information systems") AND Abstract:(regression OR correlation OR "statistical model" OR "mixed-effects" OR multilevel OR "error measure" OR "accuracy measure" OR "bias measure" OR "estimation bias")
+\end{lstlisting}
+
+\subsection*{ScienceDirect}
+ScienceDirect membatasi jumlah konektor Boolean, sehingga \f{search string} dipecah menjadi 13 kueri bernomor.
+
+Kelompok A:
+\begin{lstlisting}[numbers=left]
+("effort estimation" OR "cost estimation") AND ("global software" OR distributed OR offshore)
+("effort estimation" OR "cost estimation") AND ("multi site" OR "time zone" OR "virtual team")
+("estimation error" OR overrun) AND software AND ("global software" OR distributed OR offshore)
+("estimation error" OR overrun) AND software AND ("multi site" OR "time zone" OR "virtual team")
+("estimation accuracy" OR "estimation bias" OR "actual effort") AND (distributed OR "global software" OR "multi site")
+("effort estimation" OR "estimation error" OR overrun) AND "information system" AND (distributed OR offshore OR "virtual team")
+\end{lstlisting}
+Kelompok B:
+\begin{lstlisting}[numbers=left]
+("effort estimation" OR "cost estimation") AND software AND (regression OR "statistical model")
+("effort estimation" OR "cost estimation") AND software AND (correlation OR multilevel OR "mixed effects")
+("estimation error" OR overrun) AND software AND (regression OR correlation OR "statistical model")
+("estimation accuracy" OR "estimation bias" OR "actual effort") AND software AND (regression OR correlation)
+("effort estimation" OR "estimation error") AND software AND ("error measure" OR "accuracy measure" OR "bias measure")
+"estimation bias" AND software
+("effort estimation" OR "estimation error" OR overrun) AND "information system" AND (regression OR correlation)
+\end{lstlisting}
+
+\subsection*{AIS eLibrary}
+Setiap kueri dijalankan dua kali, yaitu pada abstrak dan judul; yang ditampilkan adalah kueri pada abstrak.
+Blok domain tidak dipakai karena seluruh isi AIS eLibrary berada di ranah SI.
+
+Kelompok A:
+\begin{lstlisting}[numbers=none]
+abstract:("effort estimation" OR "cost estimation" OR "estimation error" OR "estimation accuracy" OR "estimation bias" OR "effort overrun" OR "cost overrun" OR "actual effort") AND abstract:(distributed OR offshore OR "global software" OR "multi-site" OR "time zone" OR "cross-team" OR "virtual team" OR "geographically dispersed")
+\end{lstlisting}
+Kelompok B:
+\begin{lstlisting}[numbers=none]
+abstract:("effort estimation" OR "cost estimation" OR "estimation error" OR "estimation accuracy" OR "estimation bias" OR "effort overrun" OR "cost overrun" OR "actual effort") AND abstract:(regression OR correlation OR "statistical model" OR multilevel OR "error measure" OR "accuracy measure" OR "bias measure" OR "estimation bias")
+\end{lstlisting}
+
+\subsection*{Semantic Scholar}
+Pada Semantic Scholar, tanda \texttt{+} berarti AND dan tanda \texttt{|} berarti OR.
+Blok E dipakai pada kedua kelompok:
+\begin{lstlisting}[numbers=none]
+E = ("effort estimation" | "cost estimation" | "estimation error" | "estimation accuracy" | "estimation bias" | "effort overrun" | "cost overrun" | "actual effort")
+\end{lstlisting}
+Kelompok A:
+\begin{lstlisting}[numbers=none]
+(E) + (software | "information system" | "information systems") + ("global software" | distributed | offshore | "multi-site" | multisite | "time zone" | "cross-team" | "virtual team" | "virtual teams" | "geographically dispersed")
+\end{lstlisting}
+Kelompok B:
+\begin{lstlisting}[numbers=none]
+(E) + (software | "information system" | "information systems") + (regression | correlation | "statistical model" | "statistical models" | "mixed-effects" | multilevel | "error measure" | "error measures" | "accuracy measure" | "accuracy measures" | "bias measure" | "bias measures" | "estimation bias")
+\end{lstlisting}
 
 %-----------------------------------------------------------------------------%
-\begin{lampiranBab}{Masukan, Proses, dan Luaran Tahap Penelitian}
-\label{appendix:tahapPenelitian}
+\section*{Studi yang Lolos Teks Lengkap tetapi Tidak Disintesis}
 %-----------------------------------------------------------------------------%
-Tabel~\ref{tab:tahapPenelitian} merinci masukan, proses, dan luaran sebelas tahap penelitian pada Subbab~\ref{sec:alurPenelitian}; kolom terakhir menyebut pertanyaan penelitian (PP) yang disiapkan atau dijawab tiap tahap.
+Tiga studi pada Tabel~\ref{tab:studiTidakDisintesis} lolos teks lengkap, tetapi skor QA-nya di bawah 12 sehingga tidak disintesis.
 
-\UIlongtablecaption{Masukan, Proses, dan Luaran Tiap Tahap Penelitian}
-\UIlongtablelabel{tab:tahapPenelitian}
-\UIlongtablecols{5}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Tahap} & \bo{Masukan} & \bo{Proses} & \bo{Luaran} & \bo{PP} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Tahap} & \bo{Masukan} & \bo{Proses} & \bo{Luaran} & \bo{PP} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.12\linewidth}|P{0.21\linewidth}|P{0.24\linewidth}|P{0.20\linewidth}|P{0.07\linewidth}|}
-	1. Identifikasi Masalah & Wawancara identifikasi masalah N1; dokumentasi proses internal; data PMP proyek OKR; literatur & Analisis akar masalah dengan diagram \f{mindmap} dari bukti yang tersedia & Rumusan masalah, akar masalah, dan pertanyaan penelitian (Bab~\ref{bab:1}) & PP1, PP2 \\ \hline
-	2. Tinjauan Literatur Sistematis & Kerangka PICOC; lima basis data dan Semantic Scholar; 12 benih penelusuran sitasi & Protokol \textcite{kitchenham2007}; penyaringan oleh dua penilai berbantuan AI; penilaian kualitas; satu putaran \f{snowballing} & Enam studi primer yang disintesis; celah penelitian; ukuran selisih estimasi--realisasi (Bab~\ref{bab:2}) & PP1, PP2 \\ \hline
-	3. Penyusunan Kerangka Teoretis & Hasil SLR; teori koordinasi lintas situs; bukti sebelum 2021 & Sintesis konstruk, proposisi P1 (korelasi) dan P2 (konsistensi), dan mekanisme kandidat & Kerangka teoretis (Gambar~\ref{fig:kerangkaTeoretis}) & PP1, PP2 \\ \hline
-	4. Perancangan Analisis dan Aturan Keputusan & Kerangka teoretis; struktur pencatatan \f{effort} pada PMP; metode studi hasil SLR & Operasionalisasi ukuran, pengelompokan, kelas ukuran, dan ambang jumlah proyek minimum; penetapan aturan keputusan & Rancangan analisis dan aturan keputusan (Subbab~\ref{sec:metodologiAnalisis}) & PP1, PP2 \\ \hline
-	5. Penyusunan Instrumen Penelitian & Rancangan analisis; mekanisme kandidat; tiga hal yang tidak terekam pada ekspor & Penyusunan panduan wawancara konfirmasi yang ditelusur ke Bab 2; penyusunan skrip pengolahan data & Draf panduan wawancara konfirmasi (Subbab~\ref{sec:instrumenPenelitian}); skrip pengolahan data terdokumentasi & PP1, PP2 \\ \hline
-	6. Penggabungan dan Pembersihan Data PMP/Jira & Ekspor proyek OKR PMP/Jira; data keanggotaan tim & Penyelarasan ekspor; pencocokan \f{assignee} ke situs; kriteria inklusi S1--S5; penyamaran & Dataset proyek OKR tersamar; alur seleksi sampel & PP1 \\ \hline
-	7. Analisis Korelasi dan Konsistensi & Dataset proyek OKR; aturan keputusan & $\rho$ Spearman dan median rasio per tim; uji Wilcoxon \f{signed-rank} lintas tim; deskripsi per tim dan per kelas & Koefisien korelasi, ukuran konsistensi, deskripsi per tim dan per kelas, serta simpulan per proposisi & PP1 \\ \hline
-	8. Uji Keterbacaan Panduan Wawancara & Draf panduan wawancara K1--K10; ringkasan temuan tahap 7 & Pembacaan ringkasan temuan dan panduan oleh satu atau dua orang di luar narasumber; revisi rumusan yang belum jelas & Ringkasan temuan dan panduan wawancara final & PP2 \\ \hline
-	9. Wawancara Konfirmasi dan Triangulasi & Temuan tahap 7; ringkasan temuan dan panduan wawancara final; daftar kode dari kerangka teoretis & Wawancara empat peran; pengodean manual; analisis konten terarah; pencocokan temuan dengan pernyataan narasumber & Tafsir temuan yang terkonfirmasi; jenis estimasi proyek OKR; praktik revisi estimasi dan perbandingan estimasi dengan realisasi & PP2 \\ \hline
-	10. Penyusunan dan Konfirmasi Rekomendasi & Temuan terkonfirmasi; akar masalah (Bab~\ref{bab:1}); \textcite{pasuksmit2024}; jenis estimasi & Temuan terkonfirmasi dan akar masalah dipetakan ke kategori alasan dan pendekatan perbaikan; ukuran selisih yang sesuai dengan jenis estimasi sebagai isi umpan balik; konfirmasi kepada N1 dan N2 & Rekapitulasi status konfirmasi dan prioritas rekomendasi (Bab~\ref{bab:4}) & PP2 \\ \hline
-	11. Penarikan Kesimpulan & Temuan dan rekomendasi terkonfirmasi; pertanyaan penelitian & Perumusan jawaban kedua pertanyaan penelitian; keterbatasan dan saran & Bab~\ref{bab:4} dan Bab~\ref{bab:5} & PP1, PP2 \\
-\end{UIlongtable}
-\end{lampiranBab}
+% Skor QA = rerata total skor para penilai (results.md).
+\begin{table}[htbp]
+	\centering
+	\caption{Studi yang Lolos Teks Lengkap tetapi Tidak Disintesis}
+	\label{tab:studiTidakDisintesis}
+	\begin{tabular}{|P{0.28\linewidth}|P{0.48\linewidth}|E{0.14\linewidth}|}
+		\hline
+		\bo{Studi} & \bo{Data} & \bo{Skor QA} \\ \hline
+		\textcite{jorgensen2021} & Eksperimen lapangan, 16 proyek alih daya & 11,0 \\ \hline
+		\textcite{sami2025} & Sepuluh tim, masing-masing 20 proyek, dengan \f{Planning Poker} & 10,0 \\ \hline
+		\textcite{alghamdi2025} & Empat proyek TI rumah sakit & 6,0 \\ \hline
+	\end{tabular}
+\end{table}
 
-
-%-----------------------------------------------------------------------------%
-\begin{lampiranBab}{Rincian Uji Statistik}
-\label{appendix:rincianUji}
-%-----------------------------------------------------------------------------%
-Lampiran ini merinci pilihan teknis di balik ukuran dan uji pada Subbab~\ref{sec:metodologiAnalisis}; angka sampel berasal dari sampel pembanding (Subbab~\ref{sec:tahapPembersihanData}).
-
-\section*{Nilai Kembar}
-Pada sampel pembanding, 1.183 dari 1.348 estimasi proyek OKR adalah bilangan bulat sehingga nilai kembar banyak; karena itu $\rho$ Spearman dihitung dengan koreksi nilai kembar.
-
-\section*{Ambang Tim yang Memenuhi Syarat}
-Ambang utama adalah 10 proyek pada tiap kelompok. Ambang ini dipenuhi enam tim dengan 729 proyek, 362 di antaranya lintas situs. Ambang 5 proyek dipenuhi delapan tim, ambang 20 proyek empat tim, dan ambang 40 proyek yang dipakai \textcite{ahmed2026} hanya satu tim. Di bawah 10 proyek, sebuah korelasi bergeser oleh satu proyek saja. Pada 10 proyek sebuah $\rho$ baru signifikan di atas sekitar 0,63, pada 20 proyek 0,44, dan pada 40 proyek 0,31 sehingga tabel per tim dibaca bersama jumlah proyeknya. Klasifikasi arah estimasi per tim memakai ambang yang sama, yaitu 10 proyek per kelompok.
-
-\section*{Uji Wilcoxon dan Besar Efek}
-Selisih per tim, baik $\Delta\rho$ maupun selisih median rasio, diuji dengan uji Wilcoxon \f{signed-rank} eksak, dua sisi, $\alpha = 0{,}05$. Selisih bernilai nol dibuang dari uji dan jumlahnya dilaporkan. Besar efeknya adalah korelasi \f{rank-biserial} berpasangan $r_{rb} = (T^{+} - T^{-})/(T^{+} + T^{-})$, dengan $T^{+}$ dan $T^{-}$ jumlah peringkat selisih positif dan negatif, yang bernilai $-1$ sampai $+1$ \parencite{kerby2014}. Dengan enam tim, uji eksak hanya mencapai $p < 0{,}05$ bila keenam selisih bertanda sama; nilai $p$ terkecil yang mungkin adalah 0,031, yaitu 2 dari 64 kemungkinan pola tanda.
-
-\section*{Deskripsi Proporsi dan Kelas}
-Titik potong kelas ukuran diambil dari sebaran estimasi pada sampel pembanding saja, tanpa melihat realisasi. Ketiga kelasnya adalah $\le 7$ orang-hari (520 proyek), lebih dari 7 sampai 14 orang-hari (405 proyek), dan lebih dari 14 orang-hari (423 proyek). Kelas jumlah orang diambil dengan cara yang sama dari jumlah \f{assignee}: 2--3 orang (627 proyek), 4--5 orang (416 proyek), dan 6 orang atau lebih (305 proyek). Proporsi proyek di atas, sama dengan, dan di bawah estimasi dilaporkan dengan interval Wilson 95\%.
 \end{lampiranBab}

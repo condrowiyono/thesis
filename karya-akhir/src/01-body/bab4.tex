@@ -2,395 +2,122 @@
 \chapter{\babEmpat}
 \label{bab:4}
 %-----------------------------------------------------------------------------%
-Bab ini menyajikan hasil untai kuantitatif dan uji keterbacaan bahan wawancara konfirmasi. Urutannya adalah pengolahan data, deskripsi sampel, hasil analisis korelasi dan konsistensi, uraian per kelas ukuran, per kelas jumlah orang, dan per jenis estimasi, rangkuman simpulan, lalu uji keterbacaan.
+\todo{Pengantar bab.}
 
 
 %-----------------------------------------------------------------------------%
 \section{Pengolahan Data}
 \label{sec:pengolahanData}
 %-----------------------------------------------------------------------------%
-Data diolah dengan lima \f{notebook} Python yang dijalankan berurutan. \f{Notebook} pertama menggabungkan ekspor PMP/Jira, \f{notebook} kedua mencocokkan \f{assignee} ke situsnya, dan \f{notebook} ketiga menyeleksi serta menyamarkan sampel. \f{Notebook} keempat menyusun deskripsi sampel, sedangkan \f{notebook} kelima menjalankan analisis korelasi dan konsistensi.
-
-Setiap \f{notebook} membaca keluaran \f{notebook} sebelumnya sehingga seluruh pengolahan dapat diulang dari ekspor yang sama. Keluaran yang ditampilkan hanya berupa jumlah, tidak pernah nama atau alamat surel. Subbab ini menguraikan tiga langkah pertama; hasil dua langkah lainnya disajikan mulai Subbab~\ref{sec:deskripsiSampel}.
-
-%-----------------------------------------------------------------------------%
-\subsection{Penggabungan Ekspor}
-\label{sec:penggabunganEkspor}
-%-----------------------------------------------------------------------------%
-Langkah pertama memastikan bahwa ekspor yang dibaca tidak berubah. Pengolahan berhenti bila ada berkas yang berubah, hilang, atau bertambah. Seluruh 253 berkas mentah tidak berubah.
-
-Ekspor PMP/Jira diambil pada Juli 2026 dan mencakup triwulan ketiga 2024 hingga triwulan ketiga 2026. Ekspor itu memuat 19 tim dalam 125 berkas tim--triwulan. Setiap folder tim--triwulan memuat halaman OKR dengan satu baris per proyek dan daftar \f{Epic} yang tertaut pada setiap proyek. Penggabungan kedua jenis berkas itu menghasilkan 7.462 proyek OKR dan 6.229 baris \f{Epic}.
-
-Kolom estimasi perlu diseragamkan lebih dahulu. Setiap tim menamai sendiri kolom estimasi per perannya sehingga ekspor memuat 96 label kolom estimasi. Sebanyak 82 label peran pengembang dan penguji dijumlahkan menjadi estimasi proyek OKR, sedangkan 14 label peran \f{Product Manager} dan bisnis dikecualikan (Subbab~\ref{sec:dataTiket}). Nilai pengganti pada kolom estimasi tidak dijumlahkan, dan proyeknya ditandai untuk kriteria S1. Luaran langkah ini adalah tabel proyek, \f{Epic}, \f{assignee}, dan orang.
-
-%-----------------------------------------------------------------------------%
-\subsection{Pencocokan Situs}
-\label{sec:pencocokanSitus}
-%-----------------------------------------------------------------------------%
-Langkah kedua menentukan situs setiap \f{assignee}. Potret keanggotaan memuat 1.555 catatan keanggotaan. Satu orang dapat tercatat dengan beberapa alamat surel, misalnya karena pernah berada di beberapa tim. Catatan milik orang yang sama karena itu digabung sehingga diperoleh 688 orang.
-
-Situs seseorang hanya ditetapkan bila semua catatannya menyebut lokasi yang sama. Dengan aturan ini, situs diketahui untuk 676 orang. Empat orang di antaranya tercatat dengan lokasi yang bertentangan antarcatatan sehingga situsnya dianggap tidak diketahui.
-
-Ekspor memuat 13.949 sebutan \f{assignee}, yaitu kemunculan nama atau alamat surel pada sebuah \f{Epic}. Sebutan itu dicocokkan ke orang dengan enam aturan pada Subbab~\ref{sec:dataKeanggotaan}. Hasilnya, 97,5\% sebutan tercocokkan ke orang yang situsnya diketahui.
-
-Setiap orang lalu dihitung sekali per proyek, walaupun muncul pada beberapa \f{Epic} atau pada daftar pengembang dan penguji sekaligus. Sebutan yang tidak tercocokkan dihitung sebagai satu orang tanpa situs sehingga proyeknya nanti dikeluarkan oleh kriteria S4. Luaran langkah ini adalah komposisi situs setiap proyek, yaitu lintas situs atau satu situs.
-
-%-----------------------------------------------------------------------------%
-\subsection{Seleksi Sampel dan Penyamaran}
-\label{sec:seleksiSampel}
-%-----------------------------------------------------------------------------%
-Langkah ketiga menerapkan kriteria inklusi pada Tabel~\ref{tab:kriteriaInklusi} secara berurutan. Tabel~\ref{tab:alurSeleksiSampel} mencatat jumlah proyek yang dikeluarkan dan yang tersisa setelah setiap kriteria.
-
-\UIlongtablecaption{Alur Seleksi Sampel}
-\UIlongtablelabel{tab:alurSeleksiSampel}
-\UIlongtablecols{4}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{No.} & \bo{Kriteria} & \bo{Dikeluarkan} & \bo{Tersisa} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{No.} & \bo{Kriteria} & \bo{Dikeluarkan} & \bo{Tersisa} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.08\linewidth}|P{0.46\linewidth}|E{0.18\linewidth}|E{0.14\linewidth}|}
-	 & Seluruh proyek OKR pada ekspor &  & 7.462 \\ \hline
-	S1 & Data dapat dipakai & 207 & 7.255 \\ \hline
-	S2 & Proyek selesai & 5.212 & 2.043 \\ \hline
-	S3 & Estimasi dan realisasi tercatat & 329 & 1.714 \\ \hline
-	S4 & Situs \f{assignee} diketahui & 154 & 1.560 \\ \hline
-	S5 & Rasio masuk akal & 24 & 1.536 \\
-\end{UIlongtable}
-
-Berdasarkan Tabel~\ref{tab:alurSeleksiSampel}, pengurangan terbesar terjadi pada S2. Kriteria ini mengeluarkan proyek yang belum dimulai, dibatalkan, masih dirancang, atau masih dikembangkan. Kriteria lain masing-masing mengeluarkan paling banyak 329 proyek. S4 mengeluarkan proyek tanpa \f{assignee} atau dengan \f{assignee} yang situsnya tidak diketahui. Sampel utama berisi 1.536 proyek OKR dari 17 tim pada delapan triwulan.
-
-Setelah seleksi, tim dan proyek diberi kode acak, misalnya T03 untuk tim, sesuai langkah etika pada Subbab~\ref{sec:etikaPenelitian}. Kode itu dibangkitkan dengan benih acak yang tetap sehingga tidak berubah selama sampelnya sama. Peta kode ke identitas asli disimpan di luar repositori yang dibagikan, dan dataset analisis hanya memuat kode acak dan jumlah. Luaran langkah ini adalah dataset analisis tersamar yang dipakai pada seluruh subbab berikutnya.
+\todo{Isi subbab ini.}
 
 
 %-----------------------------------------------------------------------------%
 \section{Deskripsi Sampel}
 \label{sec:deskripsiSampel}
 %-----------------------------------------------------------------------------%
-Sebagian besar proyek pada sampel utama dikerjakan di satu situs. Proyek lintas situs berjumlah 383 proyek (24,9\%) dan terdapat pada 13 dari 17 tim. Sebanyak 188 proyek (12,2\%) hanya memiliki satu \f{assignee} sehingga pasti satu situs.
-
-Estimasi proyek lintas situs cenderung lebih besar. Mediannya 10 orang-hari, sedangkan median proyek satu situs 8 orang-hari. Median adalah nilai tengah: separuh proyek berada di bawahnya dan separuh di atasnya. Perbedaan ukuran ini diperiksa lebih lanjut pada Subbab~\ref{sec:hasilKelasUkuran}.
-
-Secara total, estimasi dan realisasi hampir sama, tetapi selisih per proyek lebar. Total realisasi hanya 2,2\% di atas total estimasi. Namun, realisasi berada di atas estimasi pada 43,8\% proyek dan di bawah estimasi pada 51,9\% proyek. Realisasi tepat sama dengan estimasi pada 66 proyek (4,3\%). Selisih ke atas dan ke bawah itu saling menutupi pada total.
-
-Ukuran yang dipakai untuk membaca selisih adalah rasio realisasi terhadap estimasi, yaitu realisasi dibagi estimasi. Median rasio seluruh sampel adalah 0,929 sehingga proyek di urutan tengah memakai sedikit lebih sedikit \f{effort} daripada estimasinya. Hanya 11,2\% proyek yang realisasinya berada dalam rentang 10\% di atas atau di bawah estimasi. Estimasi jarang tepat untuk satu proyek walaupun hampir tepat untuk keseluruhan.
-
-Proyek yang melampaui estimasi melampauinya cukup jauh. Pada proyek-proyek itu, median \f{effort} tambahan adalah 5,0 orang-hari, atau 66,7\% dari estimasinya. Rincian per triwulan disajikan pada Tabel~\ref{tab:laporanEffort} dan Tabel~\ref{tab:sebaranRealisasi} di lampiran.
-
-Estimasi pada tingkat \f{Epic} tidak dapat dipakai sebagai pembanding realisasi. Jadwal \f{Epic} terdiri atas estimasi pengembangan dan pengujian ditambah \f{effort} integrasi dan \f{code review}. Pada 88,2\% proyek, jadwal itu sama dengan realisasi dalam toleransi 2\%, karena realisasi memang dibangun dari jadwal yang sama. Estimasi \f{Epic} karena itu hanya dipakai secara deskriptif.
-
-Perbandingan kelompok memakai sampel pembanding, yaitu proyek dengan dua \f{assignee} atau lebih (Subbab~\ref{sec:tahapPembersihanData}). Sampel ini berisi 1.348 proyek: seluruh 383 proyek lintas situs dan 965 proyek satu situs. Realisasi proyek satu orang, yang tidak dibandingkan, umumnya berada di bawah estimasi. Median rasionya 0,500; realisasi berada di atas estimasi pada 9,0\% proyek dan di bawah estimasi pada 76,1\% proyek.
-
-Perbandingan di dalam tim hanya memakai tim yang memiliki sekurang-kurangnya 10 proyek pada tiap kelompok (Tabel~\ref{tab:kriteriaKeputusan}). Enam tim memenuhi syarat ini, yaitu T03, T06, T07, T08, T12, dan T13. Keenam tim itu memuat hampir semua proyek lintas situs (Lampiran~\ref{appendix:rincianUji}).
+\todo{Isi subbab ini.}
 
 
 %-----------------------------------------------------------------------------%
 \section{Hasil Analisis Korelasi (P1)}
 \label{sec:hasilKorelasi}
 %-----------------------------------------------------------------------------%
-Di dalam tim, korelasi estimasi--realisasi cenderung lebih rendah pada proyek lintas situs. Korelasi diukur dengan $\rho$ Spearman, yaitu seberapa searah urutan proyek menurut estimasi dengan urutannya menurut realisasi. Tabel~\ref{tab:korelasiPerTim} menyajikan $\rho$ keenam tim yang memenuhi syarat. Kolom $\Delta\rho$ adalah $\rho$ satu situs dikurangi $\rho$ lintas situs; nilai positif searah dengan P1.
-
-\UIlongtablecaption{Korelasi Estimasi--Realisasi per Tim yang Memenuhi Syarat}
-\UIlongtablelabel{tab:korelasiPerTim}
-\UIlongtablecols{6}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Tim} & \bo{Proyek satu situs} & \bo{$\rho$ satu situs} & \bo{Proyek lintas situs} & \bo{$\rho$ lintas situs} & \bo{$\Delta\rho$} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Tim} & \bo{Proyek satu situs} & \bo{$\rho$ satu situs} & \bo{Proyek lintas situs} & \bo{$\rho$ lintas situs} & \bo{$\Delta\rho$} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.10\linewidth}|E{0.14\linewidth}|E{0.14\linewidth}|E{0.14\linewidth}|E{0.14\linewidth}|E{0.14\linewidth}|}
-	T03 & 70 & 0,68 & 41 & 0,57 & 0,11 \\ \hline
-	T06 & 132 & 0,60 & 10 & 0,73 & $-$0,14 \\ \hline
-	T07 & 55 & 0,67 & 28 & 0,70 & $-$0,03 \\ \hline
-	T08 & 26 & 0,80 & 79 & 0,49 & 0,31 \\ \hline
-	T12 & 56 & 0,43 & 11 & 0,34 & 0,09 \\ \hline
-	T13 & 28 & 0,68 & 193 & 0,60 & 0,08 \\
-\end{UIlongtable}
-
-Berdasarkan Tabel~\ref{tab:korelasiPerTim}, korelasi lebih rendah pada proyek lintas situs di empat dari enam tim. Selisih terbesar ada pada T08, sedangkan selisih pada T12 dan T13 di bawah 0,10. Pada T06 dan T07, korelasi justru lebih tinggi pada proyek lintas situs.
-
-Semua $\rho$ per tim positif, dan sebagian besar tergolong kuat menurut patokan Cohen. Hanya $\rho$ satu situs T12 serta $\rho$ lintas situs T08 dan T12 yang tergolong sedang. Korelasi lintas situs T06 dan T12 hanya bertumpu pada 10 dan 11 proyek sehingga perlu dibaca dengan hati-hati.
-
-Pada seluruh sampel pembanding, korelasi kedua kelompok hampir sama. Nilai $\rho$ adalah 0,595 pada proyek satu situs dan 0,616 pada proyek lintas situs. Angka ini hanya deskripsi karena unit uji P1 adalah tim (Subbab~\ref{sec:analisisKeselarasan}).
-
-Median $\Delta\rho$ adalah 0,082, dan uji Wilcoxon menghasilkan $p$ = 0,4375. Nilai $p$ adalah peluang munculnya pola selisih seperti ini bila sebenarnya tidak ada perbedaan. Nilai $p$ sebesar itu berarti pola tersebut mudah muncul karena kebetulan. Besar efeknya, $r_{rb}$ = 0,43, tergolong sedang. Ukuran ini menyatakan seberapa seragam selisih antartim condong ke satu arah; nilai 1 berarti semua tim searah.
-
-Kuasa uji ini rendah. Dengan enam tim, nilai $p$ terkecil yang mungkin adalah 0,031, dan nilai itu hanya tercapai bila keenam selisih searah (Lampiran~\ref{appendix:rincianUji}). Hasil yang tidak signifikan karena itu bukan bukti bahwa kedua kelompok sama \parencite{wasserstein2016}.
-
-Menurut Tabel~\ref{tab:kriteriaKeputusan}, P1 berstatus indikasi. Median $\Delta\rho$ positif dan mayoritas tim searah dengan prediksi, tetapi nilai $p$ tidak memenuhi taraf signifikansi. Kecenderungan korelasi yang lebih rendah pada proyek lintas situs karena itu belum cukup untuk disebut didukung.
+\todo{Isi subbab ini.}
 
 
 %-----------------------------------------------------------------------------%
 \section{Hasil Analisis Konsistensi (P2)}
 \label{sec:hasilKonsistensi}
 %-----------------------------------------------------------------------------%
-Di dalam tim, median rasio realisasi terhadap estimasi lebih tinggi pada proyek lintas situs di lima dari enam tim. Tabel~\ref{tab:dalamTim} dan Gambar~\ref{fig:medianRasioDalamTim} menyajikan median rasio itu per tim. Kolom terakhir tabel adalah selisih $\Delta$, yaitu median lintas situs dikurangi median satu situs; nilai positif searah dengan P2. Gambar menyajikan median rasio sebagai persentase di atas atau di bawah estimasi.
-
-\UIlongtablecaption{Median Rasio Realisasi terhadap Estimasi di dalam Tim}
-\UIlongtablelabel{tab:dalamTim}
-\UIlongtablecols{4}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Tim} & \bo{Median rasio satu situs} & \bo{Median rasio lintas situs} & \bo{Selisih (lintas $-$ satu)} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Tim} & \bo{Median rasio satu situs} & \bo{Median rasio lintas situs} & \bo{Selisih (lintas $-$ satu)} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.12\linewidth}|E{0.24\linewidth}|E{0.24\linewidth}|E{0.24\linewidth}|}
-	T03 & 1,236 & 1,231 & $-$0,005 \\ \hline
-	T06 & 0,849 & 1,286 & 0,437 \\ \hline
-	T07 & 1,083 & 1,393 & 0,310 \\ \hline
-	T08 & 0,567 & 0,706 & 0,139 \\ \hline
-	T12 & 0,875 & 1,143 & 0,268 \\ \hline
-	T13 & 0,668 & 1,087 & 0,419 \\
-\end{UIlongtable}
-
-\begin{figure}[htbp]
-	\centering
-	\includegraphics[width=0.8\linewidth]{assets/pics/gambar-4-2-median-rasio-dalam-tim.png}
-	\caption{Median Rasio Realisasi terhadap Estimasi di Enam Tim}
-	\label{fig:medianRasioDalamTim}
-\end{figure}
-
-Berdasarkan Tabel~\ref{tab:dalamTim}, selisih terbesar ada pada T06 dan T13. Pada T06, T12, dan T13, median proyek satu situs berada di bawah estimasi, sedangkan median proyek lintas situs berada di atasnya. Pada T07, median kedua kelompok berada di atas estimasi; pada T08, keduanya berada di bawah estimasi. Median lintas situs kedua tim itu tetap lebih tinggi. T03 satu-satunya tim yang berlawanan arah, dengan selisih yang hampir nol.
-
-Uji Wilcoxon atas selisih keenam tim menghasilkan median $\Delta$ = 0,289 dan $p$ = 0,0625. Besar efeknya, $r_{rb}$ = 0,90, tergolong kuat. Seperti pada P1, nilai $p$ di bawah 0,05 hanya tercapai bila keenam selisih searah. Karena T03 berlawanan arah, syarat itu tidak terpenuhi.
-
-Arah estimasi per tim memperlihatkan pola yang sama. Arah ini dibaca terhadap garis ideal, yaitu rasio 1 dengan toleransi 10\%, pada tim dengan sekurang-kurangnya 10 proyek pada suatu kelompok (Subbab~\ref{sec:analisisBias}). Dari enam tim dengan proyek lintas situs yang cukup, estimasi empat tim terlalu rendah, estimasi T13 tepat, dan estimasi T08 terlalu tinggi. Dari 13 tim dengan proyek satu situs yang cukup, estimasi satu tim terlalu rendah, tujuh tim tepat, dan lima tim terlalu tinggi.
-
-Pola lintas situs itu menyerupai temuan \textcite{tawosi2022}: sebagian besar proyek pada studi itu diestimasi terlalu rendah. Sebaliknya, estimasi sebagian besar tim satu situs tepat atau terlalu tinggi. Kemiripan ini hanya pada arahnya karena jumlah tim di sini kecil.
-
-Pada tingkat proyek, realisasi proyek lintas situs juga sedikit lebih sering berada di atas estimasi. Tabel~\ref{tab:arahKelompok} dan Gambar~\ref{fig:arahSelisih} merinci arah selisih per kelompok pada sampel pembanding. Angka dalam kurung pada tabel adalah interval Wilson 95\% (Lampiran~\ref{appendix:rincianUji}).
-
-{\small % tabel lebar: huruf kecil agar judul kolom muat
-\UIlongtablecaption{Proyek di Atas, Sama dengan, dan di Bawah Estimasi per Kelompok}
-\UIlongtablelabel{tab:arahKelompok}
-\UIlongtablecols{6}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Kelompok} & \bo{Proyek} & \bo{Median rasio} & \bo{Di atas (\%)} & \bo{Sama (\%)} & \bo{Di bawah (\%)} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Kelompok} & \bo{Proyek} & \bo{Median rasio} & \bo{Di atas (\%)} & \bo{Sama (\%)} & \bo{Di bawah (\%)} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.12\linewidth}|E{0.10\linewidth}|E{0.10\linewidth}|E{0.17\linewidth}|E{0.15\linewidth}|E{0.17\linewidth}|}
-	Satu situs & 965 & 1,000 & 46,9 (43,8--50,1) & 3,2 (2,3--4,5) & 49,8 (46,7--53,0) \\ \hline
-	Lintas situs & 383 & 1,071 & 53,0 (48,0--57,9) & 1,8 (0,9--3,7) & 45,2 (40,3--50,2) \\
-\end{UIlongtable}
-}
-
-\begin{figure}[htbp]
-	\centering
-	\includegraphics[width=0.8\linewidth]{assets/pics/gambar-4-1-arah-selisih.png}
-	\caption{Arah Selisih Realisasi terhadap Estimasi per Kelompok}
-	\label{fig:arahSelisih}
-\end{figure}
-
-Berdasarkan Tabel~\ref{tab:arahKelompok}, proyek lintas situs lebih sering melampaui estimasi daripada proyek satu situs. Selisihnya kecil, dan interval kedua proporsi itu bertumpang-tindih. Proyek satu situs di urutan tengah tepat sesuai estimasi, sedangkan proyek lintas situs di urutan tengah sedikit melampauinya. Realisasi yang tepat sama dengan estimasi jarang pada kedua kelompok.
-
-Menurut Tabel~\ref{tab:kriteriaKeputusan}, P2 berstatus indikasi. Median $\Delta$ positif dan mayoritas tim searah dengan prediksi, tetapi nilai $p$ tidak memenuhi taraf signifikansi. Seperti pada P1, hasil ini bukan bukti bahwa kedua kelompok sama. Simpulan ini juga menyatakan keterkaitan, bukan sebab-akibat (Subbab~\ref{sec:desainPenelitian}).
+\todo{Isi subbab ini.}
 
 
 %-----------------------------------------------------------------------------%
 \section{Konsistensi per Kelas Ukuran}
 \label{sec:hasilKelasUkuran}
 %-----------------------------------------------------------------------------%
-Uraian per kelas ukuran memeriksa apakah arah temuan bergantung pada besar estimasi. Pemeriksaan ini perlu karena estimasi proyek lintas situs cenderung lebih besar. Estimasi pada sampel pembanding dibagi menjadi tiga kelas menurut tertilnya. Kelas kecil berisi estimasi paling banyak 7 orang-hari (520 proyek). Kelas sedang berisi estimasi lebih dari 7 sampai 14 orang-hari (405 proyek), dan kelas besar lebih dari 14 orang-hari (423 proyek).
-
-{\small % tabel lebar: huruf kecil agar judul kolom muat
-\UIlongtablecaption{Estimasi dan Realisasi per Kelas Ukuran Estimasi}
-\UIlongtablelabel{tab:kelasUkuran}
-\UIlongtablecols{8}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Kelas} & \bo{Kelompok} & \bo{Proyek} & \bo{Median reali\-sasi} & \bo{Median rasio} & \bo{Rentang antar\-kuartil rasio} & \bo{Di atas (\%)} & \bo{$\rho$} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Kelas} & \bo{Kelompok} & \bo{Proyek} & \bo{Median reali\-sasi} & \bo{Median rasio} & \bo{Rentang antar\-kuartil rasio} & \bo{Di atas (\%)} & \bo{$\rho$} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.08\linewidth}|P{0.13\linewidth}|E{0.09\linewidth}|E{0.10\linewidth}|E{0.09\linewidth}|E{0.10\linewidth}|E{0.08\linewidth}|E{0.05\linewidth}|}
-	Kecil & Satu situs & 388 & 5,0 & 1,293 & 1,667 & 58,2 & 0,19 \\ \hline
-	Kecil & Lintas situs & 132 & 6,0 & 1,345 & 1,470 & 60,6 & 0,25 \\ \hline
-	Sedang & Satu situs & 272 & 9,8 & 0,905 & 0,986 & 44,9 & 0,16 \\ \hline
-	Sedang & Lintas situs & 133 & 11,0 & 1,077 & 0,911 & 52,6 & 0,17 \\ \hline
-	Besar & Satu situs & 305 & 20,0 & 0,789 & 0,822 & 34,4 & 0,41 \\ \hline
-	Besar & Lintas situs & 118 & 22,2 & 0,942 & 0,804 & 44,9 & 0,56 \\
-\end{UIlongtable}
-}
-
-Berdasarkan Tabel~\ref{tab:kelasUkuran}, median realisasi naik menurut urutan kelas pada kedua kelompok, sedangkan median rasio turun. Pada proyek satu situs, median rasio turun dari 1,293 ke 0,789; pada proyek lintas situs, dari 1,345 ke 0,942.
-
-Menurut kriteria pada Subbab~\ref{sec:analisisBias}, estimasi karena itu tidak konsisten antarkelas. Proyek kecil lebih sering melampaui estimasi daripada proyek besar. Persentase proyek di atas estimasi turun menurut kelas pada kedua kelompok. Rentang antarkuartil, yaitu lebar sebaran separuh proyek di tengah, juga menyempit dari kelas kecil ke kelas besar.
-
-Arah temuan P2 tetap terlihat di setiap kelas. Median rasio dan persentase proyek di atas estimasi lebih tinggi pada proyek lintas situs di ketiga kelas, walaupun selisihnya kecil pada kelas kecil. Sebaliknya, $\rho$ proyek lintas situs lebih tinggi di ketiga kelas, berlawanan dengan arah P1. Uraian ini deskriptif dan tidak mengubah simpulan P1 dan P2.
+\todo{Isi subbab ini.}
 
 
 %-----------------------------------------------------------------------------%
 \section{Konsistensi per Kelas Jumlah Orang}
 \label{sec:hasilJumlahOrang}
 %-----------------------------------------------------------------------------%
-Uraian per kelas jumlah orang memeriksa penjelasan tandingan dari \textcite{herbsleb2001}. Menurut penjelasan itu, selisih antarkelompok dapat berasal dari jumlah orang yang terlibat, bukan dari sebaran situs itu sendiri. Jumlah \f{assignee} pada sampel pembanding dibagi menjadi tiga kelas menurut tertilnya: 2--3 orang (627 proyek), 4--5 orang (416 proyek), dan 6 orang atau lebih (305 proyek). Tabel~\ref{tab:kelasJumlahOrang} menyajikan median rasio dan persentase proyek di atas estimasi per kelas.
-
-\UIlongtablecaption{Median Rasio dan Proyek di Atas Estimasi per Kelas Jumlah Orang}
-\UIlongtablelabel{tab:kelasJumlahOrang}
-\UIlongtablecols{5}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Kelas} & \bo{Kelompok} & \bo{Proyek} & \bo{Median rasio} & \bo{Di atas (\%)} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Kelas} & \bo{Kelompok} & \bo{Proyek} & \bo{Median rasio} & \bo{Di atas (\%)} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.16\linewidth}|P{0.20\linewidth}|E{0.14\linewidth}|E{0.16\linewidth}|E{0.16\linewidth}|}
-	2--3 orang & Satu situs & 457 & 0,750 & 36,8 \\ \hline
-	2--3 orang & Lintas situs & 170 & 0,800 & 39,4 \\ \hline
-	4--5 orang & Satu situs & 282 & 1,047 & 53,2 \\ \hline
-	4--5 orang & Lintas situs & 134 & 1,216 & 59,0 \\ \hline
-	$\ge 6$ orang & Satu situs & 226 & 1,292 & 59,7 \\ \hline
-	$\ge 6$ orang & Lintas situs & 79 & 1,371 & 72,2 \\
-\end{UIlongtable}
-
-Berdasarkan Tabel~\ref{tab:kelasJumlahOrang}, kedua ukuran naik menurut jumlah orang pada kedua kelompok. Proyek yang melibatkan lebih banyak orang lebih sering melampaui estimasi. Di setiap kelas, median rasio dan persentase proyek di atas estimasi lebih tinggi pada proyek lintas situs. Selisih itu paling kecil pada kelas 2--3 orang.
-
-Arah selisih antarkelompok dengan demikian tetap terlihat pada jumlah orang yang serupa. Selisih itu tidak diuji sehingga hanya dibaca sebagai deskripsi. Uraian ini tidak mengubah simpulan P2.
-
-
-%-----------------------------------------------------------------------------%
-\section{Ukuran Selisih menurut Jenis Estimasi}
-\label{sec:hasilJenisEstimasi}
-%-----------------------------------------------------------------------------%
-Besar selisih estimasi--realisasi baru dapat dinilai setelah jenis estimasi proyek OKR diketahui. Tabel~\ref{tab:hasilJenisEstimasi} menyajikan ukuran selisih utama untuk setiap jenis estimasi pada Tabel~\ref{tab:petaUkuranBias}. Jenis modus dan jenis campuran tidak memiliki baris tersendiri karena keduanya memakai ukuran median. Kolom satu situs dan lintas situs dihitung pada sampel pembanding, sedangkan kolom terakhir pada sampel utama. Ukuran yang dipakai dipilih setelah jenis estimasi ditetapkan melalui pertanyaan K2 pada wawancara konfirmasi.
-
-\UIlongtablecaption{Ukuran Selisih Utama menurut Jenis Estimasi}
-\UIlongtablelabel{tab:hasilJenisEstimasi}
-\UIlongtablecols{4}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Jenis estimasi (ukuran)} & \bo{Satu situs} & \bo{Lintas situs} & \bo{Sampel utama} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Jenis estimasi (ukuran)} & \bo{Satu situs} & \bo{Lintas situs} & \bo{Sampel utama} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.42\linewidth}|E{0.14\linewidth}|E{0.14\linewidth}|E{0.14\linewidth}|}
-	Median (median rasio dikurangi satu, \%) & 0,0 & 7,1 & $-$7,1 \\ \hline
-	Median (median selisih, orang-hari) & 0,0 & 1,0 & $-$0,5 \\ \hline
-	Rerata (rerata selisih relatif terhadap estimasi, \%) & 46,4 & 43,9 & 35,7 \\ \hline
-	Rerata (rerata selisih, orang-hari) & 0,26 & 2,31 & 0,30 \\ \hline
-	Estimasi ditambah cadangan (proyek di atas estimasi, \%) & 46,9 & 53,0 & 43,8 \\
-\end{UIlongtable}
-
-Berdasarkan Tabel~\ref{tab:hasilJenisEstimasi}, penilaian besar selisih bergantung pada jenis estimasi. Bila estimasi dimaksudkan sebagai median, estimasi kedua kelompok tepat menurut toleransi 10\%, walaupun median rasio proyek lintas situs sedikit di atas 1. Dalam orang-hari, median selisih proyek lintas situs hanya satu orang-hari di atas estimasi.
-
-Bila estimasi dimaksudkan sebagai rerata, rerata selisih relatif jauh di atas nol pada kedua kelompok. Rerata ini jauh lebih besar daripada mediannya karena sebagian proyek melampaui estimasinya dengan jauh. Rerata selisih relatif proyek satu situs sedikit lebih tinggi, tetapi rerata selisihnya dalam orang-hari mendekati nol. Bila estimasi berisi cadangan, proporsi proyek di atas estimasi perlu dibandingkan dengan peluang terlampaui yang dimaksud penyusunnya.
-
-Pada empat dari lima ukuran, nilai proyek lintas situs lebih tinggi daripada nilai proyek satu situs. Pengecualiannya adalah rerata selisih relatif. Bila estimasi ternyata dimaksudkan sebagai rerata, ukuran utamanya tidak searah dengan P2.
+\todo{Isi subbab ini.}
 
 
 %-----------------------------------------------------------------------------%
 \section{Rangkuman Simpulan Proposisi}
 \label{sec:simpulanProposisi}
 %-----------------------------------------------------------------------------%
-Tabel~\ref{tab:simpulanProposisi} merangkum simpulan kedua proposisi menurut aturan keputusan pada Tabel~\ref{tab:kriteriaKeputusan}.
-
-\UIlongtablecaption{Simpulan per Proposisi}
-\UIlongtablelabel{tab:simpulanProposisi}
-\UIlongtablecols{3}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Proposisi} & \bo{Hasil} & \bo{Simpulan} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Proposisi} & \bo{Hasil} & \bo{Simpulan} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.16\linewidth}|P{0.56\linewidth}|P{0.16\linewidth}|}
-	P1 (korelasi) & Median $\Delta\rho$ 0,082; uji Wilcoxon $p$ = 0,4375; $r_{rb}$ = 0,43; 4 dari 6 tim searah & Indikasi \\ \hline
-	P2 (konsistensi) & Median $\Delta$ 0,289; uji Wilcoxon $p$ = 0,0625; $r_{rb}$ = 0,90; 5 dari 6 tim searah & Indikasi \\
-\end{UIlongtable}
-
-Berdasarkan Tabel~\ref{tab:simpulanProposisi}, P1 dan P2 sama-sama berstatus indikasi. Di sebagian besar tim, proyek lintas situs memiliki korelasi estimasi--realisasi yang lebih rendah dan median rasio yang lebih tinggi daripada proyek satu situs. Kedua kecenderungan itu belum cukup untuk disebut didukung dan hanya menyatakan keterkaitan. Uraian per kelas ukuran, per kelas jumlah orang, dan per jenis estimasi tidak mengubah kedua simpulan ini. Keduanya lalu ditafsirkan bersama narasumber pada wawancara konfirmasi.
+\todo{Isi subbab ini.}
 
 
 %-----------------------------------------------------------------------------%
-\section{Uji Keterbacaan Panduan Wawancara dan Ringkasan Temuan}
-\label{sec:ujiKeterbacaan}
+\section{Rancangan Rekomendasi}
+\label{sec:rancanganRekomendasi}
 %-----------------------------------------------------------------------------%
-Uji keterbacaan memastikan bahan wawancara konfirmasi mudah dipahami dan tidak bermakna ganda sebelum dipakai. Bahan yang diuji ada dua. Pertama, ringkasan temuan dalam bahasa awam sepanjang empat halaman, dalam versi bahasa Indonesia dan bahasa Inggris. Ringkasan itu memuat temuan P1 dan P2 beserta gambarnya, dan dilampiri formulir wawancara serta tabel olahan data. Kedua, panduan wawancara dengan sepuluh pertanyaan utama pada Tabel~\ref{tab:panduanKonfirmasi}.
+\todo{Isi subbab ini.}
+% Tahap 6 (Subbab 3.2.6 dan 3.5): rancangan dari putusan P1 dan P2 dengan rantai temuan → kesenjangan → tindakan; disusun satu kali (gaya-ka-mti bab4 bagian 5).
 
-Bahan itu dibaca oleh satu orang di luar keempat narasumber wawancara konfirmasi. Tabel~\ref{tab:pembacaUjiKeterbacaan} memuat kode, peran, dan alasan pemilihan pembaca itu.
 
-Uji keterbacaan dilakukan pada 24 November 2026.
+%-----------------------------------------------------------------------------%
+\section{Hasil Uji Keterbacaan Panduan Wawancara}
+\label{sec:hasilUjiKeterbacaan}
+%-----------------------------------------------------------------------------%
+\todo{Isi subbab ini.}
+% Tahap 7 (Subbab 3.2.7, simpul keputusan Gambar 3.1): masukan UK-1 dan UK-2 (Tabel tab:pembacaUji di Bab 3), butir yang diperbaiki, dan perulangan sampai panduan mudah dipahami (gaya-ka-mti bab4 bagian 1, pola Chandra dan Wahyu).
 
-\begin{table}[htbp]
-	\centering
-	\caption{Pembaca Uji Keterbacaan}
-	\label{tab:pembacaUjiKeterbacaan}
-	\begin{tabular}{|P{0.12\linewidth}|P{0.30\linewidth}|P{0.48\linewidth}|}
-		\hline
-		\bo{Kode} & \bo{Peran} & \bo{Alasan pemilihan} \\ \hline
-		UK-1 & Pengajar bidang teknologi informasi, Universitas Gunadarma & Sepuluh tahun mengajar di bidang teknologi informasi dan pernah bekerja di industri sebagai \f{software engineer} sehingga memahami pengembangan perangkat lunak sekaligus penyusunan instrumen penelitian; tidak terlibat di perusahaan XYZ \\ \hline
-	\end{tabular}
-\end{table}
 
-Pembaca mengisi borang yang terdiri atas tiga bagian. Sebelum mengisinya, pembaca mencatat peran, lama pengalaman di bidang pengembangan perangkat lunak, dan pengalaman bekerja dalam tim yang tersebar. Petunjuk borang menegaskan bahwa yang dinilai adalah tulisannya sehingga pembaca tidak perlu menjawab pertanyaan wawancara.
+%-----------------------------------------------------------------------------%
+\section{Hasil Wawancara Konfirmasi}
+\label{sec:hasilWawancara}
+%-----------------------------------------------------------------------------%
+\todo{Isi subbab ini.}
+% Tahap 8 (Subbab 3.2.8 dan 3.5): pembuka berisi cakupan, yaitu empat narasumber dan tujuh pertanyaan; kode wawancara dalam kurung tanpa kutipan verbatim (gaya-ka-mti bab4 bagian 3).
 
-Bagian A menilai ringkasan temuan. Bagian ini berisi tujuh pertanyaan pemahaman (A1), penilaian sepuluh bagian ringkasan (A2), dan penilaian umum (A3). Pertanyaan pemahaman menguji, misalnya, arti rasio dan asal angka realisasi.
+\subsection{Konfirmasi Temuan Kuantitatif}
+\label{sec:konfirmasiTemuan}
+\todo{Isi subbab ini.}
+% K1–K6 (kelompok A–C): isi kartu temuan, tanggapan atas temuan, dan penjelasannya per mekanisme kandidat; temuan terkonfirmasi bila didukung sedikitnya satu dari N2–N4 (Subbab 3.5).
 
-Bagian B menilai setiap pertanyaan panduan dengan delapan butir. Pembaca menuliskan ulang maksud pertanyaan dengan kata-kata sendiri dan menilai apakah pertanyaan itu mudah dipahami. Pembaca juga mencatat istilah yang tidak dipahami, makna ganda, dan pertanyaan yang menanyakan lebih dari satu hal. Tiga butir terakhir menilai kesesuaian pertanyaan dengan pokok yang ingin digali, pertanyaan lanjutan yang sulit, dan usulan rumusan. Bagian ini didahului penjelasan istilah internal, yaitu proyek OKR, PMP, PRD (dokumen kebutuhan produk), \f{Epic}, serta \f{Tech Lead} dan \f{QA Lead}.
+\subsection{Konfirmasi Rancangan Rekomendasi}
+\label{sec:konfirmasiRancangan}
+\todo{Isi subbab ini.}
+% K7 (kelompok D): tanggapan atas rancangan dan bagian yang perlu diubah agar dapat dijalankan pada OKR Alignment menurut narasumber (Subbab 3.5).
 
-Bagian C menilai panduan secara keseluruhan. Pembaca menilai urutan pertanyaan, tumpang-tindih antarpertanyaan, pertanyaan yang menggiring, dan pertanyaan yang terlalu panjang untuk dijawab secara lisan. Setelah borang terkumpul, peneliti mencatat masalah yang ditemukan dan keputusan revisi untuk ringkasan dan setiap pertanyaan. Tabel~\ref{tab:hasilUjiKeterbacaan} merangkum temuan uji per bagian borang.
 
-\begin{table}[htbp]
-	\centering
-	\caption{Hasil Uji Keterbacaan}
-	\label{tab:hasilUjiKeterbacaan}
-	\begin{tabular}{|P{0.24\linewidth}|P{0.68\linewidth}|}
-		\hline
-		\bo{Bagian} & \bo{Temuan} \\ \hline
-		A. Ringkasan temuan & \todo{Temuan pada A1--A3.} \\ \hline
-		B. Pertanyaan K1--K10 & \todo{Temuan per pertanyaan.} \\ \hline
-		C. Panduan secara keseluruhan & \todo{Temuan tentang urutan, tumpang-tindih, pertanyaan menggiring, dan panjang pertanyaan.} \\ \hline
-	\end{tabular}
-\end{table}
+%-----------------------------------------------------------------------------%
+\section{Rekomendasi Akhir}
+\label{sec:rekomendasiAkhir}
+%-----------------------------------------------------------------------------%
+\todo{Isi subbab ini.}
+% Penyesuaian rancangan, bukan penyusunan ulang: bagian yang dihapus (temuan tidak terkonfirmasi) dan yang diubah sesudah K7; rantai temuan → kesenjangan → tindakan; menjawab PP2 (Subbab 3.5, gaya-ka-mti bab4 bagian 5).
 
-Berdasarkan temuan itu, rumusan pertanyaan yang belum jelas direvisi. Tabel~\ref{tab:perubahanPanduan} memuat rumusan sebelum dan sesudah revisi.
 
-\begin{table}[htbp]
-	\centering
-	\caption{Perubahan Panduan Wawancara setelah Uji Keterbacaan}
-	\label{tab:perubahanPanduan}
-	\begin{tabular}{|P{0.10\linewidth}|P{0.40\linewidth}|P{0.40\linewidth}|}
-		\hline
-		\bo{Kode} & \bo{Rumusan awal} & \bo{Rumusan setelah uji} \\ \hline
-		K\ldots & \todo{Rumusan awal; satu baris per pertanyaan yang direvisi.} & \todo{Rumusan setelah uji.} \\ \hline
-	\end{tabular}
-\end{table}
+%-----------------------------------------------------------------------------%
+\section{Pembahasan}
+\label{sec:pembahasan}
+%-----------------------------------------------------------------------------%
+\todo{Isi subbab ini.}
+% Per proposisi P1 dan P2 beserta mekanisme kandidat, tanpa sub-subbab; pola hasil → tafsir → literatur Bab 2 → kasus (kode wawancara dalam kurung) → akibat (gaya-ka-mti bab4 bagian 4); ditutup kalimat bahwa PP1 dan PP2 telah terjawab (bagian 7).
 
-Panduan final hasil revisi ini dipakai pada wawancara konfirmasi.
+
+%-----------------------------------------------------------------------------%
+\section{Implikasi Penelitian}
+\label{sec:implikasi}
+%-----------------------------------------------------------------------------%
+\todo{Isi subbab ini.}
+% Subbab penutup bab: implikasi akademis lalu praktis, seperti Chandra 4.6, Amanda 4.5, dan Wahyu 4.7 (gaya-ka-mti bab4 bagian 4).
+
+\subsection{Implikasi Akademis}
+\label{sec:implikasiAkademis}
+\todo{Isi subbab ini.}
+% Sumbangan temuan P1 dan P2 bagi literatur Bab 2, tanpa data baru (gaya-ka-mti bab4 bagian 4).
+
+\subsection{Implikasi Praktis}
+\label{sec:implikasiPraktis}
+\todo{Isi subbab ini.}
+% Akibat temuan dan rekomendasi akhir bagi praktik effort estimation pada OKR Alignment (gaya-ka-mti bab4 bagian 4).
+

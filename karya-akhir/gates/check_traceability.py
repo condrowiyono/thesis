@@ -5,7 +5,7 @@ Checks, across the whole document (chapters, appendix, generated-figure specs):
 1. every cited key exists in config/references.bib (error);
 2. every cited key has a full text in references/md/ (warn otherwise: its claim cannot be checked);
 3. every reference in the Referensi column of Tabel panduan wawancara (tab:panduanKonfirmasi) has a row in the traceability workbook
-   (notes/traceability/...xlsx, built by traceability/build_workbook.py) whose verdict is not "Tidak ditemukan"
+   (notes/traceability/...xlsx, kept by hand: question -> reference -> claim -> quoted evidence with page) whose verdict is not "Tidak ditemukan"
    (error) or "Belum dapat diperiksa" (warn).
 
 Usage (repo root):  .venv/bin/python karya-akhir/gates/check_traceability.py [--no-fail]
@@ -104,7 +104,7 @@ def main():
         ik, ikey, iv, ist = hdr.index("Kode"), hdr.index("Kunci Bib"), hdr.index("Penilaian Claude"), hdr.index("Status Uji")
         for r in ws.iter_rows(min_row=2, values_only=True):
             rows[(r[ik], r[ikey])] = (r[iv], r[ist])
-    else:
+    elif pairs:
         FIND.append(("error", "workbook", str(WORKBOOK.relative_to(ROOT)), "workbook telusur belum dibangun"))
     for k, key in sorted(pairs):
         v = rows.get((k, key))

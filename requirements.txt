@@ -7,7 +7,7 @@ numpy
 pandas
 matplotlib
 pyarrow       # parquet for data/interim and data/derived
-scipy         # Spearman, Wilcoxon, Welch (notebook 05)
+scipy         # Spearman, Wilcoxon
 nbformat
 nbconvert     # execute notebooks headless: jupyter nbconvert --to notebook --execute --inplace
 

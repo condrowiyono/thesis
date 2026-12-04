@@ -4,24 +4,32 @@
   box/.style={rectangle, rounded corners=2pt, draw=black!70, align=center, inner sep=3pt, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
   edge/.style={-{Stealth[length=2.2mm]}, draw=black!75, line width=0.6pt},
   lbl/.style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
-  n-teori/.style={box, fill=white, draw=black!60, line width=0.6pt},
-  n-inti/.style={box, fill=RoyalBlue!8, draw=RoyalBlue!70!black, line width=0.9pt},
-  n-luaran/.style={box, fill=ForestGreen!8, draw=ForestGreen!70!black, line width=0.9pt},
-  e-rel/.style={edge, draw=black!70},
+  n-teori/.style={box, fill=white, draw=black!60, line width=0.6pt, minimum height=2.0cm},
+  n-inti/.style={box, fill=white, draw=black!60, line width=0.6pt},
+  n-luaran/.style={box, fill=white, draw=black!60, line width=0.6pt},
+  n-titik/.style={box, draw=none, fill=none, inner sep=0pt, minimum size=0pt},
+  e-rel/.style={edge, draw=black!75},
 ]
-\node[n-teori, text width=3.3cm, font=\linespread{1}\scriptsize] (umpanbalik) at (1.8,4.4) {\textbf{Alasan estimasi tidak akurat dan pendekatan perbaikannya}\\ \textcolor{black!65}{\textcite{pasuksmit2024}}};
-\node[n-luaran, text width=4.0cm, font=\linespread{1}\scriptsize] (rekomendasi) at (7.5,4.4) {\textbf{Rekomendasi perbaikan \f{effort estimation}}};
-\node[n-teori, text width=3.3cm, font=\linespread{1}\scriptsize] (ukuranselisih) at (13.2,4.4) {\textbf{Jenis estimasi dan ukuran selisih}\\ \textcolor{black!65}{\textcite{jorgensen2022mmre}; \textcite{jorgensen2023}}};
-\node[n-teori, text width=3.3cm, font=\linespread{1}\scriptsize] (komposisi) at (1.8,1.2) {\textbf{Komposisi tim lintas situs}\\ Pengembangan perangkat lunak global \parencite{herbslebmoitra2001}\\ Koordinasi lintas situs \parencite{herbsleb2001,cataldo2008}};
-\node[n-inti, text width=4.0cm, font=\linespread{1}\scriptsize] (inti) at (7.5,1.2) {\textbf{Korelasi dan konsistensi estimasi \f{effort}}\\ \textcolor{black!65}{\textcite{tawosi2022}}};
-\node[n-teori, text width=3.3cm, font=\linespread{1}\scriptsize] (ukuran) at (13.2,1.2) {\textbf{Ukuran estimasi dan jumlah orang}\\ Konsistensi menurun pada pekerjaan yang lebih besar \parencite{tawosi2022}\\ Keterlambatan lintas situs berjalan melalui jumlah orang \parencite{herbsleb2001}};
-\node[n-teori, text width=3.8cm, font=\linespread{1}\scriptsize] (korelasi) at (4.6,-2.2) {\textbf{Korelasi (P1)}\\ estimasi yang lebih besar diikuti realisasi yang lebih besar\\ \textcolor{black!65}{\textcite{tawosi2022}; \textcite{ahmed2026}}};
-\node[n-teori, text width=3.8cm, font=\linespread{1}\scriptsize] (konsistensi) at (10.4,-2.2) {\textbf{Konsistensi (P2)}\\ realisasi mengikuti estimasi, termasuk arah terlalu rendah atau terlalu tinggi\\ \textcolor{black!65}{\textcite{tawosi2022}; \textcite{jorgensen2023}}};
-\draw[e-rel] (umpanbalik.east) -- node[lbl, midway, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {memengaruhi} (rekomendasi.west);
-\draw[e-rel] (ukuranselisih.west) -- node[lbl, midway, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {memengaruhi} (rekomendasi.east);
-\draw[e-rel] (inti.north) -- node[lbl, midway, right, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {memengaruhi} (rekomendasi.south);
-\draw[e-rel] (komposisi.east) -- node[lbl, midway, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {memengaruhi} (inti.west);
-\draw[e-rel] (ukuran.west) -- node[lbl, midway, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {memengaruhi} (inti.east);
-\draw[e-rel] ([xshift=-10mm]inti.south) -- node[lbl, midway, left, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {terdiri dari} (korelasi.north);
-\draw[e-rel] ([xshift=10mm]inti.south) -- node[lbl, midway, right, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {terdiri dari} (konsistensi.north);
+\node[n-inti, text width=2.5cm, font=\linespread{1}\scriptsize] (komposisi) at (1.36,0) {\textbf{Komposisi Tim Lintas Situs}\\ Satu situs atau lintas situs\\ \textcolor{black!65}{\textcite{herbsleb2001}; \textcite{nguyenduc2015}}};
+\node[n-inti, text width=3.0cm, font=\linespread{1}\scriptsize] (korelasi) at (8.45,1.25) {\textbf{Korelasi (P1)}\\ Kesearahan estimasi dengan realisasi\\ \textcolor{black!65}{\textcite{tawosi2022}}};
+\node[n-inti, text width=3.0cm, font=\linespread{1}\scriptsize] (konsistensi) at (8.45,-1.2) {\textbf{Konsistensi (P2)}\\ Kedekatan realisasi dengan estimasi terhadap garis ideal, beserta arah kesalahan\\ \textcolor{black!65}{\textcite{tawosi2022}; \textcite{jorgensen2023}}};
+\node[n-luaran, text width=2.5cm, font=\linespread{1}\scriptsize] (umpanbalik) at (13.6,0) {\textbf{Umpan Balik Estimasi--Realisasi}\\ Memuat keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi\\ \textcolor{black!65}{\textcite{jorgensen2004}}};
+\node[n-titik, text width=0cm, font=\linespread{1}\scriptsize] (titik) at (4.68,0) {};
+\node[n-teori, text width=3.1cm, font=\linespread{1}\scriptsize] (komunikasi) at (1.805,-4.3) {\textbf{Beban Komunikasi Antarsitus}\\ \f{Effort} tambahan untuk berkomunikasi yang tidak tercakup dalam estimasi\\ \textcolor{black!65}{\textcite{herbsleb2001}; \textcite{pasuksmit2024}}};
+\node[n-teori, text width=3.1cm, font=\linespread{1}\scriptsize] (orang) at (5.515,-4.3) {\textbf{Lebih Banyak Orang}\\ Pekerjaan lintas situs melibatkan lebih banyak orang\\ \textcolor{black!65}{\textcite{herbsleb2001}}};
+\node[n-teori, text width=3.1cm, font=\linespread{1}\scriptsize] (lingkup) at (9.225,-4.3) {\textbf{Perubahan Lingkup setelah Perencanaan}\\ Estimasi ulang menjadi tandanya\\ \textcolor{black!65}{\textcite{pasuksmit2022}}};
+\node[n-teori, text width=3.1cm, font=\linespread{1}\scriptsize] (acuan) at (12.935,-4.3) {\textbf{Estimasi Menjadi Acuan Pengerjaan}\\ Realisasi cenderung mendekati estimasi\\ \textcolor{black!65}{\textcite{jorgensen2004}; \textcite{jorgensen2025}}};
+\node[fit=(korelasi)(konsistensi), inner sep=0.15cm] (sifatin) {};
+\node[lbl, anchor=south west, inner sep=2pt, align=left, font=\linespread{1}\scriptsize\bfseries] (sifattitle) at (sifatin.north west) {Sifat estimasi};
+\begin{scope}[on background layer]
+\node[fit=(sifatin)(sifattitle), inner sep=0pt, rectangle, rounded corners=3pt, draw=black!40, dashed] (sifat) {};
+\end{scope}
+\node[fit=(komunikasi)(orang)(lingkup)(acuan), inner sep=0.15cm] (mekanismein) {};
+\node[lbl, anchor=south west, inner sep=2pt, align=left, font=\linespread{1}\scriptsize\bfseries] (mekanismetitle) at (mekanismein.north west) {Mekanisme kandidat};
+\begin{scope}[on background layer]
+\node[fit=(mekanismein)(mekanismetitle), inner sep=0pt, rectangle, rounded corners=3pt, draw=black!40, dashed] (mekanisme) {};
+\end{scope}
+\draw[e-rel] (komposisi.east) -- node[lbl, midway, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {berkaitan dengan} (sifat.west |- komposisi.east);
+\draw[e-rel] (mekanisme.north -| titik) -- node[lbl, midway, right, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {menjelaskan} (titik);
+\draw[e-rel] (sifat.east |- umpanbalik.west) -- node[lbl, midway, above, align=center, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, font=\linespread{1}\scriptsize] {menjadi\\dasar} (umpanbalik.west);
 \end{tikzpicture}%

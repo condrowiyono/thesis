@@ -1,42 +1,35 @@
 # Case-study data
 
 Quantitative strand of the Karya Akhir: PMP/Jira exports from the case-study company (XYZ in the
-manuscript).
+manuscript). What the data are used for, the inclusion criteria and the decision rule are in `DECISIONS.md`.
 
 | Path | Committed | Contents |
 |---|---|---|
-| `raw/` | no | Original exports, never modified. Copied on 2026-10-26 from the earlier workspace (`../thessis/data/raw`, exports dated Jul 2026); the stale `effort_discrepancy_analysis.ipynb` copies were left behind |
+| `raw/` | no | Original export (4 December 2026), never modified |
 | `MANIFEST.sha256` | yes | SHA-256 of every file in `raw/`; check with `cd data && shasum -a 256 -c MANIFEST.sha256` |
-| `interim/` | no | Tables written by notebooks 01–03; still hold names, e-mails, project names and Jira keys. `pseudonim.csv` maps the random codes back |
-| `derived/` | yes | Pseudonymised analysis datasets (no names, e-mails, project names or Jira keys) |
+| `build_interim.py` | yes | Builds the working tables in `interim/` from `raw/` (stages and rules in its docstring) |
+| `interim/` | no | Working tables that still hold names, e-mails, project names or Jira keys |
+| `derived/` | yes | Pseudonymised analysis datasets only (random team and project codes; no names, e-mails, project names or Jira keys) |
 
-`raw/` holds `pmp_okr_data/<team_id>_<team>/<quarter>/okr_projects{,_jira}.csv` (19 teams, 2024Q3–2026Q3),
-`membership/memberships.csv` (people, team and site) and `leadtime/` (issue lifecycle dates, monthly team
-roll-up).
+`raw/export-20261204/` holds the pristine export, all cycles 2024/Q3–2027/Q1:
 
-Pipeline (rewritten from the proposal's method on 2026-11-21; the earlier notebooks are in git history at
-commit `039deac`). Run in order from the repo root:
+| File | Contents |
+|---|---|
+| `1_okr_epic.csv` | One row per project × *Epic*: record status, *Epic* status, assignee e-mails, effort fields, estimate columns per role |
+| `1b_okr_estimate_long.csv` | The estimates in long format, with role and type (TECH/BUSINESS) |
+| `1c_okr_estimate_history.csv` | Changes to the estimates, recorded from 5 August 2025 |
+| `2_membership.csv` | People, team, site and `is_active` |
+| `meta.txt` | Export time |
 
-```sh
-for nb in notebooks/0*.ipynb; do .venv/bin/jupyter nbconvert --to notebook --execute --inplace "$nb"; done
-```
+The export has no project workflow status, no original cycle for carried-over projects, and almost no assignees
+before 2025/Q4. `raw/status-pmp-20261204/1_status_pmp.csv` holds the current PMP project status of the 2,730 projects
+with an estimate and a realisasi (queried December 2026). The status of other projects and the missing assignees come
+from the July 2026 export, kept only as `interim/pivot_ekspor_lama.csv` (built by `build_interim.py pivot`).
+`raw/jira-20261204/` holds the Jira pull for the 4,108 *Epic*s of those projects: the *Epic* changelog (status, Total and
+Estimate effort fields, Dev/QA dates), the child issues and the status changelog of every *Task*; `build_interim.py jira`
+turns it into `interim/jira_epic.csv` (one row per *Epic*: the three time proxies of Tawosi et al. 2022 summed over its
+*Task*s, the *Epic* span, and whether realisasi changed after development started). `raw/jira-uji-coba/` holds the earlier pilot (60 *Epic*s of one team) and is not read by any script. The main working table is
+`interim/okr_epic_2024Q3_2026Q2.csv`; `interim/status_belum_ada.csv` lists the projects whose status is still to
+be queried.
 
-| Notebook | Proposal | Writes |
-|---|---|---|
-| `01-penggabungan-ekspor` | Subbab 3.4.1 Studi Dokumen | `interim/proyek`, `epic`, `assignee`, `orang` (parquet) |
-| `02-pencocokan-situs` | Subbab 3.4.2 Indikator Komposisi | `interim/pencocokan`, `proyek_assignee`, `komposisi` (parquet) |
-| `03-seleksi-sampel` | Subbab 3.4.3 Kriteria Inklusi S1–S5; penyamaran | `derived/inclusion_flow.csv`, `analysis_dataset.csv`, `codebook.md`; `interim/seleksi.parquet`, `pseudonim.csv` |
-| `04-deskripsi-sampel` | Lampiran Ringkasan Effort per Triwulan | `derived/tables/04-*.csv` |
-| `05-korelasi-konsistensi` | Subbab 3.5 (sampel pembanding >= 2 assignee; P1, P2 per tim; arah per tim; kelas ukuran dan jumlah orang; jenis estimasi; aturan keputusan, `notes/rework/decision-rule-11.md`) | `derived/tables/05-*.csv`; `derived/figures/05-*.png`, disalin ke `karya-akhir/assets/pics/gambar-4-{1,2}-*.png` |
-| `06-ringkasan-wawancara` | Tahap 9: ringkasan temuan untuk wawancara konfirmasi (rule 11: comparison sample >= 2 assignees, numbers from notebook 05; descriptive extras: people-count classes, QA not scheduled, 2024 vs 2025, no tests) | `derived/tables/06-ringkasan-wawancara.json`, `derived/figures/06-*-{id,en}.png` |
-
-`notebooks/umum.py` holds the shared paths, Indonesian number format and Wilson interval. Every number printed
-in the proposal is checked with an `assert`; the one exception is the 85,4% Epic-schedule figure in the
-Lampiran, which the stated definition does not reproduce (the notebook gives 88,2%, see notebook 04).
-`leadtime/` is not used. `derived/figures/teks-gambar.json` and `keterangan-gambar.md` are the Bab 4 figure
-texts read by the consistency gate. The interview handout built from notebook 06 lives in
-`karya-akhir/ringkasan-wawancara/` (`build.sh` makes the PDF and DOCX, Indonesian and English; `buat_lampiran.py`
-adds the K1–K12 interview form, read from the ten-question guide in
-`notes/rework/susun-ulang-pertanyaan-konfirmasi.md`, and an appendix with every table in `derived/`).
-
-Anything committed here must show counts and team IDs only, never personal or project identifiers.
+The code map from random codes back to real identities stays outside the repository.

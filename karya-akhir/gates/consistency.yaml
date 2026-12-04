@@ -1,5 +1,5 @@
 # Gate 2 (konsistensi): rules for karya-akhir/gates/check_consistency.py.
-# Each rule names the canonical form decided with the author; the script lists every place that departs from it.
+# Each rule names the canonical form confirmed in DECISIONS.md; the script lists every place that departs from it.
 # Severity: error = must fix before the manuscript goes to the pembimbing; warn = review; info = listed only.
 # The gate runs across the whole document: front matter (title, abstract, keywords, AI declaration), every
 # chapter, the appendices, the generated-figure specs and the Bab 4 figure texts. Paths are relative to the repo
@@ -17,26 +17,20 @@ files:
   lampiran: karya-akhir/src/99-backMatter/lampiran.tex
   diagrams: karya-akhir/diagrams/*.yaml              # Gambar 1.1, 2.1 and future generated figures
   diagrams-kerangka: karya-akhir/diagrams/kerangka-teoretis.yaml   # Gambar 2.1 (Bab 2: literature only)
-  figtext: data/derived/figures/teks-gambar.json     # captions/labels of the Bab 4 figures
 
 # --- canonical terms -------------------------------------------------------------------------------------
 terms:
   - id: confidence-interval
     find: '[Ii]nterval kepercayaan|\bIK\b'
-    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams, figtext]
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
     use: '\f{confidence interval} (CI) pada kemunculan pertama, lalu CI'
-    why: 'Penulis 2026-11-23: istilah Inggris dipakai, disingkat CI.'
-  - id: cadangan
-    find: '\bpenyangga'
-    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams, figtext]
-    use: 'cadangan'
-    why: 'Penulis 2026-11-23: satu istilah untuk angka tambahan pada estimasi; panduan wawancara dan Bab 3-4 memakai cadangan. Penulis 2026-11-28: klaim kasus "estimasi biasanya memuat cadangan" dihapus dari Bab 1; cadangan tinggal sebagai jenis estimasi PP2.'
+    why: 'Istilah Inggris dipakai, disingkat CI.'
   - id: unit-analisis
     find: '\btiket\b'
-    in: [thesis, bab1, bab3, bab4, bab5, diagrams, figtext]
+    in: [thesis, bab1, bab3, bab4, bab5, diagrams]
     allow: ['sec:dataTiket', 'bukan pada tingkat tiket', 'TODO \(isi\)']
     use: 'proyek OKR'
-    why: 'Unit analisis adalah proyek OKR, bukan tiket (Subbab 3.2.2).'
+    why: 'Unit analisis adalah proyek OKR, bukan tiket (Desain Penelitian, sec:desainPenelitian).'
     severity: error
   - id: unit-analisis-bab2
     find: '[Pp]enelitian ini[^.]{0,160}\btiket\b|tiket Jira/PMP|data tiket Jira aktual'
@@ -50,29 +44,17 @@ terms:
     use: 'PMP/Jira'
     why: 'Urutan yang dipakai Bab 1 dan Bab 3 (sumber data utama adalah ekspor PMP).'
     severity: warn
-  - id: syarat-simpulan
-    find: '[Aa]turan gabungan'
-    in: all
-    use: 'penentuan simpulan (aturannya); syarat simpulan (tiap uji yang ikut menentukan)'
-    why: 'Penulis (2026-10-28): "aturan gabungan" dan "komponen aturan gabungan" terlalu sulit; diganti kata yang lebih mudah.'
-    severity: error
-  - id: cluster-robust-se
-    find: '[Gg]alat baku (ter|di)kelompok|[Tt]erkelompok \('
-    in: all
-    use: 'cluster-robust standard error (miring, lewat \f{})'
-    why: 'Penulis (2026-10-28): padanan Indonesia untuk clustered/cluster-robust belum mapan ("terkelompok" dan "dikelompokkan" sama-sama dipakai), jadi istilah Inggris dipakai seperti wild cluster bootstrap.'
-    severity: error
   - id: peran-tech-lead
     find: '\\f\{lead\} (pengembang|QA)|\\f\{tech lead\}|\\f\{lead\}(?! QA)|[Ll]ead [Pp]engembang|Engineering Lead'
     in: [thesis, settings, bab1, bab2, bab3, bab4, bab5, diagrams]
     use: '\f{Tech Lead} (pemimpin tim pengembang: estimasi kasar dan penjadwalan tugas); \f{QA Lead} untuk lead penguji'
-    why: 'Penulis (2026-11-03): "tech lead" dan "lead pengembang" rancu; satu istilah per peran. Dokumentasi proses menyebut Dev lead dan Tech Lead untuk peran yang sama.'
+    why: 'Satu istilah per peran. Dokumentasi proses menyebut Dev lead dan Tech Lead untuk peran yang sama.'
     severity: error
   - id: peran-manajer
     find: '[Mm]anajer (proyek|produk)'
     in: [thesis, settings, bab1, bab3, bab4, bab5, diagrams]
     use: '\f{Project Manager} / \f{Product Manager} (peran di XYZ, sama dengan Tabel narasumber)'
-    why: 'Penulis (2026-11-03): satu istilah per peran; Bab 2 boleh memakai "manajer proyek" untuk responden studi lain.'
+    why: 'Satu istilah per peran; Bab 2 boleh memakai "manajer proyek" untuk responden studi lain.'
     severity: error
   - id: triwulan
     find: '\bkuartal\b'
@@ -89,18 +71,12 @@ terms:
   - id: luaran
     find: 'tidak terestimasi|di luar estimasi(?! awal)|[Tt]ambahan [Dd]i [Ll]uar [Ee]stimasi'
     in: all
-    use: 'effort tambahan'
-    why: 'Istilah luaran yang disepakati (CLAUDE.md). Penulis (2026-10-28): frasa "di luar estimasi awal" dibuang di seluruh naskah, termasuk judul; maknanya (realisasi yang melampaui estimasi awal) dinyatakan pada definisi di Bab 1, Subbab 2.4, dan Subbab 3.2.2.'
+    use: 'estimasi terlalu rendah (realisasi di atas estimasi), dibaca di dalam konsistensi'
+    why: 'Arah kesalahan estimasi dibaca di dalam konsistensi terhadap garis ideal (P2); tidak ada istilah luaran tersendiri.'
     severity: error
-  - id: entropi
-    find: '\\f\{entropy\}'
-    in: all
-    use: 'entropi situs'
-    why: 'Subbab 2.4 dan Gambar 2.1 memakai "entropi situs" (KBBI: entropi).'
-    severity: warn
   - id: proposisi
     find: '\bhipotesis\b'
-    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams, figtext]
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
     allow: ['bukan hipotesis']
     use: 'proposisi (P1, P2)'
     why: 'Bukti terdahulu tipis dan penelitian ini satu kasus; kerangka teoretis merumuskan proposisi, bukan hipotesis (Subbab 2.4).'
@@ -109,7 +85,7 @@ terms:
     find: '[Ss]crum \(\\f\{hybrid\}\)|berbasis proyek dan (\\f\{)?Scrum'
     in: [bab1, bab2, bab3]
     use: 'proses hybrid tanpa sprint (non-Scrum)'
-    why: 'Kerangka penelitian yang dikonfirmasi penulis menyebut proses hybrid non-Scrum (CLAUDE.md; notes/case-study/pm-sdlc.md).'
+    why: 'Proses di XYZ adalah proses hybrid non-Scrum (DECISIONS.md).'
     severity: warn
   - id: fokus-estimasi
     find: '[Ee]stimation\}? kapasitas|estimasi kapasitas'
@@ -117,17 +93,65 @@ terms:
     use: 'effort estimation sebagai dasar perencanaan kapasitas'
     why: 'Objek penelitian adalah estimasi effort per proyek OKR yang menjadi dasar perencanaan kapasitas; "estimasi kapasitas" mencampur keduanya.'
     severity: warn
+  - id: okr-alignment
+    find: '[Rr]apat penyelarasan|[Pp]enyelarasan OKR|\\f\{OKR alignment\}|OKR alignment'
+    in: all
+    use: '\f{OKR Alignment}'
+    why: 'Nama rapat triwulanan tempat estimasi dibuat dan dikunci adalah OKR Alignment (DECISIONS.md §9).'
+    severity: error
+  - id: namun-awal-kalimat
+    find: '(^\s*|[.!?]\s+)Namun\b'
+    in: [settings, thesis, bab1, bab2, bab3, bab4, bab5, diagrams, diagrams-kerangka]
+    use: '"Akan tetapi," di awal kalimat, atau gabungkan dengan ", tetapi …" di dalam kalimat'
+    why: 'Penulis tidak memakai "Namun" sebagai awal kalimat (DECISIONS.md §8). Transkrip wawancara di lampiran verbatim, jadi dikecualikan.'
+    severity: error
+  - id: rujukan-samar-awal
+    find: '^\s*(Kondisi|Hal|Keadaan) (tersebut|ini|itu)\b'
+    in: [settings, thesis, bab1, bab2, bab3, bab4, bab5]
+    use: 'subjek yang konkret (misalnya "Kelebihan dan kekurangan antarproyek itu …"), bukan rujukan samar'
+    why: 'Paragraf dan kalimat dibuka dengan subjek yang konkret, bukan "Kondisi tersebut" atau "Hal ini" (DECISIONS.md §8). Satu baris naskah = satu kalimat, jadi aturan ini memeriksa awal kalimat; jelaskan bila dipakai di tengah paragraf.'
+    severity: warn
+  - id: lintas-situs-bukan-global
+    find: '[Pp]erangkat lunak global|[Pp]engembangan global|secara global|[Gg]lobal [Ss]oftware [Dd]evelopment|\bGSD\b'
+    in: [settings, thesis, bab1, bab3, bab4, bab5, diagrams]
+    use: '"lintas situs" (pekerjaan, tim, atau komposisi tim lintas situs)'
+    why: 'Kasus dan masalah dibingkai sebagai pekerjaan lintas situs, bukan pengembangan perangkat lunak global (DECISIONS.md §9). Transkrip di lampiran verbatim; Bab 2 boleh menyebut bidang itu saat memaparkan sumber. Kata kunci abstrak juga tidak memuatnya.'
+    severity: error
+  - id: lintas-situs-tidak-melebar
+    find: '[Ss]ebaran tim|[Ll]intas tim|[Tt]ersebar|[Zz]ona waktu'
+    in: [settings, thesis, bab1, bab2, bab3, bab4, bab5, diagrams, diagrams-kerangka]
+    use: '"lintas situs" (tim, pekerjaan, atau komposisi tim lintas situs)'
+    why: 'Penulis memakai satu istilah, lintas situs, tanpa memperluasnya ke sebaran tim, tim tersebar, atau lintas tim, juga pada pertanyaan tinjauan, PICOC, dan kriteria SLR (DECISIONS.md §9). Istilah Inggris dalam search string dan transkrip wawancara (Lampiran 1) tetap seperti aslinya.'
+    severity: warn
+  - id: meleset-25-usman
+    find: 'lebih dari 25\\?%'
+    in: [settings, thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: '"25% atau lebih" (batas Usman dkk., 2015: di bawah 25% dapat diterima, 25% atau lebih berpotensi menjadi masalah)'
+    why: 'Satu batas untuk semua angka masalah: proyek meleset bila realisasinya 25% atau lebih di atas atau di bawah estimasinya (DECISIONS.md §2, §9).'
+    severity: error
+  - id: selisih-per-proyek
+    find: '[Ss]elisih per proyek'
+    in: [settings, thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: '"proyek yang meleset" (realisasi 25% atau lebih di atas atau di bawah estimasinya)'
+    why: 'Satu konsep, satu istilah: "meleset" sudah didefinisikan dengan batas 25% (DECISIONS.md §2, §9); "selisih per proyek" tidak pernah didefinisikan.'
+    severity: error
+  - id: estimasi-usaha
+    find: '[Ee]stimasi usaha'
+    in: [thesis, bab2, bab3, bab4, bab5, lampiran, diagrams]
+    use: 'estimasi \f{effort}'
+    why: 'Istilah bakunya estimasi effort; "estimasi usaha" hanya disebut sekali sebagai padanan pada kalimat pertama Bab 1 (DECISIONS.md §9).'
+    severity: error
   - id: estimasi-okr
     find: '[Ee]stimasi \\f\{effort\} (OKR|proyek)\b|\\f\{effort estimation\} proyek|[Ee]stimasi OKR'
-    in: [thesis, bab1, bab3, bab4, bab5, lampiran, diagrams, figtext]
+    in: [thesis, bab1, bab3, bab4, bab5, lampiran, diagrams]
     use: 'estimasi proyek OKR'
-    why: 'Penulis (2026-11-13): satu istilah satu makna. *effort estimation* = praktiknya (kata kunci, rekomendasi perbaikan); estimasi *effort* = estimasi secara umum dalam literatur (judul, Bab 1 paragraf pertama, Bab 2); penulis (2026-11-23, atas permintaan pembimbing): judul baru tanpa anak judul memakai "estimasi *effort*", bukan *effort estimation*; estimasi proyek OKR = estimasi satu proyek OKR di perusahaan XYZ (proyek OKR didefinisikan di Subbab 1.1).'
+    why: 'Satu istilah satu makna. effort estimation = praktiknya (kata kunci, rekomendasi perbaikan); estimasi effort = estimasi secara umum (judul, Bab 1 paragraf pertama, Bab 2); estimasi proyek OKR = estimasi satu proyek OKR di perusahaan XYZ (didefinisikan di Subbab 1.1).'
     severity: error
   - id: story-tidak-diterjemahkan
     find: '\b[Cc]erita\b'
     in: all
     use: '\f{story} (istilah asing miring, tidak diterjemahkan)'
-    why: 'Penulis (2026-11-13): story pada story point tidak diterjemahkan menjadi "cerita".'
+    why: 'story pada story point tidak diterjemahkan menjadi "cerita".'
     severity: error
   - id: tiongkok
     find: '\b(China|Cina)\b'
@@ -140,48 +164,60 @@ terms:
     find: '(?i)\b(literatur (kelabu|abu-abu)|gray literature)\b'
     in: all
     use: '\f{grey literature}'
-    why: 'Penulis (2026-11-28): istilah Inggris dipakai, dimiringkan; tidak diterjemahkan.'
+    why: 'Istilah Inggris dipakai, dimiringkan; tidak diterjemahkan.'
     severity: error
   - id: kode-narasumber
     find: '\bF1\b'
     in: all
     use: 'N2 (Tech Lead); narasumber memakai satu skema kode N1-N4'
-    why: 'Penulis (2026-11-28): satu skema kode N1-N4; F1 tidak dipakai lagi. N1 Project Manager, N2 Tech Lead, N3 Product Manager, N4 Senior Engineer.'
+    why: 'Satu skema kode N1-N4: N1 Project Manager, N2 Tech Lead, N3 Product Manager, N4 Senior Engineer.'
     severity: error
   - id: wawancara-identifikasi
     find: '(?i)wawancara (pendahuluan|awal)'
     in: all
     use: 'wawancara identifikasi masalah'
-    why: 'Penulis (2026-11-29): satu nama untuk wawancara pertama dengan N1.'
+    why: 'Satu nama untuk wawancara pertama dengan N1.'
     severity: error
   - id: kode-kriteria-sampel
     find: '\bI[1-5]\b'
-    in: [thesis, bab1, bab3, bab4, bab5, lampiran, diagrams, figtext]
-    use: 'S1-S5 untuk kriteria sampel; I1-I3 hanya untuk kriteria inklusi SLR di Bab 2'
-    why: 'Penulis (2026-11-29): kode kriteria sampel dibedakan dari kode kriteria SLR.'
+    in: [thesis, bab1, bab3, bab4, bab5, lampiran, diagrams]
+    use: 'S1-S4 untuk kriteria sampel; I1-I3 hanya untuk kriteria inklusi SLR di Bab 2'
+    why: 'Kode kriteria sampel (S1-S4) dibedakan dari kode kriteria inklusi SLR (I1-I3).'
+    severity: error
+  - id: kriteria-sampel-empat
+    find: '\bS[5-9]\b'
+    in: all
+    use: 'S1-S4; rasio realisasi/estimasi 1/20-20 hanya analisis sensitivitas, bukan kriteria'
+    why: 'Kriteria sampel hanya S1-S4. Tidak ada proyek yang dikeluarkan karena rasionya, sebab penyaringan pada rasio membuang salah estimasi terbesar yang justru diukur.'
+    severity: error
+  - id: uji-permutasi
+    find: '[Ww]ilcoxon|rank-biserial|r_\{?rb'
+    in: [bab3, bab4, bab5]
+    use: 'uji permutasi berstrata tim (Ernst, 2004)'
+    why: 'Perbandingan satu situs dan lintas situs diuji dengan uji permutasi pada tingkat proyek, label diacak di dalam tim. Wilcoxon per tim dan r_rb tidak dipakai; Wilcoxon boleh di Bab 2 saat menggambarkan studi primer.'
     severity: error
 
-  # --- data decisions (author, 2026-10-27) ----------------------------------------------------------------
+  # --- data -----------------------------------------------------------------------------------------------
   - id: tanpa-qp
     find: '\bQP\b'
-    in: [thesis, bab1, bab2, bab3, bab4, bab5, lampiran, diagrams, figtext]
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, lampiran, diagrams]
     use: 'tidak disebut; data hasil pembersihan tidak memuat QP'
-    why: 'Penulis (2026-10-27): seluruh penyebutan QP dihapus dari naskah; data bersih tidak memuat QP sama sekali.'
+    why: 'QP tidak disebut di naskah; data bersih tidak memuat QP.'
     severity: error
   - id: overrun-6-persen
     find: '(?<![\d,.])6\\?%|(?<![\d,.])6 persen'
     in: [thesis, bab1, bab3, diagrams]
-    use: 'angka dari data PMP proyek OKR (Lampiran laporan effort, notebook 05 bagian 10)'
-    why: 'Angka 6% berasal dari potret satu tim pada triwulan kedua 2025 (N1-19) dan tidak berlaku untuk proyek OKR; penulis (2026-10-27) memutuskan memakai data baru.'
+    use: 'angka dari data PMP proyek OKR'
+    why: 'Angka 6% berasal dari potret satu tim pada satu triwulan (N1-19) dan tidak berlaku untuk proyek OKR; deskripsi masalah memakai angka dari data PMP.'
     severity: error
 
-  # --- Bab 2 is literature only (author, 2026-10-28): nothing from Bab 3 onward --------------------------
+  # --- Bab 2 is literature only: nothing from Bab 3 onward ---------------------------------------------
   - id: bab2-literatur-kasus
     find: '\bPMP\b|\bOKR\b|\bXYZ\b|\bassignee\b|orang-hari|\bJira\b'
     in: [bab2, diagrams-kerangka]
     allow: ['tawosi2022', 'pasuksmit2022', 'ahmed2026', 'TAWOS', 'person-day']
     use: 'konsep dari literatur; operasionalisasi kasus (PMP/Jira, OKR, XYZ, assignee) ada di Bab 3'
-    why: 'Bab 2 hanya memuat studi literatur; data dan konteks kasus dibahas mulai Bab 3. Penulis (2026-11-03): kata Jira boleh di Bab 2 bila menggambarkan studi primer SLR yang datanya berasal dari Jira (Tawosi dkk., Pasuksmit dkk., Ahmed), pada baris yang menyitirnya.'
+    why: 'Bab 2 hanya memuat studi literatur; data dan konteks kasus dibahas mulai Bab 3. Kata Jira boleh di Bab 2 bila menggambarkan studi primer SLR yang datanya berasal dari Jira (Tawosi dkk., Pasuksmit dkk., Ahmed), pada baris yang menyitirnya.'
     severity: error
   - id: bab2-literatur-metode
     find: '\bK[1-9][0-9]?\b|N1-\d\d|dua-bagian|belotti2015|creswell2018|\bklaster\b|efek tetap|\bAME\b|\buntai\b|wawancara konfirmasi|\bhurdle\b|zero-inflated|two-part|kula2021'
@@ -190,24 +226,25 @@ terms:
     why: 'Bab 2 hanya memuat studi literatur; desain, model analisis, dan instrumen penelitian dibahas mulai Bab 3.'
     severity: error
 
-  # --- rework after the new SLR (author, 2026-11-03) -----------------------------------------------------
+  - id: kerangka-label-panah
+    find: '[Mm]emengaruhi|[Pp]engaruh|[Dd]ampak|[Mm]enyebabkan'
+    in: [diagrams-kerangka]
+    use: '"berkaitan dengan" (P1, P2), "menjelaskan" (mekanisme kandidat), "menjadi dasar" (umpan balik)'
+    why: 'Penelitian menyatakan keterkaitan, bukan sebab-akibat (DECISIONS.md §1); setiap panah Gambar 2.1 berlabel dan tidak ada yang berbunyi memengaruhi (DECISIONS.md §7).'
+    severity: error
+
+  # --- outcome constructs -----------------------------------------------------------------------------
   - id: dua-bagian-pensiun
     find: '[Kk]emunculan dan besaran|[Kk]emunculan dan besarnya|dua-bagian|\bhurdle\b|two-part'
     in: [thesis, bab1, bab2, diagrams]
     use: 'korelasi dan konsistensi estimasi'
-    why: 'Penulis (2026-11-03): analisis mengikuti studi primer SLR (Tawosi dkk., Ahmed, Jørgensen dan Grov), bukan model dua-bagian; rumusan kemunculan dan besaran dibuang.'
+    why: 'Luaran adalah korelasi dan konsistensi estimasi mengikuti studi primer SLR; rumusan kemunculan dan besaran serta model dua-bagian tidak dipakai.'
     severity: error
-  - id: dua-bagian-bab3
-    find: '[Kk]emunculan dan besaran|dua-bagian|\bhurdle\b|two-part|\bAME\b|smearing'
-    in: [bab3]
-    use: 'korelasi dan konsistensi estimasi; rancangan regresi lama hanya disebut sebagai analisis pelengkap'
-    why: 'Bab 3 boleh menyebut rancangan regresi terdahulu secara singkat sebagai analisis pelengkap yang diungkapkan, tanpa istilah teknisnya.'
-    severity: warn
   - id: korelasi-konsistensi
-    find: '(?<!analisis)[Kk]eselarasan|[Tt]iga sifat|[Bb]ias estimasi'   # lookbehind: label sec:analisisKeselarasan tetap (label tidak diubah)
+    find: '[Kk]eselarasan|[Tt]iga sifat|[Bb]ias estimasi'
     in: all
     use: 'korelasi estimasi--realisasi; konsistensi estimasi (termasuk arah: estimasi terlalu rendah atau terlalu tinggi)'
-    why: 'Penulis (2026-11-12, opsi B): dua sifat mengikuti Tawosi dkk. (2022), korelasi (RQ2) dan konsistensi (RQ3); arah kesalahan estimasi dibaca di dalam konsistensi seperti pada Tawosi. "Keselarasan", "tiga sifat", dan "bias estimasi" sebagai konstruk tidak dipakai lagi; kata "bias" tetap boleh untuk ukuran bias Jørgensen.'
+    why: 'Dua sifat estimasi mengikuti Tawosi dkk. (2022): korelasi (RQ2) dan konsistensi (RQ3); arah kesalahan estimasi dibaca di dalam konsistensi. Langkah proksi (Tawosi RQ1) menilai realisasi, bukan sifat estimasi. Keselarasan, tiga sifat, dan bias estimasi sebagai konstruk tidak dipakai; kata bias boleh untuk ukuran bias Jørgensen.'
     severity: error
   - id: emsa-jorgensen2022
     find: 'jorgensen2022(?!mmre)'
@@ -215,22 +252,16 @@ terms:
     use: 'jorgensen2023 (versi jurnal)'
     why: 'jorgensen2022 adalah versi prosiding EMSA dari Jørgensen (2023); SLR memakai versi jurnal.'
     severity: error
-  - id: slr-lama
-    find: '(?<![\d,.])398(?![\d,])|(?<![\d,.])393(?![\d,])|lima studi primer|2015 hingga 2026|Parsifal'
-    in: all
-    use: 'angka SLR baru (identifikasi 5.937 -> penyaringan 1: 770 -> 2: 43 -> 3: 9 lolos teks lengkap -> diterima 6 (skor QA >= 12); 2021-2026)'
-    why: 'Angka dan rentang tahun SLR lama tidak berlaku lagi.'
-    severity: error
   - id: garis-ideal
     find: '\b[Ll]intasan\b'
     in: all
     use: 'garis ideal'
-    why: 'Penulis (2026-11-28): "lintasan ideal" (terjemahan harfiah ideal trajectory, Tawosi dkk. 2022) terdengar janggal; Bab 2–4 memakai "garis ideal".'
+    why: 'Padanan ideal trajectory (Tawosi dkk. 2022) adalah garis ideal.'
     severity: error
 
 # --- alignment checks (implemented in the script; listed here so they can be switched off) ---------------
 alignment:
-  title_constructs: ['komposisi tim lintas situs', 'korelasi', 'konsistensi']   # author 2026-11-12, opsi B: judul menyebut korelasi dan konsistensi
+  title_constructs: ['komposisi tim lintas situs', 'korelasi', 'konsistensi']
   keywords_from_title: ['effort estimation', 'komposisi tim lintas situs']
   rq_tujuan_concepts:            # a concept named in RQ i must also be named in Tujuan i (and vice versa)
     - 'komposisi tim lintas situs'
@@ -244,6 +275,10 @@ alignment:
   propositions: [P1, P2]
   chapter_scope:                 # labels defined in later chapters must not be referenced from these files
     bab2: [bab3, bab4, bab5]
+  section_scope:                 # these files may not \ref a label inside, or cite a key cited in, these sections
+    # Bab 1 stands on the case and general theory; Subbab 2.2 (Metode Pemilihan Literatur) is read later, so a link
+    # to it breaks the order of the argument (DECISIONS.md §8, Manuscript rules).
+    bab1: [sec:slr]
   # cross-document reference checks (always on): every N1-xx code cited anywhere exists in the Lampiran transcript;
   # every K-code cited exists in Tabel 3.15; every proposition cited is defined in Subbab 2.4; every \textcite key in
   # a diagram spec is also cited in the chapter text; period, sites and unit of analysis are stated the same way.

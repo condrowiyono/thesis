@@ -2,149 +2,82 @@
 \chapter{\babSatu}
 \label{bab:1}
 %-----------------------------------------------------------------------------%
-Bab ini memuat latar belakang penelitian, rumusan masalah beserta analisis akar masalahnya, pertanyaan penelitian, tujuan penelitian, manfaat penelitian, ruang lingkup penelitian, dan sistematika penulisan.
+Bab ini menguraikan latar belakang, rumusan masalah, pertanyaan penelitian, tujuan penelitian, manfaat penelitian, ruang lingkup penelitian, dan sistematika penulisan.
 
 
 %-----------------------------------------------------------------------------%
 \section{Latar Belakang}
 \label{sec:latarBelakang}
 %-----------------------------------------------------------------------------%
-Estimasi \f{effort} (\f{effort estimation}) adalah dasar perencanaan, penganggaran, dan pemantauan proyek perangkat lunak.
-Pada 5.392 proyek teknologi informasi, \textcite{flyvbjerg2022} menemukan bahwa sebagian besar proyek meleset sedikit, tetapi sebagian kecil meleset sangat jauh.
-Di industri, estimasi umumnya disusun berdasarkan penilaian pakar (\f{expert judgment}).
-Tidak ada bukti kuat bahwa model formal lebih akurat daripada pakar yang berpengalaman \parencite{jorgensen2004}.
-Namun, tanpa umpan balik tentang kaitan berbagai faktor dengan \f{effort} yang sebenarnya terpakai, bertambahnya pengalaman tidak dengan sendirinya memperbaiki akurasi \parencite{jorgensen2004}.
+Estimasi \f{effort}, atau estimasi usaha, merupakan salah satu aktivitas penting dalam pengelolaan proyek perangkat lunak \parencite{britto2014}.
+Melalui aktivitas ini, tenaga kerja yang dibutuhkan untuk menyelesaikan suatu proyek diperkirakan sebelum pekerjaan dimulai.
+Dalam praktik industri, perkiraan tersebut paling sering diperoleh melalui penilaian ahli atau \f{expert judgment} \parencite{jorgensen2004,jorgensen2007}.
 
-Perusahaan XYZ adalah perusahaan dompet digital yang mengembangkan produknya dengan tim di Indonesia, Singapura, dan Tiongkok (Lampiran~\ref{appendix:wawancara}, N1-01).
-Pola kerja ini termasuk pengembangan perangkat lunak global (\f{global software development}, GSD), yaitu pengembangan yang tersebar di banyak situs dan lintas budaya \parencite{herbslebmoitra2001}.
-Sasaran tim (\f{objectives and key results}, OKR) dan proyek pendukungnya ditetapkan pada rapat penyelarasan OKR menjelang awal triwulan.
-Proyek itu selanjutnya disebut proyek OKR; estimasi \f{effort}-nya disusun pada rapat itu.
-\f{Tech Lead} dan \f{QA Lead}, yaitu pemimpin tim pengembang dan pemimpin tim penjaminan mutu, memperkirakan \f{effort} setiap proyek dalam satuan orang-hari dengan penilaian pakar.
-Estimasi dikunci sebelum \f{Tech Lead} membagi tugas, lalu menjadi dasar perencanaan kapasitas tim pada triwulan itu.
-PMP, sistem manajemen proyek internal di atas perangkat lunak pelacak pekerjaan Jira, mengelola siklus proyek dari permintaan fitur hingga rilis (Lampiran~\ref{appendix:wawancara}).
-Realisasi \f{effort} adalah \f{effort} yang dijadwalkan pada tugas proyek di PMP, bukan catatan waktu kerja.
-Selisih realisasi yang melampaui estimasi proyek OKR disebut \f{effort} tambahan.
+Estimasi menjadi lebih menantang ketika perangkat lunak dikembangkan lintas situs, yaitu oleh tim yang bekerja di beberapa lokasi.
+\textcite{herbsleb2001} menunjukkan bahwa pekerjaan lintas situs memerlukan waktu yang jauh lebih lama dan melibatkan lebih banyak orang daripada pekerjaan setara yang diselesaikan di satu situs.
+Lebih lanjut, tantangan komunikasi dan koordinasi antarsitus berimbas langsung pada estimasi \f{effort} \parencite{britto2014}.
 
-Perbandingan estimasi proyek OKR dengan realisasi di PMP memperlihatkan bahwa estimasi sering meleset.
-Sampel utama penelitian ini adalah 1.536 proyek OKR dari 17 tim selama triwulan ketiga 2024 hingga triwulan kedua 2026 (Lampiran~\ref{appendix:laporanEffort}).
-Realisasi melampaui estimasi pada 43,8\% proyek.
-Pada proyek itu, \f{effort} tambahannya bermedian 5,0 orang-hari, atau 66,7\% di atas estimasi.
-Sebaliknya, 51,9\% proyek berada di bawah estimasi, dan median rasio realisasi terhadap estimasi adalah 0,929.
+Pengembangan lintas situs seperti itu dijumpai di perusahaan XYZ, sebuah perusahaan dompet digital yang timnya bekerja di Indonesia, Singapura, dan Tiongkok.
+Perusahaan ini merencanakan pekerjaan pengembangannya per triwulan dalam bentuk proyek OKR (\f{objectives and key results}), yaitu proyek yang dijalankan untuk mencapai sasaran triwulan tersebut.
+Menjelang triwulan dimulai, setiap proyek OKR diestimasi dalam satuan orang-hari oleh \f{Tech Lead} (pemimpin tim pengembang) dan \f{QA Lead} (pemimpin tim penguji).
+Estimasi ini dibuat dan dikunci pada rapat \f{OKR Alignment}.
+Estimasi yang telah dikunci itu disebut estimasi proyek OKR.
 
-Rencana kapasitas triwulanan setiap tim juga meleset.
-Pada 91 pasangan tim--triwulan, jumlah realisasi proyek menyimpang dari jumlah estimasinya dengan median 25,6\%, ke atas atau ke bawah.
-Penyimpangan itu melebihi 10\% pada 78,0\% pasangan.
-Pada triwulan kedua 2025, hanya 50\% fitur yang rilis sesuai jadwal, padahal targetnya di atas 80\% (N1-17).
-Sisa fitur terbawa (\f{carry-over}) lalu menumpuk pada triwulan berikutnya (N1-18).
+Dalam pelaksanaannya, pekerjaan satu proyek dapat dibagi lintas situs, misalnya antara tim di Tiongkok dan tim di Indonesia (Lampiran~\ref{appendix:wawancara}, N1-09).
+Pekerjaan setiap proyek OKR beserta orang yang mengerjakannya dicatat di Jira, yaitu alat pelacak pekerjaan.
 
-Salah satu faktor yang diduga berkaitan dengan melesetnya estimasi di perusahaan XYZ adalah komposisi tim lintas situs.
-Komposisi lintas situs berarti pengembang dan penguji yang mengerjakan satu proyek berada di dua situs atau lebih.
-Pengerjaan satu fitur dapat dibagi lintas negara, misalnya sisi layanan (\f{backend}) oleh tim di Tiongkok dan sisi antarmuka (\f{frontend}) oleh tim di Indonesia (Lampiran~\ref{appendix:wawancara}, N1-09).
-\textcite{herbsleb2001} mengukur bahwa permintaan perubahan lintas situs selesai lebih dari 2,5 kali lebih lama daripada permintaan satu situs.
-Dalam studi kasus industri, \textcite{usman2018} mendapati bahwa kebutuhan yang dikembangkan di beberapa situs melampaui estimasi lebih jauh daripada kebutuhan yang dikembangkan di satu situs.
-Di perusahaan XYZ, keterkaitan itu belum pernah diperiksa pada proyek OKR karena perusahaan belum membandingkan estimasi dengan realisasi per proyek.
+Perusahaan XYZ mengharapkan estimasi yang telah dikunci itu dapat diandalkan sepanjang triwulan.
+Dengan estimasi seperti itu, alokasi tenaga kerja yang disusun saat perencanaan triwulan diharapkan sesuai dengan realisasinya (N1-20).
+Manajemen juga menetapkan target \f{release rate} (porsi fitur yang rilis sesuai jadwal) di atas 80\% pada setiap triwulan (N1-17).
+
+Data PMP, sistem manajemen proyek internal perusahaan XYZ, memperlihatkan gambaran yang berbeda ketika estimasi ditinjau pada tingkat proyek.
+Sepanjang triwulan ketiga 2024 hingga triwulan kedua 2026, sebanyak 1.654 proyek OKR selesai dan tercatat lengkap.
+Proyek disebut meleset bila realisasinya 25\% atau lebih di atas atau di bawah estimasinya, yaitu batas kesalahan estimasi yang berpotensi menjadi masalah \parencite{usman2015}.
+Tiga dari empat proyek tersebut meleset, separuh di atas estimasinya dan separuh di bawahnya.
+
+Kelebihan dan kekurangan antarproyek itu saling menutup ketika angka dijumlahkan per tim.
+Dari 13 tim dengan sedikitnya 10 proyek, total realisasi delapan tim berbeda kurang dari 25\% dari total estimasinya, padahal proporsi proyek yang meleset di kedelapan tim itu sama besarnya.
+Karena pemantauan di perusahaan XYZ bertumpu pada rata-rata penggunaan tenaga kerja tim (N1-19), proyek yang meleset tidak terlihat.
+
+Dampaknya tampak pada penyelesaian proyek.
+Pada triwulan kedua 2025, \f{release rate} tim yang dipegang \f{Project Manager} yang diwawancarai hanya sekitar 50\% (N1-17).
+Proyek yang tidak selesai terbawa ke triwulan berikutnya (\f{carry-over}) sehingga tumpukan pekerjaan (\f{backlog}) bertambah (N1-18).
+Lebih lanjut, moral tim dan kepercayaan pemangku kepentingan menurun, sementara risiko pergantian karyawan (\f{turnover}) meningkat (N1-16).
+
+Proyek meleset yang tidak terlihat beserta dampaknya menuntut pemeriksaan estimasi pada tingkat proyek, yang sejauh ini belum pernah dilakukan di perusahaan XYZ.
+Salah satu faktor yang perlu diperiksa adalah komposisi tim lintas situs, yaitu keadaan ketika satu proyek dikerjakan oleh orang dari dua situs atau lebih.
+Faktor ini relevan karena literatur mengaitkan pekerjaan lintas situs dengan waktu yang lebih lama dan tantangan koordinasi \parencite{herbsleb2001,britto2014}, sedangkan perusahaan XYZ membagi pekerjaan satu proyek lintas situs.
+
+Oleh karena itu, penelitian ini mengkaji keterkaitan komposisi tim lintas situs dengan dua sifat estimasi proyek OKR di perusahaan XYZ, yaitu korelasi dan konsistensi.
+Korelasi menunjukkan kesearahan estimasi dengan realisasi, sedangkan konsistensi menunjukkan kedekatan realisasi dengan estimasinya.
 
 
 %-----------------------------------------------------------------------------%
 \section{Rumusan Masalah}
 \label{sec:rumusanMasalah}
 %-----------------------------------------------------------------------------%
-Rumusan masalah disusun dari wawancara identifikasi masalah dengan \f{Project Manager} dan dari data PMP.
-Tabel~\ref{tab:perumusanMasalah} merangkum harapan, kenyataan, masalah, dan dampaknya.
+Masalah dirumuskan dari data PMP dan dari wawancara identifikasi masalah dengan seorang \f{Project Manager}.
+Tabel~\ref{tab:perumusanMasalah} membandingkan harapan dengan kenyataan pada tiga aspek, yaitu estimasi, pemantauan, dan koordinasi lintas situs.
 
 \begin{table}[htbp]
 	\centering
 	\caption{Perumusan Masalah}
 	\label{tab:perumusanMasalah}
-	\begin{tabular}{|P{0.15\linewidth}|P{0.75\linewidth}|}
+	\begin{tabular}{|P{0.31\linewidth}|P{0.33\linewidth}|P{0.26\linewidth}|}
 		\hline
-		\bo{Aspek} & \bo{Uraian} \\ \hline
-		Harapan & Rencana kapasitas yang disusun setiap tim dari estimasi proyek OKR pada awal triwulan sesuai dengan realisasinya (Lampiran~\ref{appendix:wawancara}, N1-20, N1-22). Kebutuhan tim dapat diprediksi secara akurat tanpa revisi berulang di tengah triwulan (N1-21). \\ \hline
-		Kenyataan & Perencanaan kapasitas sering meleset (Lampiran~\ref{appendix:wawancara}, N1-19). Pada 91 pasangan tim--triwulan, jumlah realisasi menyimpang dari jumlah estimasi dengan median 25,6\% (Lampiran~\ref{appendix:laporanEffort}). Penyimpangan itu melebihi 10\% pada 78,0\% pasangan dan melebihi 20\% pada 58,2\% pasangan. Pada tingkat proyek, realisasi melampaui estimasi pada 43,8\% proyek. \f{Effort} tambahannya bermedian 5,0 orang-hari, atau 66,7\% di atas estimasi. Sebaliknya, 51,9\% proyek berada di bawah estimasi. \\ \hline
-		Masalah & \bo{Estimasi proyek OKR yang menjadi dasar perencanaan kapasitas tidak akurat pada tingkat proyek.} \\ \hline
-		Dampak & Pada triwulan kedua 2025, hanya 50\% fitur yang rilis sesuai jadwal, padahal targetnya di atas 80\% (Lampiran~\ref{appendix:wawancara}, N1-17). Sisa fitur terbawa ke triwulan berikutnya sehingga tumpukan pekerjaan (\f{backlog}) bertambah (N1-18). Rilis tertunda, ditarik kembali (\f{rollback}), atau memerlukan perbaikan darurat (\f{hotfix}, N1-14). Moral tim dan kepercayaan pemangku kepentingan menurun (N1-16). \\ \hline
+		\bo{Harapan} & \bo{Kenyataan} & \bo{Masalah} \\ \hline
+		Alokasi tenaga kerja yang disusun saat perencanaan triwulan sesuai dengan realisasinya (N1-20). & Tiga dari empat proyek OKR mencatat realisasi yang meleset 25\% atau lebih dari estimasinya (data PMP). & Estimasi proyek OKR tidak akurat. \\ \hline
+		Kebutuhan tim dapat diprediksi secara akurat tanpa revisi di tengah triwulan (N1-21). & Pemantauan memakai rata-rata penggunaan tenaga kerja tim (N1-19). Proyek yang meleset tidak terlihat (data PMP). & Estimasi proyek OKR tidak akurat. \\ \hline
+		Angka yang dikunci saat perencanaan adalah angka yang matang (N1-22). & Kebutuhan tenaga kerja sulit dihitung karena pekerjaan berjalan lintas situs dan proyek belum matang saat masuk triwulan (N1-15). & Estimasi proyek OKR tidak akurat. \\ \hline
 	\end{tabular}
 \end{table}
 
-Akar masalahnya dipetakan dengan peta pikiran (\f{mindmap}) pada Gambar~\ref{fig:akarMasalah}.
-Bahannya ada empat: wawancara identifikasi masalah dengan seorang \f{Project Manager}, dokumentasi proses internal mengenai alur estimasi, data PMP proyek OKR, dan literatur.
-Empat cabangnya mengikuti rantai sebab menuju masalah inti: proses estimasi proyek OKR, komposisi tim lintas situs, beban koordinasi lintas situs, dan selisih per proyek yang tidak terlihat.
+Ketiga aspek pada Tabel~\ref{tab:perumusanMasalah} bermuara pada masalah yang sama, yaitu estimasi proyek OKR tidak akurat.
+Penyebab masalah itu kemudian dipetakan dengan peta pikiran atau \f{mind map} pada Gambar~\ref{fig:akarMasalah}.
+Cabang peta tersebut mengikuti empat dari lima tema alasan estimasi \f{effort} tidak akurat menurut \textcite{pasuksmit2024}, yaitu kualitas informasi, faktor tim, manajemen proyek, dan praktik estimasi.
+Tema kelima, yaitu pengaruh bisnis, tidak dipakai karena wawancara tidak memuat bukti tekanan tender atau tenggat.
 
-\bo{Proses estimasi proyek OKR.}
-Estimasi disusun berdasarkan penilaian pakar \f{Tech Lead} dan \f{QA Lead} pada rapat penyelarasan OKR dan dikunci sebelum tugas dibagi.
-Jenis estimasinya tidak dinyatakan dalam dokumentasi proses internal.
-Jenis itulah yang menentukan ukuran selisih yang tepat \parencite{jorgensen2023}.
-
-\bo{Komposisi tim lintas situs.}
-Faktor GSD yang dialami perusahaan XYZ, yaitu bahasa, zona waktu, dan pengetahuan yang tersebar, melekat pada organisasi.
-Faktor itu terbawa ke suatu proyek terutama bila proyek dikerjakan oleh lebih dari satu situs.
-Perhitungan kebutuhan tenaga kerja selalu sulit setiap triwulan karena tim tersebar lintas negara dan proyek belum matang saat triwulan dimulai (Lampiran~\ref{appendix:wawancara}, N1-15).
-Pada sampel utama, 24,9\% proyek OKR dikerjakan lintas situs, dan proyek semacam itu terdapat pada 13 dari 17 tim.
-Komposisi ini berbeda antarproyek di dalam tim yang sama.
-Komposisi terbentuk pada pembagian tugas sesudah estimasi proyek OKR dikunci sehingga penyusun estimasi tidak dapat memperhitungkannya.
-
-Dua faktor lain ikut diperiksa agar tidak dikacaukan dengan komposisi, yaitu jumlah orang dan ukuran estimasi.
-Keterlambatan lintas situs pada \textcite{herbsleb2001} tampaknya terjadi melalui jumlah orang yang lebih banyak.
-Enam kasus lintas situs pada \textcite{usman2018} umumnya berukuran besar.
-\textcite{tawosi2022} pun menemukan bahwa pakar kurang akurat mengestimasi pekerjaan yang besar.
-
-\bo{Beban koordinasi lintas situs.}
-Wawancara identifikasi masalah memperlihatkan beban koordinasi yang diduga membuat proyek lintas situs memerlukan \f{effort} lebih dari estimasinya.
-Diskusi teknis tertentu didominasi bahasa Mandarin sehingga sebagian konteks tidak tertangkap (Lampiran~\ref{appendix:wawancara}, N1-06).
-Meskipun selisih zona waktu hanya satu jam, waktu rapat beberapa kali ditetapkan dengan zona waktu yang keliru (N1-07).
-Perubahan dokumen kebutuhan produk (PRD) pada wiki internal Confluence tidak selalu diberitahukan (N1-10).
-Pengetahuan tertentu hanya dikuasai satu tim atau satu orang (\f{tribal knowledge}, N1-11).
-Pustaka perangkat lunak (\f{library}) yang populer di satu negara belum tentu dipakai di negara lain sehingga pendekatan teknis harus disepakati lebih dulu (N1-12).
-Kendala komunikasi semacam itu pernah membuat sebuah pengembangan fitur mundur beberapa hari (N1-08).
-Beban ini tidak tercatat per proyek di PMP/Jira.
-
-\bo{Selisih per proyek tidak terlihat.}
-Pemantauan yang tersedia berupa rata-rata penggunaan tenaga kerja pada tingkat tim (Lampiran~\ref{appendix:wawancara}, N1-19).
-Pemantauan itu menunjukkan bahwa rencana meleset, tetapi proyek yang meleset dan penyebabnya tidak terlihat.
-Pada seluruh periode, kelebihan dan kekurangan bahkan saling menutup sehingga realisasi hanya 2,2\% di atas estimasi (Lampiran~\ref{appendix:laporanEffort}).
-Ukuran selisih yang sesuai dengan jenis estimasi pun belum ditetapkan, padahal ukuran yang keliru menyesatkan \parencite{jorgensen2023,jorgensen2022mmre}.
-Akar masalahnya adalah tidak ada langkah yang membandingkan estimasi dengan realisasi per proyek; dokumentasi proses internal tidak memuat langkah itu.
-Akibatnya, penyusun estimasi tidak mendapat umpan balik.
-Tanpa umpan balik, pengalaman tidak memperbaiki akurasi \parencite{jorgensen2004}.
-
-Keempat cabang itu membentuk satu rantai menuju masalah inti.
-Estimasi proyek OKR dikunci sebelum komposisi situs diketahui.
-Sebagian proyek kemudian dikerjakan lintas situs dengan beban koordinasi yang diduga tidak masuk ke angka estimasi.
-Selisihnya tidak dibandingkan per proyek sehingga penyusun estimasi tidak mendapat umpan balik, dan estimasi tetap tidak akurat.
-Ketiadaan perbandingan itu dipilih sebagai akar masalah karena berada dalam kendali perusahaan, terbukti dari dokumentasi proses internal, dan menjelaskan mengapa sebab pada cabang lain tidak pernah dikoreksi.
-
-Pertanyaan penelitian pertama (PP1) menjalankan perbandingan per proyek itu untuk satu faktor, yaitu komposisi tim lintas situs.
-Faktor ini dipilih karena terbentuk sesudah estimasi dikunci dan dapat diturunkan per proyek dari daftar \f{assignee}, yaitu orang yang ditugaskan pada proyek.
-Sebaliknya, beban koordinasi tidak tercatat per proyek sehingga dikaji melalui wawancara.
-Akurasi estimasi diukur dengan dua sifat menurut \textcite{tawosi2022}, yaitu korelasi dan konsistensi.
-Korelasi estimasi--realisasi memeriksa apakah estimasi yang lebih besar diikuti realisasi yang lebih besar.
-Konsistensi estimasi memeriksa apakah realisasi mengikuti estimasinya, termasuk arah melesetnya.
-\f{Effort} tambahan dibaca sebagai sisi konsistensi yang berupa estimasi terlalu rendah.
-PP1 dijawab dengan pengukuran kuantitatif saja.
-
-Pertanyaan penelitian kedua (PP2) menyusun rekomendasi umpan balik estimasi--realisasi per proyek, yaitu langkah yang belum ada, dengan ukuran selisih yang sesuai dengan jenis estimasi.
-Rekomendasi itu disusun dari temuan kuantitatif yang dikonfirmasi melalui wawancara dengan \f{Tech Lead}, \f{Senior Engineer}, \f{Project Manager}, dan \f{Product Manager}.
-Tabel~\ref{tab:petaAkarPP} memetakan setiap cabang akar masalah ke pertanyaan penelitian yang menanganinya.
-
-\begin{table}[htbp]
-	\centering
-	\caption{Pemetaan Akar Masalah ke Pertanyaan Penelitian}
-	\label{tab:petaAkarPP}
-	\begin{tabular}{|P{0.30\linewidth}|P{0.16\linewidth}|P{0.44\linewidth}|}
-		\hline
-		\bo{Cabang dan daun} & \bo{Ditangani oleh} & \bo{Cara} \\ \hline
-		Proses estimasi: penilaian pakar \f{Tech Lead} dan \f{QA Lead} & PP1 dan PP2 & Estimasinya menjadi objek ukur PP1; penyusunnya menerima umpan balik dari rekomendasi PP2 \\ \hline
-		Proses estimasi: jenis estimasi tidak dinyatakan & PP2 & Jenis estimasi ditanyakan dalam wawancara (pertanyaan K2, Tabel~\ref{tab:panduanKonfirmasi}) untuk memilih ukuran selisih \\ \hline
-		Komposisi tim lintas situs & PP1 & Proyek lintas situs dibandingkan dengan proyek satu situs di dalam tim yang sama \\ \hline
-		Komposisi: jumlah orang dan ukuran estimasi & PP1 & Diperiksa sebagai penjelasan tandingan \\ \hline
-		Beban koordinasi lintas situs & Wawancara untuk PP2 & Ditanyakan sebagai mekanisme kandidat (pertanyaan K3, K5, dan K7) \\ \hline
-		Selisih per proyek: pemantauan rata-rata tim & PP1 & Selisih diukur per proyek \\ \hline
-		Selisih per proyek: ukuran selisih belum ditetapkan & PP2 & Ukuran selisih dipilih sesuai dengan jenis estimasi \\ \hline
-		Akar masalah: tidak ada perbandingan per proyek & PP1 dan PP2 & PP1 menjalankan perbandingan untuk satu faktor; PP2 menjadikannya langkah umpan balik rutin \\ \hline
-	\end{tabular}
-\end{table}
-
-% Peta pikiran ini lebar; ditempatkan pada halaman landscape (gambar maksimal sekitar 23 x 13,8 cm).
+% Peta pikiran ini lebar; ditempatkan pada halaman landscape (gambar maksimal sekitar 23 x 13,5 cm).
 \begin{UIlandscape}
 \begin{figure}[p]
 	\centering
@@ -155,16 +88,40 @@ Tabel~\ref{tab:petaAkarPP} memetakan setiap cabang akar masalah ke pertanyaan pe
 \end{figure}
 \end{UIlandscape}
 
+Cabang pertama adalah kualitas informasi, yaitu estimasi disusun ketika informasi proyek belum lengkap.
+Proyek sering belum matang saat masuk triwulan (N1-15).
+Selain itu, perubahan dokumen kebutuhan tidak selalu dikabarkan kepada semua pihak (N1-10).
+
+Cabang kedua adalah faktor tim, khususnya berbagi pengetahuan yang terbatas.
+Sebagian pengetahuan hanya ada pada satu tim atau satu orang (N1-11).
+
+Cabang ketiga adalah manajemen proyek.
+Pekerjaan satu proyek dibagi antarsitus (N1-09).
+Komunikasi antarsitus yang terkendala pernah membuat sebuah proyek mundur beberapa hari (N1-08).
+\textcite{pasuksmit2024} menyebut kendala semacam ini sebagai beban komunikasi pada tim lintas situs, yang perlu diperhitungkan dalam estimasi.
+
+Cabang keempat adalah praktik estimasi.
+Angka yang dikunci saat perencanaan merupakan angka optimis (N1-22).
+Estimasi tersebut berupa penilaian ahli, padahal pengalaman yang bertambah tidak membuat penilaian ahli makin akurat tanpa umpan balik \parencite{jorgensen2004}.
+Lebih lanjut, perusahaan XYZ memantau rata-rata penggunaan tenaga kerja tim (N1-19).
+Dengan pemantauan seperti itu, proyek yang meleset tidak terlihat (data PMP).
+Penyebabnya, tidak ada langkah yang membandingkan estimasi proyek OKR dengan realisasinya, sehingga efek seperti komposisi tim lintas situs tidak pernah terlihat.
+
+Keempat cabang itu bertemu pada satu akar masalah, yaitu ketiadaan langkah pembanding tersebut.
+Tanpa perbandingan itu, penyebab pada keempat cabang tidak pernah terukur.
+Oleh karena itu, penelitian ini menjalankan perbandingan tersebut untuk satu faktor, yaitu komposisi tim lintas situs.
+Hasilnya menjadi dasar rekomendasi perbaikan praktik \f{effort estimation} di perusahaan XYZ.
+
 
 %-----------------------------------------------------------------------------%
 \section{Pertanyaan Penelitian}
 \label{sec:pertanyaanPenelitian}
 %-----------------------------------------------------------------------------%
-Berdasarkan rumusan masalah tersebut, pertanyaan penelitian yang diajukan adalah sebagai berikut.
+Pertanyaan penelitian (PP) yang diajukan adalah sebagai berikut.
 
 \begin{enumerate}
 	\item Bagaimana keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi proyek OKR di perusahaan XYZ?
-	\item Rekomendasi apa yang dapat diberikan untuk memperbaiki \f{effort estimation} di perusahaan XYZ?
+	\item Rekomendasi apa yang dapat diberikan untuk memperbaiki \f{effort estimation} di perusahaan XYZ berdasarkan keterkaitan tersebut?
 \end{enumerate}
 
 
@@ -172,10 +129,11 @@ Berdasarkan rumusan masalah tersebut, pertanyaan penelitian yang diajukan adalah
 \section{Tujuan Penelitian}
 \label{sec:tujuanPenelitian}
 %-----------------------------------------------------------------------------%
-Sesuai dengan kedua pertanyaan penelitian tersebut, tujuan penelitian ini adalah sebagai berikut.
+Tujuan penelitian ini adalah sebagai berikut.
+
 \begin{enumerate}
-	\item Menganalisis keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi proyek OKR di perusahaan XYZ berdasarkan data historis proyek OKR dari PMP/Jira.
-	\item Merumuskan rekomendasi perbaikan \f{effort estimation} di perusahaan XYZ berupa umpan balik estimasi--realisasi per proyek. Umpan balik itu disusun dari temuan pertanyaan penelitian pertama yang dikonfirmasi melalui wawancara dengan empat peran dan memakai ukuran selisih yang sesuai dengan jenis estimasi.
+	\item Menganalisis keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi proyek OKR berdasarkan data historis PMP/Jira.
+	\item Merumuskan rekomendasi perbaikan praktik \f{effort estimation} pada \f{OKR Alignment}, saat estimasi dibuat dan dikunci, berdasarkan temuan tujuan pertama dan hasil wawancara.
 \end{enumerate}
 
 
@@ -183,20 +141,9 @@ Sesuai dengan kedua pertanyaan penelitian tersebut, tujuan penelitian ini adalah
 \section{Manfaat Penelitian}
 \label{sec:manfaatPenelitian}
 %-----------------------------------------------------------------------------%
-Manfaat penelitian ini dapat dilihat dari dua sudut pandang.
-\begin{enumerate}
-	\item Sudut pandang organisasi tempat studi kasus
-	\begin{enumerate}[label=\alph*.]
-		\item Perusahaan XYZ memperoleh perbandingan estimasi dan realisasi per proyek yang selama ini tidak ada, dipilah menurut komposisi situs, sebagai dasar perbaikan perencanaan kapasitas tim.
-		\item Hasilnya menjadi masukan bagi pengembangan fitur perbandingan estimasi dan realisasi per proyek pada PMP.
-	\end{enumerate}
-	\item Sudut pandang akademis
-	\begin{enumerate}[label=\alph*.]
-		\item Penelitian ini menyediakan bukti empiris mengenai keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi pada organisasi dengan tim di Indonesia, Singapura, dan Tiongkok. Keterkaitan ini belum ditelaah oleh studi sistem informasi dan rekayasa perangkat lunak terbitan 2021--2026 (Bab~\ref{bab:2}).
-		\item Penelitian ini menerapkan korelasi dan konsistensi estimasi menurut \textcite{tawosi2022} pada estimasi proyek berbasis penilaian pakar dalam satuan orang-hari di organisasi industri. Replikasi pada proyek industri adalah penelitian lanjutan yang disarankan studi tersebut. Kedua ukuran itu selama ini dipakai pada estimasi \f{story point} per isu di proyek sumber terbuka, sedangkan studi lain pada data yang sama hanya memakai korelasi \parencite{ahmed2026}.
-		\item Penelitian ini memberi contoh pencocokan ukuran selisih dengan jenis estimasi \parencite{jorgensen2023} pada data industri.
-	\end{enumerate}
-\end{enumerate}
+Secara teoretis, penelitian ini memberikan bukti empiris tentang keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi.
+Secara praktis, penelitian ini menghasilkan rekomendasi perbaikan praktik \f{effort estimation} pada \f{OKR Alignment} di perusahaan XYZ.
+Rekomendasi tersebut dapat dipakai perusahaan saat membuat dan mengunci estimasi proyek OKR.
 
 
 %-----------------------------------------------------------------------------%
@@ -204,12 +151,12 @@ Manfaat penelitian ini dapat dilihat dari dua sudut pandang.
 \label{sec:ruangLingkup}
 %-----------------------------------------------------------------------------%
 Ruang lingkup penelitian ini adalah sebagai berikut.
+
 \begin{enumerate}
-	\item Objek penelitian adalah estimasi proyek OKR pada pengembangan perangkat lunak di perusahaan XYZ yang melibatkan tim di Indonesia, Singapura, dan Tiongkok. Estimasi itu ditetapkan pada rapat penyelarasan OKR dalam satuan orang-hari. Realisasi yang dibandingkan adalah \f{effort} yang tercatat di PMP/Jira untuk proyek yang sama.
-	\item Analisis kuantitatif dilakukan pada data historis ekspor PMP/Jira dengan proyek OKR sebagai unit analisis, periode triwulan ketiga 2024 hingga triwulan kedua 2026, pada sampel utama yang memenuhi kriteria inklusi (Bab~\ref{bab:3}).
-	\item Sifat estimasi yang ditelaah adalah korelasi estimasi--realisasi dan konsistensi estimasi. Konsistensi memuat arah melesetnya, dengan \f{effort} tambahan sebagai sisi estimasi yang terlalu rendah. Analisis membandingkan proyek lintas situs dengan proyek satu situs di dalam tim yang sama, hanya pada proyek yang dikerjakan dua orang atau lebih. Analisis ini menggambarkan keterkaitan, bukan sebab-akibat. Ukuran estimasi dan jumlah orang diperiksa sebagai penjelasan tandingan.
-	\item Komposisi tim lintas situs diturunkan dari situs \f{assignee} pengembang dan penguji pada setiap proyek. Alokasi tugas dan manajemen sumber daya manusia tidak dianalisis secara langsung, dan beban komunikasi atau koordinasi tidak diukur per proyek. Ketiganya menjadi konteks dan mekanisme kandidat yang dikonfirmasi melalui wawancara.
-	\item Penafsiran temuan dikonfirmasi melalui wawancara dengan empat peran, yaitu \f{Tech Lead}, \f{Senior Engineer}, \f{Project Manager}, dan \f{Product Manager}.
+	\item Objek penelitian adalah proyek OKR di perusahaan XYZ pada triwulan ketiga 2024 hingga triwulan kedua 2026.
+	\item Data yang dianalisis hanya proyek yang selesai dan tercatat lengkap.
+	\item Hasil penelitian menunjukkan keterkaitan, bukan sebab-akibat.
+	\item Temuan dikonfirmasi melalui wawancara dengan empat peran.
 \end{enumerate}
 
 
@@ -217,20 +164,12 @@ Ruang lingkup penelitian ini adalah sebagai berikut.
 \section{Sistematika Penulisan}
 \label{sec:sistematika}
 %-----------------------------------------------------------------------------%
-Karya Akhir ini terdiri atas lima bab dengan susunan sebagai berikut.
+Naskah ini terdiri atas lima bab dengan sistematika sebagai berikut.
 
-\noindent BAB~\ref{bab:1} PENDAHULUAN\\
-Bab ini memuat latar belakang, rumusan masalah, pertanyaan penelitian, tujuan, manfaat, ruang lingkup, dan sistematika penulisan.
-
-\noindent BAB~\ref{bab:2} STUDI LITERATUR\\
-Bab ini memuat metode pemilihan literatur, teori yang melandasi penelitian, penelitian sebelumnya, dan kerangka teoretis.
-
-\noindent BAB~\ref{bab:3} METODOLOGI PENELITIAN\\
-Bab ini menjelaskan desain dan alur penelitian, instrumen, metode pengumpulan dan pengolahan data, serta etika dan jadwal penelitian.
-
-\noindent BAB~\ref{bab:4} HASIL DAN PEMBAHASAN\\
-Bab ini menyajikan hasil analisis data proyek OKR, hasil wawancara konfirmasi, dan rekomendasi perbaikan \f{effort estimation}.
-Hasil itu dibahas dalam kaitannya dengan pertanyaan penelitian dan kerangka teoretis.
-
-\noindent BAB~\ref{bab:5} KESIMPULAN DAN SARAN\\
-Bab ini memuat kesimpulan yang menjawab kedua pertanyaan penelitian, keterbatasan penelitian, serta saran bagi organisasi dan penelitian selanjutnya.
+\begin{enumerate}
+	\item Bab 1 Pendahuluan memuat latar belakang, rumusan masalah, pertanyaan, tujuan, manfaat, dan ruang lingkup penelitian.
+	\item Bab 2 Studi Literatur memuat teori, studi terdahulu, dan kerangka teoretis penelitian.
+	\item Bab 3 Metodologi Penelitian memuat desain penelitian, tahapan penelitian, serta cara pengumpulan dan pengolahan data.
+	\item Bab 4 Hasil dan Pembahasan memuat hasil analisis data dan pembahasannya.
+	\item Bab 5 Kesimpulan dan Saran memuat jawaban atas pertanyaan penelitian dan saran.
+\end{enumerate}

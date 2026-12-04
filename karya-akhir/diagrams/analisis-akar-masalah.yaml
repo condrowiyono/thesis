@@ -1,13 +1,11 @@
 # Analisis akar masalah (Gambar 1.1, Subbab 1.2) -- source of assets/diagrams/analisis-akar-masalah.tex.
-# Masalah inti: estimasi proyek OKR tidak akurat pada tingkat proyek; inti tidak memuat akar masalahnya.
-# Keputusan penulis 2026-11-23: akar masalah hanya satu dan menjadi DAUN TERAKHIR (style: key) pada cabang
-# "Selisih per proyek tidak terlihat": tidak ada langkah yang membandingkan estimasi dengan realisasi per proyek
-# sehingga penyusun estimasi tidak mendapat umpan balik (penulis 2026-10-28). Cabang tidak diberi style: key.
-# Rantai sebab: inti -> cabang -> kelompok -> daun. Setiap daun bersandar pada bukti: kode N1-xx (transkrip
-# Lampiran 1), "dokumentasi proses" (dokumentasi proses internal mengenai alur estimasi), "data PMP" (sampel
-# utama proyek OKR, Lampiran 2), atau sitasi (kunci references.bib yang juga disitir di teks Bab 1).
-# Sisi kiri dan kanan dibagi agar tingginya seimbang (halaman landscape sekitar 13,5 cm), bukan menurut urutan
-# rantai sebab; urutan itu ada di teks Subbab 1.2.
+# Setiap kotak cabang menyebut rujukannya, misalnya "Kualitas Informasi (Pasuksmit dkk., 2024)" (permintaan penulis);
+# teks Bab 1 juga menyitirnya. Cabang tingkat pertama mengikuti empat dari lima tema alasan estimasi tidak akurat dari Pasuksmit dkk. (2024):
+# R1 kualitas informasi, R2 faktor tim, R4 manajemen proyek, R3 praktik estimasi. R5 (pengaruh bisnis) tidak
+# dipakai karena transkrip tidak memuat bukti tekanan tender atau tenggat (DECISIONS.md §2).
+# Rantai sebab: inti -> cabang -> kelompok -> daun. Akar masalah hanya satu dan menjadi daun terakhir (style: key).
+# Setiap daun bersandar pada bukti: kode N1-xx (transkrip Lampiran 1), data PMP, atau sitasi (kunci references.bib
+# yang juga disitir di teks Bab 1).
 # Edit, then run (repo root):
 #   .venv/bin/python karya-akhir/diagrams/build_diagrams.py analisis-akar-masalah --preview
 # Layout is automatic (layout: mindmap): list branches and items; the script stacks and connects them.
@@ -19,7 +17,7 @@ width: 23
 font: \scriptsize
 
 mindmap:
-  widths: {root: 2.6, branch: 1.9, group: 1.7, leaf: 5.0}
+  widths: {root: 2.4, branch: 2.9, group: 1.7, leaf: 4.1}
   gap: 0.28
   line_height: 0.33
   char_width: 0.148
@@ -27,69 +25,53 @@ mindmap:
   group_gap: 0.12
   branch_gap: 0.3
   root:
-    title: "Estimasi proyek OKR tidak akurat pada tingkat proyek (43,8\\% proyek di atas estimasi, 51,9\\% di bawah; data PMP)"
+    title: "Estimasi proyek OKR tidak akurat"
     font: \footnotesize
   branches:
     # ---------------------------------------------------------------- left
-    - title: Proses estimasi proyek OKR
+    - title: Kualitas Informasi          # Pasuksmit R1 (R1.1 tidak jelas, R1.2 berubah setelah estimasi)
+      cite: [pasuksmit2024]
+      inline_cite: line
       side: left
       children:
-        - title: Dikunci sebelum pembagian tugas
-          children:
-            - text: Penilaian pakar \f{Tech Lead} dan \f{QA Lead} pada penyelarasan OKR (dokumentasi proses)
-            - text: Jenis estimasinya tidak dinyatakan (dokumentasi proses)
-              cite: [jorgensen2023]
-              inline_cite: true
-    - title: Beban koordinasi lintas situs
+        - text: Proyek belum matang saat masuk triwulan (N1-15)
+        - text: Perubahan dokumen kebutuhan tidak selalu dikabarkan (N1-10)
+    - title: Faktor Tim                  # Pasuksmit R2 (R2.3 masalah berbagi pengetahuan)
+      cite: [pasuksmit2024]
+      inline_cite: line
       side: left
       children:
-        - title: Bahasa dan zona waktu
-          children:
-            - text: Diskusi teknis didominasi bahasa Mandarin; sebagian konteks tidak tertangkap (N1-06)
-            - text: Waktu rapat beberapa kali ditetapkan dengan zona waktu yang keliru (N1-07); fitur pernah mundur beberapa hari karena kendala komunikasi (N1-08)
-        - title: Informasi dan pengetahuan
-          children:
-            - text: Perubahan PRD di Confluence tidak selalu diberitahukan (N1-10)
-            - text: \f{Tribal knowledge} pada satu tim atau satu orang (N1-11)
-            - text: Pustaka perangkat lunak (\f{library}) yang populer di satu negara belum tentu dipakai di negara lain; pendekatan teknis harus disepakati dulu (N1-12)
+        - text: Pengetahuan hanya ada pada satu tim atau satu orang (N1-11)
+    - title: Manajemen Proyek            # Pasuksmit R4 (R4.3 beban komunikasi tim lintas situs)
+      cite: [pasuksmit2024]
+      inline_cite: line
+      side: left
+      children:
+        - text: Pekerjaan satu proyek dibagi antarsitus (N1-09)
+        - text: Komunikasi antarsitus terkendala sehingga proyek mundur (N1-08)
     # ---------------------------------------------------------------- right
-    - title: Komposisi tim lintas situs
+    # Pasuksmit R3. Rantai sebab dibaca dari inti ke luar: proyek yang meleset tidak terlihat <- pemantauan berupa
+    # rata-rata <- akar masalah (daun terakhir, style: key); Jørgensen (2004) bagian 6: umpan balik akurasi estimasi.
+    - title: Praktik Estimasi
+      cite: [pasuksmit2024]
+      inline_cite: line
       side: right
       children:
-        - title: Berbeda antarproyek
+        - text: Angka optimis dikunci saat perencanaan (N1-22)
+        - text: Estimasi berupa penilaian ahli
+          cite: [jorgensen2004]
+          inline_cite: true
+        - title: Proyek yang meleset tidak terlihat (data PMP)
           children:
-            - text: Satu proyek dikerjakan lintas negara, misalnya BE di Tiongkok dan FE di Indonesia (N1-09)
-            - text: 24,9\% proyek OKR lintas situs, pada 13 dari 17 tim (data PMP)
-        - title: Luput dari estimasi
-          children:
-            - text: Kebutuhan tenaga kerja sulit dihitung karena tim lintas negara dan proyek belum matang saat triwulan dimulai (N1-15)
-            - text: Terbentuk pada pembagian tugas, sesudah estimasi dikunci (dokumentasi proses)
-        - title: Penjelasan tandingan
-          children:
-            - text: Pekerjaan lintas situs lebih dari 2,5 kali lebih lama dan butuh lebih banyak orang
-              cite: [herbsleb2001]
-              inline_cite: true
-            - text: Kebutuhan lintas situs melampaui estimasi lebih jauh; enam kasus, umumnya besar
-              cite: [usman2018]
-              inline_cite: true
-    - title: Selisih per proyek tidak terlihat
-      side: right
-      children:
-        - title: Pemantauan berupa rata-rata tenaga kerja tim (N1-19)
-          children:
-            - text: 'Tidak menunjukkan proyek mana yang meleset; pada seluruh periode, kelebihan dan kekurangan saling menutup menjadi 2,2\% (data PMP)'
-            - text: Ukuran selisih yang sesuai jenis estimasi belum ditetapkan
-              cite: [jorgensen2023, jorgensen2022mmre]
-              inline_cite: true
-            # Akar masalah (keputusan penulis 2026-11-23): daun terakhir.
-            - text: Tidak ada langkah yang membandingkan estimasi dengan realisasi per proyek sehingga penyusun estimasi tidak mendapat umpan balik (dokumentasi proses)
-              cite: [jorgensen2004]
-              inline_cite: true
+            - text: Pemantauan berupa rata-rata penggunaan tenaga kerja tim (N1-19)
+            - text: Tidak ada langkah yang membandingkan estimasi proyek OKR dengan realisasinya, sehingga efek seperti komposisi tim lintas situs tidak pernah terlihat
               style: key
 
+# Every box is white: no colour coding, so no colour needs explaining (author's request). The akar masalah
+# (style: key) is marked only by a darker grey border.
 styles:
-  root:   {fill: RoyalBlue!10, draw: RoyalBlue!70!black, line width: 1pt}
-  branch: {fill: black!12, draw: black!45}
-  group:  {fill: black!4, draw: black!35}
+  root:   {fill: white, draw: black!60, line width: 1pt}
+  branch: {fill: white, draw: black!45}
+  group:  {fill: white, draw: black!35}
   leaf:   {fill: white, draw: black!25, align: left}
-  key:    {fill: Orange!35, draw: Orange!80!black, line width: 0.8pt, align: left}
+  key:    {fill: white, draw: black!60, line width: 0.8pt, align: left}

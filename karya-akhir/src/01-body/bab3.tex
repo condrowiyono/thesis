@@ -2,43 +2,65 @@
 \chapter{\babTiga}
 \label{bab:3}
 %-----------------------------------------------------------------------------%
-Bab ini menjelaskan desain penelitian, alur penelitian, instrumen penelitian, metode pengumpulan data, metode pengolahan data, etika penelitian, dan jadwal penelitian.
+Bab ini menguraikan metodologi penelitian.
+Pembahasannya mencakup desain penelitian, alur penelitian, instrumen penelitian, metode pengumpulan data, metode pengolahan data, etika penelitian, dan jadwal penelitian.
 
 
 %-----------------------------------------------------------------------------%
 \section{Desain Penelitian}
 \label{sec:desainPenelitian}
 %-----------------------------------------------------------------------------%
-Penelitian ini adalah studi kasus pada perusahaan XYZ dengan metode campuran berancangan \f{explanatory sequential}: untai kuantitatif menjadi kajian utama, lalu wawancara konfirmasi menafsirkan temuannya. Untai kuantitatif menambahkan satu faktor pada rancangan \textcite{tawosi2022}, yaitu komposisi tim lintas situs. Proyek lintas situs dibandingkan dengan proyek satu situs di dalam tim yang sama. Penelitian ini observasional sehingga temuannya dibaca sebagai keterkaitan, bukan sebab-akibat. Tabel~\ref{tab:desainRiset} merangkum desain penelitian.
+Penelitian ini memakai metode campuran, yaitu pendekatan yang memadukan data kuantitatif dan data kualitatif dalam satu penelitian \parencite{creswell2018}.
+Data kuantitatif dipakai untuk menganalisis keterkaitan pada PP1.
+Setelah analisis kuantitatif, data kualitatif dari wawancara dipakai untuk mengonfirmasi temuan tersebut dan rancangan rekomendasi pada PP2.
+% TODO (isi): nama rancangan metode campuran (misalnya explanatory sequential) belum ada di DECISIONS.md; tambahkan bila penulis menetapkannya.
+
+Desain penelitian ini adalah studi kasus pada perusahaan XYZ.
+Studi kasus menelaah suatu fenomena dalam konteks nyatanya \parencite{runeson2009}.
+Fenomena yang ditelaah adalah estimasi proyek OKR pada tim yang bekerja lintas situs.
+Unit analisisnya adalah proyek OKR karena estimasi dibuat dan dikunci pada tingkat proyek.
+
+Hasil penelitian ini menyatakan keterkaitan.
+Data kuantitatif berasal dari catatan historis proyek, sehingga sebab-akibat tidak disimpulkan.
+
+Penelitian ini memakai data primer dan data sekunder.
+Data primer diperoleh dari wawancara dengan empat narasumber.
+Data sekunder berupa data proyek OKR dari PMP/Jira dan dokumen proses perusahaan.
+Tabel~\ref{tab:desainPenelitian} meringkas desain penelitian ini.
 
 \begin{table}[htbp]
 	\centering
-	\caption{Desain Riset}
-	\label{tab:desainRiset}
-	\begin{tabular}{|P{0.25\linewidth}|P{0.67\linewidth}|}
+	\caption{Desain Penelitian}
+	\label{tab:desainPenelitian}
+	\small
+	\begin{tabular}{|P{0.28\linewidth}|P{0.64\linewidth}|}
 		\hline
 		\bo{Elemen} & \bo{Keterangan} \\ \hline
-		Klasifikasi penelitian & Studi kasus eksplanatori pada satu organisasi \parencite{runeson2009}; rancangan empiris diadaptasi dari \textcite{tawosi2022} dan \textcite{ahmed2026} \\ \hline
-		Pendekatan penelitian & Metode campuran berancangan \f{explanatory sequential}: kuantitatif sebagai kajian utama, kualitatif untuk menjelaskan temuannya lebih rinci \parencite{creswell2018} \\ \hline
-		Paradigma penelitian & Pragmatisme \\ \hline
-		Jenis penelitian menurut manfaat & \f{Applied research} \\ \hline
-		Tujuan penelitian & Menganalisis keterkaitan komposisi tim lintas situs dengan korelasi estimasi--realisasi dan konsistensi estimasi pada proyek OKR di perusahaan XYZ, dan merumuskan rekomendasi perbaikan \f{effort estimation} \\ \hline
-		Unit analisis & Proyek OKR, yaitu bagian satu tim dari satu permintaan fitur dalam satu triwulan; tim menjadi unit uji kedua proposisi \\ \hline
-		Sumber data & Data sekunder: ekspor PMP/Jira proyek OKR beserta \f{Epic} Jira yang tertaut, dan data keanggotaan tim. Data primer: wawancara identifikasi masalah (telah dilakukan) dan wawancara konfirmasi \\ \hline
-		Metode pengumpulan data & Studi dokumen (ekspor data historis dan dokumentasi proses internal); wawancara semiterstruktur; tinjauan literatur sistematis \\ \hline
-		Metode analisis & Korelasi Spearman dan median rasio realisasi terhadap estimasi per tim per kelompok; uji Wilcoxon lintas tim; deskripsi arah per tim, per kelas ukuran estimasi, dan per kelas jumlah orang; analisis konten terarah \\ \hline
-		Metode validasi & Aturan keputusan per proposisi; uji keterbacaan panduan wawancara; triangulasi dengan wawancara konfirmasi; konfirmasi rekomendasi kepada narasumber \\ \hline
-		Hasil penelitian & Koefisien korelasi, ukuran konsistensi, deskripsi per tim dan per kelas, serta simpulan per proposisi; rekomendasi perbaikan \f{effort estimation} beserta status konfirmasi dan prioritasnya \\ \hline
-		Perangkat olah data & Python 3.12 (\f{pandas}, \f{numpy}, \f{scipy}, \f{matplotlib}) dalam \f{notebook} Jupyter; pengodean transkrip secara manual \\ \hline
+		Jenis penelitian & Metode campuran \\ \hline
+		Desain & Studi kasus pada perusahaan XYZ \\ \hline
+		Unit analisis & Proyek OKR \\ \hline
+		Sifat temuan & Keterkaitan \\ \hline
+		Sumber data & Data primer (wawancara) dan data sekunder (data PMP/Jira dan dokumen proses perusahaan) \\ \hline
+		Periode data & Triwulan ketiga 2024 hingga triwulan kedua 2026 \\ \hline
+		Metode pengumpulan data & Studi dokumen dan wawancara \\ \hline
+		Narasumber & \f{Project Manager}, \f{Tech Lead}, \f{Product Manager}, dan \f{Senior Engineer} \\ \hline
+		Instrumen penelitian & Panduan wawancara konfirmasi \\ \hline
+		Metode pengolahan data & Pemeriksaan proksi realisasi, analisis korelasi, analisis konsistensi, dan uji permutasi berstrata tim; analisis konten kualitatif terarah \\ \hline
 	\end{tabular}
 \end{table}
+
+Menurut Tabel~\ref{tab:desainPenelitian}, data kuantitatif dan data kualitatif memiliki sumber, cara pengumpulan, dan cara pengolahan masing-masing.
+Urutan pemakaiannya diuraikan pada Subbab~\ref{sec:alurPenelitian}.
 
 
 %-----------------------------------------------------------------------------%
 \section{Alur Penelitian}
 \label{sec:alurPenelitian}
 %-----------------------------------------------------------------------------%
-Penelitian berlangsung dalam sebelas tahap pada Gambar~\ref{fig:alurPenelitian}. Masukan, proses, dan luaran tiap tahap dirinci pada Lampiran~\ref{appendix:tahapPenelitian}.
+Penelitian ini dijalankan dalam sembilan tahap yang dimuat pada Gambar~\ref{fig:alurPenelitian}.
+Setiap tahap pada gambar itu memiliki masukan, proses, dan luaran, dan judulnya menyebut PP yang dijawab.
+Satu-satunya simpul keputusan terletak sesudah tahap ketujuh, yaitu pemeriksaan apakah panduan wawancara mudah dipahami.
+Kesembilan tahap diuraikan berurutan sesudah gambar.
 
 \begin{figure}[htbp]
 	\centering
@@ -48,316 +70,416 @@ Penelitian berlangsung dalam sebelas tahap pada Gambar~\ref{fig:alurPenelitian}.
 	\label{fig:alurPenelitian}
 \end{figure}
 
-\bo{Tahap 1, Identifikasi Masalah.} Bukti dari wawancara identifikasi masalah dengan \f{Project Manager} N1, dokumentasi proses internal, data PMP proyek OKR, dan literatur dipetakan dengan peta pikiran. Luaran tahap ini adalah rumusan masalah dan pertanyaan penelitian pada Bab~\ref{bab:1}; tahap ini menyiapkan jawaban PP1 dan PP2.
+\subsection{Identifikasi Masalah}
+\label{sec:tahapIdentifikasiMasalah}
+Masukan pada tahap ini adalah praktik estimasi proyek OKR dan dokumen proses perusahaan.
+Masalah diidentifikasi melalui wawancara identifikasi masalah dengan narasumber N1 dan studi dokumen.
+Transkrip wawancara tersebut dimuat pada Lampiran~\ref{appendix:wawancara}.
+Luaran tahap ini adalah masalah inti, akar masalah, dan pertanyaan penelitian, yang diuraikan pada Subbab~\ref{sec:rumusanMasalah} dan Subbab~\ref{sec:pertanyaanPenelitian}.
+Tahap ini merumuskan PP1 dan PP2.
 
-\bo{Tahap 2, Tinjauan Literatur Sistematis.} Tinjauan mengikuti protokol \textcite{kitchenham2007} pada lima basis data dan Semantic Scholar, ditambah satu putaran penelusuran sitasi (\f{snowballing}). Luaran tahap ini adalah enam studi primer yang disintesis, celah penelitian, dan ukuran selisih estimasi--realisasi pada Bab~\ref{bab:2}; tahap ini menyiapkan jawaban PP1 dan PP2.
+\subsection{Tinjauan Literatur Sistematis}
+\label{sec:tahapTinjauanLiteratur}
+Masukan pada tahap ini adalah pertanyaan penelitian dan artikel dari lima basis data.
+Artikel ditelusuri, disaring, dinilai kualitasnya, lalu disintesis dengan prosedur pada Subbab~\ref{sec:slr}.
+Luaran tahap ini adalah sintesis studi terdahulu dan celah penelitian, yang dimuat pada Subbab~\ref{sec:penelitianSebelumnya}.
+Tahap ini memberi dasar literatur bagi jawaban PP1 dan PP2.
 
-\bo{Tahap 3, Penyusunan Kerangka Teoretis.} Hasil SLR, teori koordinasi lintas situs, dan bukti sebelum 2021 disintesis menjadi konstruk, proposisi P1 (korelasi) dan P2 (konsistensi), serta mekanisme kandidat. Baris teratas kerangka memuat rekomendasi perbaikan, alasan estimasi tidak akurat beserta pendekatan perbaikannya, dan jenis estimasi sebagai dasar PP2. Luaran tahap ini adalah kerangka teoretis pada Gambar~\ref{fig:kerangkaTeoretis}; tahap ini menyiapkan jawaban PP1 dan PP2.
+\subsection{Penyusunan Kerangka Teoretis}
+\label{sec:tahapKerangkaTeoretis}
+Masukan pada tahap ini adalah sintesis studi terdahulu dan landasan teori.
+Dari kedua masukan itu dirumuskan konstruk, proposisi, dan mekanisme kandidat.
+Luaran tahap ini adalah kerangka teoretis dengan proposisi P1 dan P2 pada Subbab~\ref{sec:kerangkaTeoretis}.
+Kerangka tersebut mengarahkan analisis untuk PP1 dan menyediakan dasar rekomendasi untuk PP2.
 
-\bo{Tahap 4, Perancangan Analisis dan Aturan Keputusan.} Kerangka teoretis, struktur pencatatan \f{effort} pada PMP, dan metode studi hasil SLR diterjemahkan menjadi ukuran, kelas ukuran estimasi, ambang jumlah proyek minimum, dan aturan keputusan. Tahap ini juga memetakan setiap jenis estimasi ke ukuran selisihnya (Tabel~\ref{tab:petaUkuranBias}). Luaran tahap ini adalah rancangan analisis pada Subbab~\ref{sec:metodologiAnalisis}; tahap ini menyiapkan jawaban PP1 dan PP2.
+\subsection{Pengumpulan dan Penyiapan Data PMP/Jira}
+\label{sec:tahapPenyiapanData}
+Masukan pada tahap ini adalah ekspor data proyek OKR dari PMP/Jira dan data keanggotaan tim.
+Proyek OKR disaring dengan kriteria S1--S4, lalu komposisi timnya ditentukan dari situs orang yang mengerjakannya.
+Cara memperoleh setiap ukuran diuraikan pada Subbab~\ref{sec:studiDokumen}, sedangkan kriteria penyaringan diuraikan pada Subbab~\ref{sec:populasiSampel}.
+Luaran tahap ini adalah sampel utama dan sampel pembanding.
+Tahap ini menyiapkan data untuk menjawab PP1.
 
-\bo{Tahap 5, Penyusunan Instrumen Penelitian.} Panduan wawancara konfirmasi K1--K10 disusun dari rancangan analisis dan mekanisme kandidat pada kerangka teoretis. Panduan itu juga menggali tiga hal yang tidak terekam pada ekspor, yaitu jenis estimasi proyek OKR, praktik revisi estimasi, dan praktik perbandingan estimasi dengan realisasi. Luaran tahap ini adalah draf panduan wawancara dan skrip pengolahan data pada Subbab~\ref{sec:instrumenPenelitian}; tahap ini menyiapkan jawaban PP1 dan PP2.
+\subsection{Analisis Korelasi dan Konsistensi}
+\label{sec:tahapAnalisis}
+Masukan pada tahap ini adalah sampel utama, sampel pembanding, serta proposisi P1 dan P2.
+Analisis diawali dengan pemeriksaan proksi realisasi.
+Selanjutnya, korelasi dan konsistensi terhadap garis ideal dibandingkan antara proyek satu situs dan proyek lintas situs.
+Setiap langkah dan aturan keputusannya diuraikan pada Subbab~\ref{sec:metodePengolahanData}.
+Luaran tahap ini adalah temuan kuantitatif serta putusan P1 dan P2.
+Tahap ini menjawab PP1.
 
-\bo{Tahap 6, Penggabungan dan Pembersihan Data PMP/Jira.} Ekspor PMP/Jira dan data keanggotaan tim diselaraskan, dan setiap \f{assignee} dicocokkan ke situsnya. Kriteria inklusi S1--S5 lalu diterapkan berurutan, dan data disamarkan. Luaran tahap ini adalah dataset tersamar beserta alur seleksi sampelnya; tahap ini menyiapkan jawaban PP1.
+\subsection{Penyusunan Rancangan Rekomendasi}
+\label{sec:tahapRancanganRekomendasi}
+Masukan pada tahap ini adalah putusan P1 dan P2 serta umpan balik pada kerangka teoretis.
+Dari masukan itu dirumuskan umpan balik estimasi--realisasi per proyek untuk praktik \f{effort estimation} pada \f{OKR Alignment}.
+Cara penyusunannya diuraikan pada Subbab~\ref{sec:penyusunanRekomendasi}.
+Luaran tahap ini adalah rancangan rekomendasi untuk \f{OKR Alignment}.
+Tahap ini menjawab PP2 dalam bentuk rancangan.
 
-\bo{Tahap 7, Analisis Korelasi dan Konsistensi.} Dataset dianalisis menurut aturan keputusan pada Subbab~\ref{sec:aturanKeputusan}. Pada proyek dengan dua \f{assignee} atau lebih, korelasi dan median rasio realisasi terhadap estimasi dihitung per tim untuk tiap kelompok, lalu selisih kedua kelompok diuji lintas tim. Hasilnya diuraikan per tim, per kelas ukuran estimasi, dan per kelas jumlah orang. Luaran tahap ini adalah koefisien korelasi, ukuran konsistensi, deskripsi per tim dan per kelas, serta simpulan per proposisi; tahap ini menjawab PP1.
+\subsection{Penyusunan dan Uji Keterbacaan Panduan Wawancara}
+\label{sec:tahapPanduanWawancara}
+Masukan pada tahap ini adalah sumber literatur Bab 2, temuan kuantitatif, dan rancangan rekomendasi.
+Butir pertanyaan diturunkan dari sumber literatur, lalu panduan diuji keterbacaannya.
+Bila panduan belum mudah dipahami, panduan diperbaiki dan diuji kembali.
+Perulangan ini digambarkan oleh simpul keputusan pada Gambar~\ref{fig:alurPenelitian}.
+Luaran tahap ini adalah panduan wawancara yang telah diuji keterbacaannya, yang dimuat pada Subbab~\ref{sec:instrumenPenelitian}.
+Tahap ini menyiapkan instrumen untuk mengonfirmasi jawaban PP1 dan PP2.
 
-\bo{Tahap 8, Uji Keterbacaan Panduan Wawancara.} Ringkasan temuan dari tahap 7 dan draf panduan K1--K10 dibaca oleh satu atau dua orang di luar keempat narasumber wawancara konfirmasi. Uji ini memastikan ringkasan dan setiap pertanyaan dipahami serta tidak bermakna ganda. Pembaca mengisi borang: menulis ulang maksud setiap pertanyaan dengan kata-kata sendiri, menandai istilah yang tidak dipahami atau bermakna ganda, dan mengusulkan rumusan pengganti. Rumusan yang belum jelas lalu direvisi, dan hasil uji dilaporkan pada Bab~\ref{bab:4}. Luaran tahap ini adalah ringkasan temuan dan panduan wawancara final; tahap ini menyiapkan jawaban PP2.
+\subsection{Wawancara Konfirmasi}
+\label{sec:tahapWawancaraKonfirmasi}
+Masukan pada tahap ini adalah panduan wawancara, temuan kuantitatif, dan rancangan rekomendasi.
+Oleh karena itu, tahap ini dilakukan sesudah temuan kuantitatif dan rancangan rekomendasi tersedia.
+Narasumber N1--N4 diwawancarai tentang keduanya (Subbab~\ref{sec:wawancara}).
+Jawaban mereka kemudian dikodekan secara manual dengan cara pada Subbab~\ref{sec:analisisWawancara}.
+Sesudah keempat wawancara selesai, rancangan rekomendasi disesuaikan dengan hasil konfirmasi.
+Luaran tahap ini adalah hasil konfirmasi temuan kuantitatif dan rekomendasi akhir.
+Tahap ini mengonfirmasi jawaban PP1 dan PP2.
 
-\bo{Tahap 9, Wawancara Konfirmasi dan Triangulasi.} Temuan tahap 7 dipaparkan dalam wawancara konfirmasi dengan N1, N2, N3, dan N4, lalu transkripnya dikodekan secara manual. Luaran tahap ini adalah tafsir temuan yang terkonfirmasi dan ketiga hal yang tidak terekam pada ekspor; tahap ini menjawab PP2.
-
-\bo{Tahap 10, Penyusunan dan Konfirmasi Rekomendasi.} Rekomendasi perbaikan \f{effort estimation} disusun dari tiga dasar. Dasar pertama adalah temuan yang terkonfirmasi, yaitu simpulan per proposisi beserta pernyataan narasumber yang menguatkannya (Subbab~\ref{sec:analisisWawancara}). Dasar kedua adalah akar masalah dan cabangnya pada Gambar~\ref{fig:akarMasalah}. Dasar ketiga adalah tinjauan \textcite{pasuksmit2024} tentang alasan estimasi tidak akurat dan pendekatan perbaikannya. Setiap temuan terkonfirmasi dipetakan ke salah satu kategori alasan, lalu ke pendekatan perbaikan atau anjuran praktik dari tinjauan itu. Isi rekomendasi umpan balik adalah ukuran selisih yang sesuai dengan jenis estimasi \parencite{jorgensen2023}. Pasangan jenis estimasi dan ukurannya tercantum pada Tabel~\ref{tab:petaUkuranBias}. Rekomendasi itu lalu dikonfirmasikan kepada N1, pemilik perencanaan kapasitas triwulanan, dan N2, \f{Tech Lead} yang menyusun estimasi. Keduanya menerima rekomendasi dalam dokumen yang dapat diberi komentar, lalu membahasnya bersama peneliti dalam pertemuan daring. Status konfirmasi setiap rekomendasi dicatat beserta alasannya: diterima, diterima dengan perubahan, atau ditolak. Narasumber juga menetapkan prioritasnya, yaitu tinggi, sedang, atau rendah, menurut dampak dan kelayakan penerapannya di perusahaan XYZ. Luaran tahap ini adalah tabel rekapitulasi status konfirmasi dan prioritas rekomendasi pada Bab~\ref{bab:4}; tahap ini menjawab PP2.
-
-\bo{Tahap 11, Penarikan Kesimpulan.} Jawaban PP1 dirumuskan dari simpulan per proposisi, dan jawaban PP2 dari rekomendasi yang terkonfirmasi. Luaran tahap ini adalah Bab~\ref{bab:4} dan Bab~\ref{bab:5}; tahap ini menjawab PP1 dan PP2.
+\subsection{Penarikan Kesimpulan dan Saran}
+\label{sec:tahapKesimpulan}
+Masukan pada tahap ini adalah putusan P1 dan P2, hasil konfirmasi, dan rekomendasi akhir.
+Hasil kuantitatif dan hasil wawancara digabungkan untuk menjawab pertanyaan penelitian.
+Luaran tahap ini adalah jawaban PP1 dan PP2 serta saran.
 
 
 %-----------------------------------------------------------------------------%
 \section{Instrumen Penelitian}
 \label{sec:instrumenPenelitian}
 %-----------------------------------------------------------------------------%
-Instrumen penelitian terdiri atas dua jenis, satu untuk setiap untai penelitian (Tabel~\ref{tab:instrumen}). Untai kuantitatif memakai skrip pengolahan data, yaitu rangkaian \f{notebook} Python yang terdokumentasi. Untai kualitatif, yaitu wawancara konfirmasi, memakai panduan wawancara. Narasumbernya dipilih secara purposif menurut perannya dalam estimasi dan pelaksanaan proyek lintas situs (Tabel~\ref{tab:narasumber}).
+Instrumen penelitian ini adalah panduan wawancara konfirmasi yang terdiri atas tujuh pertanyaan terbuka (K1 sampai K7) dalam empat kelompok.
+Panduan ini dipakai pada tahap wawancara konfirmasi (Subbab~\ref{sec:tahapWawancaraKonfirmasi}), sesudah temuan kuantitatif dan rancangan rekomendasi tersedia.
+Setiap pertanyaan diturunkan dari sumber literatur pada Bab 2, sehingga jawaban narasumber dapat dibandingkan dengan literatur tersebut.
+Sebelum setiap pertanyaan, narasumber diperlihatkan satu temuan singkat dari tahap analisis (K1 sampai K6) atau isi rancangan rekomendasi dari tahap penyusunan rancangan (K7).
+Tabel~\ref{tab:panduanKonfirmasi} memuat pertanyaan, topik, dan referensi setiap butir.
 
-\begin{table}[htbp]
-	\centering
-	\caption{Instrumen Penelitian}
-	\label{tab:instrumen}
-	\begin{tabular}{|P{0.28\linewidth}|P{0.31\linewidth}|P{0.31\linewidth}|}
-		\hline
-		\bo{Instrumen} & \bo{Tujuan} & \bo{Luaran} \\ \hline
-		Skrip pengolahan data & Ekstraksi, penggabungan, pembersihan, penyamaran, dan analisis data proyek OKR dari ekspor PMP/Jira & Dataset analisis tersamar beserta buku kode; alur seleksi sampel; tabel korelasi, ukuran konsistensi, kelas ukuran, dan simpulan per proposisi \\ \hline
-		Panduan wawancara konfirmasi (Tabel~\ref{tab:panduanKonfirmasi}) & Memeriksa kesesuaian tafsir temuan kuantitatif dengan pengalaman narasumber; menetapkan jenis estimasi proyek OKR, praktik revisi estimasi, dan praktik perbandingan estimasi dengan realisasi & Transkrip berkode; catatan konfirmasi atau koreksi tafsir; jenis estimasi yang ditetapkan \\ \hline
-	\end{tabular}
-\end{table}
-
-% TODO (isi): lengkapi situs kerja narasumber N2, N3, dan N4 setelah kesediaan mereka dikonfirmasi.
-\UIlongtablecaption{Narasumber Wawancara Konfirmasi}
-\UIlongtablelabel{tab:narasumber}
-\UIlongtablecols{4}
-\UIlongtablefirsthead{\hline \bo{Kode} & \bo{Peran} & \bo{Situs} & \bo{Alasan pemilihan} \\ \hline}
-\UIlongtablehead{\hline \bo{Kode} & \bo{Peran} & \bo{Situs} & \bo{Alasan pemilihan} \\ \hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.07\linewidth}|P{0.18\linewidth}|P{0.17\linewidth}|P{0.44\linewidth}|}
-	N1 & \f{Project Manager} & Indonesia & Mengelola proyek lintas situs Indonesia, Singapura, dan Tiongkok lebih dari lima tahun (N1-03); pemilik perencanaan kapasitas triwulanan \\ \hline
-	N2 & \f{Tech Lead} & Indonesia (akan dikonfirmasi) & Menyusun estimasi proyek OKR dan memimpin studi kelayakan sehingga mengetahui apa yang dimaksud angka estimasi \\ \hline
-	N3 & \f{Product Manager} & Indonesia (akan dikonfirmasi) & Pemilik PRD; sumber penjelasan perubahan lingkup dan revisi estimasi setelah rencana OKR \\ \hline
-	N4 & \f{Senior Engineer} & Singapura atau Tiongkok (akan dikonfirmasi) & Pelaksana proyek lintas situs; sumber penjelasan \f{effort} integrasi dan \f{code review} serta kecocokan \f{effort} terjadwal dengan pekerjaan nyata \\ \hline
-\end{UIlongtable}
-
-Setiap wawancara konfirmasi dibuka dengan ringkasan temuan kuantitatif dalam bahasa awam. Panduannya memuat sepuluh pertanyaan utama pada Tabel~\ref{tab:panduanKonfirmasi}. Setiap pertanyaan utama disertai pertanyaan lanjutan yang diajukan bila jawaban belum mencakup isinya. Setiap narasumber terutama menjawab pertanyaan yang sesuai dengan perannya.
-
-Pertanyaan bersumber terutama dari studi pada Tabel~\ref{tab:3c2s} dan sumber kerangka teoretis pada Subbab~\ref{sec:kerangkaTeoretis}. Beberapa sumber luar dipakai sebagai pembanding dan ditandai ``pembanding'' pada kolom Sumber. Kolom itu juga menautkan setiap pertanyaan ke subbab Bab~\ref{bab:2}. Bentuk wawancara mengikuti panduan studi kasus \parencite{runeson2009}. Pertanyaan diturunkan dari pertanyaan penelitian tanpa dirumuskan sama, bergerak dari yang terbuka ke yang spesifik, dan temuan utama dirangkum menjelang akhir.
-
+% Gate 1 dan Gate 3 membaca baris K dengan regex: satu butir satu baris sumber, kolom Referensi hanya \textcite{...}.
+\begingroup
+\small
 \UIlongtablecaption{Panduan Wawancara Konfirmasi}
 \UIlongtablelabel{tab:panduanKonfirmasi}
 \UIlongtablecols{4}
-\UIlongtablefirsthead{\hline \bo{Kode} & \bo{Pertanyaan} & \bo{Fokus} & \bo{Sumber} \\ \hline}
-\UIlongtablehead{\hline \bo{Kode} & \bo{Pertanyaan} & \bo{Fokus} & \bo{Sumber} \\ \hline}
+\UIlongtablefirsthead{\hline \bo{Kode} & \bo{Pertanyaan} & \bo{Topik} & \bo{Referensi} \\ \hline}
+\UIlongtablehead{\hline \bo{Kode} & \bo{Pertanyaan} & \bo{Topik} & \bo{Referensi} \\ \hline}
 \UIlongtabletail{\hline}
 \UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.07\linewidth}|P{0.41\linewidth}|P{0.15\linewidth}|P{0.23\linewidth}|}
-	K1 & Bagian mana dari ringkasan temuan tadi yang sesuai dengan yang terjadi di tim, dan bagian mana yang tidak? & Konfirmasi temuan & \textcite{tawosi2022}; \textcite{creswell2018}; \textcite{runeson2009} (Subbab~\ref{sec:kesalahanBias}, \ref{sec:psTawosi}) \\ \hline
-	K2 & Ketika \f{Tech Lead} dan \f{QA Lead} mengisi estimasi proyek OKR, angka itu dimaksudkan sebagai apa? & Arti angka estimasi & \textcite{jorgensen2023}; \textcite{jorgensen2022mmre} (Subbab~\ref{sec:kesalahanBias}, \ref{sec:pengukuranBias}); pembanding: \textcite{jorgensen2023tem} \\ \hline
-	K3 & Saat estimasi proyek OKR disusun, apakah kerja sama dengan situs lain ikut diperhitungkan? & Koordinasi lintas situs dalam estimasi & \textcite{britto2015}; \textcite{usman2016} (Subbab~\ref{sec:koordinasiLintasSitus}, \ref{sec:sintesis}) \\ \hline
-	K4 & Apakah proyek yang besar diestimasi dengan cara yang berbeda dari proyek yang kecil? & Ukuran dan jenis pekerjaan & \textcite{tawosi2022}; \textcite{usman2018}; \textcite{ahmed2026} (Subbab~\ref{sec:psTawosi}, \ref{sec:psAhmed}, \ref{sec:koordinasiLintasSitus}) \\ \hline
-	K5 & Apa yang terjadi pada estimasi proyek OKR setelah dikunci pada awal triwulan? & Estimasi ulang dan perubahan lingkup & \textcite{pasuksmit2022}; \textcite{ahmed2026} (Subbab~\ref{sec:psPasuksmit}, \ref{sec:psAhmed}) \\ \hline
-	K6 & Bagaimana estimasi proyek OKR dipakai ketika tugas dijadwalkan di PMP? & Estimasi sebagai anggaran & \textcite{jorgensen2025} (Subbab~\ref{sec:pengukuranBias}) \\ \hline
-	K7 & Pada proyek lintas situs yang Anda tangani, pekerjaan apa yang biasanya membuat realisasi melampaui estimasi? & Sumber pekerjaan tambahan pada proyek lintas situs & \textcite{nguyenduc2015}; \textcite{zahedi2016}; \textcite{herbsleb2001} (Subbab~\ref{sec:gsdKomposisi}, \ref{sec:koordinasiLintasSitus}); pembanding: \textcite{kula2022}; \textcite{herbslebmoitra2001} \\ \hline
-	K8 & Ketika sebuah proyek mulai tertinggal dari jadwal, apa yang biasanya dilakukan tim? & Jumlah orang dan waktu bergabung & \textcite{herbsleb2001} (Subbab~\ref{sec:koordinasiLintasSitus}) \\ \hline
-	K9 & Ringkasan memakai \f{effort} yang dijadwalkan di PMP sebagai realisasi. Seberapa dekat angka itu dengan \f{effort} yang benar-benar terpakai? & Pencatatan realisasi & \textcite{tawosi2022}; \textcite{jorgensen2025} (Subbab~\ref{sec:pencatatanRealisasi}, \ref{sec:psTawosi}, \ref{sec:pengukuranBias}) \\ \hline
-	K10 & Berdasarkan temuan tadi, apa yang realistis diubah dalam perencanaan kapasitas triwulanan di PMP? & Umpan balik, ukuran selisih, dan rekomendasi perencanaan kapasitas & \textcite{jorgensen2004}; \textcite{jorgensen2023}; \textcite{runeson2009} (Subbab~\ref{sec:effortEstimation}, \ref{sec:pengukuranBias}); pembanding: \textcite{jorgensen2023tem} \\
+\begin{UIlongtable}{|P{0.07\linewidth}|P{0.38\linewidth}|P{0.19\linewidth}|P{0.22\linewidth}|}
+	\multicolumn{4}{|l|}{\bo{Kelompok A: Pencatatan Realisasi (PP1)}} \\ \hline
+	K1 & Bagaimana ruas Actual Effort di PMP diisi dan diperbarui selama proyek berjalan? Apakah caranya berbeda antara proyek satu situs dan proyek lintas situs? & Pencatatan realisasi & \textcite{jorgensen2025} \\ \hline
+	\multicolumn{4}{|l|}{\bo{Kelompok B: Temuan Kuantitatif (PP1)}} \\ \hline
+	K2 & Bagaimana tanggapan Anda atas temuan korelasi ini? & Korelasi estimasi--realisasi pada kedua kelompok & \textcite{tawosi2022} \\ \hline
+	K3 & Bagaimana tanggapan Anda atas temuan konsistensi ini? & Konsistensi estimasi pada kedua kelompok & \textcite{usman2018} \\ \hline
+	\multicolumn{4}{|l|}{\bo{Kelompok C: Penjelasan Selisih pada Proyek Lintas Situs (PP1)}} \\ \hline
+	K4 & Apa yang berubah ketika lebih banyak orang dari situs berbeda terlibat dalam satu proyek? & Jumlah orang pada proyek lintas situs & \textcite{herbsleb2001} \\ \hline
+	K5 & Pekerjaan apa yang muncul pada proyek lintas situs, tetapi tidak muncul pada proyek satu situs? & Pekerjaan tambahan pada proyek lintas situs & \textcite{britto2014,pasuksmit2024} \\ \hline
+	K6 & Apa yang biasanya membuat estimasi \f{Epic} dinaikkan setelah pengembangan dimulai? & Kenaikan estimasi \f{Epic} setelah pengembangan dimulai & \textcite{pasuksmit2022,pasuksmit2024} \\ \hline
+	\multicolumn{4}{|l|}{\bo{Kelompok D: Rancangan Rekomendasi (PP2)}} \\ \hline
+	K7 & Bagaimana tanggapan Anda atas rancangan rekomendasi ini? Apa yang perlu diubah agar rancangan ini dapat dijalankan pada \f{OKR Alignment}? & Tanggapan atas rancangan rekomendasi & \textcite{jorgensen2004} \\
 \end{UIlongtable}
+\endgroup
+
+Pertanyaan pada Tabel~\ref{tab:panduanKonfirmasi} berurutan dari data, temuan, penjelasan temuan, hingga rekomendasi.
+Kelompok A (K1) menanyakan cara realisasi dicatat.
+Jawabannya dipakai untuk memeriksa proksi realisasi dan mekanisme estimasi sebagai acuan pengerjaan.
+Kelompok B (K2 dan K3) meminta tanggapan narasumber atas temuan korelasi dan konsistensi tanpa mengarahkan jawabannya.
+
+Kelompok C (K4 sampai K6) menggali penjelasan selisih pada proyek lintas situs melalui tiga mekanisme kandidat.
+Ketiganya ditanyakan berurutan, yaitu keterlibatan lebih banyak orang, beban komunikasi antarsitus, dan perubahan lingkup.
+Perubahan lingkup ditanyakan melalui kenaikan estimasi \f{Epic}.
+Kelompok D (K7) mengonfirmasi rancangan rekomendasi.
+
+Panduan tersebut diuji keterbacaannya sebelum dipakai agar setiap pertanyaan dipahami dengan makna yang sama.
+Uji ini dilakukan oleh dua pembaca uji, yang latar belakangnya dimuat pada Tabel~\ref{tab:pembacaUji}.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Pembaca Uji Keterbacaan}
+	\label{tab:pembacaUji}
+	\small
+	\begin{tabular}{|P{0.10\linewidth}|P{0.42\linewidth}|P{0.38\linewidth}|}
+		\hline
+		\bo{Kode} & \bo{Latar Belakang} & \bo{Alasan Dipilih} \\ \hline
+		UK-1 & Akademisi di sebuah perguruan tinggi swasta dan praktisi di perusahaan multinasional selama lebih dari sepuluh tahun & Menilai kejelasan pertanyaan dari sisi akademik dan praktik \\ \hline
+		UK-2 & \f{Lead Project Manager} di perusahaan XYZ dengan pengalaman lima tahun, terutama pada pengembangan lintas situs & Mengenal istilah dan konteks pertanyaan (PMP, OKR, dan pengembangan lintas situs), tetapi bukan narasumber wawancara konfirmasi, sehingga jawaban wawancara tidak terpengaruh \\ \hline
+	\end{tabular}
+\end{table}
+
+Kedua pembaca uji meninjau setiap pertanyaan dan menandai kata atau kalimat yang sulit dipahami.
+Pertanyaan yang ditandai diperbaiki, lalu panduan diuji kembali.
 
 
 %-----------------------------------------------------------------------------%
 \section{Metode Pengumpulan Data}
-\label{sec:dataset}
+\label{sec:metodePengumpulanData}
 %-----------------------------------------------------------------------------%
-Data dikumpulkan melalui studi dokumen dan wawancara.
+Data penelitian ini dikumpulkan dengan dua teknik, yaitu studi dokumen dan wawancara.
+Studi dokumen menghasilkan data proyek OKR, yang kemudian disaring menjadi sampel.
+Wawancara menghasilkan data untuk mengonfirmasi temuan dari sampel tersebut.
 
-%-----------------------------------------------------------------------------%
 \subsection{Studi Dokumen}
-\label{sec:dataTiket}
-%-----------------------------------------------------------------------------%
-Studi dokumen memakai dokumentasi proses internal dan ekspor PMP/Jira. Menurut dokumentasi proses, \f{effort} diestimasi tiga kali, yaitu pada penyelarasan OKR (Subbab~\ref{sec:latarBelakang}), studi kelayakan, dan penjadwalan tugas. Penelitian ini hanya memakai estimasi pertama, yang ditetapkan oleh \f{Tech Lead} dan \f{QA Lead} dengan penilaian pakar (Subbab~\ref{sec:effortEstimation}) lalu dikunci sebelum tugas dialokasikan. Tidak ada langkah yang membandingkan estimasi dengan realisasinya, dan jenis estimasinya tidak dinyatakan.
+\label{sec:studiDokumen}
+Studi dokumen mencakup data proyek OKR dari PMP/Jira dan dokumen proses estimasi perusahaan XYZ.
+Data proyek berasal dari ekspor PMP/Jira bulan Desember 2026 dan mencakup triwulan ketiga 2024 hingga triwulan kedua 2026.
+Proyek yang terbawa ke triwulan berikutnya dihitung pada triwulan tempat proyek itu kini tercatat.
+Dua ruas data berasal dari sumber lain dan dicocokkan dengan kunci Jira setiap proyek.
+Ruas pertama adalah status proyek, yang diambil dari kueri status PMP bulan Desember 2026 atau, bila tidak tersedia, dari ekspor bulan Juli 2026.
+Ruas kedua adalah \f{assignee} (orang yang ditugasi mengerjakan pekerjaan di Jira) sebelum triwulan keempat 2025, yang diambil dari ekspor bulan Juli 2026.
 
-Ekspor PMP/Jira mencakup triwulan ketiga 2024 hingga triwulan ketiga 2026. Ekspor itu memuat halaman OKR per tim per triwulan, dengan satu baris per proyek OKR. Ekspor juga memuat satu baris per \f{Epic} Jira yang tertaut, yaitu kumpulan tugas satu tim untuk satu proyek, beserta \f{assignee} dan rincian \f{effort}-nya. Potret keanggotaan tim melengkapinya dengan orang, tim, dan situs. Berkas mentah dibekukan sehingga setiap pengulangan pengolahan membaca ekspor yang sama.
+Estimasi diambil dari halaman OKR setiap proyek di PMP.
+Dokumen proses menyebut tiga kali estimasi, yaitu pada \f{OKR Alignment}, studi kelayakan, dan penjadwalan tugas; penelitian ini memakai estimasi pertama.
+Estimasi pertama itu disusun oleh \f{Tech Lead} dan \f{QA Lead} dengan penilaian ahli \parencite{jorgensen2004}.
+Nilainya adalah jumlah estimasi semua peran bertipe TECH dalam orang-hari atau \f{man-day}, yaitu pekerjaan satu orang selama satu hari kerja.
+Tipe TECH memuat peran pengembang dan penguji, termasuk baris tanpa isian peran yang labelnya menyebut salah satu peran itu.
+\f{Product Manager} dan peran bisnis (tipe BUSINESS) tidak dihitung karena realisasi tidak mencatat keduanya.
 
-Estimasi proyek OKR adalah jumlah estimasi per peran pengembang dan penguji pada halaman OKR, dalam orang-hari (\f{man-day}). Peran \f{Product Manager} dan bisnis tidak dihitung karena realisasi pada PMP tidak memuatnya. Realisasi adalah jumlah \f{effort} terjadwal seluruh \f{Epic} proyek pada PMP, yang mencakup pengembangan, pengujian, integrasi, dan \f{code review}. Realisasi ini bukan catatan waktu (\f{timesheet}), hanya menghitung tugas yang dijadwalkan di PMP, dan baru tetap setelah pengujian disetujui. \textcite{tawosi2022} juga memakai proksi, yaitu lama status \f{In Progress}, karena waktu kerja jarang dicatat; bedanya, realisasi di sini tidak dapat divalidasi sehingga kecocokannya ditanyakan melalui K9 dan menjadi keterbatasan. \f{Effort} tambahan adalah realisasi dikurangi estimasi bila selisih itu positif; proyek lainnya dihitung tidak memiliki \f{effort} tambahan.
+Realisasi diambil dari ruas Actual Effort di PMP, yaitu \f{effort} yang dijadwalkan pada semua \f{Epic} sebuah proyek.
+\f{Epic} adalah bagian pekerjaan di dalam satu proyek OKR.
+Nilai Actual Effort sama dengan jumlah \f{effort} pada ruas FE, BE, QA, dan \f{native} semua \f{Epic} tersebut.
+Karena PMP masih mengubah nilai ini setelah proyek ditutup, realisasi diambil menurut keadaan pada tanggal ekspor.
+Realisasi ini merupakan proksi \f{effort} yang terpakai karena perusahaan XYZ tidak memiliki catatan waktu kerja atau \f{timesheet}.
+Oleh karena itu, proksi diperiksa lebih dahulu (Subbab~\ref{sec:pemeriksaanProksi}) dan dicatat sebagai keterbatasan penelitian.
 
-%-----------------------------------------------------------------------------%
-\subsection{Indikator Komposisi Tim Lintas Situs}
-\label{sec:dataKeanggotaan}
-%-----------------------------------------------------------------------------%
-Komposisi tim lintas situs diturunkan dari \f{assignee} pengembang dan penguji pada setiap \f{Epic} proyek. Setiap \f{assignee} dicocokkan ke orang pada potret keanggotaan dengan enam aturan berurutan, dari kesamaan alamat surel sampai kesamaan sebagian nama. Pencocokan ganda dipertahankan hanya bila semua kandidat berada pada situs yang sama. Situs seseorang adalah lokasinya pada potret keanggotaan 2026 sehingga perpindahan situs selama periode tidak teramati.
+Komposisi tim lintas situs diturunkan dari \f{assignee} pengembang dan penguji pada semua \f{Epic} sebuah proyek.
+Setiap \f{assignee} dicocokkan dengan data keanggotaan tim saat ini melalui empat aturan berurutan.
+Keempat aturan itu adalah alamat surel lengkap, nama pengguna pada alamat surel, nama yang sama persis, dan nama yang sama dengan nama pengguna surel.
+Bila satu \f{assignee} cocok dengan beberapa orang, kecocokan itu dipakai hanya jika semua orang tersebut berada di satu situs.
+\f{Assignee} yang tidak cocok dengan aturan mana pun, atau yang cocok dengan orang di situs berbeda, tidak diikutkan dalam penentuan komposisi tim.
 
-Sebuah proyek bersifat lintas situs bila \f{assignee} dari seluruh \f{Epic}-nya, tiap orang dihitung sekali, berasal dari dua situs atau lebih; selain itu proyek bersifat satu situs. Indikator ini kasar. Menurut \textcite{nguyenduc2015}, indikator dikotomis mewakili semua dimensi sebaran sekaligus sehingga dampak satu dimensi tertentu tidak dapat disimpulkan.
+Situs seseorang adalah lokasi keanggotaannya saat ini, sehingga perpindahan selama periode data tidak teramati.
+Sebuah proyek digolongkan lintas situs bila \f{assignee}-nya, masing-masing dihitung sekali, berasal dari dua situs atau lebih.
+Proyek lainnya digolongkan satu situs.
+Indikator dikotomis seperti ini kasar karena mewakili semua perbedaan antarsitus sekaligus \parencite{nguyenduc2015}.
+Alokasi tugas, pengelolaan sumber daya manusia, dan beban komunikasi tidak diukur per proyek.
+Ketiganya menjadi konteks dan mekanisme kandidat yang digali dalam wawancara.
 
-%-----------------------------------------------------------------------------%
-\subsection{Populasi dan Kriteria Inklusi}
-\label{sec:tahapPembersihanData}
-%-----------------------------------------------------------------------------%
-Populasi penelitian adalah seluruh proyek OKR pada ekspor PMP/Jira. Sampel ditetapkan dengan lima kriteria pada Tabel~\ref{tab:kriteriaInklusi} sebelum variabel apa pun dibentuk. Kriteria diterapkan berurutan, dan setiap proyek yang dikeluarkan dicatat beserta kriteria pertama yang tidak dipenuhinya. Kriteria ini sepadan dengan penyaringan pada kedua studi \f{story point} hasil SLR \parencite{tawosi2022,ahmed2026}. S2 menuntut pengembangan dan pengujian selesai karena realisasi masih berubah sampai pengujian disetujui. Tim kecil ditangani oleh ambang jumlah proyek minimum pada analisis (Subbab~\ref{sec:analisisKeselarasan}). Sampel utama berisi 1.536 proyek OKR dari 17 tim; alur seleksinya disajikan pada Tabel~\ref{tab:alurSeleksiSampel}.
+Data \f{Epic} juga dipakai untuk mendeskripsikan asal selisih pada P2 (Subbab~\ref{sec:analisisKonsistensi}).
+Estimasi \f{Epic} adalah pasangan ruas Estimate Dev Effort dan Estimate QA Effort di PMP.
+Riwayat perubahannya diambil dari catatan perubahan \f{Epic} di Jira.
 
-\UIlongtablecaption{Kriteria Inklusi}
-\UIlongtablelabel{tab:kriteriaInklusi}
-\UIlongtablecols{3}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{No.} & \bo{Kriteria} & \bo{Aturan} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{No.} & \bo{Kriteria} & \bo{Aturan} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.08\linewidth}|P{0.26\linewidth}|P{0.56\linewidth}|}
-	S1 & Data dapat dipakai & Triwulan tidak lebih dari triwulan kedua 2026 (ekspor diambil pada Juli 2026); berkas tim--triwulan memuat status pada setiap baris dan sekurang-kurangnya satu proyek dengan realisasi di atas nol; bukan baris duplikat; tidak memuat nilai pengganti 9.999 atau lebih \\ \hline
-	S2 & Proyek selesai & Status \f{staging}, UAT, regresi, \f{delivering}, \f{live testing}, atau selesai; proyek yang belum dimulai, dibatalkan, masih dirancang, atau masih dikembangkan dikeluarkan \\ \hline
-	S3 & Estimasi dan realisasi tercatat & Estimasi dan realisasi di atas nol; sekurang-kurangnya satu \f{Epic}; selisih realisasi dengan jumlah \f{effort} \f{Epic} tidak lebih dari 10\% realisasi; tidak ada \f{Epic} yang juga tercantum pada proyek lain \\ \hline
-	S4 & Situs \f{assignee} diketahui & Sekurang-kurangnya satu \f{assignee}, dan semua \f{assignee} tercocokkan ke orang yang situsnya diketahui \\ \hline
-	S5 & Rasio masuk akal & Realisasi dibagi estimasi berada pada rentang 1/20 sampai 20 \\
-\end{UIlongtable}
+\subsection{Populasi dan Sampel}
+\label{sec:populasiSampel}
+Populasi penelitian ini adalah proyek OKR perusahaan XYZ pada periode data tersebut.
+Sampel ditarik dari populasi itu dengan empat kriteria inklusi, yaitu S1 sampai S4, yang dimuat pada Tabel~\ref{tab:kriteriaSampel}.
 
-Proyek lintas situs dibandingkan dengan proyek satu situs pada sampel pembanding, yaitu proyek dalam sampel utama dengan dua \f{assignee} atau lebih. Proyek satu orang tidak mungkin lintas situs. Mengikutkannya akan mencampurkan pengaruh lintas situs dengan pengaruh jumlah orang; menurut \textcite{herbsleb2001}, keterlambatan lintas situs berjalan melalui jumlah orang yang terlibat. Sampel pembanding berisi 1.348 proyek, terdiri atas 383 proyek lintas situs dan 965 proyek satu situs. Sebanyak 188 proyek satu orang tetap dalam sampel utama dan hanya dideskripsikan.
+\begin{table}[htbp]
+	\centering
+	\caption{Kriteria Inklusi Sampel}
+	\label{tab:kriteriaSampel}
+	\small
+	\begin{tabular}{|P{0.08\linewidth}|P{0.24\linewidth}|P{0.58\linewidth}|}
+		\hline
+		\bo{Kode} & \bo{Kriteria} & \bo{Rincian} \\ \hline
+		S1 & Data dapat dipakai & Proyek berada pada triwulan kedua 2026 atau sebelumnya; rekamannya tidak dihapus; tim pada triwulan itu memiliki sedikitnya satu proyek dengan realisasi di atas nol; tidak ada baris ganda; tidak ada nilai pengisi sebesar 9.999 atau lebih. \\ \hline
+		S2 & Proyek selesai & Status proyek adalah \f{staging}, UAT, \f{regression}, \f{delivering}, \f{live testing}, atau \f{done}. \\ \hline
+		S3 & Estimasi dan realisasi tercatat & Estimasi dan realisasi di atas nol; proyek memiliki sedikitnya satu \f{Epic}; realisasi berbeda paling banyak 10\% dari jumlah \f{effort} semua \f{Epic}-nya; tidak ada \f{Epic} yang dipakai bersama proyek lain. \\ \hline
+		S4 & Situs \f{assignee} diketahui & Sesudah pencocokan, proyek masih memiliki sedikitnya satu \f{assignee} yang situsnya diketahui. \\ \hline
+	\end{tabular}
+\end{table}
 
-%-----------------------------------------------------------------------------%
+Kriteria pada Tabel~\ref{tab:kriteriaSampel} diterapkan berurutan, dan proyek yang gugur dicatat pada kriteria pertama yang tidak dipenuhinya.
+Kriteria S2 mengikuti \textcite{tawosi2022}, yang hanya menganalisis isu yang telah selesai dikerjakan.
+
+Proyek yang memenuhi keempat kriteria membentuk sampel utama.
+Sampel pembanding adalah proyek pada sampel utama yang memiliki dua \f{assignee} atau lebih.
+Batas ini dipakai karena proyek dengan satu \f{assignee} hanya dapat berupa proyek satu situs \parencite{herbsleb2001}.
+Proyek dengan satu \f{assignee} dideskripsikan secara terpisah.
+
+Tidak ada proyek yang dikeluarkan karena rasio realisasi terhadap estimasinya.
+Penyaringan menurut rasio membuang salah estimasi terbesar, padahal salah estimasi itulah yang diukur oleh korelasi dan konsistensi.
+Sebagai analisis sensitivitas, korelasi dan konsistensi dihitung ulang tanpa proyek yang rasionya berada di luar rentang 1/20 sampai 20.
+
 \subsection{Wawancara}
-\label{sec:pengumpulanWawancara}
-%-----------------------------------------------------------------------------%
-Wawancara identifikasi masalah dengan N1 telah dilakukan, dan transkripnya dimuat pada Lampiran~\ref{appendix:wawancara}. Wawancara konfirmasi dilakukan setelah analisis kuantitatif selesai dan direkam dengan persetujuan narasumber. Transkripsi dan pengodean dikerjakan sendiri oleh peneliti secara manual.
+\label{sec:wawancara}
+Wawancara konfirmasi dilakukan dengan empat narasumber yang mewakili empat peran di perusahaan XYZ.
+Setiap narasumber diwawancarai satu kali pada tahap kedelapan, yaitu di akhir pengumpulan data.
+Tabel~\ref{tab:narasumber} memuat kode dan peran setiap narasumber.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Narasumber Wawancara Konfirmasi}
+	\label{tab:narasumber}
+	\small
+	\begin{tabular}{|P{0.12\linewidth}|P{0.38\linewidth}|P{0.40\linewidth}|}
+		\hline
+		\bo{Kode} & \bo{Peran} & \bo{Situs kerja} \\ \hline
+		N1 & \f{Project Manager} & \todo{situs kerja N1} \\ \hline
+		N2 & \f{Tech Lead} & \todo{situs kerja N2} \\ \hline
+		N3 & \f{Product Manager} & \todo{situs kerja N3} \\ \hline
+		N4 & \f{Senior Engineer} & \todo{situs kerja N4} \\ \hline
+	\end{tabular}
+\end{table}
+% TODO (isi): situs kerja N1, N2, N3, dan N4 untuk kolom ketiga Tabel narasumber (tab:narasumber).
+
+Menurut Tabel~\ref{tab:narasumber}, narasumber berasal dari sisi pengelolaan proyek, pengembangan, dan produk.
+N1 juga menjadi narasumber wawancara identifikasi masalah, sehingga syarat konfirmasi temuan memperhitungkan hal itu (Subbab~\ref{sec:analisisWawancara}).
+Wawancara mengikuti panduan pada Tabel~\ref{tab:panduanKonfirmasi}.
+Ringkasan temuan kuantitatif dan rancangan rekomendasi diperlihatkan kepada narasumber selama wawancara.
+\todo{Cara wawancara (daring atau luring), durasi, dan perekaman.}
+% TODO (isi): cara wawancara konfirmasi (daring atau luring), perkiraan durasi, bahasa, serta cara perekaman dan pencatatannya; belum ada di DECISIONS.md.
 
 
 %-----------------------------------------------------------------------------%
 \section{Metode Pengolahan Data}
-\label{sec:metodologiAnalisis}
+\label{sec:metodePengolahanData}
 %-----------------------------------------------------------------------------%
-Perbandingan kelompok dijalankan pada sampel pembanding dengan proyek OKR sebagai unit analisis, tim sebagai unit uji, dan orang-hari sebagai satuan.
+Data kuantitatif diolah dalam tiga langkah yang mengikuti \textcite{tawosi2022}, yaitu pemeriksaan proksi realisasi, analisis korelasi, dan analisis konsistensi.
+Korelasi dan konsistensi diukur terpisah karena statistik akurasi yang berbeda mengukur aspek yang berbeda \parencite{kitchenham2001}.
+Putusan atas P1 dan P2 kemudian ditarik dengan aturan keputusan.
+Dari putusan itu disusun rancangan rekomendasi.
+Terakhir, data wawancara dianalisis dan rancangan tersebut disesuaikan menjadi rekomendasi akhir.
 
-%-----------------------------------------------------------------------------%
-\subsection{Operasionalisasi Proposisi}
-\label{sec:operasionalisasi}
-%-----------------------------------------------------------------------------%
-Pertanyaan penelitian pertama dijawab oleh dua proposisi dari kerangka teoretis (Subbab~\ref{sec:kerangkaTeoretis}). P1 (korelasi) menyatakan bahwa korelasi estimasi--realisasi lebih rendah pada proyek lintas situs daripada pada proyek satu situs. P2 (konsistensi) menyatakan bahwa realisasi lebih sering dan lebih jauh berada di atas estimasi pada proyek lintas situs daripada pada proyek satu situs. Tabel~\ref{tab:operasionalisasi} memetakan setiap konstruk ke ukuran dan operasionalisasinya.
+\subsection{Pemeriksaan Proksi Realisasi}
+\label{sec:pemeriksaanProksi}
+Langkah pertama memeriksa sejauh mana realisasi mewakili \f{effort} yang benar-benar terpakai.
+Karena catatan waktu kerja tidak tersedia, realisasi tidak dapat dibandingkan dengan \f{effort} yang sebenarnya.
+Oleh karena itu, pemeriksaan dilakukan dengan dua cara.
+Pertama, konsistensi internal realisasi diperiksa melalui kriteria S3, yaitu kesesuaian realisasi proyek dengan jumlah \f{effort} semua \f{Epic}-nya.
+Kedua, cara realisasi diisi dan diperbarui ditanyakan kepada narasumber melalui K1.
+Kedua cara itu menilai kewajaran proksi dan belum memvalidasinya.
 
-\UIlongtablecaption{Operasionalisasi Konstruk}
-\UIlongtablelabel{tab:operasionalisasi}
-\UIlongtablecols{4}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Konstruk} & \bo{Ukuran} & \bo{Operasionalisasi pada data} & \bo{Sumber} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Konstruk} & \bo{Ukuran} & \bo{Operasionalisasi pada data} & \bo{Sumber} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.16\linewidth}|P{0.20\linewidth}|P{0.32\linewidth}|P{0.18\linewidth}|}
-	Komposisi tim lintas situs (konstruk penjelas) & Indikator dikotomis: lintas situs atau satu situs & \f{Assignee} dari seluruh \f{Epic} proyek dipetakan ke situsnya; lintas situs bila berasal dari dua situs atau lebih (Subbab~\ref{sec:dataKeanggotaan}) & \textcite{nguyenduc2015} \\ \hline
-	Korelasi estimasi--realisasi (P1) & Korelasi Spearman $\rho$ antara estimasi dan realisasi per tim, terpisah per kelompok & Dihitung pada tim dengan sekurang-kurangnya 10 proyek pada tiap kelompok; selisih per tim $\Delta\rho = \rho_{\text{satu}} - \rho_{\text{lintas}}$ & Diadaptasi dari \textcite{tawosi2022} dan \textcite{ahmed2026} \\ \hline
-	Konsistensi estimasi (P2) & Median rasio realisasi terhadap estimasi per tim, terpisah per kelompok; arah median terhadap rasio 1 dan proporsi proyek di atas estimasi (deskripsi) & Dihitung pada tim dengan sekurang-kurangnya 10 proyek pada tiap kelompok; selisih per tim $\Delta = \text{median}_{\text{lintas}} - \text{median}_{\text{satu}}$ & Diadaptasi dari \textcite{tawosi2022}, \textcite{jorgensen2023}, dan \textcite{ahmed2026} \\ \hline
-	Konsistensi per kelas ukuran (deskripsi) & Median realisasi dan median rasio per kelas ukuran estimasi & Tiga kelas menurut tertil estimasi pada sampel pembanding (Lampiran~\ref{appendix:rincianUji}); konsisten bila median realisasi naik menurut kelas dan median rasio serupa antarkelas & Diadaptasi dari \textcite{tawosi2022} \\ \hline
-	Ukuran estimasi (penjelasan tandingan) & Tiga kelas ukuran estimasi yang sama & Arah selisih proyek lintas situs terhadap proyek satu situs diuraikan di dalam setiap kelas, tanpa uji & \textcite{tawosi2022}; \textcite{usman2018} \\ \hline
-	Jumlah orang (penjelasan tandingan) & Kelas jumlah \f{assignee} menurut tertil: 2--3, 4--5, dan $\ge 6$ & Arah temuan utama diuraikan per kelas, tanpa uji; proyek satu \f{assignee} tidak dibandingkan; K8 menggali mekanismenya & \textcite{herbsleb2001} \\ \hline
-	Jenis estimasi (pertanyaan penelitian kedua) & Kategori: modus, median, rerata, estimasi ditambah cadangan, atau campuran & Ditetapkan dari wawancara konfirmasi (K2); menentukan ukuran selisih utama & \textcite{jorgensen2023}; \textcite{jorgensen2023tem} \\
-\end{UIlongtable}
+\subsection{Analisis Korelasi}
+\label{sec:analisisKorelasi}
+Langkah kedua mengukur korelasi estimasi dengan realisasi untuk menguji P1.
+Ukurannya adalah korelasi peringkat Spearman ($\rho$), yang membandingkan urutan estimasi dengan urutan realisasi.
+Korelasi dihitung pada sampel pembanding untuk setiap kelompok, yaitu proyek satu situs dan proyek lintas situs.
+Kekuatannya dibaca dengan kategori rendah, sedang, dan kuat seperti pada \textcite{tawosi2022}.
+Kedua kelompok kemudian dibandingkan melalui selisih korelasi, yaitu korelasi satu situs dikurangi korelasi lintas situs.
+Selisih yang positif searah dengan P1.
 
-\textcite{tawosi2022} menganalisis korelasi dan konsistensi per proyek, tanpa menggabungkan isu antarproyek. Padanan ``proyek'' itu di sini adalah tim, karena tim yang menyusun estimasi dan memiliki halaman OKR-nya. Proyek dalam satu tim tidak saling bebas antartriwulan sehingga tim menjadi unit uji kedua proposisi.
+\subsection{Analisis Konsistensi}
+\label{sec:analisisKonsistensi}
+Langkah ketiga mengukur konsistensi estimasi untuk menguji P2.
+Ukurannya adalah rasio realisasi terhadap estimasi setiap proyek, dengan estimasi sebagai pembagi \parencite{jorgensen2023}.
+MMRE tidak dipakai karena ukuran itu hanya tepat untuk jenis estimasi tertentu \parencite{jorgensen2022mmre}.
+Rasio sebesar satu merupakan garis ideal, sedangkan rasio di atas satu menandakan estimasi terlalu rendah.
+Median rasio dihitung untuk setiap kelompok pada sampel pembanding, lalu dibandingkan dengan garis ideal \parencite{tawosi2022}.
+Kedua kelompok dibandingkan melalui selisih median, yaitu median lintas situs dikurangi median satu situs.
+Selisih yang positif searah dengan P2.
 
-%-----------------------------------------------------------------------------%
-\subsection{Ukuran}
-\label{sec:ukuran}
-%-----------------------------------------------------------------------------%
-Ukuran yang dipakai adalah ukuran pada Tabel~\ref{tab:ukuran}. Untuk estimasi dalam orang-hari, garis idealnya adalah rasio 1 (Subbab~\ref{sec:kesalahanBias}), bukan garis yang diturunkan dari kelas terkecil. Sebagian besar estimasi berupa bilangan bulat sehingga banyak nilai kembar; karena itu $\rho$ dihitung dengan koreksi nilai kembar. Pencilan tidak dibuang karena kriteria S5 sudah membatasi rasio, dan membuang pencilan akan memotong realisasi tinggi yang menjadi pokok P2.
+Tiga deskripsi melengkapi perbandingan itu tanpa mengubah putusan.
+Deskripsi pertama adalah arah kesalahan estimasi.
+Setiap tim digolongkan menurut letak median rasionya terhadap garis ideal, lalu jumlah tim dihitung per kelompok.
+Proporsi proyek di atas, sama dengan, dan di bawah estimasi juga dihitung per kelompok.
+Setiap proporsi disertai \f{confidence interval} (CI) 95\% dengan metode Wilson \parencite{wilson1927}.
 
-%-----------------------------------------------------------------------------%
-\subsection{Analisis Korelasi (P1)}
-\label{sec:analisisKeselarasan}
-%-----------------------------------------------------------------------------%
-Analisis korelasi berlangsung dalam tiga langkah. Pertama, untuk setiap tim dihitung $\rho$ Spearman antara estimasi dan realisasi, terpisah untuk proyek satu situs dan proyek lintas situs. Tim diikutkan bila memiliki sekurang-kurangnya 10 proyek pada tiap kelompok. Kedua, untuk setiap tim dihitung selisih kedua korelasi itu, $\Delta\rho_t = \rho_{t,\text{satu}} - \rho_{t,\text{lintas}}$, yang menurut P1 positif. Ketiga, selisih semua tim diuji dengan uji Wilcoxon \f{signed-rank} eksak, yaitu uji yang memeriksa apakah selisih berpasangan pada beberapa tim cenderung searah \parencite{ahmed2026}. Hasilnya dilaporkan bersama median $\Delta\rho$, jumlah tim yang searah dengan prediksi, dan besar efek $r_{rb}$ \parencite{kerby2014}. Besar efek itu dibaca dengan patokan Cohen 0,10; 0,30; dan 0,50, seperti \textcite{tawosi2022} membaca $\rho$.
+Deskripsi kedua adalah median rasio menurut kelas jumlah \f{assignee} dan kelas ukuran estimasi.
+Kelas jumlah \f{assignee} adalah 2, 3, 4, 5--6, dan 7 atau lebih.
+Kelas ukuran estimasi adalah paling banyak 5, 8--13, 21--34, dan lebih dari 34 orang-hari.
+Jumlah \f{assignee} mewakili mekanisme kandidat lebih banyak orang \parencite{herbsleb2001}.
+Hasil per kelasnya menunjukkan seberapa besar selisih pada P2 berjalan melalui jumlah orang.
+Sebaliknya, ukuran estimasi merupakan penjelasan lain atas selisih tersebut.
+Untuk kedua pembagian, uji pada Subbab~\ref{sec:aturanKeputusan} diulang dengan strata tim dan kelas.
 
-Kuasa uji ini rendah karena tim yang memenuhi syarat sedikit; hasil yang tidak signifikan karena itu bukan bukti tidak adanya perbedaan \parencite{wasserstein2016}. Rincian ambang dan kuasa uji ada pada Lampiran~\ref{appendix:rincianUji}.
+Deskripsi ketiga adalah estimasi ulang \f{Epic}, yang menunjukkan kapan selisih pada P2 muncul.
+Mengikuti \textcite{pasuksmit2022}, sebuah \f{Epic} dianggap diestimasi ulang bila estimasinya berubah lebih dari satu jam setelah \f{Epic} itu mulai dikerjakan.
+Pengisian estimasi yang pertama tidak dihitung sebagai perubahan.
+Untuk setiap \f{Epic} dideskripsikan proporsi yang diestimasi ulang, jumlah, arah, dan besar perubahannya, serta waktu hingga perubahan pertama.
+Nilai awal dan nilai akhir estimasi \f{Epic} juga dikorelasikan dengan lama pengerjaannya, yaitu \f{In-Progress Time} \parencite{tawosi2022}.
 
-%-----------------------------------------------------------------------------%
-\subsection{Analisis Konsistensi (P2)}
-\label{sec:analisisBias}
-%-----------------------------------------------------------------------------%
-Analisis konsistensi mengikuti tiga langkah analisis korelasi. Pertama, untuk setiap tim yang memenuhi syarat dihitung median rasio realisasi terhadap estimasi, terpisah untuk proyek satu situs dan proyek lintas situs. Median per unit mengikuti cara \textcite{tawosi2022} membaca konsistensi. Estimasi menjadi pembagi rasio, mengikuti \textcite{jorgensen2023}. Kedua, untuk setiap tim dihitung selisih $\Delta_t = \text{median}_{t,\text{lintas}} - \text{median}_{t,\text{satu}}$, yang menurut P2 positif. Ketiga, selisih semua tim diuji dengan uji Wilcoxon \f{signed-rank} eksak dua sisi, diadaptasi dari \textcite{ahmed2026}. Hasilnya dilaporkan bersama median $\Delta$, jumlah tim yang searah dengan prediksi, dan $r_{rb}$ \parencite{kerby2014}.
+Pada tingkat proyek, deskripsi ketiga memuat proporsi proyek sampel pembanding yang memiliki \f{Epic} yang diestimasi ulang.
+Bila semua \f{Epic} sebuah proyek memiliki estimasi awal, rasio proyek itu dipecah menjadi tiga bagian.
+Bagian penjadwalan membandingkan jumlah estimasi awal \f{Epic} dengan estimasi proyek OKR.
+Bagian pengembangan membandingkan estimasi akhir \f{Epic} dengan estimasi awalnya, sedangkan bagian sisa membandingkan realisasi dengan estimasi akhir \f{Epic}.
+Setiap bagian dibandingkan antarkelompok dengan uji yang sama.
+Bagian penjadwalan hanya dibaca antarkelompok karena cakupan estimasi \f{Epic} lebih sempit daripada estimasi proyek OKR.
+Sebagian besar estimasi ulang mengubah realisasi pada saat yang sama, sehingga deskripsi ini tidak menjadi bukti tersendiri bagi P2.
 
-Arah estimasi tiap tim dibaca terhadap garis ideal, yaitu rasio 1. Median rasio 0,90--1,10 berarti tepat, di atas 1,10 berarti terlalu rendah, dan di bawah 0,90 berarti terlalu tinggi. Toleransi 10\% diadaptasi dari \textcite{mateen2023}. Toleransi itu dihitung terhadap estimasi, sesuai anjuran \textcite{kitchenham2001}. Arah ini dibaca pada setiap tim dengan sekurang-kurangnya 10 proyek pada suatu kelompok, lalu dilaporkan sebagai jumlah tim per kelompok. Cara ini meniru \textcite{tawosi2022}, yang melaporkan 7 proyek dekat garis ideal, 4 proyek terlalu tinggi, dan 21 proyek terlalu rendah. Proporsi proyek dengan realisasi di atas, sama dengan, dan di bawah estimasi juga dilaporkan sebagai deskripsi.
+\subsection{Aturan Keputusan}
+\label{sec:aturanKeputusan}
+Selisih korelasi dan selisih median antara kedua kelompok diuji dengan uji permutasi berstrata tim \parencite{ernst2004}.
+Uji ini menilai apakah selisih sebesar yang teramati dapat muncul bila label kelompok ditukar secara acak.
+Unit ujinya adalah proyek pada sampel pembanding, dan stratanya adalah tim.
+Label satu situs dan lintas situs diacak hanya di dalam setiap tim, sehingga setiap tim mempertahankan jumlah proyek pada kedua kelompoknya.
+Dengan demikian, perbedaan antartim tidak dapat menghasilkan selisih dengan sendirinya.
+Tim yang proyeknya hanya berada pada satu kelompok tidak menyumbang informasi pada uji ini.
 
-Pemeriksaan kelas ukuran membagi estimasi pada sampel pembanding menjadi tiga kelas menurut tertilnya. Untuk setiap kelas dan kelompok dilaporkan median realisasi, median rasio beserta rentang antarkuartilnya, dan $\rho$. Tujuan pertama adalah konsistensi per kelas, berangkat dari temuan \textcite{tawosi2022} bahwa konsistensi estimasi menurun pada pekerjaan yang lebih besar. Estimasi disebut konsisten antarkelas bila median realisasi naik menurut urutan kelas dan median rasio serupa antarkelas. Median rasio yang naik menurut kelas berarti pekerjaan besar lebih sering diestimasi terlalu rendah. Tujuan kedua adalah memeriksa ukuran estimasi sebagai penjelasan tandingan, yaitu apakah arah selisih proyek lintas situs terhadap proyek satu situs bertahan di dalam setiap kelas. Kedua deskripsi ini tanpa uji.
-
-Pemeriksaan kelas jumlah orang menguraikan penjelasan tandingan dari \textcite{herbsleb2001}. Jumlah \f{assignee} pada sampel pembanding dibagi tiga kelas menurut tertilnya. Untuk setiap kelas dan kelompok dilaporkan median rasio dan proporsi proyek di atas estimasi. Deskripsi tanpa uji ini menunjukkan apakah arah selisih antarkelompok bertahan pada jumlah orang yang serupa.
-
-%-----------------------------------------------------------------------------%
-\subsection{Jenis Estimasi dan Pemilihan Ukuran Selisih}
-\label{sec:jenisEstimasi}
-%-----------------------------------------------------------------------------%
-Pertanyaan penelitian kedua memerlukan ukuran selisih yang sesuai dengan jenis estimasi proyek OKR. Tabel~\ref{tab:petaUkuranBias} memetakan setiap jenis ke ukuran selisih utama. Semua baris dihitung sebelum wawancara; wawancara konfirmasi (K2) lalu menentukan baris yang menjadi ukuran utama.
+Nilai \f{p} dihitung dari 10.000 permutasi dengan bilangan acak awal yang tetap.
+Nilai itu adalah proporsi permutasi yang selisihnya, tanpa melihat tanda, sama dengan atau lebih besar daripada selisih teramati.
+Taraf signifikansi yang dipakai adalah 0,05 dua sisi, tanpa koreksi untuk uji berganda.
+Tabel~\ref{tab:aturanKeputusan} memuat tiga putusan yang berlaku sama untuk P1 dan P2.
 
 \begin{table}[htbp]
 	\centering
-	\caption{Pemetaan Jenis Estimasi ke Ukuran Selisih Utama}
-	\label{tab:petaUkuranBias}
-	\begin{tabular}{|P{0.24\linewidth}|P{0.38\linewidth}|P{0.28\linewidth}|}
+	\caption{Aturan Keputusan Proposisi P1 dan P2}
+	\label{tab:aturanKeputusan}
+	\small
+	\begin{tabular}{|P{0.24\linewidth}|P{0.68\linewidth}|}
 		\hline
-		\bo{Jenis estimasi} & \bo{Ukuran selisih utama} & \bo{Estimasi dianggap tepat bila} \\ \hline
-		Median: separuh proyek berada di bawahnya dan separuh di atasnya & Median rasio realisasi terhadap estimasi dikurangi satu; median selisih realisasi dikurangi estimasi \parencite{jorgensen2023} & Sekitar separuh proyek berada di atas estimasi \\ \hline
-		Rerata: rata-rata realisasi pekerjaan serupa & Rerata selisih relatif dengan estimasi sebagai pembagi; rerata selisih tanpa pembagi \parencite{jorgensen2023} & Rerata selisih relatif mendekati nol \\ \hline
-		Modus: nilai yang paling mungkin & Ukuran bias yang tepat mungkin tidak ada \parencite{jorgensen2023}; ukuran median dilaporkan secara deskriptif & Sulit dinilai: pada sebaran miring kanan, estimasi modus yang sempurna pun tampak terlalu rendah \\ \hline
-		Estimasi ditambah cadangan: angka yang sengaja dibuat lebih tinggi agar jarang terlampaui & Proporsi proyek di atas estimasi \parencite{jorgensen2023tem} & Proporsi itu sama dengan peluang terlampaui yang dimaksud, misalnya 15\% \\ \hline
-		Campuran atau tidak jelas & Ukuran median & Jenisnya ditebak secara beralasan dari tujuan estimasi \parencite{jorgensen2023}; ukuran median dilaporkan secara deskriptif \\ \hline
+		\bo{Putusan} & \bo{Kriteria} \\ \hline
+		Didukung & Selisih antarkelompok positif dan nilai \f{p} di bawah 0,05. \\ \hline
+		Indikasi & Selisih antarkelompok positif, nilai \f{p} sebesar 0,05 atau lebih, dan lebih dari separuh tim menunjukkan arah yang sama dengan proposisi. \\ \hline
+		Tidak didukung & Keadaan selain kedua kriteria di atas. \\ \hline
 	\end{tabular}
 \end{table}
 
-%-----------------------------------------------------------------------------%
-\subsection{Aturan Keputusan}
-\label{sec:aturanKeputusan}
-%-----------------------------------------------------------------------------%
-Tabel~\ref{tab:kriteriaKeputusan} memuat aturan keputusan yang sama untuk P1 dan P2. Tiga simpulan dimungkinkan: ``didukung'', ``indikasi'', dan ``tidak didukung''. Simpulan ``indikasi'' berarti arah yang konsisten dengan prediksi tanpa memenuhi semua syarat; simpulan itu bukan dukungan dan bukan ketiadaan keterkaitan. Mayoritas tim berarti lebih dari separuh tim yang memenuhi syarat searah dengan prediksi; hitungan ini mengikuti cara \textcite{ahmed2026} melaporkan jumlah unit yang searah. Koreksi kelipatan uji tidak diterapkan karena P1 dan P2 adalah proposisi terpisah.
+Putusan Indikasi pada Tabel~\ref{tab:aturanKeputusan} bergantung pada arah per tim.
+Untuk P1, tim yang dihitung adalah tim dengan sedikitnya tiga proyek pada setiap kelompok.
+Untuk P2, tim yang dihitung adalah tim yang memiliki proyek pada kedua kelompok.
+Putusan Tidak didukung dibaca dengan hati-hati karena hasil yang tidak signifikan belum membuktikan ketiadaan perbedaan \parencite{wasserstein2016}.
 
-\UIlongtablecaption{Aturan Keputusan per Proposisi}
-\UIlongtablelabel{tab:kriteriaKeputusan}
-\UIlongtablecols{2}
-\UIlongtablefirsthead{%
-	\hline
-	\bo{Unsur} & \bo{Ketentuan} \\
-	\hline}
-\UIlongtablehead{%
-	\hline
-	\bo{Unsur} & \bo{Ketentuan} \\
-	\hline}
-\UIlongtabletail{\hline}
-\UIlongtablelasttail{\hline}
-\begin{UIlongtable}{|P{0.22\linewidth}|P{0.70\linewidth}|}
-	Taraf signifikansi & $\alpha = 0{,}05$, dua sisi, pada semua uji; nilai $p$ eksak dilaporkan apa adanya \\ \hline
-	Tim yang memenuhi syarat & Sekurang-kurangnya 10 proyek pada tiap kelompok dalam sampel pembanding; alasannya dirinci pada Lampiran~\ref{appendix:rincianUji} \\ \hline
-	Besar efek & $r_{rb}$ dilaporkan dan dibaca dengan patokan Cohen seperti \textcite{tawosi2022} membaca $\rho$; tidak ada ambang besar efek tersendiri \\ \hline
-	Didukung & Median selisih $> 0$ ($\Delta\rho$ untuk P1, $\Delta$ untuk P2) dan uji Wilcoxon $p < 0{,}05$ \\ \hline
-	Indikasi & Median selisih $> 0$ dan mayoritas tim searah dengan prediksi, tetapi $p \ge 0{,}05$ \\ \hline
-	Tidak didukung & Median selisih $\le 0$, atau tim yang searah dengan prediksi tidak mencapai mayoritas \\ \hline
-	Tidak mengubah simpulan & Arah estimasi per tim; proporsi proyek di atas, sama dengan, dan di bawah estimasi (proporsi di atas estimasi menggambarkan sisi ``lebih sering'' pada P2); deskripsi per kelas ukuran dan per kelas jumlah orang; jenis estimasi, yang mengubah cara membaca tingkat selisih untuk pertanyaan penelitian kedua; analisis konten wawancara, yang menetapkan jenis estimasi, menafsirkan mekanisme, dan menjawab pertanyaan penelitian kedua \\
-\end{UIlongtable}
+\subsection{Penyusunan Rekomendasi}
+\label{sec:penyusunanRekomendasi}
+Rekomendasi ditujukan pada praktik \f{effort estimation} pada \f{OKR Alignment}, saat estimasi dibuat dan dikunci.
+Rancangannya disusun dari putusan P1 dan P2 dalam bentuk umpan balik estimasi--realisasi per proyek.
+Umpan balik itu memuat keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi.
+Bentuk ini dipilih karena akurasi estimasi membaik bila umpan balik menjelaskan kaitan berbagai faktor dengan \f{effort} \parencite{jorgensen2004}.
+Rancangan ini dikonfirmasi kepada narasumber melalui K7.
 
-%-----------------------------------------------------------------------------%
 \subsection{Analisis Wawancara}
 \label{sec:analisisWawancara}
-%-----------------------------------------------------------------------------%
-Transkrip dianalisis dengan analisis konten kualitatif terarah \parencite{hsieh2005}, yaitu pengodean dengan daftar kode yang disusun lebih dahulu berdasarkan teori. Daftar kode awal diturunkan dari mekanisme kandidat pada kerangka teoretis (Subbab~\ref{sec:kerangkaTeoretis}) dan tiga hal yang digali K2, K5, dan K10. Untuk setiap temuan kuantitatif, daftar itu juga memuat tiga kode hasil: menguatkan, membantah atau mengoreksi, dan tidak tahu. Pernyataan yang tidak terwadahi diberi kode baru. Kode baru juga menampung jenis pekerjaan \parencite{ahmed2026}, yang tidak tercatat per proyek OKR sehingga dilaporkan sebagai keterbatasan.
+Wawancara ditranskripsikan dan dikodekan secara manual oleh peneliti.
+Pengodean memakai analisis konten kualitatif terarah, yaitu analisis yang berangkat dari kode awal yang diturunkan dari teori \parencite{hsieh2005}.
+Kode awal terdiri atas empat mekanisme kandidat pada kerangka teoretis serta topik K1 dan K7 pada Tabel~\ref{tab:panduanKonfirmasi}.
+Untuk setiap temuan kuantitatif ditambahkan tiga kode hasil, yaitu menguatkan, membantah atau mengoreksi, dan tidak tahu.
 
-Temuan dinyatakan terkonfirmasi bila sekurang-kurangnya satu dari N2, N3, atau N4 menguatkannya. Pernyataan N1 saja tidak cukup karena N1 juga menjadi sumber identifikasi masalah; perbedaan pandangannya dengan narasumber lain dilaporkan. Jenis estimasi proyek OKR yang disepakati memilih baris pada Tabel~\ref{tab:petaUkuranBias}.
+Sebuah temuan dinyatakan terkonfirmasi bila didukung oleh sedikitnya satu dari N2, N3, dan N4.
+Syarat ini dipakai karena N1 juga menjadi sumber identifikasi masalah.
+Perbedaan pendapat antara N1 dan narasumber lain dilaporkan apa adanya.
+
+Sesudah keempat wawancara selesai, rancangan rekomendasi disesuaikan dengan hasil analisis tersebut.
+Melalui K7, narasumber menanggapi rancangan dan menyebut bagian yang perlu diubah agar dapat dijalankan pada \f{OKR Alignment}.
+Bagian rancangan yang bertumpu pada temuan yang tidak terkonfirmasi dihapus, dan perubahan dari jawaban K7 diterapkan.
+Hasil penyesuaian ini adalah rekomendasi akhir, yang menjawab PP2.
 
 
 %-----------------------------------------------------------------------------%
 \section{Etika Penelitian}
 \label{sec:etikaPenelitian}
 %-----------------------------------------------------------------------------%
-Etika penelitian dijaga melalui langkah-langkah berikut.
-\begin{enumerate}
-	\item Ekspor PMP/Jira dan dokumentasi proses internal dipakai dengan izin perusahaan, dan perusahaan disamarkan sebagai XYZ.
-	\item Berkas yang memuat nama, alamat surel, nama proyek, dan kunci Jira disimpan di luar repositori yang dibagikan; dataset analisis hanya memuat kode acak dan jumlah.
-	\item Narasumber menyetujui keikutsertaannya setelah penjelasan (\f{informed consent}) mengenai tujuan, perekaman, dan hak untuk menolak atau berhenti; identitasnya disamarkan dengan kode, dan kutipan yang akan dimuat dikonfirmasi lebih dahulu.
-	\item Penggunaan kecerdasan buatan diungkapkan pada pernyataan di bagian awal naskah. Agen kecerdasan buatan membantu peneliti dan rekan sejawat dalam penyaringan SLR serta membantu penulisan naskah. Keputusan inklusi, analisis, pengodean, dan simpulan tetap tanggung jawab peneliti.
-\end{enumerate}
+Identitas perusahaan, tim, proyek, dan narasumber disamarkan di seluruh naskah.
+Perusahaan disebut XYZ, sedangkan narasumber disebut dengan kode N1 sampai N4.
+Tim dan proyek diberi kode acak, dan peta kodenya disimpan terpisah dari naskah.
+Data mentah dari PMP/Jira tidak dipublikasikan.
+
+Setiap narasumber dimintai persetujuan sebelum wawancara.
+\todo{Prosedur persetujuan narasumber dan izin perusahaan atas penggunaan data.}
+% TODO (isi): bentuk persetujuan narasumber (lisan atau tertulis, isi penjelasannya) dan izin perusahaan XYZ atas penggunaan data PMP/Jira; belum ada di DECISIONS.md.
 
 
 %-----------------------------------------------------------------------------%
 \section{Jadwal Penelitian}
 \label{sec:jadwalPenelitian}
 %-----------------------------------------------------------------------------%
-Tabel~\ref{tab:jadwal} merangkum kegiatan penelitian beserta perkiraan waktunya.
+Tabel~\ref{tab:jadwal} memuat jadwal bulanan kesembilan tahap pada Subbab~\ref{sec:alurPenelitian}.
 
-% Disalin dari jadwal penulis (Book3.xlsx), label mengikuti draf Word 13 November; angka pada baris kedua kepala tabel adalah minggu dalam bulan.
-\definecolor{jadwalKepala}{HTML}{D9D9D9}
-\definecolor{jadwalIsi}{HTML}{4472C4}
-\begin{UIlandscape}
-\begin{table}[p]
+% TODO (isi): tab:jadwal adalah Gantt bulanan dari spreadsheet penulis. Ganti kolom "Bulan pelaksanaan" dengan satu
+% kolom per bulan dan tandai bulan setiap tahap; data bulannya belum tersedia.
+\begin{table}[htbp]
 	\centering
 	\caption{Jadwal Penelitian}
 	\label{tab:jadwal}
 	\small
-	\setlength{\tabcolsep}{2pt}
-	\begin{tabular}{|P{6.2cm}|U{1.6cm}|U{2.6cm}|*{18}{U{0.55cm}|}}
+	\begin{tabular}{|P{0.06\linewidth}|P{0.50\linewidth}|P{0.34\linewidth}|}
 		\hline
-		\rowcolor{jadwalKepala}
-		& & & \multicolumn{5}{c|}{\bo{Oktober 2026}} & \multicolumn{4}{c|}{\bo{November 2026}} & \multicolumn{5}{c|}{\bo{Desember 2026}} & \multicolumn{4}{c|}{\bo{Januari 2027}} \\ \cline{4-21}
-		\rowcolor{jadwalKepala}
-		\multirow{-2}{*}{\bo{Kegiatan}} & \multirow{-2}{=}{\centering\bo{$<$ Juli 26}} & \multirow{-2}{=}{\centering\bo{Juli -- Sept 26}} & 1 & 2 & 3 & 4 & 5 & 1 & 2 & 3 & 4 & 1 & 2 & 3 & 4 & 5 & 1 & 2 & 3 & 4 \\ \hline
-		Wawancara identifikasi masalah dan \f{root cause analysis} & \cellcolor{jadwalIsi} &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
-		Eksplorasi Pertanyaan Penelitian dan Studi Literatur &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
-		Ekspor data dari PMP/Jira &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
-		Pelaksanaan dan Penyusunan SLR &  &  &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
-		Analisis kuantitatif: uji korelasi dan konsistensi estimasi &  &  &  &  &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  &  &  &  &  &  &  \\ \hline
-		Uji keterbacaan panduan wawancara konfirmasi &  &  &  &  &  &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  &  &  &  &  &  \\ \hline
-		Wawancara konfirmasi dan triangulasi (termasuk analisis kualitatif) &  &  &  &  &  &  &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  &  &  &  &  \\ \hline
-		Penyusunan rekomendasi &  &  &  &  &  &  &  &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  &  &  &  \\ \hline
-		Sidang SHP &  &  &  &  &  &  &  &  &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  &  &  \\ \hline
-		Penyusunan kesimpulan dan saran &  &  &  &  &  &  &  &  &  &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  &  \\ \hline
-		Revisi pasca-SHP &  &  &  &  &  &  &  &  &  &  &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  &  &  \\ \hline
-		Sidang Akhir &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & \cellcolor{jadwalIsi} & \cellcolor{jadwalIsi} &  &  &  \\ \hline
+		\bo{No} & \bo{Tahap} & \bo{Bulan pelaksanaan} \\ \hline
+		1 & Identifikasi Masalah & \todo{bulan} \\ \hline
+		2 & Tinjauan Literatur Sistematis & \todo{bulan} \\ \hline
+		3 & Penyusunan Kerangka Teoretis & \todo{bulan} \\ \hline
+		4 & Pengumpulan dan Penyiapan Data PMP/Jira & \todo{bulan} \\ \hline
+		5 & Analisis Korelasi dan Konsistensi & \todo{bulan} \\ \hline
+		6 & Penyusunan Rancangan Rekomendasi & \todo{bulan} \\ \hline
+		7 & Penyusunan dan Uji Keterbacaan Panduan Wawancara & \todo{bulan} \\ \hline
+		8 & Wawancara Konfirmasi & \todo{bulan} \\ \hline
+		9 & Penarikan Kesimpulan dan Saran & \todo{bulan} \\ \hline
 	\end{tabular}
 \end{table}
-\end{UIlandscape}

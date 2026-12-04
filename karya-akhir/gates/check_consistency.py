@@ -238,6 +238,32 @@ def check_alignment():
                     add("error", "lingkup-bab", f"{rel}:{n}",
                         f"merujuk \"{lbl}\" dari {defined.get(lbl, lbl)}; {src} tidak boleh memuat isi bab berikutnya", plain(t))
 
+    # section scope: a file may not \ref a label inside, or cite a key cited in, a forbidden section
+    # (e.g. Bab 1 never links to Subbab 2.2, Metode Pemilihan Literatur)
+    chapter_of = {k: [t for _, _, t in DOC.get(k, [])] for k in ("bab1", "bab2", "bab3", "bab4", "bab5")}
+    unit = re.compile(r"\s*\\(chapter|section)\*?\{")
+    for src, secs in A.get("section_scope", {}).items():
+        for sec in secs:
+            home = next((k for k, ts in chapter_of.items() if any(f"\\label{{{sec}}}" in t for t in ts)), None)
+            if home is None:
+                add("warn", "lingkup-subbab", src, f"label \"{sec}\" tidak ditemukan; aturan section_scope tidak dapat diperiksa")
+                continue
+            ts = chapter_of[home]
+            i = next(i for i, t in enumerate(ts) if f"\\label{{{sec}}}" in t)
+            start = next((j for j in range(i, -1, -1) if unit.match(ts[j])), i)
+            end = next((j for j in range(start + 1, len(ts)) if unit.match(ts[j])), len(ts))
+            body = "\n".join(ts[start:end])
+            labels = set(re.findall(r"\\(?:UIlongtable)?label\{([^}]+)\}", body)) | {sec}
+            keys = {k.strip() for g in re.findall(r"\\(?:text|paren)?cites?\{([^}]*)\}", body)
+                    for k in g.split(",") if k.strip()}
+            for _, rel, n, t in lines([src]):
+                hit = [l for l in re.findall(r"\\(?:eq)?ref\{([^}]+)\}", t) if l in labels]
+                hit += [k.strip() for g in re.findall(r"\\(?:text|paren)?cites?\{([^}]*)\}", t)
+                        for k in g.split(",") if k.strip() in keys]
+                for h in hit:
+                    add("error", "lingkup-subbab", f"{rel}:{n}",
+                        f"merujuk \"{h}\" dari subbab {sec}; {src} tidak boleh bersandar pada subbab itu", plain(t))
+
     # open markers (informational)
     for kind in ("TODO (revisi)", "TODO (isi)", "TODO (konversi)"):
         count = 0

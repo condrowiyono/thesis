@@ -2,90 +2,117 @@
 # Edit this file, then run (from the repo root):
 #   .venv/bin/python karya-akhir/diagrams/build_diagrams.py kerangka-teoretis --preview
 # and rebuild the thesis. Lengths in cm, y grows upwards; the text block is 15 cm wide.
-# Text is LaTeX (\f{}, \textcite{}, \parencite{} work). Every citation must also be argued in Bab 2.
+# Text is LaTeX (\f{}, \textcite{}, \parencite{} work). Every citation must also be argued in Subbab 2.4.
 #
-# Pola disamakan dengan kerangka Karya Akhir MTI lain, terutama Corry (contoh pada slide kuliah Formulating
-# Research Design, slide 18), Amanda, dan Farzana (penulis 2026-11-12): setiap kotak adalah teori beserta
-# rujukannya; kotak tengah = PP1 dan "terdiri dari" komponennya; kotak atas = PP2 dan "dipengaruhi" hasil PP1
-# serta teori lain; panah hanya berlabel "memengaruhi" atau "terdiri dari"; tanpa legenda.
-# Bab 2 is literature only: no case names, no interview codes.
+# Pola kerangka Karya Akhir MTI (Corry, Amanda, Farzana): setiap kotak adalah konsep beserta rujukannya, setiap
+# panah berlabel, tanpa legenda. Penelitian menyatakan keterkaitan, bukan sebab-akibat (DECISIONS.md §1, §7), jadi
+# label panah adalah "berkaitan dengan" (P1, P2), "menjelaskan" (mekanisme kandidat), dan "menjadi dasar" (umpan
+# balik); Gate 2 (kerangka-label-panah) menolak "memengaruhi". Mekanisme kandidat ditulis dengan nama, tanpa kode
+# C1-C4 (kode itu hanya ada di gates/alignment.yaml). Realisasi sebagai proksi hanya disebut di teks.
+# Bab 2 hanya literatur: tanpa nama kasus, kode wawancara, atau istilah metode Bab 3.
+#
+# Tata letak: baris atas = komposisi tim lintas situs -> sifat estimasi (korelasi P1, konsistensi P2) -> umpan
+# balik; baris bawah = empat mekanisme kandidat, dengan satu panah ke tengah panah keterkaitan (titik tak terlihat).
 
 width: 15
 font: \scriptsize
 
+# Every box is white with the same grey border: no colour coding, so no colour needs explaining (author's request).
 styles:
-  teori:  {fill: white, draw: black!60, line width: 0.6pt}
-  inti:   {fill: RoyalBlue!8, draw: RoyalBlue!70!black, line width: 0.9pt}
-  luaran: {fill: ForestGreen!8, draw: ForestGreen!70!black, line width: 0.9pt}
+  teori:  {fill: white, draw: black!60, line width: 0.6pt, minimum height: 2.0cm}
+  inti:   {fill: white, draw: black!60, line width: 0.6pt}
+  luaran: {fill: white, draw: black!60, line width: 0.6pt}
+  titik:  {draw: none, fill: none, inner sep: 0pt, minimum size: 0pt}
 
 edge_styles:
-  rel: {draw: black!70}
+  rel: {draw: black!75}
 
 nodes:
-  # --- baris atas: PP2 dan teori yang memengaruhinya ------------------------------------------------
-  - id: umpanbalik
-    at: [1.8, 4.4]
-    width: 3.3
-    style: teori
-    title: Alasan estimasi tidak akurat dan pendekatan perbaikannya
-    cite: [pasuksmit2024]
-  - id: rekomendasi
-    at: [7.5, 4.4]
-    width: 4.0
-    style: luaran
-    title: Rekomendasi perbaikan \f{effort estimation}
-  - id: ukuranselisih
-    at: [13.2, 4.4]
-    width: 3.3
-    style: teori
-    title: Jenis estimasi dan ukuran selisih
-    cite: [jorgensen2022mmre, jorgensen2023]
-
-  # --- baris tengah: PP1 dan teori yang memengaruhinya ----------------------------------------------
+  # ---------------------------------------------------------------- baris atas
   - id: komposisi
-    at: [1.8, 1.2]
-    width: 3.3
-    style: teori
-    title: Komposisi tim lintas situs
-    text: |
-      Pengembangan perangkat lunak global \parencite{herbslebmoitra2001}
-      Koordinasi lintas situs \parencite{herbsleb2001,cataldo2008}
-  - id: inti
-    at: [7.5, 1.2]
-    width: 4.0
+    at: [1.36, 0]
+    width: 2.5
     style: inti
-    title: Korelasi dan konsistensi estimasi \f{effort}
-    cite: [tawosi2022]
-  - id: ukuran
-    at: [13.2, 1.2]
-    width: 3.3
-    style: teori
-    title: Ukuran estimasi dan jumlah orang
-    text: |
-      Konsistensi menurun pada pekerjaan yang lebih besar \parencite{tawosi2022}
-      Keterlambatan lintas situs berjalan melalui jumlah orang \parencite{herbsleb2001}
-
-  # --- baris bawah: komponen PP1 ----------------------------------------------------------------------
+    title: Komposisi Tim Lintas Situs
+    text: Satu situs atau lintas situs
+    cite: [herbsleb2001, nguyenduc2015]
   - id: korelasi
-    at: [4.6, -2.2]
-    width: 3.8
-    style: teori
+    at: [8.45, 1.25]
+    width: 3.0
+    style: inti
     title: Korelasi (P1)
-    text: estimasi yang lebih besar diikuti realisasi yang lebih besar
-    cite: [tawosi2022, ahmed2026]
+    text: Kesearahan estimasi dengan realisasi
+    cite: [tawosi2022]
   - id: konsistensi
-    at: [10.4, -2.2]
-    width: 3.8
-    style: teori
+    at: [8.45, -1.2]
+    width: 3.0
+    style: inti
     title: Konsistensi (P2)
-    text: realisasi mengikuti estimasi, termasuk arah terlalu rendah atau terlalu tinggi
+    text: Kedekatan realisasi dengan estimasi terhadap garis ideal, beserta arah kesalahan
     cite: [tawosi2022, jorgensen2023]
+  - id: umpanbalik
+    at: [13.6, 0]
+    width: 2.5
+    style: luaran
+    title: Umpan Balik Estimasi--Realisasi
+    text: Memuat keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi
+    cite: [jorgensen2004]
+  # titik tak terlihat di tengah panah keterkaitan; ujung panah "menjelaskan"
+  - id: titik
+    at: [4.68, 0]
+    width: 0
+    style: titik
+  # ---------------------------------------------------------------- baris bawah: mekanisme kandidat
+  - id: komunikasi
+    at: [1.805, -4.3]
+    width: 3.1
+    style: teori
+    title: Beban Komunikasi Antarsitus
+    text: \f{Effort} tambahan untuk berkomunikasi yang tidak tercakup dalam estimasi
+    cite: [herbsleb2001, pasuksmit2024]
+  - id: orang
+    at: [5.515, -4.3]
+    width: 3.1
+    style: teori
+    title: Lebih Banyak Orang
+    text: Pekerjaan lintas situs melibatkan lebih banyak orang
+    cite: [herbsleb2001]
+  - id: lingkup
+    at: [9.225, -4.3]
+    width: 3.1
+    style: teori
+    title: Perubahan Lingkup setelah Perencanaan
+    text: Estimasi ulang menjadi tandanya
+    cite: [pasuksmit2022]
+  - id: acuan
+    at: [12.935, -4.3]
+    width: 3.1
+    style: teori
+    title: Estimasi Menjadi Acuan Pengerjaan
+    text: Realisasi cenderung mendekati estimasi
+    cite: [jorgensen2004, jorgensen2025]
+
+groups:
+  - id: sifat
+    members: [korelasi, konsistensi]
+    title: Sifat estimasi
+    pad: 0.15
+  - id: mekanisme
+    members: [komunikasi, orang, lingkup, acuan]
+    title: Mekanisme kandidat
+    pad: 0.15
 
 edges:
-  - {from: umpanbalik.east, to: rekomendasi.west, style: rel, label: memengaruhi, label_pos: above}
-  - {from: ukuranselisih.west, to: rekomendasi.east, style: rel, label: memengaruhi, label_pos: above}
-  - {from: inti.north, to: rekomendasi.south, style: rel, label: memengaruhi, label_pos: right}
-  - {from: komposisi.east, to: inti.west, style: rel, label: memengaruhi, label_pos: above}
-  - {from: ukuran.west, to: inti.east, style: rel, label: memengaruhi, label_pos: above}
-  - {from: "[xshift=-10mm]inti.south", to: korelasi.north, style: rel, label: terdiri dari, label_pos: left}
-  - {from: "[xshift=10mm]inti.south", to: konsistensi.north, style: rel, label: terdiri dari, label_pos: right}
+  - from: komposisi.east
+    to: sifat.west |- komposisi.east
+    style: rel
+    label: berkaitan dengan
+  - from: mekanisme.north -| titik
+    to: titik
+    style: rel
+    label: menjelaskan
+    label_pos: right
+  - from: sifat.east |- umpanbalik.west
+    to: umpanbalik.west
+    style: rel
+    label: menjadi\\dasar

@@ -21,40 +21,5 @@ Seluruh hasil dari alat tersebut telah ditinjau, dipilih, dan diverifikasi oleh 
 \UIlongtabletail{\hline}
 \UIlongtablelasttail{\hline}
 \begin{UIlongtable}{|P{0.05\linewidth}|P{0.14\linewidth}|P{0.31\linewidth}|P{0.22\linewidth}|P{0.12\linewidth}|}
-	1 & Claude (Anthropic) melalui Claude Code; model Claude Opus 5.5 &
-	\bo{Penelusuran dan verifikasi referensi}\newline
-	a. \f{Prompt}: ``\f{for specific case such as effort estimation? you can search online i will download it, search within range last 5 year}''\newline
-	b. Hasil: daftar kandidat makalah terbitan 2021--2026 tentang \f{effort estimation}; data bibliografisnya diverifikasi melalui Crossref. &
-	Penulis mengunduh dan membaca sendiri makalah yang dipilih. Makalah yang relevan dirujuk pada Bab~\ref{bab:2} dan Bab~\ref{bab:3} serta tercantum pada Daftar Referensi. &
-	 \\ \hline
-	2 & Claude (Anthropic) melalui Claude Code; model Claude Opus 5.5 &
-	\bo{Konversi makalah dan catatan literatur}\newline
-	a. \f{Prompt}: ``\f{read the pdf recently uploaded here run the pipeline}''\newline
-	b. Hasil: konversi PDF ke Markdown, ringkasan per makalah beserta kutipan dan nomor halaman, serta usulan tempat sitasi. &
-	Penulis memeriksa setiap kutipan terhadap halaman sumber sebelum klaim dipakai dalam naskah (pemeriksaan ketertelusuran klaim ke sumber). &
-	 \\ \hline
-	3 & Claude (Anthropic) melalui Claude Code; model Claude Opus 5.5 &
-	\bo{Pengolahan dan analisis data kuantitatif}\newline
-	a. \f{Prompt}: ``\f{If we only care about the data from 2025 until Q2 2026? Will it make any different?}''\newline
-	b. Hasil: skrip Python (\f{notebook} 01--07) untuk pembersihan data, model dua-bagian, dan uji ketahanan, beserta tabel dan gambar. &
-	Penulis menetapkan desain dan kriteria keputusan serta meninjau kode dan hasilnya. Angka yang dilaporkan berasal dari \f{notebook} yang dapat dijalankan ulang. &
-	 \\ \hline
-	4 & Claude (Anthropic) melalui Claude Code; model Claude Fable 5.1 &
-	\bo{Penulisan dan penyuntingan bahasa naskah}\newline
-	a. \f{Prompt}: ``\f{please take a look again in the research question} \ldots{} buat dalam bahasa indonesia yang lebih mudah''\newline
-	b. Hasil: usulan rumusan pertanyaan penelitian yang lebih sederhana dan suntingan kalimat sesuai EYD V dan KBBI. &
-	Penulis memilih rumusan yang dipakai dan meninjau setiap suntingan sebelum dimasukkan ke naskah. &
-	 \\ \hline
-	5 & Claude (Anthropic) melalui Claude Code; model Claude Opus 5.5 &
-	\bo{Diagram dan format \LaTeX{}}\newline
-	a. \f{Prompt}: ``Gambar 3.1: Alur Penelitian -{}-\textgreater{} Hapus box untuk telah dilaksanakan, rencana, dan rencana penelitian''\newline
-	b. Hasil: kode TikZ untuk diagram (Gambar~\ref{fig:akarMasalah}, \ref{fig:kerangkaTeoretis}, dan \ref{fig:alurPenelitian}) serta konversi format naskah ke \LaTeX{}. &
-	Isi diagram ditentukan oleh penulis; AI hanya mengubah tampilan dan kode. &
-	 \\ \hline
-	6 & Claude (Anthropic) melalui Claude Code; model Claude Opus 5.5 &
-	\bo{Penjelasan konsep statistik}\newline
-	a. \f{Prompt}: ``apa itu AME dan p?''\newline
-	b. Hasil: penjelasan konsep \f{average marginal effect} (AME) dan nilai $p$ beserta contoh dari hasil penelitian. &
-	Membantu pemahaman penulis; tidak disalin ke naskah. &
-	 \\ \hline
+	% TODO (isi): entri penggunaan Generative AI dikosongkan sementara; isi kembali sebelum naskah diserahkan.
 \end{UIlongtable}
