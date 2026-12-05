@@ -5,7 +5,7 @@ Checks, across the whole document (chapters, appendix, generated-figure specs):
 1. every cited key exists in config/references.bib (error);
 2. every cited key has a full text in references/md/ (warn otherwise: its claim cannot be checked);
 3. every reference in the Referensi column of Tabel panduan wawancara (tab:panduanKonfirmasi) has a row in the traceability workbook
-   (notes/traceability/...xlsx, kept by hand: question -> reference -> claim -> quoted evidence with page) whose verdict is not "Tidak ditemukan"
+   (data/wawancara/telusur-literatur-pertanyaan-wawancara.xlsx, kept by hand: question -> reference -> claim -> quoted evidence with page) whose verdict is not "Tidak ditemukan"
    (error) or "Belum dapat diperiksa" (warn).
 
 Usage (repo root):  .venv/bin/python karya-akhir/gates/check_traceability.py [--no-fail]
@@ -25,7 +25,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 KA = ROOT / "karya-akhir"
 SOURCES = ["src/01-body/bab*.tex", "src/99-backMatter/*.tex", "diagrams/*.yaml"]
-WORKBOOK = ROOT / "notes/traceability/telusur-literatur-pertanyaan-wawancara.xlsx"
+WORKBOOK = ROOT / "data/wawancara/telusur-literatur-pertanyaan-wawancara.xlsx"
 FIND: list[tuple[str, str, str, str]] = []   # severity, rule, where, message
 
 

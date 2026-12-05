@@ -6,7 +6,7 @@ generated figures (`diagrams/*.yaml`).
 
 | Gate | Question | Tooling | Report |
 |---|---|---|---|
-| 1. Telusur (traceability) | Is every claim backed by a source we have actually read, at a page we can show? | `check_traceability.py` with the workbook `notes/traceability/telusur-literatur-pertanyaan-wawancara.xlsx` | `notes/gates/telusur-<date>.md` |
+| 1. Telusur (traceability) | Is every claim backed by a source we have actually read, at a page we can show? | `check_traceability.py` with the workbook `data/wawancara/telusur-literatur-pertanyaan-wawancara.xlsx` | `notes/gates/telusur-<date>.md` |
 | 2. Konsistensi (consistency) | Does the document say the same thing everywhere: same object, same terms, same facts, same codes? | `check_consistency.py` with rules in `consistency.yaml` | `notes/gates/konsistensi-<date>.md` |
 | 3. Keselarasan (alignment) | Do Bab 1, 2 and 3 form one chain: every problem resolved by Bab 2 theory and addressed by a Bab 3 method element, every Bab 2 theory used in Bab 3, every method element and probe answering PP1 or PP2? | `check_alignment.py` with the map in `alignment.yaml` | `notes/gates/keselarasan-<date>.md` |
 

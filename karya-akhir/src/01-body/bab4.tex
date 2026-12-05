@@ -2,64 +2,593 @@
 \chapter{\babEmpat}
 \label{bab:4}
 %-----------------------------------------------------------------------------%
-\todo{Pengantar bab.}
+Bab ini menguraikan hasil penelitian dan pembahasannya.
+Uraiannya mencakup pengolahan data, deskripsi sampel, hasil analisis korelasi dan konsistensi, rancangan rekomendasi, hasil uji keterbacaan panduan wawancara, hasil wawancara konfirmasi, rekomendasi akhir, pembahasan, dan implikasi penelitian.
 
 
 %-----------------------------------------------------------------------------%
 \section{Pengolahan Data}
 \label{sec:pengolahanData}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
+% Angka: alur sampel S1--S5 dan ketiga cara pemeriksaan proksi realisasi (notebook 02 bagian 1).
+Subbab ini memuat hasil penyaringan sampel dan hasil pemeriksaan proksi realisasi.
+Ekspor PMP/Jira memuat 7.872 proyek OKR sampai triwulan kedua 2026.
+Proyek tersebut disaring dengan kriteria S1 sampai S5 (Tabel~\ref{tab:kriteriaSampel}).
+Tabel~\ref{tab:alurSampel} memuat jumlah proyek yang gugur dan yang tersisa pada setiap kriteria.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Hasil Penyaringan Sampel}
+	\label{tab:alurSampel}
+	\small
+	\begin{tabular}{|P{0.50\linewidth}|E{0.18\linewidth}|E{0.18\linewidth}|}
+		\hline
+		\bo{Kriteria} & \bo{Proyek gugur} & \bo{Proyek tersisa} \\ \hline
+		Proyek sampai triwulan kedua 2026 & -- & 7.872 \\ \hline
+		S1 Data dapat dipakai & 622 & 7.250 \\ \hline
+		S2 Proyek selesai & 5.035 & 2.215 \\ \hline
+		S3 Estimasi dan realisasi tercatat & 525 & 1.690 \\ \hline
+		S4 Situs \f{assignee} diketahui & 36 & 1.654 \\ \hline
+		S5 Dua \f{assignee} atau lebih & 256 & 1.398 \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:alurSampel}, sebanyak 1.654 proyek memenuhi kriteria S1 sampai S4.
+Proyek terbanyak gugur pada kriteria S2, yaitu 5.035 proyek.
+Kriteria S5 kemudian mengeluarkan 256 proyek dengan satu \f{assignee}.
+Dengan demikian, sampel terdiri atas 1.398 proyek, yaitu 953 proyek satu situs dan 445 proyek lintas situs.
+
+Pemeriksaan proksi realisasi dengan cara pertama dijalankan melalui kriteria S3.
+Dari 525 proyek yang gugur pada kriteria itu, 246 proyek gugur karena realisasinya berbeda lebih dari 10\% dari jumlah \f{effort} semua \f{Epic}-nya.
+Proyek lainnya gugur karena estimasinya tidak di atas nol (118 proyek), realisasinya tidak di atas nol (144 proyek), atau \f{Epic}-nya dipakai bersama proyek lain (17 proyek).
+
+Kesesuaian realisasi dengan jumlah \f{effort} \f{Epic} juga diukur sebelum syarat 10\% itu diterapkan.
+Pengukuran ini mencakup 1.953 proyek yang lolos S1 dan S2 serta memiliki estimasi, realisasi, dan \f{Epic}.
+Realisasi berbeda paling banyak 1\% dari jumlah \f{effort} \f{Epic}-nya pada 84,3\% proyek, dan paling banyak 10\% pada 87,3\% proyek.
+Median perbandingan keduanya adalah 1,0, dan korelasi Spearman keduanya sebesar 0,95.
+Dengan demikian, realisasi sebagian besar proyek sama dengan jumlah \f{effort} \f{Epic}-nya.
+
+Cara kedua membaca catatan perubahan \f{Epic} di Jira.
+Semua proyek sampel dihitung karena masing-masing memiliki \f{Epic} yang pernah mulai dikerjakan.
+Tabel~\ref{tab:realisasiTidakDiubah} memuat proporsi proyek yang realisasinya tidak diubah beserta median rasio realisasi terhadap estimasinya.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Proyek yang Realisasinya Tidak Diubah Sesudah Pengembangan Dimulai}
+	\label{tab:realisasiTidakDiubah}
+	\small
+	\begin{tabular}{|P{0.16\linewidth}|E{0.10\linewidth}|E{0.11\linewidth}|E{0.14\linewidth}|E{0.13\linewidth}|E{0.13\linewidth}|}
+		\hline
+		\bo{Kelompok} & \bo{Proyek} & \bo{Tidak diubah (\%)} & \bo{CI 95\%} & \bo{Median rasio, tidak diubah} & \bo{Median rasio, diubah} \\ \hline
+		Sampel & 1.398 & 22,7 & 20,6--24,9 & 0,706 & 1,217 \\ \hline
+		Satu situs & 953 & 26,3 & 23,6--29,2 & 0,667 & 1,148 \\ \hline
+		Lintas situs & 445 & 14,8 & 11,8--18,4 & 0,760 & 1,318 \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:realisasiTidakDiubah}, realisasi hampir seperempat proyek sampel masih berupa angka yang diisi sebelum pengerjaan.
+Median rasio proyek seperti itu berada di bawah garis ideal pada semua kelompok.
+Pada sampel, 64,4\% proyek yang realisasinya tidak diubah memiliki rasio di bawah satu.
+Akan tetapi, realisasi yang tidak diubah lebih jarang dijumpai pada proyek lintas situs daripada pada proyek satu situs.
+Selisih proporsinya, yaitu proporsi lintas situs dikurangi proporsi satu situs, sebesar $-$0,115.
+Uji permutasi di dalam tim atas selisih itu menghasilkan nilai \f{p} = 0,0004.
+
+Cara ketiga, yaitu jawaban narasumber atas K1, dilaporkan pada Subbab~\ref{sec:konfirmasiTemuan}.
+Dua cara pertama menunjukkan bahwa realisasi sesuai dengan jumlah \f{effort} \f{Epic}-nya, tetapi realisasi 22,7\% proyek sampel tidak diubah sesudah pengembangan dimulai.
 
 
 %-----------------------------------------------------------------------------%
 \section{Deskripsi Sampel}
 \label{sec:deskripsiSampel}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
+% Angka: proyek dan tim per kelompok, estimasi, realisasi, assignee, triwulan, dan kombinasi situs (notebook 02 bagian 2).
+Subbab ini mendeskripsikan sampel menurut kelompok, triwulan, kombinasi situs, dan tim.
+Tabel~\ref{tab:deskripsiSampel} memuat jumlah proyek dan tim serta median estimasi, realisasi, dan jumlah \f{assignee} setiap kelompok.
+Estimasi dan realisasi dinyatakan dalam orang-hari, dengan kuartil pertama dan ketiga (Q1--Q3) di dalam kurung.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Deskripsi Sampel per Kelompok}
+	\label{tab:deskripsiSampel}
+	\small
+	\begin{tabular}{|P{0.19\linewidth}|E{0.10\linewidth}|E{0.07\linewidth}|P{0.14\linewidth}|P{0.14\linewidth}|P{0.13\linewidth}|}
+		\hline
+		\bo{Kelompok} & \bo{Proyek} & \bo{Tim} & \bo{Estimasi, median (Q1--Q3)} & \bo{Realisasi, median (Q1--Q3)} & \bo{\f{Assignee}, median (Q1--Q3)} \\ \hline
+		Satu situs & 953 & 18 & 9,0 (5,0--16,0) & 9,1 (4,5--19,0) & 3 (2--5) \\ \hline
+		Lintas situs & 445 & 13 & 10,0 (6,0--18,0) & 12,5 (5,5--24,3) & 4 (3--5) \\ \hline
+		Sampel & 1.398 & 18 & 9,0 (5,0--16,4) & 10,0 (5,0--20,5) & 3 (2--5) \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:deskripsiSampel}, median estimasi proyek satu situs dan proyek lintas situs berdekatan, sedangkan median realisasi proyek lintas situs lebih tinggi.
+
+Proyek sampel berasal dari delapan triwulan, dengan 58 sampai 234 proyek per triwulan.
+Setiap triwulan memuat proyek satu situs dan proyek lintas situs.
+Tabel~\ref{tab:kombinasiSitus} memuat jumlah proyek menurut situs \f{assignee}-nya.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Jumlah Proyek menurut Situs \f{Assignee}}
+	\label{tab:kombinasiSitus}
+	\small
+	\begin{tabular}{|P{0.50\linewidth}|E{0.20\linewidth}|E{0.20\linewidth}|}
+		\hline
+		\bo{Situs \f{assignee}} & \bo{Satu situs} & \bo{Lintas situs} \\ \hline
+		Indonesia & 25 & 0 \\ \hline
+		Singapura & 6 & 0 \\ \hline
+		Tiongkok & 922 & 0 \\ \hline
+		Indonesia dan Singapura & 0 & 3 \\ \hline
+		Tiongkok dan Indonesia & 0 & 97 \\ \hline
+		Tiongkok dan Singapura & 0 & 298 \\ \hline
+		Tiongkok, Indonesia, dan Singapura & 0 & 47 \\ \hline
+		Jumlah & 953 & 445 \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:kombinasiSitus}, sebagian besar proyek satu situs dikerjakan di Tiongkok.
+Pada proyek lintas situs, kombinasi terbanyak adalah Tiongkok dan Singapura, dan hanya tiga proyek yang tidak melibatkan Tiongkok.
+
+Tim pada bab ini disebut dengan kode acak, yaitu T01, T02, dan seterusnya.
+Sebanyak 13 tim memiliki proyek pada kedua kelompok, dengan 1.354 proyek, dan dihitung untuk arah per tim pada P2.
+Sembilan tim memiliki sedikitnya tiga proyek pada setiap kelompok dan dihitung untuk arah per tim pada P1.
+Dengan komposisi ini, perbandingan kedua kelompok bertumpu pada 13 tim tersebut dan terutama menggambarkan proyek yang melibatkan situs Tiongkok.
 
 
 %-----------------------------------------------------------------------------%
 \section{Hasil Analisis Korelasi (P1)}
 \label{sec:hasilKorelasi}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
+% Angka: kriteria, hasil, putusan P1; tabel per tim dan Gambar bab4-korelasi (notebook 02 bagian 3).
+Subbab ini melaporkan hasil analisis korelasi untuk P1 dengan urutan kriteria, hasil, dan putusan.
+Menurut aturan keputusan pada Tabel~\ref{tab:aturanKeputusan}, P1 didukung bila selisih korelasi positif dan nilai \f{p} di bawah 0,05.
+Gambar~\ref{fig:korelasi} memperlihatkan estimasi dan realisasi setiap proyek pada kedua kelompok, dalam orang-hari, beserta garis idealnya.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\linewidth]{assets/pics/bab4-korelasi.pdf}
+	\caption{Estimasi dan Realisasi Proyek Satu Situs dan Proyek Lintas Situs}
+	\label{fig:korelasi}
+\end{figure}
+
+Korelasi estimasi dengan realisasi tergolong kuat pada kedua kelompok menurut kategori \textcite{tawosi2022}.
+Nilainya adalah $\rho$ = 0,558 pada 953 proyek satu situs dan $\rho$ = 0,591 pada 445 proyek lintas situs.
+Selisih korelasinya sebesar $-$0,032 dengan nilai \f{p} = 0,8528.
+Selisih itu tidak positif karena korelasi pada proyek lintas situs sedikit lebih tinggi.
+
+Arah per tim diperiksa pada sembilan tim yang memiliki sedikitnya tiga proyek pada setiap kelompok.
+Tabel~\ref{tab:korelasiTim} memuat korelasi setiap tim tersebut.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Korelasi Estimasi dengan Realisasi per Tim}
+	\label{tab:korelasiTim}
+	\small
+	\begin{tabular}{|P{0.08\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|P{0.11\linewidth}|}
+		\hline
+		\bo{Tim} & \bo{Proyek satu situs} & \bo{Proyek lintas situs} & \bo{$\rho$ satu situs} & \bo{$\rho$ lintas situs} & \bo{Selisih} & \bo{Searah P1} \\ \hline
+		T01 & 41 & 132 & 0,794 & 0,687 & 0,107 & Ya \\ \hline
+		T03 & 72 & 49 & 0,710 & 0,554 & 0,155 & Ya \\ \hline
+		T04 & 229 & 5 & 0,528 & 0,800 & $-$0,272 & Tidak \\ \hline
+		T05 & 45 & 183 & 0,658 & 0,538 & 0,120 & Ya \\ \hline
+		T08 & 71 & 17 & 0,400 & 0,001 & 0,398 & Ya \\ \hline
+		T10 & 125 & 4 & 0,610 & 0,800 & $-$0,190 & Tidak \\ \hline
+		T11 & 56 & 30 & 0,652 & 0,665 & $-$0,013 & Tidak \\ \hline
+		T12 & 6 & 5 & 0,059 & 0,500 & $-$0,441 & Tidak \\ \hline
+		T14 & 120 & 15 & 0,504 & 0,759 & $-$0,254 & Tidak \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:korelasiTim}, empat dari sembilan tim menunjukkan arah yang sama dengan P1.
+Karena selisih korelasi tidak positif, putusan atas P1 adalah Tidak didukung.
+Korelasi estimasi dengan realisasi pada proyek lintas situs tidak lebih rendah daripada pada proyek satu situs.
 
 
 %-----------------------------------------------------------------------------%
 \section{Hasil Analisis Konsistensi (P2)}
 \label{sec:hasilKonsistensi}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
+% Angka: kriteria, hasil, putusan P2; deskripsi arah dan Gambar bab4-konsistensi (notebook 02 bagian 4).
+Subbab ini melaporkan hasil analisis konsistensi untuk P2 beserta deskripsi arah kesalahan estimasi.
+Menurut aturan keputusan pada Tabel~\ref{tab:aturanKeputusan}, P2 didukung bila selisih median positif dan nilai \f{p} di bawah 0,05.
+Gambar~\ref{fig:konsistensi} memperlihatkan rasio realisasi terhadap estimasi semua proyek pada kedua kelompok.
+Rasio terkecil adalah 0,023 dan rasio terbesar adalah 124,5.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\linewidth]{assets/pics/bab4-konsistensi.pdf}
+	\caption{Rasio Realisasi terhadap Estimasi per Kelompok}
+	\label{fig:konsistensi}
+\end{figure}
+
+Tabel~\ref{tab:hasilKonsistensi} memuat median rasio dan arah kesalahan estimasi setiap kelompok.
+Proporsi proyek pada tabel itu disertai CI 95\% di dalam kurung.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Median Rasio dan Arah Kesalahan Estimasi per Kelompok}
+	\label{tab:hasilKonsistensi}
+	\small
+	\begin{tabular}{|P{0.44\linewidth}|P{0.23\linewidth}|P{0.23\linewidth}|}
+		\hline
+		\bo{Ukuran} & \bo{Satu situs} & \bo{Lintas situs} \\ \hline
+		Proyek & 953 & 445 \\ \hline
+		Median rasio (Q1--Q3) & 1,023 (0,58--1,78) & 1,237 (0,71--1,89) \\ \hline
+		Proyek di atas estimasi (\%) & 50,4 (47,2--53,5) & 58,4 (53,8--62,9) \\ \hline
+		Proyek sama dengan estimasi (\%) & 3,9 (2,8--5,3) & 2,2 (1,2--4,1) \\ \hline
+		Proyek di bawah estimasi (\%) & 45,8 (42,6--48,9) & 39,3 (34,9--43,9) \\ \hline
+		Tim dengan estimasi terlalu rendah & 8 & 11 \\ \hline
+		Tim dengan estimasi terlalu tinggi & 10 & 2 \\ \hline
+		Jumlah tim & 18 & 13 \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:hasilKonsistensi}, median rasio proyek satu situs dan proyek lintas situs berada di atas garis ideal, sehingga estimasi keduanya cenderung terlalu rendah.
+Selisih mediannya sebesar 0,214 dengan nilai \f{p} = 0,0001.
+Realisasi berada di atas estimasi pada 58,4\% proyek lintas situs dan pada 50,4\% proyek satu situs.
+Estimasi terlalu rendah pada 11 dari 13 tim untuk proyek lintas situs, tetapi hanya pada 8 dari 18 tim untuk proyek satu situs.
+
+Arah per tim diperiksa pada 13 tim yang memiliki proyek pada kedua kelompok.
+Tabel~\ref{tab:konsistensiTim} memuat median rasio setiap tim tersebut.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Median Rasio Realisasi terhadap Estimasi per Tim}
+	\label{tab:konsistensiTim}
+	\small
+	\begin{tabular}{|P{0.08\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|P{0.11\linewidth}|}
+		\hline
+		\bo{Tim} & \bo{Proyek satu situs} & \bo{Proyek lintas situs} & \bo{Median satu situs} & \bo{Median lintas situs} & \bo{Selisih} & \bo{Searah P2} \\ \hline
+		T01 & 41 & 132 & 0,885 & 0,862 & $-$0,022 & Tidak \\ \hline
+		T03 & 72 & 49 & 1,485 & 1,375 & $-$0,110 & Tidak \\ \hline
+		T04 & 229 & 5 & 1,125 & 0,750 & $-$0,375 & Tidak \\ \hline
+		T05 & 45 & 183 & 0,818 & 1,250 & 0,432 & Ya \\ \hline
+		T07 & 1 & 1 & 0,929 & 3,250 & 2,321 & Ya \\ \hline
+		T08 & 71 & 17 & 0,875 & 1,083 & 0,208 & Ya \\ \hline
+		T09 & 122 & 1 & 0,971 & 1,647 & 0,676 & Ya \\ \hline
+		T10 & 125 & 4 & 1,103 & 2,839 & 1,736 & Ya \\ \hline
+		T11 & 56 & 30 & 1,125 & 1,384 & 0,259 & Ya \\ \hline
+		T12 & 6 & 5 & 1,068 & 1,300 & 0,232 & Ya \\ \hline
+		T14 & 120 & 15 & 0,866 & 1,571 & 0,705 & Ya \\ \hline
+		T15 & 8 & 1 & 0,542 & 2,133 & 1,592 & Ya \\ \hline
+		T16 & 13 & 2 & 1,125 & 58,817 & 57,692 & Ya \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:konsistensiTim}, sepuluh dari 13 tim menunjukkan arah yang sama dengan P2.
+Median beberapa tim bernilai ekstrem karena tim itu hanya memiliki satu atau dua proyek lintas situs, sedangkan uji permutasi memakai proyek sebagai unitnya.
+Karena selisih median positif dan nilai \f{p} di bawah 0,05, putusan atas P2 adalah Didukung.
+Pada proyek lintas situs, realisasi lebih sering dan lebih jauh berada di atas estimasi daripada pada proyek satu situs.
 
 
 %-----------------------------------------------------------------------------%
 \section{Konsistensi per Kelas Ukuran}
 \label{sec:hasilKelasUkuran}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
+% Angka: median rasio per kelas ukuran dan uji ulang di dalam tim dan kelas; Gambar bab4-kelas-ukuran (notebook 02 bagian 5).
+Subbab ini memeriksa selisih pada P2 di dalam kelas ukuran estimasi yang sama.
+Ukuran estimasi merupakan penjelasan pesaing atas selisih itu (Subbab~\ref{sec:analisisKonsistensi}).
+Tabel~\ref{tab:kelasUkuran} memuat median rasio per kelas ukuran estimasi, yang digambarkan pada Gambar~\ref{fig:kelasUkuran}.
+
+\begin{table}[H]
+	\centering
+	\caption{Median Rasio per Kelas Ukuran Estimasi}
+	\label{tab:kelasUkuran}
+	\small\singlespacing
+	\begin{tabular}{|P{0.20\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|}
+		\hline
+		\bo{Kelas estimasi (orang-hari)} & \bo{Proyek satu situs} & \bo{Proyek lintas situs} & \bo{Median satu situs} & \bo{Median lintas situs} & \bo{Selisih} \\ \hline
+		$\leq$ 5 & 287 & 102 & 1,667 & 1,725 & 0,058 \\ \hline
+		$>$ 5--13 & 362 & 186 & 1,000 & 1,118 & 0,118 \\ \hline
+		$>$ 13--34 & 231 & 122 & 0,875 & 1,111 & 0,236 \\ \hline
+		$>$ 34 & 73 & 35 & 0,877 & 1,133 & 0,256 \\ \hline
+	\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.65\linewidth]{assets/pics/bab4-kelas-ukuran.pdf}
+	\caption{Median Rasio Kedua Kelompok menurut Kelas Ukuran Estimasi}
+	\label{fig:kelasUkuran}
+\end{figure}
+
+Menurut Tabel~\ref{tab:kelasUkuran}, median rasio proyek lintas situs lebih tinggi daripada proyek satu situs pada keempat kelas.
+Proyek pada kelas terkecil berada jauh di atas garis ideal pada kedua kelompok.
+
+Uji permutasi kemudian diulang dengan pengacakan label di dalam setiap gabungan tim dan kelas ukuran estimasi.
+Tabel~\ref{tab:pengacakanUkuran} membandingkan hasilnya dengan analisis utama.
+Selisih dari gabungan pada tabel itu adalah rata-rata selisih pada 10.000 permutasi, yaitu selisih yang muncul dari susunan proyek di dalam gabungan saja.
+Selisih tersisa adalah selisih median dikurangi selisih dari gabungan.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Uji Ulang P2 dengan Pengacakan Label di Dalam Gabungan Tim dan Kelas Ukuran Estimasi}
+	\label{tab:pengacakanUkuran}
+	\small
+	\begin{tabular}{|P{0.42\linewidth}|E{0.22\linewidth}|E{0.22\linewidth}|}
+		\hline
+		\bo{Ukuran} & \bo{Tim (analisis utama)} & \bo{Tim dan kelas ukuran estimasi} \\ \hline
+		Jumlah gabungan & 18 & 58 \\ \hline
+		Gabungan yang memuat kedua kelompok & 13 & 36 \\ \hline
+		Proyek pada gabungan tersebut & 1.354 & 1.170 \\ \hline
+		Selisih median & 0,214 & 0,214 \\ \hline
+		Selisih dari gabungan & $-$0,048 & $-$0,051 \\ \hline
+		Selisih tersisa & 0,262 & 0,265 \\ \hline
+		Nilai \f{p} & 0,0001 & $<$ 0,0001 \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:pengacakanUkuran}, selisih tersisa hampir tidak berubah bila kelas ukuran estimasi disamakan, dan nilai \f{p} tetap di bawah 0,05.
+Dengan demikian, ukuran estimasi tidak menjelaskan selisih pada P2.
 
 
 %-----------------------------------------------------------------------------%
 \section{Konsistensi per Kelas Jumlah Orang}
 \label{sec:hasilJumlahOrang}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
+% Angka: median rasio per kelas assignee, uji ulang di dalam tim dan kelas serta tim, jumlah orang, dan ukuran sekaligus; Gambar bab4-kelas-jumlah-orang (notebook 02 bagian 6).
+Subbab ini memeriksa seberapa besar selisih pada P2 berjalan melalui jumlah orang.
+Jumlah orang diukur dengan jumlah \f{assignee} dan mewakili jalur mekanisme kandidat lebih banyak orang \parencite{herbsleb2001}.
+
+Proyek lintas situs melibatkan sedikit lebih banyak orang daripada proyek satu situs.
+Rata-rata jumlah \f{assignee}-nya adalah 4,13 pada proyek lintas situs dan 4,03 pada proyek satu situs.
+Proyek dengan dua \f{assignee} mencakup 18,7\% proyek lintas situs dan 30,7\% proyek satu situs.
+Sebaliknya, proyek dengan lima atau enam \f{assignee} mencakup 21,8\% proyek lintas situs dan 14,9\% proyek satu situs.
+Jumlah \f{assignee} berkorelasi positif dengan rasio, yaitu $\rho$ = 0,259 pada proyek satu situs dan $\rho$ = 0,321 pada proyek lintas situs.
+
+Tabel~\ref{tab:kelasJumlahOrang} memuat median rasio per kelas jumlah \f{assignee}, yang digambarkan pada Gambar~\ref{fig:kelasJumlahOrang}.
+
+\begin{table}[H]
+	\centering
+	\caption{Median Rasio per Kelas Jumlah \f{Assignee}}
+	\label{tab:kelasJumlahOrang}
+	\small\singlespacing
+	\begin{tabular}{|P{0.20\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|E{0.11\linewidth}|}
+		\hline
+		\bo{Kelas jumlah \f{assignee}} & \bo{Proyek satu situs} & \bo{Proyek lintas situs} & \bo{Median satu situs} & \bo{Median lintas situs} & \bo{Selisih} \\ \hline
+		2 & 293 & 83 & 0,750 & 0,769 & 0,019 \\ \hline
+		3 & 221 & 129 & 1,000 & 1,067 & 0,067 \\ \hline
+		4 & 176 & 95 & 1,077 & 1,250 & 0,173 \\ \hline
+		5--6 & 142 & 97 & 1,253 & 1,500 & 0,247 \\ \hline
+		7 atau lebih & 121 & 41 & 1,429 & 2,045 & 0,617 \\ \hline
+	\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.65\linewidth]{assets/pics/bab4-kelas-jumlah-orang.pdf}
+	\caption{Median Rasio Kedua Kelompok menurut Kelas Jumlah \f{Assignee}}
+	\label{fig:kelasJumlahOrang}
+\end{figure}
+
+Menurut Tabel~\ref{tab:kelasJumlahOrang}, median rasio naik seiring jumlah \f{assignee} pada kedua kelompok.
+Selisih kedua kelompok ikut melebar, dari 0,019 pada kelas terkecil menjadi 0,617 pada kelas terbesar.
+
+Uji permutasi kemudian diulang dengan dua pengacakan label.
+Pengacakan pertama dilakukan di dalam setiap gabungan tim dan kelas jumlah \f{assignee}.
+Pengacakan kedua dilakukan di dalam gabungan tim, kelas jumlah \f{assignee}, dan kelas ukuran estimasi sekaligus.
+Tabel~\ref{tab:pengacakanJumlahOrang} memuat hasil keduanya dengan ukuran yang sama seperti pada Tabel~\ref{tab:pengacakanUkuran}.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Uji Ulang P2 dengan Pengacakan Label di Dalam Gabungan Tim dan Kelas Jumlah \f{Assignee}}
+	\label{tab:pengacakanJumlahOrang}
+	\small
+	\begin{tabular}{|P{0.36\linewidth}|E{0.25\linewidth}|E{0.25\linewidth}|}
+		\hline
+		\bo{Ukuran} & \bo{Tim dan kelas jumlah \f{assignee}} & \bo{Tim, kelas jumlah \f{assignee}, dan kelas ukuran estimasi} \\ \hline
+		Jumlah gabungan & 70 & 205 \\ \hline
+		Gabungan yang memuat kedua kelompok & 36 & 73 \\ \hline
+		Proyek pada gabungan tersebut & 1.019 & 736 \\ \hline
+		Selisih median & 0,214 & 0,214 \\ \hline
+		Selisih dari gabungan & 0,052 & 0,071 \\ \hline
+		Selisih tersisa & 0,162 & 0,143 \\ \hline
+		Nilai \f{p} & 0,0003 & 0,0001 \\ \hline
+	\end{tabular}
+\end{table}
+
+Bila jumlah orang disamakan, selisih tersisa turun dari 0,262 pada analisis utama menjadi 0,162.
+Dengan demikian, sebagian selisih pada P2 berjalan melalui jumlah orang.
+Bila tim, jumlah orang, dan ukuran disamakan sekaligus, selisih tersisa sebesar 0,143 tetap signifikan.
+
+
+%-----------------------------------------------------------------------------%
+\section{Estimasi Ulang \f{Epic}}
+\label{sec:hasilEstimasiUlang}
+%-----------------------------------------------------------------------------%
+% Deskripsi ketiga Subbab 3.5 (sec:analisisKonsistensi): estimasi ulang Epic pada tingkat Epic dan proyek, serta rasio yang dipecah menjadi penjadwalan, pengembangan, dan sisa; tidak mengubah putusan (notebook 02 bagian 7).
+Subbab ini mendeskripsikan estimasi ulang \f{Epic} untuk menunjukkan kapan selisih pada P2 muncul.
+Sebuah \f{Epic} dihitung diestimasi ulang bila estimasinya berubah lebih dari satu jam setelah \f{Epic} itu mulai dikerjakan \parencite{pasuksmit2022}.
+Tabel~\ref{tab:estimasiUlangEpic} memuat hasilnya pada tingkat \f{Epic} untuk kedua ruas estimasi \f{Epic}.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Estimasi Ulang pada Tingkat \f{Epic}}
+	\label{tab:estimasiUlangEpic}
+	\small
+	\begin{tabular}{|P{0.44\linewidth}|P{0.22\linewidth}|P{0.22\linewidth}|}
+		\hline
+		\bo{Ukuran} & \bo{Estimate Dev Effort} & \bo{Estimate QA Effort} \\ \hline
+		\f{Epic} yang memiliki estimasi saat mulai dikerjakan & 1.300 & 717 \\ \hline
+		\f{Epic} yang diestimasi ulang & 47,2\% & 39,9\% \\ \hline
+		Di antaranya, diubah hanya satu kali & 38,8\% & 42,3\% \\ \hline
+		Estimasi akhir lebih tinggi daripada estimasi awal (median kenaikan) & 88,9\% (median +50\%) & 65,0\% (median +36\%) \\ \hline
+		Estimasi akhir lebih rendah daripada estimasi awal (median penurunan) & 8,0\% (median $-$31\%) & 24,8\% (median $-$40\%) \\ \hline
+		Hari hingga perubahan pertama, median (Q1--Q3) & 6,6 (2,6--14,0) & 11,4 (5,2--20,3) \\ \hline
+		Estimasi ulang yang mengubah realisasi pada saat yang sama & 94,2\% & 99,4\% \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:estimasiUlangEpic}, empat sampai lima dari sepuluh \f{Epic} diestimasi ulang, dan estimasi sebagian besar \f{Epic} itu naik.
+Hampir semua estimasi ulang mengubah realisasi pada saat yang sama.
+
+Estimasi \f{Epic} juga dikorelasikan dengan \f{In-Progress Time} untuk ruas Estimate Dev Effort.
+Pada 591 \f{Epic} yang diestimasi ulang, korelasinya sebesar $\rho$ = 0,582 untuk nilai awal dan $\rho$ = 0,741 untuk nilai akhir.
+Pada 602 \f{Epic} yang tidak diestimasi ulang, korelasinya sebesar $\rho$ = 0,670.
+
+Pada tingkat proyek, estimasi ulang lebih sering dijumpai pada proyek lintas situs.
+Sebanyak 60,2\% dari 445 proyek lintas situs memiliki \f{Epic} yang diestimasi ulang (CI 95\% 55,6--64,7\%).
+Pada 953 proyek satu situs, proporsinya 49,1\% (CI 95\% 45,9--52,3\%).
+Selisih proporsinya sebesar 0,111 dengan nilai \f{p} $<$ 0,0001.
+
+Rasio kemudian dipecah pada 1.200 proyek yang semua \f{Epic}-nya memiliki estimasi awal, yaitu 793 proyek satu situs dan 407 proyek lintas situs.
+Tabel~\ref{tab:pecahanRasio} memuat median rasio dan median ketiga bagiannya pada kedua kelompok.
+Selisih pada tabel itu adalah median lintas situs dikurangi median satu situs.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Median Rasio dan Ketiga Bagiannya per Kelompok}
+	\label{tab:pecahanRasio}
+	\small
+	\begin{tabular}{|P{0.24\linewidth}|E{0.15\linewidth}|E{0.15\linewidth}|E{0.15\linewidth}|E{0.15\linewidth}|}
+		\hline
+		\bo{Ukuran} & \bo{Median satu situs} & \bo{Median lintas situs} & \bo{Selisih} & \bo{Nilai \f{p}} \\ \hline
+		Rasio & 1,036 & 1,214 & 0,179 & 0,0001 \\ \hline
+		Bagian penjadwalan & 0,571 & 0,500 & $-$0,071 & 0,3103 \\ \hline
+		Bagian pengembangan & 1,000 & 1,100 & 0,100 & $<$ 0,0001 \\ \hline
+		Bagian sisa & 1,556 & 1,668 & 0,112 & $<$ 0,0001 \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:pecahanRasio}, bagian penjadwalan tidak berbeda signifikan antara kedua kelompok.
+Selisih tampak pada bagian pengembangan dan bagian sisa, yaitu sesudah pengembangan dimulai.
+Karena hampir semua estimasi ulang mengubah realisasi pada saat yang sama, hasil ini menunjukkan waktu munculnya selisih dan tidak menjadi bukti tersendiri bagi P2.
 
 
 %-----------------------------------------------------------------------------%
 \section{Rangkuman Simpulan Proposisi}
 \label{sec:simpulanProposisi}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
+% Angka: putusan P1 dan P2 beserta analisis sensitivitas 1/20--20 (notebook 02 bagian 8).
+Subbab ini merangkum putusan atas P1 dan P2 beserta analisis sensitivitasnya.
+Analisis sensitivitas mengulang kedua uji tanpa 19 dari 1.398 proyek sampel, yaitu proyek yang rasionya berada di luar rentang 1/20 sampai 20.
+Tabel~\ref{tab:simpulanProposisi} memuat hasil analisis utama dan analisis sensitivitas.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Rangkuman Putusan Proposisi P1 dan P2}
+	\label{tab:simpulanProposisi}
+	\small
+	\begin{tabular}{|P{0.36\linewidth}|P{0.25\linewidth}|P{0.25\linewidth}|}
+		\hline
+		\bo{Ukuran} & \bo{P1 (korelasi)} & \bo{P2 (konsistensi)} \\ \hline
+		\multicolumn{3}{|l|}{\bo{Analisis utama (1.398 proyek)}} \\ \hline
+		Hasil satu situs & $\rho$ = 0,558 (kuat) & Median rasio 1,023 \\ \hline
+		Hasil lintas situs & $\rho$ = 0,591 (kuat) & Median rasio 1,237 \\ \hline
+		Selisih & $-$0,032 & 0,214 \\ \hline
+		Nilai \f{p} & 0,8528 & 0,0001 \\ \hline
+		Tim yang searah dengan proposisi & 4 dari 9 & 10 dari 13 \\ \hline
+		Putusan & Tidak didukung & Didukung \\ \hline
+		\multicolumn{3}{|l|}{\bo{Analisis sensitivitas (1.379 proyek)}} \\ \hline
+		Selisih & $-$0,022 & 0,205 \\ \hline
+		Nilai \f{p} & 0,6301 & $<$ 0,0001 \\ \hline
+		Tim yang searah dengan proposisi & 4 dari 9 & 9 dari 12 \\ \hline
+		Putusan dengan aturan yang sama & Tidak didukung & Didukung \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:simpulanProposisi}, analisis sensitivitas menghasilkan putusan yang sama dengan analisis utama.
+Ketiga deskripsi pada subbab-subbab sebelumnya juga tidak mengubah putusan (Subbab~\ref{sec:analisisKonsistensi}).
+Dengan demikian, P1 Tidak didukung dan P2 Didukung.
+Korelasi estimasi dengan realisasi tidak lebih rendah pada proyek lintas situs, tetapi realisasinya lebih sering dan lebih jauh berada di atas estimasi.
 
 
 %-----------------------------------------------------------------------------%
 \section{Rancangan Rekomendasi}
 \label{sec:rancanganRekomendasi}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
 % Tahap 6 (Subbab 3.2.6 dan 3.5): rancangan dari putusan P1 dan P2 dengan rantai temuan → kesenjangan → tindakan; disusun satu kali (gaya-ka-mti bab4 bagian 5).
+% Angka: proyek yang meleset per kelompok dan contoh umpan balik tim T11 (notebook 02 bagian 9).
+Rancangan rekomendasi disusun dari putusan P1 dan P2 dengan urutan temuan, kesenjangan, dan tindakan.
+Rancangan ini ditujukan untuk praktik \f{effort estimation} pada \f{OKR Alignment}.
+
+Lima temuan menjadi dasar rancangan.
+Pertama, realisasi proyek lintas situs lebih sering dan lebih jauh berada di atas estimasi (P2 Didukung).
+Kedua, korelasi estimasi dengan realisasi tidak lebih rendah pada proyek lintas situs (P1 Tidak didukung).
+Ketiga, selisih pada P2 melebar seiring jumlah orang, dan sebagian selisih itu tersisa bila tim, jumlah orang, dan ukuran disamakan.
+Keempat, selisih itu muncul sesudah pengembangan dimulai.
+Kelima, realisasi hampir seperempat proyek tidak diubah sesudah pengembangan dimulai.
+
+Arah proyek yang meleset juga berbeda antara kedua kelompok.
+Realisasi berada 25\% atau lebih di atas estimasi pada 49,9\% proyek lintas situs (CI 95\% 45,3--54,5\%).
+Pada proyek satu situs, proporsinya 40,0\% (CI 95\% 36,9--43,1\%).
+
+Kelima temuan itu tidak terlihat pada \f{OKR Alignment}.
+Tidak ada langkah yang membandingkan estimasi proyek OKR dengan realisasinya, dan pemantauan memakai rata-rata penggunaan tenaga kerja tim (Subbab~\ref{sec:rumusanMasalah}).
+Kesenjangan inilah yang dituju oleh rancangan.
+
+Rancangan berbentuk umpan balik estimasi--realisasi per proyek yang memuat kaitan komposisi tim lintas situs dan jumlah orang dengan realisasi \parencite{jorgensen2004}.
+Tabel~\ref{tab:rancanganRekomendasi} memuat satu prasyarat dan tiga tindakan (R1 sampai R3) beserta temuan yang mendasarinya, dengan urutan temuan seperti di atas.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Rancangan Rekomendasi}
+	\label{tab:rancanganRekomendasi}
+	\small
+	\begin{tabular}{|P{0.12\linewidth}|P{0.54\linewidth}|P{0.24\linewidth}|}
+		\hline
+		\bo{Kode} & \bo{Tindakan} & \bo{Temuan dasar} \\ \hline
+		Prasyarat & Realisasi diperbarui saat proyek ditutup. & Temuan kelima \\ \hline
+		R1 & Sebelum \f{OKR Alignment}, setiap tim melihat proyek triwulan sebelumnya beserta rasio realisasi terhadap estimasinya. Proyek yang meleset ditandai. & Temuan pertama \\ \hline
+		R2 & Umpan balik pada R1 dipisahkan menurut proyek satu situs dan proyek lintas situs serta menurut jumlah orang. Umpan balik itu memuat \f{Epic} yang estimasinya dinaikkan setelah pengembangan dimulai beserta alasannya. & Temuan ketiga dan keempat \\ \hline
+		R3 & Saat estimasi dikunci, \f{Tech Lead} dan \f{QA Lead} mencatat apakah proyek dikerjakan lintas situs dan berapa orang yang terlibat. Proyek seperti itu diberi rentang ketidakpastian. & Temuan ketiga \\ \hline
+	\end{tabular}
+\end{table}
+
+Tindakan pada Tabel~\ref{tab:rancanganRekomendasi} tidak mengubah cara estimasi disusun, tetapi menambahkan umpan balik sebelum estimasi dikunci.
+Batas penandaan pada R1 adalah batas proyek yang meleset, yaitu 25\% atau lebih \parencite{usman2015}.
+R3 mengikuti dua prinsip penilaian ahli yang lain, yaitu pemakaian daftar periksa estimasi dan penilaian ketidakpastian estimasi \parencite{jorgensen2004}.
+
+Dua hal tidak direkomendasikan.
+Pertama, penambahan persentase tetap pada estimasi proyek lintas situs tidak diusulkan karena temuan penelitian ini berupa keterkaitan.
+Kedua, penggantian metode estimasi, termasuk estimasi berbasis \f{large language model} (LLM), tidak diusulkan karena P1 Tidak didukung.
+Korelasi estimasi dengan realisasi sama-sama kuat pada kedua kelompok, sedangkan selisihnya terletak pada besar estimasi.
+
+Tabel~\ref{tab:contohUmpanBalik} mencontohkan bentuk umpan balik R1 dan R2 untuk tim T11 pada triwulan kedua 2026.
+Tim ini dipilih karena proyeknya paling sedikit di antara tim yang memiliki sedikitnya lima proyek di setiap kelompok pada triwulan itu.
+Proyek pada tabel itu disebut dengan kode acak, sedangkan estimasi dan realisasinya dinyatakan dalam orang-hari.
+Kolom terakhir memuat jumlah \f{Epic} yang estimasinya dinaikkan setelah pengembangan dimulai.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Contoh Umpan Balik Estimasi--Realisasi untuk Satu Tim}
+	\label{tab:contohUmpanBalik}
+	\small
+	\setlength{\tabcolsep}{4pt}
+	\begin{tabular}{|P{0.09\linewidth}|P{0.13\linewidth}|E{0.11\linewidth}|E{0.10\linewidth}|E{0.11\linewidth}|E{0.07\linewidth}|P{0.11\linewidth}|E{0.10\linewidth}|}
+		\hline
+		\bo{Proyek} & \bo{Kelompok} & \bo{Jumlah \f{assignee}} & \bo{Estimasi} & \bo{Realisasi} & \bo{Rasio} & \bo{Meleset} & \bo{\f{Epic} naik} \\ \hline
+		P1353 & Satu situs & 3 & 2,0 & 20,5 & 10,25 & Di atas & 1 \\ \hline
+		P0814 & Satu situs & 5 & 11,0 & 27,5 & 2,50 & Di atas & 1 \\ \hline
+		P0236 & Satu situs & 5 & 10,0 & 22,5 & 2,25 & Di atas & 1 \\ \hline
+		P1368 & Satu situs & 3 & 21,0 & 46,0 & 2,19 & Di atas & 0 \\ \hline
+		P0104 & Satu situs & 4 & 20,0 & 32,5 & 1,62 & Di atas & 1 \\ \hline
+		P1220 & Satu situs & 2 & 3,0 & 3,0 & 1,00 & -- & 0 \\ \hline
+		P0715 & Satu situs & 6 & 16,0 & 15,0 & 0,94 & -- & 1 \\ \hline
+		P1107 & Satu situs & 2 & 20,0 & 13,0 & 0,65 & Di bawah & 1 \\ \hline
+		P0310 & Satu situs & 2 & 7,0 & 4,0 & 0,57 & Di bawah & 0 \\ \hline
+		P1343 & Satu situs & 4 & 14,0 & 7,5 & 0,54 & Di bawah & 1 \\ \hline
+		P0130 & Satu situs & 3 & 5,0 & 2,5 & 0,50 & Di bawah & 0 \\ \hline
+		P0557 & Satu situs & 3 & 16,0 & 5,0 & 0,31 & Di bawah & 0 \\ \hline
+		P0150 & Satu situs & 4 & 56,0 & 16,3 & 0,29 & Di bawah & 0 \\ \hline
+		P0812 & Lintas situs & 5 & 15,0 & 31,0 & 2,07 & Di atas & 1 \\ \hline
+		P0937 & Lintas situs & 5 & 20,0 & 37,8 & 1,89 & Di atas & 1 \\ \hline
+		P0208 & Lintas situs & 3 & 14,0 & 19,0 & 1,36 & Di atas & 1 \\ \hline
+		P0321 & Lintas situs & 3 & 20,0 & 26,0 & 1,30 & Di atas & 1 \\ \hline
+		P1132 & Lintas situs & 4 & 39,0 & 45,8 & 1,17 & -- & 0 \\ \hline
+		P0467 & Lintas situs & 3 & 11,0 & 11,0 & 1,00 & -- & 1 \\ \hline
+		P1206 & Lintas situs & 2 & 27,0 & 7,0 & 0,26 & Di bawah & 0 \\ \hline
+		\hline
+		\multicolumn{2}{|l|}{Satu situs, 13 proyek} & -- & -- & -- & 0,938 & 5 di atas, 6 di bawah & 7 \\ \hline
+		\multicolumn{2}{|l|}{Lintas situs, 7 proyek} & -- & -- & -- & 1,300 & 4 di atas, 1 di bawah & 5 \\ \hline
+	\end{tabular}
+\end{table}
+
+Dua baris terakhir Tabel~\ref{tab:contohUmpanBalik} meringkas setiap kelompok, yaitu median rasio, jumlah proyek yang meleset menurut arahnya, dan jumlah \f{Epic} yang estimasinya dinaikkan.
+\f{Tech Lead} dan \f{QA Lead} membaca tabel timnya sebelum estimasi dikunci pada \f{OKR Alignment}.
+Pada peninjauan itu, tim mengisi alasan kenaikan estimasi \f{Epic} karena ekspor PMP/Jira tidak memuatnya, dan alasan yang berulang menjadi masukan bagi R3.
+
+Rancangan ini dikonfirmasi kepada narasumber melalui K7.
+Hasil konfirmasinya dilaporkan pada Subbab~\ref{sec:konfirmasiRancangan}.
 
 
 %-----------------------------------------------------------------------------%
@@ -79,6 +608,25 @@
 
 \subsection{Konfirmasi Temuan Kuantitatif}
 \label{sec:konfirmasiTemuan}
+Tabel~\ref{tab:kartuTemuan} memuat temuan yang diperlihatkan kepada narasumber sebelum pertanyaan K1 sampai K6.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Temuan yang Diperlihatkan kepada Narasumber}
+	\label{tab:kartuTemuan}
+	\small
+	\begin{tabular}{|P{0.10\linewidth}|P{0.82\linewidth}|}
+		\hline
+		\bo{Kode} & \bo{Temuan yang diperlihatkan} \\ \hline
+		K1 & Pada hampir seperempat proyek, realisasi tidak diubah sesudah pengembangan dimulai. Sebagian besar proyek tersebut memiliki realisasi di bawah estimasi. \\ \hline
+		K2 & Proyek dengan estimasi yang lebih besar umumnya juga memiliki realisasi yang lebih besar. Kaitan ini sama-sama kuat pada proyek satu situs dan proyek lintas situs. \\ \hline
+		K3 & Realisasi berada di atas estimasi pada 58,4\% proyek lintas situs dan 50,4\% proyek satu situs. Pada proyek lintas situs, realisasi juga lebih jauh di atas estimasi. \\ \hline
+		K4 & Makin banyak orang yang terlibat dalam proyek, makin tinggi realisasi dibandingkan dengan estimasinya, baik pada proyek satu situs maupun proyek lintas situs. Perbedaan kedua kelompok makin lebar pada proyek dengan lebih banyak orang. \\ \hline
+		K5 & Pada proyek dengan tim, jumlah orang, dan ukuran estimasi yang sama, realisasi proyek lintas situs tetap lebih tinggi dibandingkan dengan estimasinya daripada realisasi proyek satu situs. \\ \hline
+		K6 & Sesudah pengembangan dimulai, estimasi \f{Epic} sering diubah, dan sebagian besar naik. Perubahan itu dijumpai pada 60,2\% proyek lintas situs dan 49,1\% proyek satu situs. \\ \hline
+	\end{tabular}
+\end{table}
+
 \todo{Isi subbab ini.}
 % K1–K6 (kelompok A–C): isi kartu temuan, tanggapan atas temuan, dan penjelasannya per mekanisme kandidat; temuan terkonfirmasi bila didukung sedikitnya satu dari N2–N4 (Subbab 3.5).
 

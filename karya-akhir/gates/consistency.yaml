@@ -160,6 +160,13 @@ terms:
     use: 'Tiongkok'
     why: 'Nama situs yang dipakai di seluruh naskah adalah Tiongkok.'
     severity: warn
+  - id: singapura
+    find: '\bSingapore\b'
+    in: all
+    allow: ['\\textcite', '\\parencite']
+    use: 'Singapura'
+    why: 'Nama situs dalam bahasa Indonesia, seperti Tiongkok.'
+    severity: warn
   - id: grey-literature
     find: '(?i)\b(literatur (kelabu|abu-abu)|gray literature)\b'
     in: all
@@ -169,8 +176,8 @@ terms:
   - id: kode-narasumber
     find: '\bF1\b'
     in: all
-    use: 'N2 (Tech Lead); narasumber memakai satu skema kode N1-N4'
-    why: 'Satu skema kode N1-N4: N1 Project Manager, N2 Tech Lead, N3 Product Manager, N4 Senior Engineer.'
+    use: 'N3 (Tech Lead); narasumber memakai satu skema kode N1-N4'
+    why: 'Satu skema kode N1-N4: N1 Project Manager, N2 Product Manager, N3 Tech Lead, N4 Senior Engineer.'
     severity: error
   - id: wawancara-identifikasi
     find: '(?i)wawancara (pendahuluan|awal)'
@@ -181,21 +188,33 @@ terms:
   - id: kode-kriteria-sampel
     find: '\bI[1-5]\b'
     in: [thesis, bab1, bab3, bab4, bab5, lampiran, diagrams]
-    use: 'S1-S4 untuk kriteria sampel; I1-I3 hanya untuk kriteria inklusi SLR di Bab 2'
-    why: 'Kode kriteria sampel (S1-S4) dibedakan dari kode kriteria inklusi SLR (I1-I3).'
+    use: 'S1-S5 untuk kriteria sampel; I1-I3 hanya untuk kriteria inklusi SLR di Bab 2'
+    why: 'Kode kriteria sampel (S1-S5) dibedakan dari kode kriteria inklusi SLR (I1-I3).'
     severity: error
-  - id: kriteria-sampel-empat
-    find: '\bS[5-9]\b'
+  - id: kriteria-sampel-lima
+    find: '\bS[6-9]\b'
     in: all
-    use: 'S1-S4; rasio realisasi/estimasi 1/20-20 hanya analisis sensitivitas, bukan kriteria'
-    why: 'Kriteria sampel hanya S1-S4. Tidak ada proyek yang dikeluarkan karena rasionya, sebab penyaringan pada rasio membuang salah estimasi terbesar yang justru diukur.'
+    use: 'S1-S5; rasio realisasi/estimasi 1/20-20 hanya analisis sensitivitas, bukan kriteria'
+    why: 'Kriteria sampel hanya S1-S5. Tidak ada proyek yang dikeluarkan karena rasionya, sebab penyaringan pada rasio membuang salah estimasi terbesar yang justru diukur.'
+    severity: error
+  - id: satu-sampel
+    find: '[Ss]ampel utama|[Ss]ampel pembanding'
+    in: [settings, thesis, bab1, bab3, bab4, bab5, lampiran, diagrams]
+    use: '"sampel" (proyek yang lolos S1-S5)'
+    why: 'Penelitian memakai satu sampel. Proyek dengan satu assignee dikeluarkan di S5, sehingga istilah sampel utama dan sampel pembanding tidak dipakai (DECISIONS.md §4).'
     severity: error
   - id: uji-permutasi
     find: '[Ww]ilcoxon|rank-biserial|r_\{?rb'
     in: [bab3, bab4, bab5]
-    use: 'uji permutasi berstrata tim (Ernst, 2004)'
+    use: 'uji permutasi di dalam tim (Ernst, 2004)'
     why: 'Perbandingan satu situs dan lintas situs diuji dengan uji permutasi pada tingkat proyek, label diacak di dalam tim. Wilcoxon per tim dan r_rb tidak dipakai; Wilcoxon boleh di Bab 2 saat menggambarkan studi primer.'
     severity: error
+  - id: tanpa-strata
+    find: '(?i)\b(berstrata|strata|stratifikasi|terstratifikasi)\b'
+    in: [settings, bab1, bab3, bab4, bab5, diagrams]
+    use: 'uji permutasi di dalam tim; untuk uji ulang P2: pengacakan label di dalam setiap gabungan tim dan kelas'
+    why: 'Strata kurang jelas bagi pembaca; nama uji menyebut langsung bahwa label diacak di dalam tim.'
+    severity: warn
 
   # --- data -----------------------------------------------------------------------------------------------
   - id: tanpa-qp
@@ -229,7 +248,7 @@ terms:
   - id: kerangka-label-panah
     find: '[Mm]emengaruhi|[Pp]engaruh|[Dd]ampak|[Mm]enyebabkan'
     in: [diagrams-kerangka]
-    use: '"berkaitan dengan" (P1, P2), "menjelaskan" (mekanisme kandidat), "menjadi dasar" (umpan balik)'
+    use: '"berkaitan dengan" (P1, P2), "menjadi dasar" (umpan balik)'
     why: 'Penelitian menyatakan keterkaitan, bukan sebab-akibat (DECISIONS.md §1); setiap panah Gambar 2.1 berlabel dan tidak ada yang berbunyi memengaruhi (DECISIONS.md §7).'
     severity: error
 

@@ -6,29 +6,26 @@
 #
 # Pola kerangka Karya Akhir MTI (Corry, Amanda, Farzana): setiap kotak adalah konsep beserta rujukannya, setiap
 # panah berlabel, tanpa legenda. Penelitian menyatakan keterkaitan, bukan sebab-akibat (DECISIONS.md §1, §7), jadi
-# label panah adalah "berkaitan dengan" (P1, P2), "menjelaskan" (mekanisme kandidat), dan "menjadi dasar" (umpan
-# balik); Gate 2 (kerangka-label-panah) menolak "memengaruhi". Mekanisme kandidat ditulis dengan nama, tanpa kode
-# C1-C4 (kode itu hanya ada di gates/alignment.yaml). Realisasi sebagai proksi hanya disebut di teks.
+# label panah adalah "berkaitan dengan" (P1, P2) dan "menjadi dasar" (umpan balik); Gate 2 (kerangka-label-panah)
+# menolak "memengaruhi". Mekanisme kandidat, realisasi sebagai proksi, ukuran, dan jenis pekerjaan hanya disebut di
+# teks Subbab 2.4, bukan kotak pada gambar.
 # Bab 2 hanya literatur: tanpa nama kasus, kode wawancara, atau istilah metode Bab 3.
 #
-# Tata letak: baris atas = komposisi tim lintas situs -> sifat estimasi (korelasi P1, konsistensi P2) -> umpan
-# balik; baris bawah = empat mekanisme kandidat, dengan satu panah ke tengah panah keterkaitan (titik tak terlihat).
+# Tata letak: satu baris = komposisi tim lintas situs -> sifat estimasi (korelasi P1, konsistensi P2) -> umpan
+# balik.
 
 width: 15
 font: \scriptsize
 
 # Every box is white with the same grey border: no colour coding, so no colour needs explaining (author's request).
 styles:
-  teori:  {fill: white, draw: black!60, line width: 0.6pt, minimum height: 2.0cm}
   inti:   {fill: white, draw: black!60, line width: 0.6pt}
   luaran: {fill: white, draw: black!60, line width: 0.6pt}
-  titik:  {draw: none, fill: none, inner sep: 0pt, minimum size: 0pt}
 
 edge_styles:
   rel: {draw: black!75}
 
 nodes:
-  # ---------------------------------------------------------------- baris atas
   - id: komposisi
     at: [1.36, 0]
     width: 2.5
@@ -57,49 +54,10 @@ nodes:
     title: Umpan Balik Estimasi--Realisasi
     text: Memuat keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi
     cite: [jorgensen2004]
-  # titik tak terlihat di tengah panah keterkaitan; ujung panah "menjelaskan"
-  - id: titik
-    at: [4.68, 0]
-    width: 0
-    style: titik
-  # ---------------------------------------------------------------- baris bawah: mekanisme kandidat
-  - id: komunikasi
-    at: [1.805, -4.3]
-    width: 3.1
-    style: teori
-    title: Beban Komunikasi Antarsitus
-    text: \f{Effort} tambahan untuk berkomunikasi yang tidak tercakup dalam estimasi
-    cite: [herbsleb2001, pasuksmit2024]
-  - id: orang
-    at: [5.515, -4.3]
-    width: 3.1
-    style: teori
-    title: Lebih Banyak Orang
-    text: Pekerjaan lintas situs melibatkan lebih banyak orang
-    cite: [herbsleb2001]
-  - id: lingkup
-    at: [9.225, -4.3]
-    width: 3.1
-    style: teori
-    title: Perubahan Lingkup setelah Perencanaan
-    text: Estimasi ulang menjadi tandanya
-    cite: [pasuksmit2022]
-  - id: acuan
-    at: [12.935, -4.3]
-    width: 3.1
-    style: teori
-    title: Estimasi Menjadi Acuan Pengerjaan
-    text: Realisasi cenderung mendekati estimasi
-    cite: [jorgensen2004, jorgensen2025]
-
 groups:
   - id: sifat
     members: [korelasi, konsistensi]
     title: Sifat estimasi
-    pad: 0.15
-  - id: mekanisme
-    members: [komunikasi, orang, lingkup, acuan]
-    title: Mekanisme kandidat
     pad: 0.15
 
 edges:
@@ -107,11 +65,6 @@ edges:
     to: sifat.west |- komposisi.east
     style: rel
     label: berkaitan dengan
-  - from: mekanisme.north -| titik
-    to: titik
-    style: rel
-    label: menjelaskan
-    label_pos: right
   - from: sifat.east |- umpanbalik.west
     to: umpanbalik.west
     style: rel

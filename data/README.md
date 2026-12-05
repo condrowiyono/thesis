@@ -9,6 +9,7 @@ manuscript). What the data are used for, the inclusion criteria and the decision
 | `MANIFEST.sha256` | yes | SHA-256 of every file in `raw/`; check with `cd data && shasum -a 256 -c MANIFEST.sha256` |
 | `build_interim.py` | yes | Builds the working tables in `interim/` from `raw/` (stages and rules in its docstring) |
 | `interim/` | no | Working tables that still hold names, e-mails, project names or Jira keys |
+| `wawancara/` | no, except the traceability workbook | Interview instruments and working files: the readability form `borang-uji-keterbacaan.docx`, the manual coding workbook `pengodean-wawancara.xlsx` (holds verbatim quotes), the transcripts, and the literature traceability workbook `telusur-literatur-pertanyaan-wawancara.xlsx` (committed, read by Gate 1) |
 | `derived/` | yes | Pseudonymised analysis datasets only (random team and project codes; no names, e-mails, project names or Jira keys) |
 
 `raw/export-20261204/` holds the pristine export, all cycles 2024/Q3–2027/Q1:

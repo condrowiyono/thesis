@@ -20,6 +20,10 @@ __pycache__/
 # names and Jira keys. Only data/derived/ (pseudonymised) and the manifest are committed.
 /data/raw/
 /data/interim/
+# Interview materials: transcripts, filled forms and the coding workbook hold interviewees' words.
+# Only the literature traceability workbook (read by Gate 1, no interview content) is committed.
+/data/wawancara/*
+!/data/wawancara/telusur-literatur-pertanyaan-wawancara.xlsx
 
 # Standalone previews from karya-akhir/diagrams/build_diagrams.py --preview
 /karya-akhir/diagrams/preview/

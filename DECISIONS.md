@@ -35,8 +35,8 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   distributed teams), praktik estimasi (N1-22, penilaian ahli per Jørgensen 2004, and the chain to the akar masalah).
   The fifth theme, pengaruh bisnis (bidding or timeline pressure), is left out: the transcript has no evidence of it.
   Every box is white (no colour coding); the akar masalah box is marked only by a darker grey border.
-- The problem description uses figures from the PMP data (sampel utama), not the single-team snapshot in the
-  transcript: per-project error against the team total, per team with at least 10 projects (no team–triwulan
+- The problem description uses figures from the PMP data (the sampel, 1,398 projects), not the single-team snapshot
+  in the transcript: per-project error against the team total, per team with at least 10 projects (no team–triwulan
   breakdown). One threshold for every figure, from Usman et al. (2015, Table 4): an error below 25% is acceptable
   accuracy, 25% or more is a potential concern. Error = realisasi / estimasi − 1, per project and, for a team, on
   the summed realisasi and estimate. A project "meleset" when its realisasi is 25% or more above or below its
@@ -53,8 +53,11 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   estimate–actual feedback, built from the PP1 findings and confirmed in the interviews.
 - The analysis follows the three steps of Tawosi et al. (2022):
   1. **Proksi** (Tawosi RQ1): how far realisasi stands for effort actually spent. With no logged time there is no
-     ground truth, so this step checks the proxy's internal consistency (criterion S3) and asks in the interviews
-     how realisasi is filled and updated (K1); it is not a validation.
+     ground truth, so this step checks the proxy in three ways: internal consistency (criterion S3); whether
+     realisasi was changed after development started (Jira *Epic* changelog: a project counts as not changed when no
+     *Epic* had its Total effort fields changed after that *Epic* entered Developing, so realisasi is still the number
+     filled before the work; projects with no *Epic* that entered Developing are not counted; share per group); and
+     how realisasi is filled and updated, asked in the interviews (K1). It is not a validation.
   2. **Korelasi estimasi–realisasi** (Tawosi RQ2): computed per group (satu situs, lintas situs), then compared.
   3. **Konsistensi estimasi** (Tawosi RQ3): against the garis ideal (ratio realisasi/estimasi = 1), computed per
      group, then compared. The direction of misestimation (too low or too high) is read inside konsistensi,
@@ -69,7 +72,7 @@ dates or superseded versions. Terms that the manuscript must or must not use are
      a stage of the Alur, not part of Subbab 3.4, as in all five example theses.
   2. Tinjauan Literatur Sistematis (PP1, PP2): the SLR of §7.
   3. Penyusunan Kerangka Teoretis (PP1, PP2): P1, P2 and the candidate mechanisms.
-  4. Pengumpulan dan Penyiapan Data PMP/Jira (PP1): §4 → sampel utama and sampel pembanding.
+  4. Pengumpulan dan Penyiapan Data PMP/Jira (PP1): §4 → the sampel.
   5. Analisis Korelasi dan Konsistensi (PP1): the three steps above and the decision rule (§5) as one stage; each
      step is set out in Subbab 3.5.
   6. Penyusunan Rancangan Rekomendasi (PP2): from the P1/P2 verdicts and the umpan balik of the kerangka. This is
@@ -120,9 +123,11 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   - S3 Estimasi dan realisasi tercatat: both > 0; at least one *Epic*; realisasi within 10% of the sum of the FE,
     BE, QA and native effort of its *Epic*s; no *Epic* shared with another project.
   - S4 Situs *assignee* diketahui: at least one assignee, every assignee matched to a person with a known site.
-- Sampel utama: projects passing S1–S4. Sampel pembanding: projects in the sampel utama with two or more
-  assignees (a one-person project can only be single-site; Herbsleb et al. 2001). One-assignee projects are
-  described separately.
+  - S5 Dua *assignee* atau lebih: a one-person project can only be single-site (Herbsleb et al. 2001), so it has
+    no cross-site counterpart. Notebook 02 keeps a note that the 256 projects dropped here also differ from the
+    single-site projects of the sampel in korelasi and konsistensi; the manuscript does not report it.
+- Sampel: projects passing S1–S5, one sample for P1, P2 and every description; the terms sampel utama and
+  sampel pembanding are not used.
 - No project is excluded for its ratio realisasi/estimasi: trimming on the ratio would remove the largest
   misestimates that korelasi and konsistensi measure. As a sensitivity analysis, korelasi and konsistensi are
   repeated without projects whose ratio lies outside 1/20–20; it never changes a verdict.
@@ -135,7 +140,7 @@ dates or superseded versions. Terms that the manuscript must or must not use are
 | 2 Korelasi, P1 | Spearman ρ (tie-corrected), Cohen labels | Δρ = ρ_satu − ρ_lintas | permutation test stratified by team |
 | 3 Konsistensi, P2 | median ratio realisasi/estimasi against the garis ideal (ratio = 1) | Δ = median_lintas − median_satu | permutation test stratified by team |
 
-- Test unit: the **proyek** in the sampel pembanding; ρ and the medians are computed on all its projects per group.
+- Test unit: the **proyek** in the sampel; ρ and the medians are computed on all its projects per group.
   Strata: the **team**. The satu/lintas labels are permuted only within each team, so every team keeps its number
   of single-site and cross-site projects and differences between teams cannot by themselves produce Δ. Teams with
   projects in only one group carry no information. The ratio is not log-transformed.
@@ -159,14 +164,17 @@ dates or superseded versions. Terms that the manuscript must or must not use are
 - Number of assignees and estimate size for P2, which never change a verdict. Number of assignees is the path of
   the candidate mechanism lebih banyak orang (Herbsleb et al. 2001), not a rival explanation: the result by class
   shows how much of the P2 gap runs through the number of people. Estimate size is a rival explanation. Median ratio per group within assignee-count classes (2, 3, 4, 5–6, 7+)
-  and estimate-size classes (≤ 5, 8–13, 21–34, > 34 orang-hari); the P2 permutation test repeated with strata
-  team × class, reporting the Δ that the strata alone produce (mean of the permutation distribution).
+  and estimate-size classes (≤ 5, > 5 to 13, > 13 to 34, > 34 orang-hari; each class includes its upper bound,
+  as notebook 01 cuts at 5, 13 and 34); the P2 permutation test repeated with strata
+  team × class, reporting the Δ that the strata alone produce (mean of the permutation distribution), and once more
+  with strata team × assignee class × estimate class together, to show the gap that remains when team, number of
+  people and size are held equal (the K5 finding).
 - Where the P2 gap arises, which never changes a verdict. The *Epic* estimate is the PMP pair Estimate Dev Effort
   and Estimate QA Effort; its history comes from the Jira *Epic* changelog. An *Epic* is re-estimated when its
   estimate changes more than one hour after it enters Developing, not counting the first entry (Pasuksmit et al.
   2022). Per *Epic*: share re-estimated, number of changes, direction and size, days to the first change, and
   Spearman ρ of the start and last values with In-Progress Time (time in Developing summed over the *Epic*'s
-  *Task*s; Tawosi et al. 2022). Per project in the sampel pembanding: share with a re-estimated *Epic*, and, where
+  *Task*s; Tawosi et al. 2022). Per project: share with a re-estimated *Epic*, and, where
   every *Epic* has an estimate at the start, the ratio split into penjadwalan (*Epic* estimates at the start ÷
   estimate), pengembangan (last ÷ start *Epic* estimates) and sisa (realisasi ÷ last *Epic* estimates), each
   compared between groups with the permutation test. The *Epic* estimate covers less than the estimate, so
@@ -179,17 +187,27 @@ dates or superseded versions. Terms that the manuscript must or must not use are
 
 - Problem identification: one interview with N1 (*Project Manager*); the verbatim transcript is Lampiran 1 and is
   cited as (Lampiran 1, N1-xx).
-- Confirmation interviews with four roles: N1 *Project Manager*, N2 *Tech Lead*, N3 *Product Manager*, N4
-  *Senior Engineer*. One code scheme, N1–N4.
+- Confirmation interviews with four roles, with their work sites: N1 *Project Manager* (Tiongkok), N2 *Product
+  Manager* (Indonesia), N3 *Tech Lead* (Singapura), N4 *Senior Engineer* (Indonesia); together they cover the three
+  sites. One code scheme, N1–N4. They are selected purposively (penyampelan purposif) by role, to cover project
+  management, product and development: case-study subjects are chosen intentionally and from different roles, not
+  sampled from a population (Runeson and Höst 2009). No other selection criterion is stated.
+- The reason each interviewee was chosen is a column of `tab:narasumber`: N1 manages cross-site projects from
+  planning to release (N1-01); N2 sets product needs and scope, so sees scope change after planning; N3 prepares
+  the OKR project estimate at the *OKR Alignment*; N4 does development work whose effort is recorded as realisasi.
 - Guide K1–K7, derived from the results of notebook 01, each tied to sources in Bab 2, in four groups that run
   from data to findings to explanation to recommendation. Before each question the interviewee is shown one short
   finding of stage 5 (K1–K6) or the draft recommendation of stage 6 (K7); the topics in the Bab 3 table are
-  neutral and the finding texts are reported in Bab 4. Within group C the order follows the chain of findings:
+  neutral and the finding texts (cards) are reported in Bab 4 (`tab:kartuTemuan`, `sec:konfirmasiTemuan`). A card
+  is one or two plain sentences: what the data show, no cause or mechanism, no statistics symbols or proposition
+  verdicts, at most one pair of numbers copied from Bab 4. The same card text is used in the readability form
+  (`data/wawancara/borang-uji-keterbacaan.docx`), whose readers check the cards as well as the questions, and in the
+  coding workbook. Within group C the order follows the chain of findings:
   number of people, then what remains after team, number of people and size are held equal, then when the gap
   arises.
   - Group A, pencatatan realisasi (PP1): K1 how the Actual Effort field is filled and updated while the project
     runs, and whether this differs between single-site and cross-site projects (proksi and C4; Jørgensen 2025,
-    measurement error of actual effort and dynamics). Finding shown: in about 3 of 10 projects realisasi is never
+    measurement error of actual effort and dynamics). Finding shown: in almost a quarter of projects realisasi is never
     changed after development starts, and such projects end below the estimate.
   - Group B, temuan kuantitatif (PP1): K2 response to the korelasi finding (P1; Tawosi 2022); K3 response to the
     konsistensi finding (P2; Usman 2018).
@@ -202,7 +220,7 @@ dates or superseded versions. Terms that the manuscript must or must not use are
     change for it to work at the *OKR Alignment* (Jørgensen 2004).
 - Not asked: Jira status practice, small against large projects, size as its own question (folded into the K5
   finding), per-project monitoring (covered by the N1 problem-identification interview), the single negative team,
-  normality and angle tables, one-assignee projects, the penjadwalan component.
+  normality and angle tables, the penjadwalan component.
 - Draft recommendation shown at K7 (stage 6, task-relation feedback per Jørgensen 2004 principle 11): precondition,
   realisasi is updated when a project closes; R1, before the *OKR Alignment* each team sees last triwulan's
   projects with ratio realisasi/estimasi, misses of 25% or more marked; R2, that feedback is split by single-site
@@ -211,13 +229,30 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   with an uncertainty range for such projects (principles 8 and 10). Not recommended: a fixed percentage for
   cross-site projects (association, not cause), a change of estimation method (P1 not supported), LLM-based
   estimation.
-- The author transcribes and codes manually: no CAQDAS, no AI transcription.
+- Example of the R1–R2 feedback in Bab 4 (`tab:contohUmpanBalik`): the team with the fewest projects among teams
+  with at least five projects in each group in the last triwulan (notebook 02, `MIN_CONTOH`), so that no direction
+  rests on two or three projects. The table ends with one summary row per group (median ratio, misses above and
+  below, number of *Epic* estimates raised). The text says how it is used: the *Tech Lead* and *QA Lead* read their
+  team's table before the estimates are locked, the team fills in the reasons for raised *Epic* estimates during
+  that review (the export holds no reasons), and recurring reasons feed R3. The example draws no conclusion on P2.
+- Each confirmation interview is held online by Zoom, 30 to at most 45 minutes, and recorded; the recording is
+  then transcribed. Language is not stated. Before K1 the interviewee is told that the findings shown may be wrong
+  and that differing views are recorded too; when an interviewee agrees with a finding, the researcher asks for a
+  project that does not fit it (against agreeing with what the researcher shows; no reason or citation in the
+  manuscript).
+- The author transcribes and codes manually in an Excel workbook (`data/wawancara/pengodean-wawancara.xlsx`,
+  git-ignored; sheets after the categorisation matrix and abstraction table of Assarroudi et al. 2018): no CAQDAS,
+  no AI transcription.
 - Initial codes: the four candidate mechanisms of the kerangka teoretis, the guide topics that are not mechanisms
   (K1 pencatatan realisasi, K7 rancangan rekomendasi), and for every quantitative finding three outcome codes
   (menguatkan, membantah/mengoreksi, tidak tahu). Because N1 also supplied the problem identification, a finding
   counts as confirmed only when at least one of N2, N3, N4 supports it; disagreement between N1 and the others is
   reported. K2 and K3 do not lead.
-- Bab 4 follows the stages: after the quantitative results (up to Rangkuman Simpulan Proposisi) come the draft
+- Bab 4 follows the stages. The quantitative results are produced by notebook 02 in the order of the subbab:
+  Pengolahan Data (sample flow and the three proxy checks), Deskripsi Sampel, P1, P2 with the direction
+  description, Konsistensi per Kelas Ukuran, Konsistensi per Kelas Jumlah Orang, estimasi ulang *Epic*
+  (`sec:hasilEstimasiUlang`, the third description) and Rangkuman Simpulan Proposisi with the sensitivity analysis.
+  After the quantitative results (up to Rangkuman Simpulan Proposisi) come the draft
   recommendation (stage 6, `sec:rancanganRekomendasi`), the readability check of the guide (stage 7,
   `sec:hasilUjiKeterbacaan`), the confirmation interview results (stage 8, `sec:hasilWawancara`: findings with
   K1–K6 in `sec:konfirmasiTemuan`, the draft with K7 in `sec:konfirmasiRancangan`) and the final recommendation,
@@ -231,14 +266,14 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   (constructs, P1/P2, candidate mechanisms). Case and method material (PMP/Jira, OKR, XYZ, assignee, interview
   codes, tests, references to Bab 3–5) starts in Bab 3.
 - Kerangka teoretis (Subbab 2.4, Gambar 2.1): komposisi tim lintas situs berkaitan dengan korelasi (P1) and
-  konsistensi (P2). Four candidate mechanisms, named in the manuscript without codes (C1–C4 are labels of the Gate 3
-  map only): beban komunikasi antarsitus; lebih banyak orang; perubahan lingkup setelah perencanaan, with estimasi
-  ulang only as its sign; estimasi menjadi acuan pengerjaan, which draws realisasi toward the estimate, opposite to
-  the other three. Ukuran and jenis pekerjaan are other factors, in the text only. Luaran: umpan balik
-  estimasi–realisasi that states how komposisi tim lintas situs relates to korelasi and konsistensi (Jørgensen
-  2004), not a bare comparison of numbers. Realisasi as proksi is a prerequisite named in the text, not a box in the
-  figure. Every arrow carries a label: "berkaitan dengan" (P1, P2), "menjelaskan" (mechanisms), "menjadi dasar"
-  (umpan balik); never "memengaruhi". Every box is white with the same grey border (no colour coding).
+  konsistensi (P2). Four candidate mechanisms, in the text only (not boxes in the figure) and named without codes
+  (C1–C4 are labels of the Gate 3 map only): beban komunikasi antarsitus; lebih banyak orang; perubahan lingkup
+  setelah perencanaan, with estimasi ulang only as its sign; estimasi menjadi acuan pengerjaan, which draws realisasi
+  toward the estimate, opposite to the other three. Ukuran and jenis pekerjaan are other factors, in the text only.
+  Luaran: umpan balik estimasi–realisasi that states how komposisi tim lintas situs relates to korelasi and
+  konsistensi (Jørgensen 2004), not a bare comparison of numbers. Realisasi as proksi is a prerequisite named in the text, not a box in the
+  figure. Every arrow carries a label: "berkaitan dengan" (P1, P2), "menjadi dasar" (umpan balik); never
+  "memengaruhi". Every box is white with the same grey border (no colour coding).
 - P2 rests on Usman et al. (2018), cited directly in Subbab 2.1.2 and 2.4 with its limits (six of 60 pieces of work
   were cross-site; larger underestimation, not significant; mostly large pieces of work), not through Pasuksmit et
   al. (2024).
@@ -284,6 +319,8 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   ("Estimasi *effort*, atau estimasi usaha, …"), and is not used as a term anywhere else.
 - Effort only: biaya (cost) is not an element of the estimate, the SLR (PICOC, criteria) or the discussion of its
   studies. The English search terms in Bab 2 and Lampiran 2 ("cost estimation", "cost overrun") stay as they were run.
+- Uji permutasi di dalam tim, never strata or berstrata in the manuscript; the P2 repeat is pengacakan label di dalam
+  setiap gabungan tim dan kelas.
 - orang-hari; lintas situs; triwulan; proyek OKR; PMP/Jira (in that order);
   kerangka teoretis; proposisi; garis ideal; estimasi *Epic*; estimasi ulang; Tiongkok.
 - Lintas situs, not global: the case and the problem are framed as pekerjaan or tim lintas situs, never as
@@ -300,7 +337,7 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   *Senior Engineer*.
 - *confidence interval* (CI); *grey literature*; *story* stays untranslated.
 - Wawancara identifikasi masalah (the first interview with N1).
-- Codes: S1–S4 for sample criteria; I1–I3 only for the SLR inclusion criteria in Bab 2.
+- Codes: S1–S5 for sample criteria; I1–I3 only for the SLR inclusion criteria in Bab 2.
 - Not used: keselarasan, tiga sifat estimasi, bias estimasi as a construct (the word "bias" stays for Jørgensen's
   bias measures), kemunculan dan besaran, two-part/hurdle, tidak terestimasi, di luar estimasi, hipotesis,
   lintasan, kuartal, tiket (for this study's unit), *lead* pengembang, manajer proyek/produk (for XYZ roles).

@@ -242,14 +242,13 @@ teori:           # Bab 2: one item per concept
     why: >-
       bab2:467-472: no 2021-2026 study measures the keterkaitan (Subbab 2.2.3); herbsleb2001 measured time and
       people, britto2014 found most studies report no accuracy; the gap is the basis of the kerangka (Subbab 2.4).
-mekanisme:       # Bab 2: candidate mechanisms of the kerangka teoretis (Subbab 2.4, Gambar 2.1)
+mekanisme:       # Bab 2: candidate mechanisms of the kerangka teoretis (Subbab 2.4, text only; not in Gambar 2.1)
   # The manuscript names the mechanisms without codes (DECISIONS.md §7); C1-C4 exist only in this map.
   C1:
     title: Beban komunikasi antarsitus
     where: sec:kerangkaTeoretis
     para: 'Mekanisme pertama adalah beban komunikasi'
     anchor: 'Mekanisme pertama adalah beban komunikasi antarsitus'
-    fig: {file: kerangka-teoretis, anchor: 'Beban Komunikasi Antarsitus'}
     keys: [herbsleb2001, pasuksmit2024, britto2014]
     terms: ['beban komunikasi', 'komunikasi antarsitus']
     uses: [T-alasan, T-lintasSitus]
@@ -262,7 +261,6 @@ mekanisme:       # Bab 2: candidate mechanisms of the kerangka teoretis (Subbab 
     where: sec:kerangkaTeoretis
     para: 'Mekanisme kedua'
     anchor: 'keterlibatan lebih banyak orang'
-    fig: {file: kerangka-teoretis, anchor: 'Lebih Banyak Orang'}
     keys: [herbsleb2001]
     terms: ['lebih banyak orang', 'jumlah orang']
     uses: [T-lintasSitus]
@@ -275,7 +273,6 @@ mekanisme:       # Bab 2: candidate mechanisms of the kerangka teoretis (Subbab 
     where: sec:kerangkaTeoretis
     para: 'Mekanisme ketiga'
     anchor: 'perubahan lingkup setelah perencanaan'
-    fig: {file: kerangka-teoretis, anchor: 'Perubahan Lingkup setelah Perencanaan'}
     keys: [pasuksmit2024, pasuksmit2022]
     terms: ['perubahan lingkup', 'estimasi ulang']
     uses: [T-alasan, T-PS2]
@@ -288,7 +285,6 @@ mekanisme:       # Bab 2: candidate mechanisms of the kerangka teoretis (Subbab 
     where: sec:kerangkaTeoretis
     para: 'Mekanisme keempat'
     anchor: 'estimasi yang menjadi acuan pengerjaan'
-    fig: {file: kerangka-teoretis, anchor: 'Estimasi Menjadi Acuan Pengerjaan'}
     keys: [jorgensen2004, jorgensen2025]
     terms: ['acuan pengerjaan', 'hukum Parkinson']
     uses: [T-umpanBalik, T-PS6]
@@ -364,12 +360,12 @@ metode:          # Bab 3: method elements
     uses: [T-lintasSitus, T-PS1, T-penilaianAhli]
     why: "bab3:203-215 estimate and realisasi; bab3:205 the estimate is made by expert judgement (jorgensen2004, T-penilaianAhli); realisasi as proksi checked first (T-PS1 term proksi); bab3:217-228 cross-site indicator, dichotomous and coarse (nguyenduc2015, T-lintasSitus)."
   E5:
-    title: Populasi, kriteria S1-S4, sampel utama dan sampel pembanding
+    title: Populasi, kriteria S1-S5, dan sampel
     where: sec:populasiSampel
-    anchor: '[Ss]ampel pembanding'
+    anchor: 'S5'
     pp: [PP1]
     uses: [T-PS1, T-lintasSitus]
-    why: "bab3:255 S2 follows tawosi2022 (T-PS1); bab3:258-259 sampel pembanding of two or more assignees, herbsleb2001 (T-lintasSitus)."
+    why: "bab3:255 S2 follows tawosi2022 (T-PS1); S5 two or more assignees, herbsleb2001 (T-lintasSitus)."
   E6:
     title: Wawancara konfirmasi dengan empat narasumber
     where: sec:wawancara
@@ -385,7 +381,7 @@ metode:          # Bab 3: method elements
     pp: [PP1]
     uses: [T-PS1, T-korkon]
     addresses: [M4]
-    why: "bab3:306-311 checks how far realisasi stands for effort spent (proksi, T-PS1; konsistensi internal, T-korkon) before estimate and realisasi are compared (M4)."
+    why: "sec:pemeriksaanProksi checks how far realisasi stands for effort spent (proksi, T-PS1) in three ways before estimate and realisasi are compared (M4): konsistensi internal through S3 (T-korkon), whether realisasi was changed after the Epic started (Jira changelog), and K1."
   E8:
     title: Langkah 2, analisis korelasi Spearman per kelompok untuk P1
     where: sec:analisisKorelasi
@@ -403,11 +399,11 @@ metode:          # Bab 3: method elements
     tests: [P2]
     uses: [T-korkon, T-PS1, T-PS5, T-PS4, C2, C3, T-PS2]
     addresses: [M1, M4]
-    why: "bab3:324-330 ratio with the estimate as divisor (jorgensen2023, T-korkon, T-PS5) against the garis ideal (tawosi2022); bab3:326 MMRE not used (jorgensen2022mmre, T-PS4); bab3:332-336 arah kesalahan (T-PS5); bab3:338-344 jumlah orang as the path of lebih banyak orang (herbsleb2001, C2); bab3:346-358 estimasi ulang Epic (pasuksmit2022, C3, T-PS2)."
+    why: "bab3:324-330 ratio with the estimate as divisor (jorgensen2023, T-korkon, T-PS5) against the garis ideal (tawosi2022); bab3:326 MMRE not used (jorgensen2022mmre, T-PS4); bab3:332-336 arah kesalahan (T-PS5); bab3:338-344 jumlah orang as the path of lebih banyak orang (herbsleb2001, C2), with the repeat inside team, jumlah orang and ukuran together (K5); bab3:346-358 estimasi ulang Epic (pasuksmit2022, C3, T-PS2)."
   E10:
-    title: Aturan keputusan, uji permutasi berstrata tim dan putusan P1/P2
+    title: Aturan keputusan, uji permutasi di dalam tim dan putusan P1/P2
     where: sec:aturanKeputusan
-    anchor: 'uji permutasi berstrata tim'
+    anchor: 'uji permutasi di dalam tim'
     pp: [PP1]
     tests: [P1, P2]
     uses: [T-korkon]

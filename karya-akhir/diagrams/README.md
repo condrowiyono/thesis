@@ -30,7 +30,7 @@ citations. The script warns when a figure is wider than the 15 cm text block.
 - Box and label text is manuscript prose: write it in Bahasa Indonesia under the `naskah-id` skill (or let the
   `penulis-naskah` agent edit the string values), and keep it consistent with the chapter text.
 - Every `\textcite` key in a spec must be argued in the chapter text; the claim each key supports is recorded in
-  `notes/traceability/`.
+  `data/wawancara/telusur-literatur-pertanyaan-wawancara.xlsx`.
 - Font sizes go in the spec's `font:` fields (they become TikZ `font=` keys). A size command inside box text
   breaks the line spacing of wrapped lines.
 - TikZ libraries are loaded once in `thesis.tex` (`arrows.meta, fit, backgrounds, positioning, calc`).

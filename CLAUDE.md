@@ -99,7 +99,7 @@ memory; entries in `karya-akhir/config/references.bib` were all Crossref-checked
 | `karya-akhir/diagrams/` | YAML specs and generator of the manuscript figures |
 | `notes/slr-metode/` | SLR protocol, search strings, exports, screening data and results |
 | `notes/gates/` | Gate reports (generated) |
-| `notes/traceability/` | Traceability workbook for the interview guide (`telusur-literatur-pertanyaan-wawancara.xlsx`), kept by hand; created when the guide in Bab 3 cites references, then read by Gate 1 |
+| `data/wawancara/` | Interview instruments: readability form and manual coding workbook (git-ignored, they hold interviewees' words), and the traceability workbook for the interview guide (`telusur-literatur-pertanyaan-wawancara.xlsx`, committed, kept by hand, read by Gate 1) |
 | `references/classified/` + `references/md/classified/` | The curated papers (PDF git-ignored) and their Markdown (committed, with `_artifacts/` figure folders) |
 | `references/candidates/` + `references/md/candidates/` | Papers not yet vetted by the author; keep separate until promoted |
 | `guide/` + `guide/md/` | Writing guideline, course slides and example Karya Akhir (`other-works/`); `guide/gaya-other-works.md` summarises their style for Bab 1–3; the skill `gaya-ka-mti` covers all chapters |
@@ -155,4 +155,4 @@ documents.
 
 ## Pending inputs (facts the author will supply later)
 
-Penguji names (cover shows placeholders, `config/settings.tex`) and the work sites of interviewees N2, N3 and N4.
+Penguji names (cover shows placeholders, `config/settings.tex`).
