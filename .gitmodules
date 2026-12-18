@@ -1,3 +1,6 @@
 [submodule "latex-ta-ui"]
 	path = latex-ta-ui
 	url = https://gitlab.com/ichlaffterlalu/latex-ta-ui.git
+[submodule "EstimasiVsRealisasiEffort"]
+	path = EstimasiVsRealisasiEffort
+	url = git@github.com:condrowiyono/estimate-vs-actual.git
