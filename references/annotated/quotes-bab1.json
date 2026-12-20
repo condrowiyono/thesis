@@ -1,0 +1,146 @@
+[
+ {
+  "id": null,
+  "key": "britto2014",
+  "page": 1,
+  "quote": "Communication, coordination and cooperation aspects affect directly the effort estimation of a project, which is one of the critical tasks related to the management of a software development project.",
+  "verdict": "didukung",
+  "note": "Sumber menyebut estimasi effort sebagai salah satu tugas kritis dalam manajemen proyek pengembangan perangkat lunak.",
+  "sentence": "Estimasi effort, atau estimasi usaha, merupakan salah satu aktivitas penting dalam pengelolaan proyek perangkat lunak (Britto dkk., 2014)."
+ },
+ {
+  "id": null,
+  "key": "jorgensen2007",
+  "page": 7,
+  "quote": "expert judgment-based estimation approaches are, by far, the most common used approaches by the software industry",
+  "verdict": "didukung",
+  "note": "Jorgensen dan Shepperd merujuk ke [14], yaitu Jørgensen (2004), untuk klaim ini.",
+  "sentence": "Dalam praktik industri, perkiraan tersebut paling sering diperoleh melalui penilaian ahli atau expert judgment (Jørgensen dan Shepperd, 2007; Jørgensen, 2004)."
+ },
+ {
+  "id": null,
+  "key": "jorgensen2004",
+  "page": 3,
+  "quote": "Published surveys on estimation practice suggest that expert estimation is the dominant strategy when estimating software development effort.",
+  "verdict": "didukung",
+  "note": "Penilaian ahli adalah strategi yang dominan menurut survei praktik estimasi.",
+  "sentence": "Dalam praktik industri, perkiraan tersebut paling sering diperoleh melalui penilaian ahli atau expert judgment (Jørgensen dan Shepperd, 2007; Jørgensen, 2004)."
+ },
+ {
+  "id": null,
+  "key": "herbsleb2001",
+  "page": 1,
+  "quote": "Our results show that compared to same-site work, cross-site work takes much longer, and requires more people for work of equal size and complexity.",
+  "verdict": "didukung",
+  "note": "Waktu lebih lama dan lebih banyak orang untuk pekerjaan dengan ukuran dan kerumitan yang sama.",
+  "sentence": "Herbsleb dkk. (2001) menunjukkan bahwa pekerjaan lintas situs memerlukan waktu lebih lama dan melibatkan lebih banyak orang dibandingkan dengan pekerjaan serupa yang diselesaikan di satu situs."
+ },
+ {
+  "id": null,
+  "key": "britto2014",
+  "page": 1,
+  "quote": "Communication, coordination and cooperation aspects affect directly the effort estimation of a project, which is one of the critical tasks related to the management of a software development project.",
+  "verdict": "didukung",
+  "note": "Komunikasi, koordinasi, dan kerja sama berdampak langsung pada estimasi effort.",
+  "sentence": "Selain itu, tantangan komunikasi dan koordinasi antarsitus berdampak langsung pada estimasi effort (Britto dkk., 2014)."
+ },
+ {
+  "id": null,
+  "key": "usman2015",
+  "page": 7,
+  "quote": "The first group represents an acceptable accuracy level, while the second one represents a potential concern for the agile teams.",
+  "verdict": "didukung",
+  "note": "Batas dari Tabel 4 Usman dkk. (2015): 0–25% akurasi dapat diterima, 25% ke atas berpotensi menjadi masalah. Sumber memakai batas ini untuk estimasi sprint dalam survei, sedangkan naskah memakainya untuk proyek OKR. Siapkan jawaban bila penguji menanyakan perbedaan ini.",
+  "sentence": "Suatu proyek dikategorikan meleset apabila realisasinya 25% atau lebih di atas atau di bawah estimasi, yang merupakan batas kesalahan estimasi yang berpotensi menjadi masalah (Usman dkk., 2015)."
+ },
+ {
+  "id": null,
+  "key": "britto2014",
+  "page": 1,
+  "quote": "Some aspects of the software project like communication, cooperation and coordination are more challenging in globally distributed than in co-located projects",
+  "verdict": "didukung",
+  "note": "Britto mendukung bagian tantangan koordinasi. Bagian waktu penyelesaian yang lebih lama didukung oleh Herbsleb dkk. (2001).",
+  "sentence": "Faktor ini penting karena literatur mengaitkan pekerjaan lintas situs dengan waktu penyelesaian yang lebih lama dan tantangan koordinasi (Britto dkk., 2014; Herbsleb dkk., 2001), sementara perusahaan XYZ membagi pekerjaan proyek secara lintas situs."
+ },
+ {
+  "id": null,
+  "key": "herbsleb2001",
+  "page": 1,
+  "quote": "Our results show that compared to same-site work, cross-site work takes much longer, and requires more people for work of equal size and complexity.",
+  "verdict": "didukung",
+  "note": "Mendukung bagian waktu penyelesaian yang lebih lama.",
+  "sentence": "Faktor ini penting karena literatur mengaitkan pekerjaan lintas situs dengan waktu penyelesaian yang lebih lama dan tantangan koordinasi (Britto dkk., 2014; Herbsleb dkk., 2001), sementara perusahaan XYZ membagi pekerjaan proyek secara lintas situs."
+ },
+ {
+  "id": null,
+  "key": "pasuksmit2024",
+  "page": 10,
+  "quote": "we identified five themes of the reasons for inaccurate estimations, i.e., Quality issues of the available information (R1), Team-related (R2), Estimation Practice (R3), Project Management (R4), and Business Influence (R5)",
+  "verdict": "didukung",
+  "note": "Lima tema; naskah memakai R1–R4 dan tidak memakai R5 karena tidak ada buktinya dalam wawancara.",
+  "sentence": "Cabang peta tersebut mengikuti empat dari lima tema alasan estimasi effort tidak akurat menurut Pasuksmit dkk. (2024), yaitu kualitas informasi, faktor tim, manajemen proyek, dan praktik estimasi."
+ },
+ {
+  "id": null,
+  "key": "pasuksmit2024",
+  "page": 13,
+  "quote": "Communication overhead in distributed team settings (R4.3) refers to the management problems when the team is working across multiple sites. Britto et al. [17] and Sandeep et al. [111] reported that distributed teams with different time zones, languages, and cultures may require additional effort for communication between the team members and the clients. Such communication effort should be considered in the estimation.",
+  "verdict": "didukung",
+  "note": "R4.3. Naskah menyebutnya beban komunikasi pada tim lintas situs, sedangkan kerangka teoretis memakai nama mekanisme beban komunikasi antarsitus.",
+  "sentence": "Pasuksmit dkk. (2024) menyebut kendala semacam ini sebagai beban komunikasi antarsitus, yang perlu diperhitungkan dalam estimasi."
+ },
+ {
+  "id": null,
+  "key": "jorgensen2004",
+  "page": 17,
+  "quote": "The observed lack of feedback of software organizations means that it is no large surprise that increased experience did not lead to improved estimation accuracy in the studies",
+  "verdict": "didukung",
+  "note": "Bagian 6 Jørgensen (2004): pengalaman tanpa umpan balik tidak meningkatkan akurasi.",
+  "sentence": "Estimasi tersebut merupakan penilaian ahli, padahal pengalaman yang bertambah tidak membuat penilaian ahli semakin akurat tanpa umpan balik (Jørgensen, 2004)."
+ },
+ {
+  "id": "C162",
+  "key": "pasuksmit2024",
+  "page": 10,
+  "quote": "we identified five themes of the reasons for inaccurate estimations, i.e., Quality issues of the available information (R1), Team-related (R2), Estimation Practice (R3), Project Management (R4), and Business Influence (R5)",
+  "verdict": "didukung",
+  "note": "Cabang Kualitas Informasi = R1.",
+  "sentence": "(Pasuksmit dkk., 2024)"
+ },
+ {
+  "id": "C161",
+  "key": "pasuksmit2024",
+  "page": 10,
+  "quote": "we identified five themes of the reasons for inaccurate estimations, i.e., Quality issues of the available information (R1), Team-related (R2), Estimation Practice (R3), Project Management (R4), and Business Influence (R5)",
+  "verdict": "didukung",
+  "note": "Cabang Faktor Tim = R2.",
+  "sentence": "(Pasuksmit dkk., 2024)"
+ },
+ {
+  "id": "C160",
+  "key": "pasuksmit2024",
+  "page": 10,
+  "quote": "we identified five themes of the reasons for inaccurate estimations, i.e., Quality issues of the available information (R1), Team-related (R2), Estimation Practice (R3), Project Management (R4), and Business Influence (R5)",
+  "verdict": "didukung",
+  "note": "Cabang Manajemen Proyek = R4.",
+  "sentence": "(Pasuksmit dkk., 2024)"
+ },
+ {
+  "id": null,
+  "key": "jorgensen2004",
+  "page": 3,
+  "quote": "Published surveys on estimation practice suggest that expert estimation is the dominant strategy when estimating software development effort.",
+  "verdict": "didukung",
+  "note": "Daun Estimasi berupa penilaian ahli.",
+  "sentence": "Estimasi berupa penilaian ahli (Jørgensen, 2004)"
+ },
+ {
+  "id": "C159",
+  "key": "pasuksmit2024",
+  "page": 10,
+  "quote": "we identified five themes of the reasons for inaccurate estimations, i.e., Quality issues of the available information (R1), Team-related (R2), Estimation Practice (R3), Project Management (R4), and Business Influence (R5)",
+  "verdict": "didukung",
+  "note": "Cabang Praktik Estimasi = R3.",
+  "sentence": "(Pasuksmit dkk., 2024)"
+ }
+]

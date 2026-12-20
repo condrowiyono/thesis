@@ -1,0 +1,56 @@
+[
+ {
+  "id": "C122",
+  "key": "tawosi2022",
+  "page": 4,
+  "quote": "We use the Cohen’s standard [11, 25] for interpreting the correlation coefficients to determine the strength of the relationship. Based on this, correlation coefficients between 0.10 and 0.29 represent a small association, coefficients between 0.30 and 0.49 represent a medium association, and coefficients equal to or greater than 0.50 represent a large association.",
+  "verdict": "didukung",
+  "note": "Tawosi dkk. memakai standar Cohen: 0,10–0,29 kecil, 0,30–0,49 sedang, mulai 0,50 besar. Naskah menyebut kategori ini rendah, sedang, kuat; ρ 0,558 dan 0,591 sama-sama masuk kategori besar atau kuat.",
+  "sentence": "Korelasi estimasi dengan realisasi tergolong kuat pada kedua kelompok menurut kategori Tawosi dkk. (2022)."
+ },
+ {
+  "id": "C123",
+  "key": "herbsleb2001",
+  "page": 6,
+  "quote": "It appears that splitting work across sites slows the work down primarily because it requires the involvement of more people than comparable work accomplished all at one site",
+  "verdict": "didukung",
+  "note": "Herbsleb dkk.: pekerjaan lintas situs lebih lambat terutama karena melibatkan lebih banyak orang. Pengukuran jumlah orang dengan jumlah assignee adalah operasionalisasi penulis.",
+  "sentence": "Jumlah orang diukur dengan jumlah assignee dan mewakili jalur mekanisme kandidat lebih banyak orang (Herbsleb dkk., 2001)."
+ },
+ {
+  "id": "C124",
+  "key": "pasuksmit2022",
+  "page": 10,
+  "quote": "Therefore, a work item is considered as having SP change if its SP were changed later than one hour after the work item was assigned to a sprint.",
+  "verdict": "didukung",
+  "note": "Ambang satu jam ada di sumber, dihitung sejak work item ditetapkan ke sprint. Kalimat naskah menyatakan ambang itu diadaptasi; penjelasan titik acuannya ada di Subbab 3.5.3.",
+  "sentence": "Sebuah Epic dihitung diestimasi ulang bila estimasinya berubah lebih dari satu jam setelah Epic itu mulai dikerjakan, dengan ambang yang diadaptasi dari Pasuksmit dkk. (2022)."
+ },
+ {
+  "id": "C125",
+  "key": "jorgensen2004",
+  "page": 18,
+  "quote": "To improve the estimation accuracy, several studies from various domains suggest that ‘‘task relation oriented feedback’’, i.e., feedback on how diﬀerent events and variables were related to the actual use of eﬀort, are required",
+  "verdict": "didukung",
+  "note": "Jørgensen merangkum beberapa studi lintas bidang: umpan balik tentang hubungan berbagai peristiwa dan variabel dengan effort aktual diperlukan untuk memperbaiki akurasi. Itu dasar bentuk umpan balik estimasi–realisasi; kaitan khusus dengan komposisi tim lintas situs adalah temuan penelitian ini.",
+  "sentence": "Rancangan berbentuk umpan balik estimasi–realisasi per proyek yang memuat kaitan komposisi tim lintas situs dan jumlah orang dengan realisasi (Jørgensen, 2004)."
+ },
+ {
+  "id": "C126",
+  "key": "usman2015",
+  "page": 7,
+  "quote": "The first group represents an acceptable accuracy level, while the second one represents a potential concern for the agile teams.",
+  "verdict": "didukung",
+  "note": "Batas dari Tabel 4 Usman dkk. (2015): 0–25% akurasi dapat diterima, 25% ke atas berpotensi menjadi masalah. Sumber memakai batas ini untuk estimasi sprint dalam survei, sedangkan naskah memakainya untuk menandai proyek OKR yang meleset.",
+  "sentence": "Batas penandaan pada R1 adalah batas proyek yang meleset, yaitu 25% atau lebih (Usman dkk., 2015)."
+ },
+ {
+  "id": "C127",
+  "key": "jorgensen2004",
+  "page": 2,
+  "quote": "8. Use estimation checklists 9. Combine estimates from diﬀerent experts and estimation strategies 10. Assess the uncertainty of the estimate",
+  "verdict": "didukung",
+  "note": "Daftar 12 prinsip penilaian ahli Jørgensen memuat prinsip 8 (daftar periksa estimasi) dan prinsip 10 (penilaian ketidakpastian estimasi). Kata \"yang lain\" di naskah merujuk pada prinsip 11 (umpan balik) yang mendasari R1–R2.",
+  "sentence": "R3 mengikuti dua prinsip penilaian ahli yang lain, yaitu pemakaian daftar periksa estimasi dan penilaian ketidakpastian estimasi (Jørgensen, 2004)."
+ }
+]

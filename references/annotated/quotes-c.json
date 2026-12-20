@@ -1,6 +1,6 @@
 [
  {
-  "id": "C007",
+  "id": null,
   "page": 1,
   "quote": "requirements developed in multi-site settings incur larger eﬀort overruns as compared to requirements developed in a co-located setting",
   "verdict": "didukung",
@@ -9,7 +9,7 @@
   "sentence": "Dalam studi kasus industri, Usman dkk. (2018) mendapati bahwa kebutuhan yang dikembangkan di beberapa situs mengalami pembengkakan estimasi lebih besar daripada kebutuhan yang dikembangkan di satu situs."
  },
  {
-  "id": "C013",
+  "id": null,
   "page": 14,
   "quote": "Nevertheless, in our limited sample the multi-site PCs have a stronger underestimation bias than co-located PCs, i.e., they incur larger eﬀort overruns (as compared to the estimates",
   "verdict": "sebagian",
@@ -18,7 +18,7 @@
   "sentence": "Literatur yang dibahas pada latar belakang menduga pekerjaan lintas situs lebih lama dan lebih sering melampaui estimasi (Herbsleb dkk., 2001; Usman dkk., 2018)."
  },
  {
-  "id": "C014",
+  "id": null,
   "page": 8,
   "quote": "However, we decided not to include this factor in our regression analysis for two reasons: 1) Very few PCs were in this category, and 2) the multi-site PCs were particularly large. It would therefore not be possible to diﬀerentiate the impact of PC size and multi-site setting",
   "verdict": "didukung",
@@ -27,7 +27,7 @@
   "sentence": "Enam kasus lintas situs pada Usman dkk. (2018) umumnya berukuran besar sehingga ukuran proyek turut diperiksa agar tidak dikacaukan dengan komposisi."
  },
  {
-  "id": "C060",
+  "id": null,
   "page": 9,
   "quote": "Based on the weighted average of impact scores, requirements reﬁnement (order #1), task dependencies (order #2), organizational alignment (order #3), organizational politics (order #4) and geographic distribution (order #5) are the top 5 rated factors",
   "verdict": "didukung",
@@ -36,7 +36,7 @@
   "sentence": "Pada sebuah organisasi agile berskala besar, Kula dkk. (2022) menemukan bahwa sebaran geografis tim dipersepsikan sebagai faktor kelima yang paling menentukan ketepatan waktu penyerahan."
  },
  {
-  "id": "C061",
+  "id": null,
   "page": 7,
   "quote": "The participants of the survey also pointed out that the communication overhead, which is bigger in globally distributed projects, is not properly accounted most of the time by practitioners. It affects the accuracy of the effort estimates, leading to underestimated effort",
   "verdict": "didukung",
@@ -45,7 +45,7 @@
   "sentence": "Survei praktisi melaporkan bahwa estimasi pada pengembangan agile terdistribusi cenderung terlalu rendah dan overhead komunikasi antarsitus lazimnya tidak diperhitungkan (Britto dkk., 2015; Usman dan Britto, 2016)."
  },
  {
-  "id": "C062",
+  "id": null,
   "page": 5,
   "quote": "The issues related to these global barriers are cited as main differentiating reason by respondents of survey G for inaccurate estimates in globally distributed agile projects. These global cost drivers should be considered explicitly by project managers while estimating effort in a globally distributed agile project to avoid grossly underestimating the development effort",
   "verdict": "sebagian",
@@ -54,7 +54,7 @@
   "sentence": "Survei praktisi melaporkan bahwa estimasi pada pengembangan agile terdistribusi cenderung terlalu rendah dan overhead komunikasi antarsitus lazimnya tidak diperhitungkan (Britto dkk., 2015; Usman dan Britto, 2016)."
  },
  {
-  "id": "C063",
+  "id": null,
   "page": 12,
   "quote": "Table 12 summarizes eﬀort estimation accuracies for co-located and multi-site PCs and shows that both mean and median BREbias are higher for multi-site PCs",
   "verdict": "didukung",
@@ -63,7 +63,7 @@
   "sentence": "Studi kasus Usman dkk. (2018) di Ericsson mencatat ukuran bias yang lebih tinggi pada enam kustomisasi lintas situs daripada pada kustomisasi satu situs."
  },
  {
-  "id": "C064",
+  "id": null,
   "page": 19,
   "quote": "we conducted SLR and a survey questionnaire to identify a total of 41 cost drivers. Subsequently, the cost drivers were categorized from low signiﬁcance to high signiﬁcance value",
   "verdict": "didukung",
@@ -72,7 +72,7 @@
   "sentence": "Khan dkk. (2021) hanya memeringkat pendorong biaya GSD menurut persepsi dan tidak mengukur selisih estimasi–realisasi."
  },
  {
-  "id": "C065",
+  "id": null,
   "page": 14,
   "quote": "This document summarises the stages in a systematic review into three main phases: Planning the Review, Conducting the Review, Reporting the Review",
   "verdict": "didukung",
@@ -81,7 +81,7 @@
   "sentence": "Literatur pada Subbab dipilih melalui tinjauan literatur sistematis menurut pedoman Kitchenham dan Charters (2007), yang membagi tinjauan ke dalam tahap perencanaan, pelaksanaan, dan pelaporan."
  },
  {
-  "id": "C105",
+  "id": null,
   "page": 1,
   "quote": "a survey was carried out using as instrument an on-line questionnaire and a sample comprising software practitioners experienced in effort estimation within the AGSD context",
   "verdict": "didukung",
@@ -90,7 +90,7 @@
   "sentence": "Bukti sebelum 2021 berupa persepsi praktisi dan enam kasus lintas situs yang terkacaukan oleh ukuran (Britto dkk., 2015; Usman dan Britto, 2016; Usman dkk., 2018)."
  },
  {
-  "id": "C106",
+  "id": null,
   "page": 1,
   "quote": "We combined the data of the two surveys to conduct this comparative study",
   "verdict": "didukung",
@@ -99,7 +99,7 @@
   "sentence": "Bukti sebelum 2021 berupa persepsi praktisi dan enam kasus lintas situs yang terkacaukan oleh ukuran (Britto dkk., 2015; Usman dan Britto, 2016; Usman dkk., 2018)."
  },
  {
-  "id": "C107",
+  "id": null,
   "page": 8,
   "quote": "However, we decided not to include this factor in our regression analysis for two reasons: 1) Very few PCs were in this category, and 2) the multi-site PCs were particularly large. It would therefore not be possible to diﬀerentiate the impact of PC size and multi-site setting",
   "verdict": "didukung",
@@ -108,7 +108,7 @@
   "sentence": "Bukti sebelum 2021 berupa persepsi praktisi dan enam kasus lintas situs yang terkacaukan oleh ukuran (Britto dkk., 2015; Usman dan Britto, 2016; Usman dkk., 2018)."
  },
  {
-  "id": "C110",
+  "id": null,
   "page": 14,
   "quote": "Nevertheless, in our limited sample the multi-site PCs have a stronger underestimation bias than co-located PCs, i.e., they incur larger eﬀort overruns (as compared to the estimates). The interviewees attribute this to the inherent diﬃculties related to communication and coordination present in multi-site arrangements",
   "verdict": "sebagian",
@@ -117,7 +117,7 @@
   "sentence": "Kedua sifat itu dipengaruhi oleh komposisi tim lintas situs melalui koordinasi lintas situs dan oleh ukuran estimasi sebagai penjelasan tandingan (Tawosi dkk., 2022; Usman dkk., 2018)."
  },
  {
-  "id": "C121",
+  "id": null,
   "page": 7,
   "quote": "they reported that it is common to underestimate the impact of the communication overhead between the distributed sites of AGSE projects, which leads to underestimated effort",
   "verdict": "didukung",
@@ -126,7 +126,7 @@
   "sentence": "Overhead komunikasi antarsitus lazim tidak diperhitungkan (Britto dkk., 2015)."
  },
  {
-  "id": "C122",
+  "id": null,
   "page": 7,
   "quote": "This result was not surprising once it was already known that there have been few studies on effort estimation in AGSD context",
   "verdict": "didukung",
@@ -135,7 +135,7 @@
   "sentence": "Petunjuk empirisnya tipis (Britto dkk., 2015; Usman dan Britto, 2016; Usman dkk., 2018)."
  },
  {
-  "id": "C123",
+  "id": null,
   "page": 5,
   "quote": "Note that the ﬁndings of presented herein are limited to the results presented in the two surveys used as basis for this paper",
   "verdict": "didukung",
@@ -144,7 +144,7 @@
   "sentence": "Petunjuk empirisnya tipis (Britto dkk., 2015; Usman dan Britto, 2016; Usman dkk., 2018)."
  },
  {
-  "id": "C124",
+  "id": null,
   "page": 14,
   "quote": "Six PCs in our dataset were developed in multi-site settings. It is a too small number to perform a generalizable quantitative analysis",
   "verdict": "didukung",
@@ -153,7 +153,7 @@
   "sentence": "Petunjuk empirisnya tipis (Britto dkk., 2015; Usman dan Britto, 2016; Usman dkk., 2018)."
  },
  {
-  "id": "C126",
+  "id": null,
   "page": 12,
   "quote": "The six multi-site development PCs have mainly large sizes (very large: three, large: two, medium: one), whereas the PCs developed in a co-located setting have all types of sizes",
   "verdict": "didukung",
@@ -162,7 +162,7 @@
   "sentence": "Kasus lintas situs umumnya berukuran besar (Usman dkk., 2018)."
  },
  {
-  "id": "C137",
+  "id": null,
   "page": 5,
   "quote": "Explanatory—seeking an explanation of a situation or a problem, mostly but not necessary in the form of a causal relationship",
   "verdict": "didukung",
@@ -171,7 +171,7 @@
   "sentence": "Klasifikasi penelitian Studi kasus eksplanatori pada satu organisasi (Runeson dan H ö st, 2009); rancangan empiris diadaptasi dari Tawosi dkk. (2022), Ahmed (2026), dan Jørgensen dan Grov (2021)"
  },
  {
-  "id": "C141",
+  "id": null,
   "page": 44,
   "quote": "Explanatory sequential mixed methods is one in which the researcher first conducts quantitative research, analyzes the results and then builds on the results to explain them in more detail with qualitative research",
   "verdict": "sebagian",
@@ -180,7 +180,7 @@
   "sentence": "Pendekatan penelitian Metode campuran berancangan explanatory sequential: kuantitatif sebagai kajian utama, kualitatif untuk menafsirkan dan mengonfirmasi temuan (Creswell dan Creswell, 2018)"
  },
  {
-  "id": "C142",
+  "id": null,
   "page": 23,
   "quote": "Initial searches for primary studies can be undertaken using digital libraries but this is not sufficient for a full systematic review. Other sources of evidence must also be searched (sometimes manually) including: • Reference lists from relevant primary studies and review articles",
   "verdict": "didukung",
@@ -189,7 +189,7 @@
   "sentence": "Tahap 2, Tinjauan Literatur Sistematis. Tinjauan mengikuti protokol Kitchenham dan Charters (2007) pada lima basis data dan Semantic Scholar, ditambah satu putaran penelusuran sitasi (snowballing)."
  },
  {
-  "id": "C143",
+  "id": null,
   "page": 1,
   "quote": "Five dimensions and twenty factors have been determined through a literature review and further evaluated for prioritization using the combinatorial approach",
   "verdict": "didukung",
@@ -198,7 +198,7 @@
   "sentence": "Panduan wawancara identifikasi masalah disusun dari lima dimensi faktor keberhasilan manajemen proyek pengembangan perangkat lunak global (Alqahtani dkk., 2024)."
  },
  {
-  "id": "C144",
+  "id": null,
   "page": 16,
   "quote": "Additionally, semi-structured interviews allow for improvisation and exploration of the studied objects. Semi-structured interviews are common in case studies",
   "verdict": "didukung",
@@ -207,7 +207,7 @@
   "sentence": "Bentuk wawancara mengikuti panduan studi kasus (Runeson dan H ö st, 2009)."
  },
  {
-  "id": "C146",
+  "id": null,
   "page": 44,
   "quote": "It is considered explanatory because the initial quantitative data results are explained further with the qualitative data",
   "verdict": "sebagian",
@@ -216,7 +216,7 @@
   "sentence": "K1 Menurut pengalaman Anda, apakah ringkasan temuan tadi sesuai dengan yang terjadi di tim? Konfirmasi temuan Tawosi dkk. (2022); Creswell dan Creswell (2018); Runeson dan H ö st (2009) (Subbab, )"
  },
  {
-  "id": "C147",
+  "id": null,
   "page": 24,
   "quote": "Examples of ways to improve validity are triangulation, developing and maintaining a detailed case study protocol, having designs, protocols, etc. reviewed by peer researchers, having collected data and obtained results reviewed by case subjects",
   "verdict": "didukung",
@@ -225,7 +225,7 @@
   "sentence": "K1 Menurut pengalaman Anda, apakah ringkasan temuan tadi sesuai dengan yang terjadi di tim? Konfirmasi temuan Tawosi dkk. (2022); Creswell dan Creswell (2018); Runeson dan H ö st (2009) (Subbab, )"
  },
  {
-  "id": "C151",
+  "id": null,
   "page": 7,
   "quote": "The participants of the survey also pointed out that the communication overhead, which is bigger in globally distributed projects, is not properly accounted most of the time by practitioners",
   "verdict": "didukung",
@@ -234,7 +234,7 @@
   "sentence": "K3 Saat estimasi proyek OKR disusun, apakah kerja sama dengan situs lain ikut diperhitungkan? Koordinasi lintas situs dalam estimasi Britto dkk. (2015); Usman dan Britto (2016) (Subbab, )"
  },
  {
-  "id": "C152",
+  "id": null,
   "page": 5,
   "quote": "These global cost drivers should be considered explicitly by project managers while estimating effort in a globally distributed agile project to avoid grossly underestimating the development effort",
   "verdict": "didukung",
@@ -243,7 +243,7 @@
   "sentence": "K3 Saat estimasi proyek OKR disusun, apakah kerja sama dengan situs lain ikut diperhitungkan? Koordinasi lintas situs dalam estimasi Britto dkk. (2015); Usman dan Britto (2016) (Subbab, )"
  },
  {
-  "id": "C157",
+  "id": null,
   "page": 2,
   "quote": "Our survey results show that requirements reﬁnement, task dependencies, organizational alignment, organizational politics and the geographic distribution of teams are the factors that are perceived to have the greatest impact on timely delivery",
   "verdict": "didukung",
@@ -252,7 +252,7 @@
   "sentence": "K4 Pada proyek lintas situs yang Anda tangani, pekerjaan apa yang biasanya membuat realisasi melampaui estimasi? Sumber pekerjaan tambahan pada proyek lintas situs Cataldo dkk. (2008); Nguyen-Duc dkk. (2015); Zahedi dkk. (2016); Herbsleb dkk. (2001) (Subbab, ); pembanding: Kula dkk. (2022); Herbsleb dan Moitra (2001); N1-06, N1-07, N1-08, N1-09, N1-11"
  },
  {
-  "id": "C165",
+  "id": null,
   "page": 9,
   "quote": "smaller PCs tend to be overestimated, while larger PCs tend to be underestimated",
   "verdict": "didukung",
@@ -261,7 +261,7 @@
   "sentence": "K8 Apakah proyek yang besar diestimasi dengan cara yang berbeda dari proyek yang kecil? Ukuran dan jenis pekerjaan Tawosi dkk. (2022); Usman dkk. (2018); Ahmed (2026) (Subbab, , )"
  },
  {
-  "id": "C171",
+  "id": null,
   "page": 25,
   "quote": "Are there clear conclusions from the analysis, including recommendations for practice/further research",
   "verdict": "didukung",
@@ -270,7 +270,7 @@
   "sentence": "K10 Berdasarkan temuan tadi, apa yang realistis diubah dalam perencanaan kapasitas triwulanan di PMP? Umpan balik dan rekomendasi perencanaan kapasitas Jørgensen (2004); Jørgensen (2023); Runeson dan H ö st (2009) (Subbab, ); pembanding: Jørgensen dkk. (2023); N1-15, N1-19, N1-20–N1-22"
  },
  {
-  "id": "C185",
+  "id": null,
   "page": 8,
   "quote": "Using the actual eﬀort spent, the PCs were classiﬁed based on the classiﬁcation mechanism described in Section 4.1 into four types: small, medium, large and very large",
   "verdict": "sebagian",
@@ -279,7 +279,7 @@
   "sentence": "Ukuran estimasi (penjelasan tandingan) Kelas ukuran estimasi Arah temuan utama diuraikan per kelas, tanpa uji Tawosi dkk. (2022); Usman dkk. (2018)"
  },
  {
-  "id": "C190",
+  "id": null,
   "page": 6,
   "quote": "As mentioned above, it is common for introductory texts to omit a discussion of an effect size with the signed-rank test. One exception to this state of affairs is King, Rosopa, and Minium (2011), who note that an appropriate effect size is the matched-pairs rank-biserial correlation",
   "verdict": "didukung",
@@ -288,7 +288,7 @@
   "sentence": "Hasilnya dilaporkan bersama median $ $, jumlah tim yang searah dengan prediksi, dan besar efek $r_ rb $ (Kerby, 2014)."
  },
  {
-  "id": "C192",
+  "id": null,
   "page": 5,
   "quote": "Smaller p-values do not necessarily imply the presence of larger or more important effects, and larger p-values do not imply a lack of importance or even lack of effect. Any effect, no matter how tiny, can produce a small p-value if the sample size or measurement precision is high enough, and large effects may produce unimpressive p-values if the sample size is small",
   "verdict": "didukung",
@@ -297,7 +297,7 @@
   "sentence": "Kuasa uji ini rendah karena tim yang memenuhi syarat sedikit; hasil yang tidak signifikan karena itu bukan bukti tidak adanya perbedaan (Wasserstein dan Lazar, 2016)."
  },
  {
-  "id": "C203",
+  "id": null,
   "page": 10,
   "quote": "With a directed content analysis, the researcher uses existing theory or prior research to develop the initial coding scheme prior to beginning to analyze the data",
   "verdict": "didukung",
@@ -306,7 +306,7 @@
   "sentence": "Transkrip dianalisis dengan analisis konten kualitatif terarah (Hsieh dan Shannon, 2005), yaitu pengodean dengan daftar kode yang disusun lebih dahulu berdasarkan teori."
  },
  {
-  "id": "C207",
+  "id": null,
   "page": 19,
   "quote": "More recently Petticrew and Roberts suggest using the PICOC (Population, Intervention, Comparison, Outcome, Context) criteria to frame research questions",
   "verdict": "didukung",
@@ -315,7 +315,7 @@
   "sentence": "Tinjauan Literatur Sistematis Kerangka PICOC; lima basis data dan Semantic Scholar; 12 benih penelusuran sitasi Protokol Kitchenham dan Charters (2007); penyaringan tiga penilai; penilaian kualitas; satu putaran snowballing Sembilan studi primer; celah penelitian; ukuran selisih estimasi–realisasi (Bab) PP1, PP2"
  },
  {
-  "id": "C209",
+  "id": null,
   "page": 6,
   "quote": "The result is that the matched-pairs rank-biserial correlation can be expressed r = (SF/S) – (SU/S), a difference between two proportions",
   "verdict": "didukung",
@@ -324,7 +324,7 @@
   "sentence": "Besar efeknya adalah korelasi rank-biserial berpasangan $r_ rb = (T^ + - T^ - )/(T^ + + T^ - )$, dengan $T^ + $ dan $T^ - $ jumlah peringkat selisih positif dan negatif, yang bernilai $-1$ sampai $+1$ (Kerby, 2014)."
  },
  {
-  "id": "C212",
+  "id": null,
   "page": 12,
   "quote": "The six multi-site development PCs have mainly large sizes (very large: three, large: two, medium: one), whereas the PCs developed in a co-located setting have all types of sizes",
   "verdict": "didukung",
@@ -333,7 +333,7 @@
   "sentence": "Kebutuhan lintas situs melampaui estimasi lebih jauh; enam kasus, umumnya besar (Usman dkk., 2018)"
  },
  {
-  "id": "C224",
+  "id": null,
   "page": 9,
   "quote": "Grouping BREbias by PC size shows that an increase in size seems to be related to an increase in estimation error and underestimation bias",
   "verdict": "didukung",
@@ -342,7 +342,7 @@
   "sentence": "Tawosi dkk. (2022); Usman dkk. (2018)"
  },
  {
-  "id": "C229",
+  "id": null,
   "page": 14,
   "quote": "The stages associated with conducting the review are: • Identification of research (See Section 6.1). • Selection of primary studies (See Section 6.2). • Study quality assessment (See Section 6.3",
   "verdict": "didukung",

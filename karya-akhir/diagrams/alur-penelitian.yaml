@@ -56,13 +56,13 @@ nodes:
     at: [13.25, -1.95]
     width: 3.2
     style: io
-    text: Sintesis studi terdahulu dan celah penelitian
+    text: Sintesis penelitian sebelumnya dan celah penelitian
   # ---------------------------------------------------------------- tahap 3
   - id: in3
     at: [1.75, -3.9]
     width: 3.2
     style: io
-    text: Sintesis studi terdahulu dan landasan teori
+    text: Sintesis penelitian sebelumnya dan landasan teori
   - id: p3
     at: [7.5, -3.9]
     width: 6.2
@@ -119,7 +119,7 @@ nodes:
     width: 6.2
     style: process
     title: 6. Penyusunan Rancangan Rekomendasi (PP2)
-    text: Perumusan umpan balik estimasi--realisasi per proyek untuk praktik \f{effort estimation} pada \f{OKR Alignment}
+    text: Perumusan umpan balik estimasi--realisasi per proyek untuk praktik estimasi \f{effort} pada \f{OKR Alignment}
   - id: out6
     at: [13.25, -9.75]
     width: 3.2

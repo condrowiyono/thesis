@@ -81,7 +81,7 @@ permintaan pembimbing. Jangan menghapusnya hanya karena contoh tidak memuatnya.
   `bab2-literatur-kasus`).
 - **Proposisi P1 dan P2** ada di Subbab 2.4, bukan hipotesis, dan diuji dengan aturan keputusan yang ditulis di Bab 3.
 - **Setiap tahap Bab 3 menyebut PP yang dijawabnya**, sesuai rubrik metodologi (bobot 30%) dan permintaan pembimbing.
-- **Etika penelitian dan jadwal** ada di Bab 3; contoh umumnya tidak memuatnya, tetapi pedoman memintanya.
+- **Etika penelitian** ada di Bab 3; contoh umumnya tidak memuatnya, tetapi pedoman memintanya. Jadwal penelitian tidak ada lagi di Bab 3 setelah proposal dinilai.
 - **Bab 1 tidak merujuk Subbab 2.2** dan tidak mengklaim celah studi (DECISIONS §8).
 - **Tidak ada "akan", "proposal ini", tanggal mendatang, atau klaim tahap yang sudah selesai** (DECISIONS §8). Chandra
   masih memakai "akan"; jangan ditiru.

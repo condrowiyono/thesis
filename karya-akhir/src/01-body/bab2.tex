@@ -52,7 +52,7 @@ Tema kedua adalah faktor tim, misalnya anggota yang kurang berpengalaman dan pen
 Tema ketiga adalah praktik estimasi, misalnya bagian pekerjaan yang terlewat saat estimasi dan ketiadaan proses estimasi.
 Tema keempat adalah manajemen proyek, sedangkan tema kelima adalah pengaruh bisnis, yaitu tekanan untuk memenangkan proyek dan tekanan tenggat.
 
-Tema manajemen proyek antara lain memuat perubahan lingkup akibat pengendalian perubahan yang lemah dan beban komunikasi pada tim lintas situs \parencite{pasuksmit2024}.
+Tema manajemen proyek antara lain memuat perubahan lingkup akibat pengendalian perubahan yang lemah dan beban komunikasi antarsitus \parencite{pasuksmit2024}.
 Beban komunikasi berarti tim lintas situs memerlukan \f{effort} tambahan untuk berkomunikasi, misalnya karena perbedaan bahasa dan budaya.
 Sejalan dengan itu, \textcite{usman2018} menemukan kesalahan ke arah estimasi terlalu rendah yang lebih besar pada pekerjaan lintas situs daripada pekerjaan satu situs.
 Akan tetapi, hanya enam dari 60 pekerjaan pada studi itu dikerjakan lintas situs, dan perbedaannya tidak signifikan.
@@ -108,7 +108,7 @@ Jarak geografis berkaitan dengan komunikasi yang lebih jarang, jaringan komunika
 Sebagian besar studi yang ditinjau juga melaporkan dampak negatif jarak geografis pada kinerja tim.
 Pada sisi estimasi, \textcite{britto2014} menemukan bahwa metode estimasi untuk proyek satu situs dipakai pada proyek lintas situs tanpa penyesuaian.
 Kekhasan pekerjaan lintas situs, seperti perbedaan bahasa dan budaya serta komunikasi, dimasukkan sebagai prediktor \f{effort} dalam metode tersebut.
-Kaitan pekerjaan lintas situs dengan selisih estimasi--realisasi ditelusuri lebih lanjut melalui tinjauan literatur pada Subbab~\ref{sec:slr}.
+Kaitan pekerjaan lintas situs dengan deviasi realisasi terhadap estimasi ditelusuri lebih lanjut melalui tinjauan literatur pada Subbab~\ref{sec:slr}.
 
 
 %-----------------------------------------------------------------------------%
@@ -128,7 +128,7 @@ Ketiga tahap itu diuraikan berurutan pada bagian berikut.
 %-----------------------------------------------------------------------------%
 Langkah pertama perencanaan adalah merumuskan pertanyaan tinjauan, yang dibagi menjadi dua kelompok.
 Kelompok A menanyakan (A1) apa yang dilaporkan studi empiris tentang hubungan komposisi tim lintas situs dengan kesalahan estimasi \f{effort} dan (A2) mekanisme yang dipakai untuk menjelaskannya.
-Kelompok B menanyakan (B1) cara studi mengukur selisih antara estimasi dan realisasi serta (B2) analisis statistik yang dipakai untuk mengaitkan selisih itu dengan faktor penjelas.
+Kelompok B menanyakan (B1) cara studi mengukur deviasi realisasi terhadap estimasi serta (B2) analisis statistik yang dipakai untuk mengaitkan deviasi itu dengan faktor penjelas.
 
 Kedua kelompok pertanyaan itu dijabarkan dengan kerangka PICOC (\f{population, intervention, comparison, outcome, context}).
 Tabel~\ref{tab:picoc} memuat definisi setiap elemen untuk bidang sistem informasi (SI) dan rekayasa perangkat lunak (RPL).
@@ -142,7 +142,7 @@ Tabel~\ref{tab:picoc} memuat definisi setiap elemen untuk bidang sistem informas
 		\hline
 		\bo{Elemen} & \bo{Definisi} \\ \hline
 		\f{Population} & Proyek, tugas, atau isu pengembangan perangkat lunak atau SI yang mencatat estimasi dan realisasi \f{effort}. \\ \hline
-		\f{Intervention} & Kelompok A: komposisi tim lintas situs. Kelompok B: cara mengukur dan menganalisis selisih estimasi--realisasi. \\ \hline
+		\f{Intervention} & Kelompok A: komposisi tim lintas situs. Kelompok B: cara mengukur dan menganalisis deviasi realisasi terhadap estimasi. \\ \hline
 		\f{Comparison} & Kelompok A: tim satu situs dibandingkan dengan tim lintas situs (opsional). Kelompok B: ukuran atau analisis alternatif (opsional). \\ \hline
 		\f{Outcome} & Kesalahan estimasi, ukuran bias, atau kelebihan realisasi atas estimasi, beserta faktor penjelas dan mekanismenya. \\ \hline
 		\f{Context} & SI atau RPL, industri atau sumber terbuka, proses apa pun, terbit 2021--2026. \\ \hline
@@ -169,7 +169,7 @@ Istilah di dalam satu blok digabung dengan OR, sedangkan blok yang berbeda digab
 	\begin{tabular}{|P{0.26\linewidth}|P{0.66\linewidth}|}
 		\hline
 		\bo{Blok} & \bo{Istilah pencarian} \\ \hline
-		E: estimasi dan selisihnya & \texttt{"effort estimation", "cost estimation", "estimation error", "estimation accuracy", "estimation bias", "effort overrun", "cost overrun", "actual effort"} \\ \hline
+		E: estimasi dan deviasinya & \texttt{"effort estimation", "cost estimation", "estimation error", "estimation accuracy", "estimation bias", "effort overrun", "cost overrun", "actual effort"} \\ \hline
 		D: domain & \texttt{software, "information system(s)"} \\ \hline
 		G: lintas situs (kelompok A) & \texttt{"global software", distributed, offshore, "multi-site", multisite, "time zone", "cross-team", "virtual team(s)", "geographically dispersed"} \\ \hline
 		M: pengukuran dan analisis (kelompok B) & \texttt{regression, correlation, "statistical model(s)", "mixed-effects", multilevel, "error measure(s)", "accuracy measure(s)", "bias measure(s)", "estimation bias"} \\ \hline
@@ -198,9 +198,9 @@ Kriteria seleksi terdiri atas tiga kriteria inklusi (I1--I3) dan lima kriteria e
 		\bo{Kode} & \bo{Jenis} & \bo{Kriteria} \\ \hline
 		I1 & Inklusi & Studi primer yang ditelaah sejawat, berupa artikel jurnal atau prosiding, berbahasa Inggris, dan terbit 2021--2026. \\ \hline
 		I2 & Inklusi & Ranah SI atau RPL: membahas pekerjaan pengembangan perangkat lunak atau SI dan terbit di wadah SI, RPL, atau komputasi. \\ \hline
-		I3 & Inklusi & Memenuhi salah satu kelompok. Kelompok A: melaporkan kesalahan estimasi \f{effort}, ukuran bias, atau kelebihan realisasi dalam kaitannya dengan komposisi tim lintas situs. Kelompok B: memakai data estimasi dan realisasi lalu mengukur selisihnya atau menganalisis apa yang berkaitan dengannya, atau menilai cara mengukur selisih itu. \\ \hline
+		I3 & Inklusi & Memenuhi salah satu kelompok. Kelompok A: melaporkan kesalahan estimasi \f{effort}, ukuran bias, atau kelebihan realisasi dalam kaitannya dengan komposisi tim lintas situs. Kelompok B: memakai data estimasi dan realisasi lalu mengukur deviasinya atau menganalisis apa yang berkaitan dengannya, atau menilai cara mengukur deviasi itu. \\ \hline
 		E1 & Eksklusi & Teks lengkap tidak dapat diperoleh. \\ \hline
-		E2 & Eksklusi & Hanya membandingkan teknik estimasi menurut akurasi prediksi, tanpa analisis tentang apa yang menjelaskan selisih estimasi--realisasi. \\ \hline
+		E2 & Eksklusi & Hanya membandingkan teknik estimasi menurut akurasi prediksi, tanpa analisis tentang apa yang menjelaskan deviasi realisasi terhadap estimasi. \\ \hline
 		E3 & Eksklusi & Di luar ranah SI atau RPL. \\ \hline
 		E4 & Eksklusi & \f{Grey literature} (tesis, pracetak, laporan teknis). \\ \hline
 		E5 & Eksklusi & Studi sekunder (SLR, studi pemetaan). \\ \hline
@@ -226,7 +226,7 @@ Kualitas setiap studi yang lolos seleksi dinilai dengan sepuluh pertanyaan (QA1-
 		QA4 & Apakah sampel sesuai (ukuran, cara pemilihan, unit analisis) dan diberi alasan? \\ \hline
 		QA5 & Apakah ancaman validitas dibahas beserta mitigasinya? \\ \hline
 		QA6 & Apakah sumber data dan metode analisis dijelaskan secara transparan? \\ \hline
-		QA7 & Apakah ukuran selisih (kesalahan, bias, atau kelebihan realisasi) didefinisikan beserta rumus atau aturannya? \\ \hline
+		QA7 & Apakah ukuran deviasi (kesalahan, bias, atau kelebihan realisasi) didefinisikan beserta rumus atau aturannya? \\ \hline
 		QA8 & Kelompok A: apakah konteks lintas situs dijelaskan (situs dan susunan tim)? Kelompok B: apakah asumsi analisis dibahas (kemencengan, nilai nol, pengelompokan data, pencilan)? \\ \hline
 		QA9 & Apakah tujuan atau pertanyaan penelitian jelas dan selaras dengan metodenya? \\ \hline
 		QA10 & Apakah besar efek dilaporkan beserta ketidakpastiannya, tidak hanya nilai \f{p}? \\ \hline
@@ -326,7 +326,7 @@ Tiga studi pertama pada Tabel~\ref{tab:studiTerpilih}, yaitu PS1 sampai PS3, mem
 Ketiganya menganalisis data isu atau item kerja dari proyek sumber terbuka.
 
 Kesembilan studi yang lolos menjawab pertanyaan kelompok B, dan tidak ada yang menjawab pertanyaan kelompok A.
-Studi tentang tim lintas situs yang sampai ke tahap teks lengkap tidak mengukur kaitan komposisi tim dengan selisih estimasi--realisasi yang teramati.
+Studi tentang tim lintas situs yang sampai ke tahap teks lengkap tidak mengukur kaitan komposisi tim dengan deviasi realisasi terhadap estimasi yang teramati.
 \textcite{khan2021} memeringkat faktor yang memengaruhi estimasi menurut persepsi praktisi.
 \textcite{iqbal2022} meninjau literatur tentang faktor tersebut.
 \textcite{ghatak2025} menguji skenario kebijakan pada sebuah model kinerja tim.
@@ -422,7 +422,7 @@ Makalah ini relevan karena memberi dasar untuk membaca arah kesalahan relatif te
 Sumber lain itu meliputi ketidakpastian bawaan pekerjaan, dinamika pekerjaan, ketidaksesuaian ukuran kesalahan dengan jenis estimasi, bias seleksi, dan kesalahan ukur realisasi.
 Dinamika pekerjaan mencakup lingkup yang berubah dari yang diestimasi dan pekerjaan yang diatur agar realisasinya mendekati estimasi.
 Perilaku kedua sejalan dengan hukum Parkinson, yaitu pekerjaan mengembang hingga mengisi waktu yang tersedia.
-Makalah ini relevan karena menunjukkan bahwa selisih yang kecil antara estimasi dan realisasi belum tentu menandakan estimasi yang baik.
+Makalah ini relevan karena menunjukkan bahwa deviasi realisasi terhadap estimasi yang kecil belum tentu menandakan estimasi yang baik.
 
 %-----------------------------------------------------------------------------%
 \subsection{Perbandingan Penelitian Sebelumnya}
@@ -444,10 +444,10 @@ Kelima aspek itu berturut-turut memuat persamaan, perbedaan, kelemahan, sintesis
 \UIlongtabletail{\hline}
 \UIlongtablelasttail{\hline}
 \begin{UIlongtable}{|P{0.12\linewidth}|P{0.185\linewidth}|P{0.185\linewidth}|P{0.185\linewidth}|P{0.185\linewidth}|}
-	\f{Compare} & Membahas selisih antara estimasi dan realisasi \f{effort} pada pengembangan perangkat lunak. & Membahas selisih antara estimasi dan realisasi \f{effort} pada pengembangan perangkat lunak. & Membahas selisih antara estimasi dan realisasi \f{effort} pada pengembangan perangkat lunak. & Membahas selisih antara estimasi dan realisasi \f{effort} pada pengembangan perangkat lunak. \\ \hline
+	\f{Compare} & Membahas deviasi realisasi terhadap estimasi \f{effort} pada pengembangan perangkat lunak. & Membahas deviasi realisasi terhadap estimasi \f{effort} pada pengembangan perangkat lunak. & Membahas deviasi realisasi terhadap estimasi \f{effort} pada pengembangan perangkat lunak. & Membahas deviasi realisasi terhadap estimasi \f{effort} pada pengembangan perangkat lunak. \\ \hline
 	\f{Contrast} & Mengukur korelasi dan konsistensi \f{story point} per proyek dengan proksi waktu pengerjaan. & Meneliti perubahan \f{story point} setelah perencanaan dan kaitannya dengan perubahan informasi. & Membandingkan korelasi antarkelompok isu menurut estimasi ulang, jenis, dan prioritas. & Menelaah ukuran dan sumber kesalahan estimasi secara analitis dengan data ilustrasi. \\ \hline
 	\f{Criticise} & Hanya proyek sumber terbuka; realisasi berupa proksi yang ikut menghitung waktu jeda. & Hanya tujuh proyek sumber terbuka; kaitan dengan lingkup berasal dari telaah manual atas sampel. & Setiap perbandingan hanya memakai 10 sampai 20 dari 31 proyek; realisasi berupa proksi. & Bersifat analitis dan ilustratif; belum diuji pada data proyek yang luas. \\ \hline
-	\f{Synthesise} & Belum memeriksa komposisi tim lintas situs sebagai faktor yang berkaitan dengan selisih itu. & Belum memeriksa komposisi tim lintas situs sebagai faktor yang berkaitan dengan selisih itu. & Belum memeriksa komposisi tim lintas situs sebagai faktor yang berkaitan dengan selisih itu. & Belum memeriksa komposisi tim lintas situs sebagai faktor yang berkaitan dengan selisih itu. \\ \hline
+	\f{Synthesise} & Belum memeriksa komposisi tim lintas situs sebagai faktor yang berkaitan dengan deviasi itu. & Belum memeriksa komposisi tim lintas situs sebagai faktor yang berkaitan dengan deviasi itu. & Belum memeriksa komposisi tim lintas situs sebagai faktor yang berkaitan dengan deviasi itu. & Belum memeriksa komposisi tim lintas situs sebagai faktor yang berkaitan dengan deviasi itu. \\ \hline
 	\f{Summarise} & Korelasi umumnya sedang atau rendah; estimasi tidak konsisten dan cenderung terlalu rendah. & Estimasi ulang jarang, tetapi besar dan berkaitan dengan perubahan lingkup. & Korelasi lebih tinggi pada isu yang diestimasi ulang dan isu selain \f{bug}. & Ukuran kesalahan harus sesuai jenis estimasi; kesalahan teramati mencampur beberapa sumber. \\ \hline
 \end{UIlongtable}
 \endgroup
@@ -459,12 +459,12 @@ PS2 dan PS3 memberi hasil yang berbeda tentang estimasi ulang, sehingga peran es
 \subsection{Sintesis dan Celah Penelitian}
 \label{sec:sintesis}
 %-----------------------------------------------------------------------------%
-Keenam studi menunjukkan tiga hal yang sudah diketahui tentang selisih estimasi--realisasi.
+Keenam studi menunjukkan tiga hal yang sudah diketahui tentang deviasi realisasi terhadap estimasi.
 Pertama, estimasi dapat dibandingkan dengan realisasi melalui korelasi dan konsistensi setelah kecocokan proksi realisasi diperiksa \parencite{tawosi2022}.
 Kedua, estimasi ulang dan perubahan lingkup setelah perencanaan berkaitan dengan seberapa baik estimasi mencerminkan realisasi \parencite{pasuksmit2022,ahmed2026}.
-Ketiga, ukuran kesalahan harus sesuai dengan jenis estimasi, dan selisih yang teramati mencampur beberapa sumber kesalahan \parencite{jorgensen2022mmre,jorgensen2023,jorgensen2025}.
+Ketiga, ukuran kesalahan harus sesuai dengan jenis estimasi, dan deviasi yang teramati mencampur beberapa sumber kesalahan \parencite{jorgensen2022mmre,jorgensen2023,jorgensen2025}.
 
-Yang belum diketahui adalah keterkaitan komposisi tim lintas situs dengan selisih estimasi--realisasi yang teramati.
+Yang belum diketahui adalah keterkaitan komposisi tim lintas situs dengan deviasi realisasi terhadap estimasi yang teramati.
 Tinjauan pada Subbab~\ref{sec:hasilSlr} tidak menemukan studi 2021--2026 yang mengukur keterkaitan itu.
 Bukti yang lebih lama juga belum mengukurnya.
 \textcite{herbsleb2001} mengukur lama pengerjaan dan jumlah orang yang terlibat pada pekerjaan lintas situs, tanpa membandingkannya dengan estimasi.
@@ -477,7 +477,7 @@ Celah ini menjadi dasar kerangka teoretis pada Subbab~\ref{sec:kerangkaTeoretis}
 \label{sec:kerangkaTeoretis}
 %-----------------------------------------------------------------------------%
 Kerangka teoretis penelitian ini disusun dari teori pada Subbab~\ref{sec:teoriTerkait} dan sintesis penelitian sebelumnya pada Subbab~\ref{sec:penelitianSebelumnya}.
-Titik tolaknya adalah celah pada Subbab~\ref{sec:sintesis}, yaitu keterkaitan komposisi tim lintas situs dengan selisih estimasi--realisasi yang belum diukur.
+Titik tolaknya adalah celah pada Subbab~\ref{sec:sintesis}, yaitu keterkaitan komposisi tim lintas situs dengan deviasi realisasi terhadap estimasi yang belum diukur.
 Gambar~\ref{fig:kerangkaTeoretis} memuat kerangka tersebut.
 Pada gambar itu, komposisi tim lintas situs berkaitan dengan dua sifat estimasi, yaitu korelasi dan konsistensi.
 Kedua sifat estimasi itu menjadi dasar umpan balik estimasi--realisasi.
@@ -508,7 +508,7 @@ Karena studi itu mengukur lama pengerjaan, jalur melalui jumlah orang menuju rea
 Mekanisme ketiga adalah perubahan lingkup setelah perencanaan, yang termasuk alasan estimasi tidak akurat; estimasi ulang hanya menjadi tandanya \parencite{pasuksmit2024,pasuksmit2022}.
 Mekanisme ini tetap berstatus kandidat karena literatur yang ditinjau belum menunjukkan bahwa perubahan lingkup lebih sering terjadi pada pekerjaan lintas situs.
 Mekanisme keempat adalah estimasi yang menjadi acuan pengerjaan sehingga realisasi cenderung mendekati estimasi, sejalan dengan hukum Parkinson \parencite{jorgensen2004,jorgensen2025}.
-Arahnya berlawanan dengan tiga mekanisme lain, sehingga selisih yang sebenarnya ada pada pekerjaan lintas situs dapat tertutupi.
+Arahnya berlawanan dengan tiga mekanisme lain, sehingga deviasi yang sebenarnya ada pada pekerjaan lintas situs dapat tertutupi.
 
 Selain keempat mekanisme itu, ukuran dan jenis pekerjaan juga berkaitan dengan kedua sifat estimasi \parencite{tawosi2022,ahmed2026}.
 Pekerjaan lintas situs pada studi \textcite{usman2018} umumnya berukuran besar, sehingga ukuran dan status lintas situs sulit dipisahkan.
@@ -527,7 +527,7 @@ Proposisi kedua menyangkut konsistensi, khususnya arah kesalahan estimasi.
 Estimasi yang terlalu rendah lebih sering dilaporkan praktisi daripada estimasi yang terlalu tinggi \parencite{usman2015}.
 Pada pekerjaan lintas situs, kesalahan ke arah itu lebih besar, walaupun buktinya berasal dari sedikit pekerjaan dan perbedaannya tidak signifikan \parencite{usman2018}.
 Beban komunikasi antarsitus, keterlibatan lebih banyak orang, dan perubahan lingkup searah dengan temuan itu.
-Sebaliknya, estimasi yang menjadi acuan pengerjaan dapat memperkecil selisih yang teramati.
+Sebaliknya, estimasi yang menjadi acuan pengerjaan dapat memperkecil deviasi yang teramati.
 Berdasarkan uraian tersebut, proposisi kedua dirumuskan sebagai berikut.
 
 \bo{P2}: pada proyek lintas situs, realisasi lebih sering dan lebih jauh berada di atas estimasi daripada pada proyek satu situs.
@@ -538,4 +538,4 @@ Oleh karena itu, keduanya dirumuskan sebagai proposisi, bukan hipotesis.
 Korelasi dan konsistensi menjadi dasar umpan balik estimasi--realisasi, yaitu kotak paling kanan pada Gambar~\ref{fig:kerangkaTeoretis}.
 Menurut \textcite{jorgensen2004}, akurasi estimasi membaik bila umpan balik menjelaskan kaitan berbagai faktor dengan \f{effort}, tidak cukup dengan perbandingan realisasi dan estimasi.
 Oleh karena itu, umpan balik dalam kerangka ini memuat keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi.
-Umpan balik tersebut menjadi dasar perbaikan praktik \f{effort estimation}.
+Umpan balik tersebut menjadi dasar perbaikan praktik estimasi \f{effort}.

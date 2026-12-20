@@ -1,6 +1,6 @@
 [
  {
-  "id": "C001",
+  "id": null,
   "page": 2,
   "quote": "Specifically, we found that IT project cost overruns follow a power-law distribution in which there are a large number of projects with relatively small overruns and a fat tail that includes a smaller number of projects with extreme overruns.",
   "verdict": "didukung",
@@ -9,7 +9,7 @@
   "sentence": "Pada 5.392 proyek teknologi informasi, Flyvbjerg dkk. (2022) menemukan bahwa sebagian besar proyek meleset sedikit, tetapi sebagian kecil meleset sangat jauh."
  },
  {
-  "id": "C015",
+  "id": null,
   "page": 10,
   "quote": "The consistency starts to wear when the issues are estimated to be bigger than five points, thereby suggesting that human estimators are not accurate at assessing the size of the issues that need five times or more effort than an issue worth a single story point.",
   "verdict": "didukung",
@@ -18,7 +18,7 @@
   "sentence": "Tawosi dkk. (2022) pun menemukan bahwa konsistensi estimasi menurun pada pekerjaan yang lebih besar."
  },
  {
-  "id": "C068",
+  "id": null,
   "page": 1,
   "quote": "Method: To this end, we carry out a thorough empirical study involving a total of 37,440 unique user stories from 37 different open-source projects publicly available in the TAWOS dataset.",
   "verdict": "didukung",
@@ -27,7 +27,7 @@
   "sentence": "Menurut aturan yang ditetapkan sebelumnya, tiga studi mencapai skor QA 14, yaitu Tawosi dkk. (2022) (18,0), Pasuksmit dkk. (2022) (17,5), dan Ahmed (2026) (15,0)."
  },
  {
-  "id": "C072",
+  "id": null,
   "page": 1,
   "quote": "Methods: Analysis of the extent to which measures of estimation bias meet the criterion that perfect estimates should result in zero bias.",
   "verdict": "didukung",
@@ -36,7 +36,7 @@
   "sentence": "Tiga makalah Jørgensen, yaitu Jørgensen dkk. (2022) (13,7), Jørgensen (2023) (13,3), dan Jørgensen (2025) (13,0), tidak mencapai ambang."
  },
  {
-  "id": "C080",
+  "id": null,
   "page": 3,
   "quote": "Developers with hourly payment contracts had lower average values for estimated hours (42.8 vs. 62.5, p=0.10), approximately the same actual hours spent (41.7 vs, 41.1, p=0.48), much less biased4 estimates (1% too low vs. 71% too high estimates, p=0.07)",
   "verdict": "didukung",
@@ -45,7 +45,7 @@
   "sentence": "Jørgensen dan Grov (2021) (11,0) Eksperimen lapangan: 16 proyek alih daya pengembang lepas, 8 kontrak per jam dan 8 harga tetap; unit: proyek Bias = (realisasi $-$ estimasi) dibagi realisasi; akurasi = nilai mutlaknya Rerata kelompok; uji perbedaan rerata satu sisi Kontrak per jam hampir tanpa bias (1% terlalu rendah) dibandingkan 71% terlalu tinggi pada harga tetap ($p = 0 , 07$); biaya harga tetap sekitar 50% lebih tinggi ($p = 0 , 15$) Tabel ringkasan; mekanisme estimasi sebagai anggaran"
  },
  {
-  "id": "C125",
+  "id": null,
   "page": 10,
   "quote": "The consistency starts to wear when the issues are estimated to be bigger than five points, thereby suggesting that human estimators are not accurate at assessing the size of the issues that need five times or more effort than an issue worth a single story point.",
   "verdict": "didukung",
@@ -54,7 +54,7 @@
   "sentence": "Ukuran estimasi menjadi penjelasan tandingan karena konsistensi estimasi menurun pada pekerjaan yang lebih besar (Tawosi dkk., 2022)."
  },
  {
-  "id": "C136",
+  "id": null,
   "page": 1,
   "quote": "we investigate the correlation between the issue development time (or its approximation when the actual time is not available) and the SP estimated by human-expert by using three widely-used correlation statistics (i.e., Pearson, Kendall and Spearman). Furthermore, we investigate SP estimations made by the human-experts in order to assess the extent to which they are consistent in their estimations throughout the project",
   "verdict": "didukung",
@@ -63,7 +63,7 @@
   "sentence": "Untai kuantitatif menambahkan satu faktor pada rancangan Tawosi dkk. (2022), yaitu komposisi tim lintas situs."
  },
  {
-  "id": "C145",
+  "id": null,
   "page": 1,
   "quote": "The average results across the three correlation measures reveal that the correlation between the human-expert estimated SP and the approximated development time is strong for only 7% of the projects investigated, and medium (58%) or low (35%) for the remaining ones.",
   "verdict": "didukung",
@@ -72,7 +72,7 @@
   "sentence": "K1 Menurut pengalaman Anda, apakah ringkasan temuan tadi sesuai dengan yang terjadi di tim? Konfirmasi temuan Tawosi dkk. (2022); Creswell dan Creswell (2018); Runeson dan H ö st (2009) (Subbab, )"
  },
  {
-  "id": "C148",
+  "id": null,
   "page": 1,
   "quote": "When estimating the effort of software development work, we should specify which point of the effort outcome distribution, e.g. the mean effort, we are trying to estimate.",
   "verdict": "didukung",
@@ -81,7 +81,7 @@
   "sentence": "K2 Ketika Tech Lead dan QA Lead mengisi estimasi proyek OKR, angka itu dimaksudkan sebagai apa? Arti angka estimasi Jørgensen (2023); Jørgensen dkk. (2022) (Subbab, ); pembanding: Jørgensen dkk. (2023)"
  },
  {
-  "id": "C149",
+  "id": null,
   "page": 1,
   "quote": "A single-point effort estimate should aim at estimating a specific point of the outcome distribution, i.e., it should have a probabilistic interpretation. Common points of the outcome distribution subject to software development effort estimation are the mode (the most likely), the median and the mean effort.",
   "verdict": "didukung",
@@ -90,7 +90,7 @@
   "sentence": "K2 Ketika Tech Lead dan QA Lead mengisi estimasi proyek OKR, angka itu dimaksudkan sebagai apa? Arti angka estimasi Jørgensen (2023); Jørgensen dkk. (2022) (Subbab, ); pembanding: Jørgensen dkk. (2023)"
  },
  {
-  "id": "C150",
+  "id": null,
   "page": 2,
   "quote": "A cost estimate may in principle refer to any part of a cost outcome distribution. Consequently, stating that we have estimated the cost as, for example, EUR 20 million, provides limited information. We cannot know whether the intended meaning of the cost estimate is the most likely (mode), the median, the mean, or some other point of the outcome distribution.",
   "verdict": "didukung",
@@ -99,7 +99,7 @@
   "sentence": "K2 Ketika Tech Lead dan QA Lead mengisi estimasi proyek OKR, angka itu dimaksudkan sebagai apa? Arti angka estimasi Jørgensen (2023); Jørgensen dkk. (2022) (Subbab, ); pembanding: Jørgensen dkk. (2023)"
  },
  {
-  "id": "C162",
+  "id": null,
   "page": 3,
   "quote": "This element includes the impact of differences between the estimated and the actual deliverables and the change in software development productivity to achieve less difference between the estimated and the actual cost (\"manage to budget\"-actions ).",
   "verdict": "didukung",
@@ -108,7 +108,7 @@
   "sentence": "K7 Bagaimana estimasi proyek OKR dipakai ketika tugas dijadwalkan di PMP? Estimasi sebagai anggaran Jørgensen (2025); Jørgensen dan Grov (2021) (Subbab)"
  },
  {
-  "id": "C163",
+  "id": null,
   "page": 3,
   "quote": "This may have been a consequence of that many of the developers who were hourly paid seemed to have interpreted their effort estimates (which formed part of their project proposal) as the work-hours they were allowed to use, not just as a best guess on how much effort they would need.",
   "verdict": "didukung",
@@ -117,7 +117,7 @@
   "sentence": "K7 Bagaimana estimasi proyek OKR dipakai ketika tugas dijadwalkan di PMP? Estimasi sebagai anggaran Jørgensen (2025); Jørgensen dan Grov (2021) (Subbab)"
  },
  {
-  "id": "C164",
+  "id": null,
   "page": 8,
   "quote": "Therefore, based on these observations, we recommend that development teams consider breaking down bigger issues into smaller ones before they attempt to estimate the story point.",
   "verdict": "didukung",
@@ -126,7 +126,7 @@
   "sentence": "K8 Apakah proyek yang besar diestimasi dengan cara yang berbeda dari proyek yang kecil? Ukuran dan jenis pekerjaan Tawosi dkk. (2022); Usman dkk. (2018); Ahmed (2026) (Subbab, , )"
  },
  {
-  "id": "C167",
+  "id": null,
   "page": 2,
   "quote": "Although Jira Software has provided teams with specific fields to record the actual effort (i.e., time) spent on an issue, usually the developers do not use this feature to log their work. Thus, identifying the actual time spent to develop an issue might be challenging.",
   "verdict": "didukung",
@@ -135,7 +135,7 @@
   "sentence": "Seberapa dekat angka itu dengan effort yang benar-benar terpakai? Pencatatan realisasi Tawosi dkk. (2022); Jørgensen (2025) (Subbab, , ); N1-18"
  },
  {
-  "id": "C168",
+  "id": null,
   "page": 4,
   "quote": "There are potentially many reasons for not being able or willing to measure the actual cost accurately. This includes shortcomings with the time logging process, challenges regarding where to allocate cost shared between projects, and deliberate incorrect logging of cost to avoid budget overruns.",
   "verdict": "didukung",
@@ -144,7 +144,7 @@
   "sentence": "Seberapa dekat angka itu dengan effort yang benar-benar terpakai? Pencatatan realisasi Tawosi dkk. (2022); Jørgensen (2025) (Subbab, , ); N1-18"
  },
  {
-  "id": "C169",
+  "id": null,
   "page": 19,
   "quote": "Although it is easy to over-rate the possibility to learn from feedback, it is frequently the only realistic opportunity for learning, i.e., even if the beneﬁts are smaller than we like to believe, software organizations should do their best to provide properly designed estimation feedback.",
   "verdict": "didukung",
@@ -153,7 +153,7 @@
   "sentence": "K10 Berdasarkan temuan tadi, apa yang realistis diubah dalam perencanaan kapasitas triwulanan di PMP? Umpan balik dan rekomendasi perencanaan kapasitas Jørgensen (2004); Jørgensen (2023); Runeson dan H ö st (2009) (Subbab, ); pembanding: Jørgensen dkk. (2023); N1-15, N1-19, N1-20–N1-22"
  },
  {
-  "id": "C170",
+  "id": null,
   "page": 3,
   "quote": "When evaluating bias of effort estimates, one should first identify the type of estimates to be evaluated. Then, a measure of bias among the bias measures that give zero bias for perfect estimates of the selected type of estimate should be selected.",
   "verdict": "sebagian",
@@ -162,7 +162,7 @@
   "sentence": "K10 Berdasarkan temuan tadi, apa yang realistis diubah dalam perencanaan kapasitas triwulanan di PMP? Umpan balik dan rekomendasi perencanaan kapasitas Jørgensen (2004); Jørgensen (2023); Runeson dan H ö st (2009) (Subbab, ); pembanding: Jørgensen dkk. (2023); N1-15, N1-19, N1-20–N1-22"
  },
  {
-  "id": "C172",
+  "id": null,
   "page": 2,
   "quote": "We may, for example, attempt to estimate the P50 (the median of the cost outcome distribution), which can be used as input to a project plan, or we could estimate the P85 (85% chance of no overrun) for the purpose of obtaining a portfolio level budget.",
   "verdict": "didukung",
@@ -171,7 +171,7 @@
   "sentence": "K10 Berdasarkan temuan tadi, apa yang realistis diubah dalam perencanaan kapasitas triwulanan di PMP? Umpan balik dan rekomendasi perencanaan kapasitas Jørgensen (2004); Jørgensen (2023); Runeson dan H ö st (2009) (Subbab, ); pembanding: Jørgensen dkk. (2023); N1-15, N1-19, N1-20–N1-22"
  },
  {
-  "id": "C180",
+  "id": null,
   "page": 4,
   "quote": "To investigate consistency, we observe the median point in the distribution of development time per SP class. We use the median point as it is not affected by the extreme values.",
   "verdict": "sebagian",
@@ -180,7 +180,7 @@
   "sentence": "Konsistensi estimasi (P2) $ (realisasi/ )$ per proyek; median rasio realisasi terhadap estimasi per tim; proporsi proyek di atas estimasi (deskripsi) Dibandingkan antarkelompok pada tingkat proyek dan, di dalam tim yang sama, sebagai selisih lintas situs dikurangi satu situs Diadaptasi dari Tawosi dkk. (2022), Jørgensen (2023), dan Jørgensen dan Grov (2021)"
  },
  {
-  "id": "C181",
+  "id": null,
   "page": 3,
   "quote": "In order to evaluate the bias of estimates of the median effort, use the measures Median RelEstBiasact, Median RelEstBiasest, or Median EstBias.",
   "verdict": "sebagian",
@@ -189,7 +189,7 @@
   "sentence": "Konsistensi estimasi (P2) $ (realisasi/ )$ per proyek; median rasio realisasi terhadap estimasi per tim; proporsi proyek di atas estimasi (deskripsi) Dibandingkan antarkelompok pada tingkat proyek dan, di dalam tim yang sama, sebagai selisih lintas situs dikurangi satu situs Diadaptasi dari Tawosi dkk. (2022), Jørgensen (2023), dan Jørgensen dan Grov (2021)"
  },
  {
-  "id": "C182",
+  "id": null,
   "page": 3,
   "quote": "Developers with hourly payment contracts had lower average values for estimated hours (42.8 vs. 62.5, p=0.10), approximately the same actual hours spent (41.7 vs, 41.1, p=0.48), much less biased4 estimates (1% too low vs. 71% too high estimates, p=0.07)",
   "verdict": "sebagian",
@@ -198,7 +198,7 @@
   "sentence": "Konsistensi estimasi (P2) $ (realisasi/ )$ per proyek; median rasio realisasi terhadap estimasi per tim; proporsi proyek di atas estimasi (deskripsi) Dibandingkan antarkelompok pada tingkat proyek dan, di dalam tim yang sama, sebagai selisih lintas situs dikurangi satu situs Diadaptasi dari Tawosi dkk. (2022), Jørgensen (2023), dan Jørgensen dan Grov (2021)"
  },
  {
-  "id": "C183",
+  "id": null,
   "page": 4,
   "quote": "To answer RQ3, we group all the issues that have been assigned a same story point of value <X> (i.e., story point <class X>) in a same class.",
   "verdict": "sebagian",
@@ -207,7 +207,7 @@
   "sentence": "Konsistensi per kelas ukuran (deskripsi) Median realisasi dan median rasio per kelas ukuran estimasi Tiga kelas menurut tertil estimasi (Lampiran) Diadaptasi dari Tawosi dkk. (2022)"
  },
  {
-  "id": "C187",
+  "id": null,
   "page": 1,
   "quote": "The points of the effort probability distribution typically used as estimates are the mean, the median and the mode.",
   "verdict": "didukung",
@@ -216,7 +216,7 @@
   "sentence": "Jenis estimasi (pertanyaan penelitian kedua) Kategori: modus, median, rerata, atau estimasi ditambah cadangan Ditetapkan dari wawancara konfirmasi (K2); menentukan ukuran selisih utama Jørgensen (2023); Jørgensen dkk. (2023)"
  },
  {
-  "id": "C188",
+  "id": null,
   "page": 5,
   "quote": "Additionally, the estimators are asked to provide P85 estimates of the cost of these projects, which is required for budgeting purposes. The estimators calculate P85 estimates by adding cost contingency to the P50 estimate.",
   "verdict": "didukung",
@@ -225,7 +225,7 @@
   "sentence": "Jenis estimasi (pertanyaan penelitian kedua) Kategori: modus, median, rerata, atau estimasi ditambah cadangan Ditetapkan dari wawancara konfirmasi (K2); menentukan ukuran selisih utama Jørgensen (2023); Jørgensen dkk. (2023)"
  },
  {
-  "id": "C191",
+  "id": null,
   "page": 4,
   "quote": "We use the Cohen’s standard [11, 25] for interpreting the correlation coefficients to determine the strength of the relationship. Based on this, correlation coefficients between 0.10 and 0.29 represent a small association, coefficients between 0.30 and 0.49 represent a medium association, and coefficients equal to or greater than 0.50 represent a large association.",
   "verdict": "didukung",
@@ -234,7 +234,7 @@
   "sentence": "Besar efek itu dibaca dengan patokan Cohen 0,10; 0,30; dan 0,50, seperti Tawosi dkk. (2022) membaca $ $."
  },
  {
-  "id": "C195",
+  "id": null,
   "page": 10,
   "quote": "The consistency starts to wear when the issues are estimated to be bigger than five points, thereby suggesting that human estimators are not accurate at assessing the size of the issues that need five times or more effort than an issue worth a single story point.",
   "verdict": "didukung",
@@ -243,7 +243,7 @@
   "sentence": "Pemeriksaan kelas ukuran berangkat dari temuan Tawosi dkk. (2022) bahwa konsistensi estimasi menurun pada pekerjaan yang lebih besar."
  },
  {
-  "id": "C196",
+  "id": null,
   "page": 2,
   "quote": "This is the case since the median, by definition, is the value that is just as likely to be exceeded as to not be exceeded, i.e. half of the observations will have positive deviations and the other half will have negative deviations between the actual and the estimated values.",
   "verdict": "didukung",
@@ -252,7 +252,7 @@
   "sentence": "Median: separuh proyek berada di bawahnya dan separuh di atasnya Median rasio realisasi terhadap estimasi dikurangi satu; median selisih realisasi dikurangi estimasi (Jørgensen, 2023) Sekitar separuh proyek berada di atas estimasi"
  },
  {
-  "id": "C197",
+  "id": null,
   "page": 3,
   "quote": "In order to evaluate the bias of estimates of the mean effort, use the measures Mean RelEstBiasest or Mean EstBias.",
   "verdict": "didukung",
@@ -261,7 +261,7 @@
   "sentence": "Rerata: rata-rata realisasi pekerjaan serupa Rerata selisih relatif dengan estimasi sebagai pembagi; rerata selisih tanpa pembagi (Jørgensen, 2023) Rerata selisih relatif mendekati nol"
  },
  {
-  "id": "C198",
+  "id": null,
   "page": 3,
   "quote": "The evaluation of estimates of the mode value of a distribution is challenging, both for estimation bias and accuracy [9, 10], and there may not be any type of measure of estimation bias that has an expected value of zero for perfect estimates of the mode.",
   "verdict": "sebagian",
@@ -270,7 +270,7 @@
   "sentence": "Modus: nilai yang paling mungkin Ukuran bias yang tepat mungkin tidak ada; ukuran median dilaporkan secara deskriptif (Jørgensen, 2023) Sulit dinilai: pada sebaran miring kanan, estimasi modus yang sempurna pun tampak terlalu rendah"
  },
  {
-  "id": "C199",
+  "id": null,
   "page": 5,
   "quote": "Consequently, there is an 85% probability that the actual cost of each project is within the respective P85 estimates, and, in the long run, the hit rate across multiple projects will be 85%.",
   "verdict": "didukung",
@@ -279,7 +279,7 @@
   "sentence": "Estimasi ditambah cadangan: angka yang sengaja dibuat lebih tinggi agar jarang terlampaui Proporsi proyek di atas estimasi (Jørgensen dkk., 2023) Proporsi itu sama dengan peluang terlampaui yang dimaksud, misalnya 15%"
  },
  {
-  "id": "C200",
+  "id": null,
   "page": 3,
   "quote": "If the above turns out to be difficult, one should acknowledge that the information for proper evaluation of estimation bias is not available. The reported degree of effort estimation bias will, in this case, be difficult to interpret, even if one includes measures of both the median and the mean bias.",
   "verdict": "sebagian",
@@ -288,7 +288,7 @@
   "sentence": "Campuran atau tidak jelas Ukuran median (Jørgensen, 2023) Sulit ditafsirkan; dilaporkan secara deskriptif"
  },
  {
-  "id": "C202",
+  "id": null,
   "page": 4,
   "quote": "We use the Cohen’s standard [11, 25] for interpreting the correlation coefficients to determine the strength of the relationship. Based on this, correlation coefficients between 0.10 and 0.29 represent a small association, coefficients between 0.30 and 0.49 represent a medium association, and coefficients equal to or greater than 0.50 represent a large association.",
   "verdict": "didukung",
@@ -297,7 +297,7 @@
   "sentence": "Besar efek $r_ rb $ dilaporkan dan dibaca dengan patokan Cohen seperti Tawosi dkk. (2022) membaca $ $; tidak ada ambang besar efek tersendiri"
  },
  {
-  "id": "C210",
+  "id": null,
   "page": 1,
   "quote": "Using the term ‘estimate’ without qualifying what the estimate is of (which is, unfortunately, common both in practice and research [3]), is not very meaningful and may lead to poor communication between those giving the estimate and those using it.",
   "verdict": "didukung",
@@ -306,7 +306,7 @@
   "sentence": "Memuat penyangga, tetapi jenis estimasinya tidak dinyatakan (dokumentasi proses) (Jørgensen, 2023)"
  },
  {
-  "id": "C213",
+  "id": null,
   "page": 17,
   "quote": "The observed lack of feedback of software organizations means that it is no large surprise that increased experience did not lead to improved estimation accuracy in the studies (Hill et al., 2000; Jørgensen and Sjøberg, 2002b).",
   "verdict": "didukung",
@@ -315,7 +315,7 @@
   "sentence": "Tanpa umpan balik tentang kaitan variabel dengan effort terpakai, pengalaman tidak memperbaiki akurasi (Jørgensen, 2004)"
  },
  {
-  "id": "C214",
+  "id": null,
   "page": 1,
   "quote": "An unfortunate consequence of the current lack of knowledge about the properties of measures of estimation bias is that software development practitioners and researchers may select improper bias measures and lack an awareness of the importance of matching the type of estimates being evaluated to the measure of bias applied.",
   "verdict": "didukung",
@@ -324,7 +324,7 @@
   "sentence": "Ukuran selisih yang sesuai jenis estimasi belum ditetapkan; ukuran yang keliru menyesatkan (Jørgensen, 2023; Jørgensen dkk., 2022)"
  },
  {
-  "id": "C215",
+  "id": null,
   "page": 2,
   "quote": "Not meeting the above criterion, either due to lack of match between type of estimate and error measure or due to evaluating estimates with unknown probabilistic interpretation, means that we will not be able to ensure a fair evaluation of the estimation error.",
   "verdict": "didukung",
@@ -333,7 +333,7 @@
   "sentence": "Ukuran selisih yang sesuai jenis estimasi belum ditetapkan; ukuran yang keliru menyesatkan (Jørgensen, 2023; Jørgensen dkk., 2022)"
  },
  {
-  "id": "C216",
+  "id": "C168",
   "page": 17,
   "quote": "It is hard to improve estimation skills without feedback and training. Lack of estimation feedback and training may, however, be a common situation in software organizations (Hughes, 1996; Jørgensen and Sjøberg, 2002b).",
   "verdict": "didukung",
@@ -342,7 +342,7 @@
   "sentence": "Jørgensen (2004)"
  },
  {
-  "id": "C217",
+  "id": null,
   "page": 3,
   "quote": "This support the use of different types of accuracy measures for different types of estimates, and underlines the importance of knowing what types of estimates one is evaluating and select a proper error measure.",
   "verdict": "didukung",
@@ -351,7 +351,7 @@
   "sentence": "Jørgensen dkk. (2022); Jørgensen (2023)"
  },
  {
-  "id": "C218",
+  "id": null,
   "page": 1,
   "quote": "Conclusion: Proper evaluation of estimation bias requires knowledge about the type of estimates evaluated, together with the selection of a measure of estimation bias that gives zero bias for perfect estimates of that type.",
   "verdict": "didukung",
@@ -360,7 +360,7 @@
   "sentence": "Jørgensen dkk. (2022); Jørgensen (2023)"
  },
  {
-  "id": "C222",
+  "id": "C165",
   "page": 1,
   "quote": "we investigate the correlation between the issue development time (or its approximation when the actual time is not available) and the SP estimated by human-expert by using three widely-used correlation statistics (i.e., Pearson, Kendall and Spearman). Furthermore, we investigate SP estimations made by the human-experts in order to assess the extent to which they are consistent in their estimations throughout the project",
   "verdict": "didukung",
@@ -369,7 +369,7 @@
   "sentence": "Tawosi dkk. (2022)"
  },
  {
-  "id": "C223",
+  "id": null,
   "page": 8,
   "quote": "Thus, the scale in which the issues in the higher SP classes are estimated is not consistent with the issues estimated to be in the smaller SP classes.",
   "verdict": "didukung",
@@ -378,7 +378,7 @@
   "sentence": "Tawosi dkk. (2022); Usman dkk. (2018)"
  },
  {
-  "id": "C225",
+  "id": null,
   "page": 3,
   "quote": "Story point, as a measure of effort, is expected to have a positive correlation with the actual time needed to realise a software.",
   "verdict": "didukung",
@@ -387,7 +387,7 @@
   "sentence": "Tawosi dkk. (2022); Ahmed (2026)"
  },
  {
-  "id": "C227",
+  "id": "C166",
   "page": 8,
   "quote": "For four other projects, the projection line falls well above the actual median development time (e.g., the BE project in Figure 2), indicating an over-estimation. While for the remaining 21 projects, the projection line falls well below the actual median development time (e.g., the APIKIT, XD and MULE projects in Figure 2).",
   "verdict": "didukung",
@@ -396,7 +396,7 @@
   "sentence": "Tawosi dkk. (2022); Jørgensen (2023)"
  },
  {
-  "id": "C228",
+  "id": "C167",
   "page": 3,
   "quote": "In order to evaluate the bias of estimates of the median effort, use the measures Median RelEstBiasact, Median RelEstBiasest, or Median EstBias.",
   "verdict": "didukung",

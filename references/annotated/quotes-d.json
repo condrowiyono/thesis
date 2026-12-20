@@ -1,6 +1,6 @@
 [
  {
-  "id": "C006",
+  "id": null,
   "page": 5,
   "quote": "In contrast, MRs which involved more than one site took 12.7 days, more than 2.5 times as long, to complete.",
   "verdict": "didukung",
@@ -9,7 +9,7 @@
   "sentence": "Herbsleb dkk. (2001) mengukur bahwa permintaan perubahan lintas situs selesai lebih dari 2,5 kali lebih lama dan membutuhkan lebih banyak orang daripada permintaan satu situs."
  },
  {
-  "id": "C012",
+  "id": null,
   "page": 8,
   "quote": "Both the survey data and the MR data indicate that work that spans sites takes longer than work that does not cross sites.",
   "verdict": "sebagian",
@@ -18,7 +18,7 @@
   "sentence": "Literatur yang dibahas pada latar belakang menduga pekerjaan lintas situs lebih lama dan lebih sering melampaui estimasi (Herbsleb dkk., 2001; Usman dkk., 2018)."
  },
  {
-  "id": "C053",
+  "id": null,
   "page": 5,
   "quote": "The average single-site MR took about 5 days to complete, from the time the work actually began until the last change was made (work interval). In contrast, MRs which involved more than one site took 12.7 days, more than 2.5 times as long, to complete.",
   "verdict": "didukung",
@@ -27,7 +27,7 @@
   "sentence": "Herbsleb dkk. (2001) membandingkan permintaan modifikasi pada sebuah organisasi besar: permintaan satu situs rata-rata selesai dalam sekitar lima hari kerja, sedangkan permintaan lintas situs memerlukan 12,7 hari, lebih dari 2,5 kali lipat."
  },
  {
-  "id": "C054",
+  "id": null,
   "page": 6,
   "quote": "Multi-site changes are strongly related to the number of people who work on an MR, a variable that, in turn, is strongly related to interval. It appears that splitting work across sites slows the work down primarily because it requires the involvement of more people than comparable work accomplished all at one site.",
   "verdict": "didukung",
@@ -36,7 +36,7 @@
   "sentence": "Pekerjaan lintas situs melibatkan lebih banyak orang, dan jumlah orang adalah korelat terkuat sehingga keterlambatan lintas situs tampaknya bekerja melalui jumlah orang (Herbsleb dkk., 2001)."
  },
  {
-  "id": "C119",
+  "id": null,
   "page": 8,
   "quote": "Rather, multi-site changes tend to involve more people changing the code than do comparable single-site changes, and number of people is in turn strongly related to length of interval.",
   "verdict": "didukung",
@@ -45,7 +45,7 @@
   "sentence": "Pekerjaan lintas situs melibatkan lebih banyak orang (Herbsleb dkk., 2001)."
  },
  {
-  "id": "C131",
+  "id": null,
   "page": 9,
   "quote": "In general, the survey results suggest that communication and coordination are substantially disrupted across sites. There are several possible ways in which this reduced capacity for effective communication could result in the need for more people to accomplish work that could be camed out by fewer co-located people:",
   "verdict": "didukung",
@@ -54,7 +54,7 @@
   "sentence": "Mekanisme pertama adalah koordinasi lintas situs, yaitu komunikasi dan koordinasi, pengetahuan, zona waktu, serta jumlah orang yang terlibat (Cataldo dkk., 2008; Zahedi dkk., 2016; Nguyen-Duc dkk., 2015; Herbsleb dkk., 2001)."
  },
  {
-  "id": "C156",
+  "id": null,
   "page": 9,
   "quote": "This informal, and presumably faster, means of implementing changes may not be possible across sites, where the necessary communication and trust are absent, and a more formal process must be followed, involving more people submitting code for the change.",
   "verdict": "didukung",
@@ -63,7 +63,7 @@
   "sentence": "K4 Pada proyek lintas situs yang Anda tangani, pekerjaan apa yang biasanya membuat realisasi melampaui estimasi? Sumber pekerjaan tambahan pada proyek lintas situs Cataldo dkk. (2008); Nguyen-Duc dkk. (2015); Zahedi dkk. (2016); Herbsleb dkk. (2001) (Subbab, ); pembanding: Kula dkk. (2022); Herbsleb dan Moitra (2001); N1-06, N1-07, N1-08, N1-09, N1-11"
  },
  {
-  "id": "C159",
+  "id": null,
   "page": 9,
   "quote": "Compared to the single-site case, it is more likely that the first person will make some changes as requested, only later realizing that slightly different expertise is required. If it is more difficult to get the right people involved from the beginning, changes will presumably involve more people and also take longer.",
   "verdict": "didukung",
@@ -72,7 +72,7 @@
   "sentence": "K5 Ketika sebuah proyek mulai tertinggal dari jadwal, apa yang biasanya dilakukan tim? Jumlah orang dan waktu bergabung Herbsleb dkk. (2001) (Subbab)"
  },
  {
-  "id": "C186",
+  "id": null,
   "page": 6,
   "quote": "To make sure that this trend is not simply caused by the fact that multi-site MRs must involve at least two people (and single-site MRs occasionally involve only one person), we fitted a graphical model excluding single-person MR’s.",
   "verdict": "didukung",
@@ -81,7 +81,7 @@
   "sentence": "Jumlah orang (penjelasan tandingan) Jumlah assignee proyek Ditafsirkan melalui wawancara konfirmasi (K5); proyek dengan satu assignee hanya mungkin satu situs Herbsleb dkk. (2001)"
  },
  {
-  "id": "C211",
+  "id": null,
   "page": 5,
   "quote": "In contrast, MRs which involved more than one site took 12.7 days, more than 2.5 times as long, to complete.",
   "verdict": "didukung",
@@ -90,7 +90,7 @@
   "sentence": "Pekerjaan lintas situs lebih dari 2,5 kali lebih lama dan butuh lebih banyak orang (Herbsleb dkk., 2001)"
  },
  {
-  "id": "C220",
+  "id": null,
   "page": 8,
   "quote": "This suggest that multi-site communication, coordination, and/or social networks may differ from their single-site counterparts in a way that requires more people to participate, thereby introducing delay.",
   "verdict": "didukung",
@@ -99,7 +99,7 @@
   "sentence": "Komposisi tim lintas situs Pengembangan perangkat lunak global (Herbsleb dan Moitra, 2001) Koordinasi lintas situs (Herbsleb dkk., 2001; Cataldo dkk., 2008)"
  },
  {
-  "id": "C005",
+  "id": null,
   "page": 2,
   "quote": "As a result, software development is increasingly a multisite, multicultural, globally distributed undertaking.",
   "verdict": "sebagian",
@@ -108,7 +108,7 @@
   "sentence": "Pola kerja ini disebut pengembangan perangkat lunak global (global software development, GSD), yaitu pengembangan oleh tim yang berbeda lokasi, zona waktu, dan budaya (Herbsleb dan Moitra, 2001)."
  },
  {
-  "id": "C050",
+  "id": null,
   "page": 2,
   "quote": "As a result, software development is increasingly a multisite, multicultural, globally distributed undertaking.",
   "verdict": "didukung",
@@ -117,7 +117,7 @@
   "sentence": "Pengembangan perangkat lunak global (global software development, GSD) adalah pengembangan perangkat lunak oleh tim yang tersebar di lebih dari satu lokasi, sering kali lintas negara dan budaya (Herbsleb dan Moitra, 2001)."
  },
  {
-  "id": "C051",
+  "id": null,
   "page": 2,
   "quote": "Distances need not be global to be important.4-5 In fact, being in another building or on a different floor of the same building, or even at the other end of a long corridor, severely reduces communication.",
   "verdict": "didukung",
@@ -126,7 +126,7 @@
   "sentence": "Jarak tidak harus global untuk berarti: berada di gedung atau lantai yang berbeda sudah mengurangi komunikasi secara tajam (Herbsleb dan Moitra, 2001)."
  },
  {
-  "id": "C055",
+  "id": null,
   "page": 3,
   "quote": "developers not located together have very little informal, spontaneous conversation across sites.",
   "verdict": "didukung",
@@ -135,7 +135,7 @@
   "sentence": "Pengembang yang tidak berada di satu lokasi hampir tidak memiliki percakapan informal lintas situs (Herbsleb dan Moitra, 2001)."
  },
  {
-  "id": "C158",
+  "id": null,
   "page": 3,
   "quote": "The absence of ongoing conversation can also lead to surprises from distant sites, potentially resulting in misalignment and rework.",
   "verdict": "didukung",
@@ -144,7 +144,7 @@
   "sentence": "K4 Pada proyek lintas situs yang Anda tangani, pekerjaan apa yang biasanya membuat realisasi melampaui estimasi? Sumber pekerjaan tambahan pada proyek lintas situs Cataldo dkk. (2008); Nguyen-Duc dkk. (2015); Zahedi dkk. (2016); Herbsleb dkk. (2001) (Subbab, ); pembanding: Kula dkk. (2022); Herbsleb dan Moitra (2001); N1-06, N1-07, N1-08, N1-09, N1-11"
  },
  {
-  "id": "C219",
+  "id": null,
   "page": 2,
   "quote": "As a result, software development is increasingly a multisite, multicultural, globally distributed undertaking.",
   "verdict": "didukung",
@@ -153,7 +153,7 @@
   "sentence": "Komposisi tim lintas situs Pengembangan perangkat lunak global (Herbsleb dan Moitra, 2001) Koordinasi lintas situs (Herbsleb dkk., 2001; Cataldo dkk., 2008)"
  },
  {
-  "id": "C056",
+  "id": null,
   "page": 3,
   "quote": "Building on those two streams of research, we define socio-technical congruence as the match between the coordination requirements established by the dependencies among tasks and the actual coordination activities carried out by the engineers.",
   "verdict": "didukung",
@@ -162,7 +162,7 @@
   "sentence": "Cataldo dkk. (2008) merumuskan kesesuaian sosioteknis (socio-technical congruence), yaitu kecocokan antara pola koordinasi yang terjadi dan kebutuhan koordinasi yang ditimbulkan ketergantungan produk."
  },
  {
-  "id": "C120",
+  "id": null,
   "page": 1,
   "quote": "Our empirical evaluation of the congruence framework showed that when developers’ coordination patterns are congruent with their coordination needs, the resolution time of modification requests was significantly reduced.",
   "verdict": "didukung",
@@ -171,7 +171,7 @@
   "sentence": "Koordinasi yang tidak sesuai dengan kebutuhan memperpanjang penyelesaian (Cataldo dkk., 2008)."
  },
  {
-  "id": "C128",
+  "id": null,
   "page": 8,
   "quote": "For these reasons, changes in the coordination requirements represent an important obstacle for product development organizations, particularly, when work groups are geographically distributed.",
   "verdict": "didukung",
@@ -180,7 +180,7 @@
   "sentence": "Mekanisme pertama adalah koordinasi lintas situs, yaitu komunikasi dan koordinasi, pengetahuan, zona waktu, serta jumlah orang yang terlibat (Cataldo dkk., 2008; Zahedi dkk., 2016; Nguyen-Duc dkk., 2015; Herbsleb dkk., 2001)."
  },
  {
-  "id": "C153",
+  "id": null,
   "page": 8,
   "quote": "Our empirical results suggest that our measure of socio-technical congruence represents a useful framework to examine how coordination needs that are not satisfied impact software development productivity.",
   "verdict": "sebagian",
@@ -189,7 +189,7 @@
   "sentence": "K4 Pada proyek lintas situs yang Anda tangani, pekerjaan apa yang biasanya membuat realisasi melampaui estimasi? Sumber pekerjaan tambahan pada proyek lintas situs Cataldo dkk. (2008); Nguyen-Duc dkk. (2015); Zahedi dkk. (2016); Herbsleb dkk. (2001) (Subbab, ); pembanding: Kula dkk. (2022); Herbsleb dan Moitra (2001); N1-06, N1-07, N1-08, N1-09, N1-11"
  },
  {
-  "id": "C221",
+  "id": null,
   "page": 1,
   "quote": "A growing body of research shows that work dependencies – i.e., engineering decisions constraining other engineering decisions – is a fundamental challenge in software development organizations, particularly in those that are geographically distributed",
   "verdict": "didukung",
@@ -198,7 +198,7 @@
   "sentence": "Komposisi tim lintas situs Pengembangan perangkat lunak global (Herbsleb dan Moitra, 2001) Koordinasi lintas situs (Herbsleb dkk., 2001; Cataldo dkk., 2008)"
  },
  {
-  "id": "C052",
+  "id": null,
   "page": 8,
   "quote": "Most of the papers investigated geographical dispersion as a general phenomenon or brieﬂy described in study context (17 studies). There is only one study that considered all ﬁve dispersion dimensions.",
   "verdict": "didukung",
@@ -207,7 +207,7 @@
   "sentence": "Tinjauan sistematis Nguyen-Duc dkk. (2015) mencatat bahwa banyak studi memakai variabel dikotomis, terkolokasi atau terdistribusi, dan memperlakukan dispersi geografis sebagai fenomena umum; hanya satu studi yang menelaah semua dimensi dispersi."
  },
  {
-  "id": "C058",
+  "id": null,
   "page": 1,
   "quote": "Overall, geographical dispersion tends to have a negative impact on team performance and software quality. Temporal dispersion tends to have a negative impact on software quality, but its impact on team performance is inconsistent and can be explained by type of performance.",
   "verdict": "didukung",
@@ -216,7 +216,7 @@
   "sentence": "Tinjauan Nguyen-Duc dkk. (2015) menyimpulkan bahwa dispersi geografis cenderung menurunkan kinerja tim, sedangkan dampak dispersi temporal tidak konsisten dan dipersepsikan lebih pesimistis daripada dampak aktualnya."
  },
  {
-  "id": "C114",
+  "id": null,
   "page": 8,
   "quote": "Interestingly, many studies use a dichotomous variable to distinguish collocated tasks and distributed ones. This measure is a proxy for all other dispersion dimensions, so it would not sufﬁcient to conclude about the impact of any speciﬁc aspects of global context setting.",
   "verdict": "didukung",
@@ -225,7 +225,7 @@
   "sentence": "Konstruk ini dikotomis dan kasar: peneliti menafsirkan, dari tinjauan Nguyen-Duc dkk. (2015), bahwa konstruk ini merangkum sekaligus dimensi geografis, temporal, budaya, dan organisasi sehingga mekanisme di baliknya hanya dapat ditafsirkan."
  },
  {
-  "id": "C130",
+  "id": null,
   "page": 12,
   "quote": "Geographical, temporal and cultural dispersion is related to the decrease of communication frequency, delay in communication response and misinterpretation of tasks.",
   "verdict": "didukung",
@@ -234,7 +234,7 @@
   "sentence": "Mekanisme pertama adalah koordinasi lintas situs, yaitu komunikasi dan koordinasi, pengetahuan, zona waktu, serta jumlah orang yang terlibat (Cataldo dkk., 2008; Zahedi dkk., 2016; Nguyen-Duc dkk., 2015; Herbsleb dkk., 2001)."
  },
  {
-  "id": "C154",
+  "id": null,
   "page": 8,
   "quote": "The mismatch in uses of terminologies introduces difﬁculty in shared understanding, and leads to coordination time delay and possible reworks (S22). The mismatches in management approaches create conﬂicts and rework in cross-site coordination (S23).",
   "verdict": "didukung",
@@ -243,7 +243,7 @@
   "sentence": "K4 Pada proyek lintas situs yang Anda tangani, pekerjaan apa yang biasanya membuat realisasi melampaui estimasi? Sumber pekerjaan tambahan pada proyek lintas situs Cataldo dkk. (2008); Nguyen-Duc dkk. (2015); Zahedi dkk. (2016); Herbsleb dkk. (2001) (Subbab, ); pembanding: Kula dkk. (2022); Herbsleb dan Moitra (2001); N1-06, N1-07, N1-08, N1-09, N1-11"
  },
  {
-  "id": "C173",
+  "id": null,
   "page": 8,
   "quote": "Interestingly, many studies use a dichotomous variable to distinguish collocated tasks and distributed ones. This measure is a proxy for all other dispersion dimensions, so it would not sufﬁcient to conclude about the impact of any speciﬁc aspects of global context setting.",
   "verdict": "didukung",
@@ -252,7 +252,7 @@
   "sentence": "Menurut tafsiran peneliti atas Nguyen-Duc dkk. (2015), indikator dikotomis merangkum sekaligus dimensi geografis, temporal, budaya, dan organisasi."
  },
  {
-  "id": "C176",
+  "id": null,
   "page": 8,
   "quote": "Interestingly, many studies use a dichotomous variable to distinguish collocated tasks and distributed ones. This measure is a proxy for all other dispersion dimensions, so it would not sufﬁcient to conclude about the impact of any speciﬁc aspects of global context setting.",
   "verdict": "didukung",
@@ -261,7 +261,7 @@
   "sentence": "Komposisi tim lintas situs (konstruk penjelas) Indikator dikotomis: lintas situs atau satu situs Assignee dari seluruh Epic proyek dipetakan ke situsnya; lintas situs bila berasal dari dua situs atau lebih (Subbab) Nguyen-Duc dkk. (2015); Ahmed (2026)"
  },
  {
-  "id": "C059",
+  "id": null,
   "page": 19,
   "quote": "Our review underscored that sharing knowledge in GSD can be associated with costs (e.g., for travelling between sites, maintaining detailed documentation) that may not be expected beforehand, which impact project plans. Our review also suggests that one of the major challenges of GSD teams is to deal with the context speciﬁc tacit knowledge.",
   "verdict": "didukung",
@@ -270,7 +270,7 @@
   "sentence": "Dari sisi pengetahuan, berbagi pengetahuan pada tim terdistribusi berbiaya tinggi, pengetahuan tasit sulit dipindahkan, dan jarak temporal membatasi jendela waktu komunikasi sinkron (Zahedi dkk., 2016)."
  },
  {
-  "id": "C129",
+  "id": null,
   "page": 12,
   "quote": "Due to temporal distance GSD teams experience a limited time window to synchronously communicate and collaborate with remote colleagues (P9, P8).",
   "verdict": "didukung",
@@ -279,7 +279,7 @@
   "sentence": "Mekanisme pertama adalah koordinasi lintas situs, yaitu komunikasi dan koordinasi, pengetahuan, zona waktu, serta jumlah orang yang terlibat (Cataldo dkk., 2008; Zahedi dkk., 2016; Nguyen-Duc dkk., 2015; Herbsleb dkk., 2001)."
  },
  {
-  "id": "C155",
+  "id": null,
   "page": 11,
   "quote": "Knowledge sharing in distributed settings is associated with high cost (P2, P8, P9, P12, P48, P42, P61) that might not be known beforehand (P8, P48). The knowledge sharing cost can fall under different categories such as the budget for travelling between sites (P2, P8, P9, P48), cost of virtual communication (P8, P61) and extra effort for codifying knowledge (P12, P2, P42).",
   "verdict": "didukung",
@@ -288,7 +288,7 @@
   "sentence": "K4 Pada proyek lintas situs yang Anda tangani, pekerjaan apa yang biasanya membuat realisasi melampaui estimasi? Sumber pekerjaan tambahan pada proyek lintas situs Cataldo dkk. (2008); Nguyen-Duc dkk. (2015); Zahedi dkk. (2016); Herbsleb dkk. (2001) (Subbab, ); pembanding: Kula dkk. (2022); Herbsleb dan Moitra (2001); N1-06, N1-07, N1-08, N1-09, N1-11"
  },
  {
-  "id": "C057",
+  "id": null,
   "page": 9,
   "quote": "However, most of the inﬂuences were not direct but via some intermediate factors (e.g., cultural differences causing communication overhead, which impacts productivity and thus development time).",
   "verdict": "didukung",

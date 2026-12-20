@@ -8,6 +8,7 @@ manuscript). What the data are used for, the inclusion criteria and the decision
 | `raw/` | no | Original export (4 December 2026), never modified |
 | `MANIFEST.sha256` | yes | SHA-256 of every file in `raw/`; check with `cd data && shasum -a 256 -c MANIFEST.sha256` |
 | `build_interim.py` | yes | Builds the working tables in `interim/` from `raw/` (stages and rules in its docstring) |
+| `build_replikasi.py` | yes | Writes the pseudonymised datasets of the replication repository (`Dataset/` there) from the data-preparation cells of `notebooks/02-hasil-bab4.ipynb`; codes and numbers only |
 | `interim/` | no | Working tables that still hold names, e-mails, project names or Jira keys |
 | `wawancara/` | no, except the traceability workbook | Interview instruments and working files: the readability form `borang-uji-keterbacaan.docx`, the manual coding workbook `pengodean-wawancara.xlsx` (holds verbatim quotes), the transcripts, and the literature traceability workbook `telusur-literatur-pertanyaan-wawancara.xlsx` (committed, read by Gate 1) |
 | `derived/` | yes | Pseudonymised analysis datasets only (random team and project codes; no names, e-mails, project names or Jira keys) |

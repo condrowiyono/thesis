@@ -17,6 +17,7 @@ files:
   lampiran: karya-akhir/src/99-backMatter/lampiran.tex
   diagrams: karya-akhir/diagrams/*.yaml              # Gambar 1.1, 2.1 and future generated figures
   diagrams-kerangka: karya-akhir/diagrams/kerangka-teoretis.yaml   # Gambar 2.1 (Bab 2: literature only)
+  diagrams-akar: karya-akhir/diagrams/analisis-akar-masalah.yaml   # Gambar 1.1 (Bab 1: no Bab 3-4 material)
 
 # --- canonical terms -------------------------------------------------------------------------------------
 terms:
@@ -90,7 +91,7 @@ terms:
   - id: fokus-estimasi
     find: '[Ee]stimation\}? kapasitas|estimasi kapasitas'
     in: all
-    use: 'effort estimation sebagai dasar perencanaan kapasitas'
+    use: 'estimasi effort sebagai dasar perencanaan kapasitas'
     why: 'Objek penelitian adalah estimasi effort per proyek OKR yang menjadi dasar perencanaan kapasitas; "estimasi kapasitas" mencampur keduanya.'
     severity: warn
   - id: okr-alignment
@@ -99,6 +100,42 @@ terms:
     use: '\f{OKR Alignment}'
     why: 'Nama rapat triwulanan tempat estimasi dibuat dan dikunci adalah OKR Alignment (DECISIONS.md §9).'
     severity: error
+  - id: kesearahan
+    find: '[Kk]esesuaian arah'
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: 'kesearahan (korelasi = kesearahan estimasi dengan realisasi)'
+    why: 'Satu kata untuk arti korelasi di Bab 1 dan Bab 2 (DECISIONS.md §9).'
+    severity: error
+  - id: beban-komunikasi
+    find: 'beban komunikasi (pada|di|dalam) tim lintas situs|beban komunikasi lintas situs'
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: 'beban komunikasi antarsitus'
+    why: 'Satu nama untuk tema R4.3 Pasuksmit dkk. (2024) dan mekanisme kandidat di kerangka teoretis (DECISIONS.md §9).'
+    severity: error
+  - id: penelitian-sebelumnya
+    find: '[Ss]tudi terdahulu|[Pp]enelitian terdahulu'
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: 'penelitian sebelumnya (sama dengan judul Subbab 2.3)'
+    why: 'Judul Subbab 2.3 adalah Penelitian Sebelumnya; sistematika dan Bab 3 memakai istilah yang sama (DECISIONS.md §9).'
+    severity: error
+  - id: analisis-akar-masalah
+    find: '[Rr]oot cause analysis'
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: 'analisis akar masalah (judul Gambar 1.1)'
+    why: 'Nama tahap sama dengan judul Gambar 1.1 dan nama tahap pada Gambar 3.1 (DECISIONS.md §9).'
+    severity: error
+  - id: triangulasi
+    find: '[Tt]riangulasi'
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: 'wawancara konfirmasi (narasumber menanggapi dan menjelaskan temuan kuantitatif serta menilai rancangan rekomendasi)'
+    why: 'Metode kualitatif penelitian ini adalah wawancara konfirmasi, bukan triangulasi (DECISIONS.md §9).'
+    severity: error
+  - id: rancangan-campuran
+    find: '[Ss]ekuensial eksplanatoris|[Ss]ekuensial eksplanatif|[Ee]ksplanatori sekuensial|[Ee]ksplanatoris sekuensial'
+    in: [thesis, bab1, bab3, bab4, bab5]
+    use: 'rancangan sekuensial eksplanatori (padanan Inggrisnya ditulis sekali di Subbab 3.1)'
+    why: 'Satu nama untuk rancangan metode campuran (DECISIONS.md §1).'
+    severity: warn
   - id: namun-awal-kalimat
     find: '(^\s*|[.!?]\s+)Namun\b'
     in: [settings, thesis, bab1, bab2, bab3, bab4, bab5, diagrams, diagrams-kerangka]
@@ -135,17 +172,29 @@ terms:
     use: '"proyek yang meleset" (realisasi 25% atau lebih di atas atau di bawah estimasinya)'
     why: 'Satu konsep, satu istilah: "meleset" sudah didefinisikan dengan batas 25% (DECISIONS.md §2, §9); "selisih per proyek" tidak pernah didefinisikan.'
     severity: error
+  - id: deviasi-bukan-selisih
+    find: '[Ss]elisih (antara )?estimasi|[Ss]elisih estimasi--realisasi|estimasi dan selisihnya|[Uu]kuran selisih'
+    in: [settings, thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: '"deviasi" (realisasi relatif terhadap estimasi; positif = estimasi terlalu rendah), diukur dengan rasio realisasi terhadap estimasi'
+    why: 'Satu konsep, satu istilah (DECISIONS.md §9): deviasi untuk jarak estimasi dan realisasi satu proyek, meleset untuk deviasi 25% atau lebih, selisih hanya untuk beda antarkelompok (selisih korelasi, selisih median) atau aritmetika rumus.'
+    severity: error
   - id: estimasi-usaha
     find: '[Ee]stimasi usaha'
-    in: [thesis, bab2, bab3, bab4, bab5, lampiran, diagrams]
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, lampiran, diagrams]
     use: 'estimasi \f{effort}'
-    why: 'Istilah bakunya estimasi effort; "estimasi usaha" hanya disebut sekali sebagai padanan pada kalimat pertama Bab 1 (DECISIONS.md §9).'
+    why: 'Istilah bakunya estimasi effort; "estimasi usaha" tidak dipakai (DECISIONS.md §9).'
     severity: error
   - id: estimasi-okr
-    find: '[Ee]stimasi \\f\{effort\} (OKR|proyek)\b|\\f\{effort estimation\} proyek|[Ee]stimasi OKR'
+    find: '[Ee]stimasi \\f\{effort\} (OKR|proyek)\b|[Ee]stimasi OKR'
     in: [thesis, bab1, bab3, bab4, bab5, lampiran, diagrams]
     use: 'estimasi proyek OKR'
-    why: 'Satu istilah satu makna. effort estimation = praktiknya (kata kunci, rekomendasi perbaikan); estimasi effort = estimasi secara umum (judul, Bab 1 paragraf pertama, Bab 2); estimasi proyek OKR = estimasi satu proyek OKR di perusahaan XYZ (didefinisikan di Subbab 1.1).'
+    why: 'Satu istilah satu makna. estimasi effort = estimasi secara umum dan praktiknya (judul, Bab 2, PP2, rekomendasi, kata kunci); estimasi proyek OKR = estimasi satu proyek OKR di perusahaan XYZ (didefinisikan di Subbab 1.1).'
+    severity: error
+  - id: estimasi-effort-satu-istilah
+    find: '\\f\{effort estimation\}'
+    in: [settings, thesis, bab1, bab2, bab3, bab4, bab5, lampiran, diagrams, diagrams-kerangka]
+    use: 'estimasi \f{effort}'
+    why: 'Satu istilah: estimasi effort untuk estimasi secara umum dan praktiknya, termasuk PP2, rekomendasi, dan kata kunci; effort estimation hanya pada teks Inggris dan string pencarian SLR (DECISIONS.md §9).'
     severity: error
   - id: story-tidak-diterjemahkan
     find: '\b[Cc]erita\b'
@@ -177,7 +226,13 @@ terms:
     find: '\bF1\b'
     in: all
     use: 'N3 (Tech Lead); narasumber memakai satu skema kode N1-N4'
-    why: 'Satu skema kode N1-N4: N1 Project Manager, N2 Product Manager, N3 Tech Lead, N4 Senior Engineer.'
+    why: 'Satu skema kode N1-N4: N1 Project Manager (Tiongkok), N2 Product Manager (Singapura), N3 Tech Lead (Indonesia), N4 Engineering Manager (Tiongkok).'
+    severity: error
+  - id: peran-n4
+    find: '(?i)senior engineer|engineer manager'
+    in: all
+    use: '\f{Engineering Manager} (N4)'
+    why: 'N4 adalah Engineering Manager di Tiongkok; peran Senior Engineer tidak dipakai lagi (DECISIONS.md §6, §9).'
     severity: error
   - id: wawancara-identifikasi
     find: '(?i)wawancara (pendahuluan|awal)'
@@ -194,7 +249,7 @@ terms:
   - id: kriteria-sampel-lima
     find: '\bS[6-9]\b'
     in: all
-    use: 'S1-S5; rasio realisasi/estimasi 1/20-20 hanya analisis sensitivitas, bukan kriteria'
+    use: 'S1-S5; rasio realisasi/estimasi 1/20-20 dan realisasi diubah hanya analisis sensitivitas, bukan kriteria'
     why: 'Kriteria sampel hanya S1-S5. Tidak ada proyek yang dikeluarkan karena rasionya, sebab penyaringan pada rasio membuang salah estimasi terbesar yang justru diukur.'
     severity: error
   - id: satu-sampel
@@ -228,6 +283,12 @@ terms:
     in: [thesis, bab1, bab3, diagrams]
     use: 'angka dari data PMP proyek OKR'
     why: 'Angka 6% berasal dari potret satu tim pada satu triwulan (N1-19) dan tidak berlaku untuk proyek OKR; deskripsi masalah memakai angka dari data PMP.'
+    severity: error
+  - id: bab1-tanpa-sampel-analisis
+    find: '1\.398|1\.654|\b953\b|\b445\b|\bS[45]\b'
+    in: [bab1, diagrams-akar]
+    use: 'angka pada 1.690 proyek yang lolos S1--S3, tanpa pembagian satu situs dan lintas situs'
+    why: 'Bab 1 tidak bergantung pada kriteria S4--S5 dan pencocokan situs Bab 3 maupun hasil Bab 4 (DECISIONS.md §2).'
     severity: error
 
   # --- Bab 2 is literature only: nothing from Bab 3 onward ---------------------------------------------
@@ -280,8 +341,8 @@ terms:
 
 # --- alignment checks (implemented in the script; listed here so they can be switched off) ---------------
 alignment:
-  title_constructs: ['komposisi tim lintas situs', 'korelasi', 'konsistensi']
-  keywords_from_title: ['effort estimation', 'komposisi tim lintas situs']
+  title_constructs: ['keterkaitan', 'estimasi', 'realisasi', 'tim lintas situs']
+  keywords_from_title: ['estimasi effort', 'komposisi tim lintas situs']
   rq_tujuan_concepts:            # a concept named in RQ i must also be named in Tujuan i (and vice versa)
     - 'komposisi tim lintas situs'
     - 'korelasi'

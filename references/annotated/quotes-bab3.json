@@ -1,0 +1,299 @@
+[
+ {
+  "id": "C085",
+  "key": "creswell2018",
+  "page": 37,
+  "quote": "Mixed methods research is an approach to inquiry involving collecting both quantitative and qualitative data, integrating the two forms of data, and using distinct designs that may involve philosophical assumptions and theoretical frameworks.",
+  "verdict": "didukung",
+  "note": "Creswell dan Creswell mendefinisikan metode campuran sebagai pendekatan yang mengumpulkan data kuantitatif dan kualitatif lalu memadukannya, sesuai dengan kalimat naskah. Teks yang sama muncul juga pada halaman 137 dan 237 berkas PDF.",
+  "sentence": "Penelitian ini memakai metode campuran, yaitu pendekatan yang memadukan data kuantitatif dan data kualitatif dalam satu penelitian (Creswell dan Creswell, 2018)."
+ },
+ {
+  "id": "C086",
+  "key": "creswell2018",
+  "page": 44,
+  "quote": "Explanatory sequential mixed methods is one in which the researcher first conducts quantitative research, analyzes the results and then builds on the results to explain them in more detail with qualitative research.",
+  "verdict": "didukung",
+  "note": "Definisi rancangan sekuensial eksplanatori sama dengan kalimat naskah: kuantitatif lebih dahulu, lalu hasilnya dijelaskan dengan penelitian kualitatif.",
+  "sentence": "Rancangan yang dipakai adalah rancangan sekuensial eksplanatori atau explanatory sequential (Creswell dan Creswell, 2018)."
+ },
+ {
+  "id": "C087",
+  "key": "runeson2009",
+  "page": 4,
+  "quote": "The three definitions agree on that case study is an empirical method aimed at investigating contemporary phenomena in their context.",
+  "verdict": "didukung",
+  "note": "Runeson dan Höst menyatakan bahwa studi kasus adalah metode empiris untuk menelaah fenomena kontemporer dalam konteksnya, sehingga klaim naskah didukung.",
+  "sentence": "Studi kasus menelaah suatu fenomena dalam konteks nyatanya (Runeson dan H ö st, 2009)."
+ },
+ {
+  "id": "C088",
+  "key": "jorgensen2025",
+  "page": 4,
+  "quote": "There are potentially many reasons for not being able or willing to measure the actual cost accurately. This includes shortcomings with the time logging process, challenges regarding where to allocate cost shared between projects, and deliberate incorrect logging of cost to avoid budget overruns.",
+  "verdict": "didukung",
+  "note": "Jørgensen menjelaskan bahwa pencatatan realisasi biaya dapat keliru (pencatatan waktu, pembagian biaya antarproyek, pencatatan sengaja salah), sehingga topik pencatatan realisasi bersumber dari rujukan ini. Pertanyaan perbandingan proyek satu situs dan lintas situs adalah rancangan penulis, bukan isi sumber. Lapisan teks PDF ini rusak (pengodean font), sehingga kutipan dibaca dari OCR halaman 4 dan tidak akan cocok dengan get_text().",
+  "sentence": "Apakah caranya berbeda antara proyek satu situs dan proyek lintas situs? Pencatatan realisasi Jørgensen (2025)"
+ },
+ {
+  "id": "C089",
+  "key": "tawosi2022",
+  "page": 3,
+  "quote": "RQ2. Correlation: What is the relationship between an issue’s story point and its development time?",
+  "verdict": "didukung",
+  "note": "Tawosi dkk. meneliti korelasi antara story point (estimasi) dan waktu pengembangan (realisasi, lewat tiga proksi), sehingga topik korelasi estimasi–realisasi bersumber dari sini. Pembagian menjadi kelompok satu situs dan lintas situs adalah rancangan penulis.",
+  "sentence": "K2 Bagaimana tanggapan Anda atas temuan korelasi ini? Korelasi estimasi–realisasi pada kedua kelompok Tawosi dkk. (2022)"
+ },
+ {
+  "id": "C090",
+  "key": "usman2018",
+  "page": 14,
+  "quote": "Nevertheless, in our limited sample the multi-site PCs have a stronger underestimation bias than co-located PCs, i.e., they incur larger eﬀort overruns (as compared to the estimates).",
+  "verdict": "sebagian",
+  "note": "Usman dkk. membandingkan proyek multi-situs dan satu lokasi pada enam PC multi-situs dan menemukan bias underestimasi yang lebih besar, tetapi mereka mengukur akurasi dan bias (BRE), bukan konsistensi estimasi seperti pada Tawosi dkk., dan perbedaannya tidak signifikan secara statistik. Topik konsistensi pada kedua kelompok hanya didukung sebagian.",
+  "sentence": "K3 Bagaimana tanggapan Anda atas temuan konsistensi ini? Konsistensi estimasi pada kedua kelompok Usman dkk. (2018)"
+ },
+ {
+  "id": "C091",
+  "key": "herbsleb2001",
+  "page": 1,
+  "quote": "Our results show that compared to same-site work, cross-site work takes much longer, and requires more people for work of equal size and complexity.",
+  "verdict": "didukung",
+  "note": "Herbsleb dkk. menemukan bahwa pekerjaan lintas situs membutuhkan lebih banyak orang untuk pekerjaan berukuran dan kompleksitas setara, sehingga topik jumlah orang pada proyek lintas situs didukung.",
+  "sentence": "K4 Apa yang berubah ketika lebih banyak orang dari situs berbeda terlibat dalam satu proyek? Jumlah orang pada proyek lintas situs Herbsleb dkk. (2001)"
+ },
+ {
+  "id": "C092",
+  "key": "britto2014",
+  "page": 1,
+  "quote": "Some aspects of the software project like communication, cooperation and coordination are more challenging in globally distributed than in co-located projects, since language, cultural and time zone differences are factors which can increase the required effort to globally perform a software project.",
+  "verdict": "didukung",
+  "note": "Britto dkk. menyatakan bahwa komunikasi, kerja sama, dan koordinasi lebih sulit pada proyek tersebar secara global dan dapat menambah effort yang dibutuhkan, sehingga topik pekerjaan tambahan pada proyek lintas situs didukung.",
+  "sentence": "K5 Pekerjaan apa yang muncul pada proyek lintas situs, tetapi tidak muncul pada proyek satu situs? Pekerjaan tambahan pada proyek lintas situs Britto dkk. (2014); Pasuksmit dkk. (2024)"
+ },
+ {
+  "id": "C093",
+  "key": "pasuksmit2024",
+  "page": 13,
+  "quote": "Britto et al. [17] and Sandeep et al. [111] reported that distributed teams with different time zones, languages, and cultures may require additional effort for communication between the team members and the clients.",
+  "verdict": "didukung",
+  "note": "Tinjauan Pasuksmit dkk. melaporkan bahwa tim tersebar dengan zona waktu, bahasa, dan budaya berbeda memerlukan effort tambahan untuk komunikasi, sehingga pekerjaan tambahan pada proyek lintas situs didukung.",
+  "sentence": "K5 Pekerjaan apa yang muncul pada proyek lintas situs, tetapi tidak muncul pada proyek satu situs? Pekerjaan tambahan pada proyek lintas situs Britto dkk. (2014); Pasuksmit dkk. (2024)"
+ },
+ {
+  "id": "C094",
+  "key": "pasuksmit2022",
+  "page": 4,
+  "quote": "These results suggest that SP changes often occur along with information changes after the sprint planning. Moreover, the information changes for updating scope often occur in the work items with SP changes.",
+  "verdict": "didukung",
+  "note": "Pasuksmit dkk. menemukan bahwa perubahan story point sering terjadi bersama perubahan informasi, terutama pembaruan lingkup, dan story point cenderung naik. Konteksnya perubahan setelah perencanaan sprint, bukan setelah pengerjaan dimulai.",
+  "sentence": "K6 Apa yang biasanya membuat estimasi Epic dinaikkan setelah pengembangan dimulai? Kenaikan estimasi Epic setelah pengembangan dimulai Pasuksmit dkk. (2022); Pasuksmit dkk. (2024)"
+ },
+ {
+  "id": "C095",
+  "key": "pasuksmit2024",
+  "page": 13,
+  "quote": "Poor change management (R4.1) refers to when the scope of work keeps changing due to poor change control (i.e., scope creep). Sandeep et al. [111] and Usman et al. [127] reported that these issues may negatively impact the development time and project cost.",
+  "verdict": "sebagian",
+  "note": "Tinjauan Pasuksmit dkk. memuat perubahan lingkup (scope creep) sebagai alasan estimasi tidak akurat. Sumber membahas alasan ketidakakuratan estimasi secara umum, bukan khusus alasan estimasi dinaikkan setelah pengembangan dimulai.",
+  "sentence": "K6 Apa yang biasanya membuat estimasi Epic dinaikkan setelah pengembangan dimulai? Kenaikan estimasi Epic setelah pengembangan dimulai Pasuksmit dkk. (2022); Pasuksmit dkk. (2024)"
+ },
+ {
+  "id": "C096",
+  "key": "jorgensen2004",
+  "page": 18,
+  "quote": "A possible method to provide this type of feedback is the use ‘‘experience reports’’ or ‘‘post mortem’’ review processes.",
+  "verdict": "sebagian",
+  "note": "Jørgensen menyatakan bahwa umpan balik berorientasi hubungan tugas, yang dapat berupa laporan pengalaman atau tinjauan pasca-proyek, diperlukan untuk memperbaiki akurasi estimasi. Sumber mendukung isi rancangan rekomendasi, tetapi tidak membahas konfirmasi rancangan kepada narasumber dan kelayakannya pada OKR Alignment.",
+  "sentence": "Apa yang perlu diubah agar rancangan ini dapat dijalankan pada OKR Alignment? Tanggapan atas rancangan rekomendasi Jørgensen (2004)"
+ },
+ {
+  "id": "C097",
+  "key": "jorgensen2004",
+  "page": 1,
+  "quote": "We apply a broad deﬁnition of expert estimation, i.e., we include estimation strategies in the interval from unaided intuition (‘‘gut feeling’’) to expert judgment supported by historical data, process guidelines and checklists",
+  "verdict": "didukung",
+  "note": "Jørgensen mendefinisikan estimasi ahli (expert estimation) mulai dari intuisi sampai penilaian ahli yang didukung data historis dan daftar periksa, sehingga istilah penilaian ahli bersumber dari sini. Peran Tech Lead dan QA Lead sebagai penyusun adalah fakta kasus, bukan isi sumber.",
+  "sentence": "Estimasi pertama itu disusun oleh Tech Lead dan QA Lead dengan penilaian ahli (Jørgensen, 2004)."
+ },
+ {
+  "id": "C098",
+  "key": "nguyenduc2015",
+  "page": 8,
+  "quote": "Interestingly, many studies use a dichotomous variable to distinguish collocated tasks and distributed ones. This measure is a proxy for all other dispersion dimensions, so it would not sufﬁcient to conclude about the impact of any speciﬁc aspects of global context setting.",
+  "verdict": "didukung",
+  "note": "Nguyen-Duc dkk. menyatakan bahwa indikator dikotomis tersebar atau tidak adalah proksi bagi semua dimensi dispersi lain sehingga tidak cukup untuk menyimpulkan dampak aspek tertentu, sesuai dengan klaim naskah.",
+  "sentence": "Indikator dikotomis seperti ini kasar karena mewakili semua perbedaan antarsitus sekaligus (Nguyen-Duc dkk., 2015)."
+ },
+ {
+  "id": "C099",
+  "key": "tawosi2022",
+  "page": 5,
+  "quote": "Hence, we selected all the issues that are resolved (i.e., we filter out all those that are not addressed), and have the Timespent field populated.",
+  "verdict": "didukung",
+  "note": "Tawosi dkk. hanya memilih isu yang sudah resolved dan membuang yang belum ditangani, sesuai dengan kriteria S2. Pernyataan ini ada pada bagian penentuan data RQ1; bagian lain menyebut isu yang belum fully resolved disaring sebelum analisis.",
+  "sentence": "Kriteria S2 mengikuti Tawosi dkk. (2022), yang hanya menganalisis isu yang telah selesai dikerjakan."
+ },
+ {
+  "id": "C100",
+  "key": "herbsleb2001",
+  "page": 6,
+  "quote": "To make sure that this trend is not simply caused by the fact that multi-site MRs must involve at least two people (and single-site MRs occasionally involve only one person)",
+  "verdict": "didukung",
+  "note": "Herbsleb dkk. mengeluarkan MR yang hanya melibatkan satu orang dari model karena MR lintas situs selalu melibatkan sedikitnya dua orang, sedangkan MR satu situs kadang hanya satu orang. Alasan S5 sama dengan alasan pengecualian itu. Penerapan pada proyek dan assignee adalah adaptasi penulis (MR menjadi proyek OKR).",
+  "sentence": "Kriteria S5 dipakai karena proyek dengan satu assignee hanya dapat berupa proyek satu situs (Herbsleb dkk., 2001)."
+ },
+ {
+  "id": "C101",
+  "key": "runeson2009",
+  "page": 17,
+  "quote": "differences instead of trying to replicate similarities, as discussed in Section 3.1. This means that it is good to try to involve different roles, personalities, etc in the interview.",
+  "verdict": "didukung",
+  "note": "Runeson dan Höst menganjurkan agar pemilihan subjek wawancara mencari perbedaan dan melibatkan peran yang berbeda. Pemilihan kasus dan unit analisis secara sengaja (intentional) dinyatakan di halaman 10.",
+  "sentence": "Pada studi kasus, narasumber dipilih dengan sengaja dan dianjurkan berasal dari peran yang berbeda (Runeson dan H ö st, 2009)."
+ },
+ {
+  "id": "C102",
+  "key": "tawosi2022",
+  "page": 3,
+  "quote": "RQ1. Approximating Issue Development Time: To what extent can proxies be used to approximate the development time logged by the developers? Once we assess whether these proxies provide a satisfactory approximation, we move to investigate the correlation between story point and the actual effort (i.e., each of the three proxies proposed): RQ2. Correlation: What is the relationship between an issue’s story point and its development time?",
+  "verdict": "didukung",
+  "note": "Tawosi dkk. menjawab tiga pertanyaan secara berurutan: pendekatan proksi waktu pengembangan (RQ1), korelasi (RQ2), dan konsistensi (RQ3, halaman 4). Tiga langkah naskah mengikuti urutan itu.",
+  "sentence": "Data kuantitatif diolah dalam tiga langkah yang mengikuti Tawosi dkk. (2022), yaitu pemeriksaan proksi realisasi, analisis korelasi, dan analisis konsistensi."
+ },
+ {
+  "id": "C103",
+  "key": "kitchenham2001",
+  "page": 3,
+  "quote": "Since MMRE and pred(25) measure different properties of the distribution of z it is not surprising that the two statistics may appear to give inconsistent results if they are used to evaluate alternative prediction systems.",
+  "verdict": "didukung",
+  "note": "Kitchenham dkk. menjelaskan bahwa MMRE dan pred(25) mengukur sifat distribusi yang berbeda sehingga dapat memberi hasil yang tampak tidak sejalan. Prinsip umumnya sesuai, walaupun contohnya adalah MMRE dan pred(25), bukan korelasi dan konsistensi.",
+  "sentence": "Korelasi dan konsistensi diukur terpisah karena statistik akurasi yang berbeda mengukur aspek yang berbeda (Kitchenham dkk., 2001)."
+ },
+ {
+  "id": "C104",
+  "key": "tawosi2022",
+  "page": 4,
+  "quote": "We use the Cohen’s standard [11, 25] for interpreting the correlation coefficients to determine the strength of the relationship. Based on this, correlation coefficients between 0.10 and 0.29 represent a small association, coefficients between 0.30 and 0.49 represent a medium association, and coefficients equal to or greater than 0.50 represent a large association.",
+  "verdict": "didukung",
+  "note": "Tawosi dkk. memakai standar Cohen dengan tiga kategori (kecil 0,10–0,29, sedang 0,30–0,49, besar mulai 0,50). Naskah memakai label rendah, sedang, kuat untuk tiga kategori yang sama.",
+  "sentence": "Kekuatannya dibaca dengan kategori rendah, sedang, dan kuat seperti pada Tawosi dkk. (2022)."
+ },
+ {
+  "id": "C105",
+  "key": "jorgensen2023",
+  "page": 2,
+  "quote": "If we divide by the estimated, rather than the actual, effort (i.e. we use the bias measure mean RelEstBiasest) we have an expected bias of zero when the mean efforts are used as the estimates, as shown below:",
+  "verdict": "didukung",
+  "note": "Jørgensen menunjukkan bahwa pembagian dengan estimasi (RelEstBias_est) memberi bias harapan nol untuk estimasi rerata. Ukuran sumber adalah (aktual−estimasi)/estimasi, yaitu rasio aktual terhadap estimasi dikurangi satu, jadi bentuknya setara tetapi tidak identik dengan rasio naskah.",
+  "sentence": "Ukurannya adalah rasio realisasi terhadap estimasi setiap proyek, dengan estimasi sebagai pembagi (Jørgensen, 2023)."
+ },
+ {
+  "id": "C106",
+  "key": "jorgensen2022mmre",
+  "page": 1,
+  "quote": "Conclusion: MMRE is not a proper measure of the accuracy of estimates of the median or mean effort, but may be used for the accuracy evaluation of estimates of most likely effort.",
+  "verdict": "didukung",
+  "note": "Jørgensen dkk. menyimpulkan bahwa MMRE tidak tepat untuk estimasi median atau rerata dan hanya dapat dipakai untuk estimasi paling mungkin (modus), sesuai dengan klaim naskah.",
+  "sentence": "MMRE tidak dipakai karena ukuran itu hanya tepat untuk jenis estimasi tertentu (Jørgensen dkk., 2022)."
+ },
+ {
+  "id": "C107",
+  "key": "tawosi2022",
+  "page": 4,
+  "quote": "To investigate consistency, we observe the median point in the distribution of development time per SP class. We use the median point as it is not affected by the extreme values.",
+  "verdict": "sebagian",
+  "note": "Tawosi dkk. memakai median waktu pengembangan per kelas story point dan membandingkannya dengan lintasan linear ideal. Pemakaian median dan garis ideal didukung, tetapi ukuran sumber adalah waktu per kelas SP, bukan median rasio realisasi terhadap estimasi per proyek per kelompok.",
+  "sentence": "Median rasio dihitung untuk setiap kelompok, lalu dibandingkan dengan garis ideal (Tawosi dkk., 2022)."
+ },
+ {
+  "id": "C108",
+  "key": "wilson1927",
+  "page": null,
+  "quote": null,
+  "verdict": "belum dapat diperiksa",
+  "note": "PDF sumber belum tersedia.",
+  "sentence": "Setiap proporsi disertai confidence interval (CI) 95% dengan metode Wilson (Wilson, 1927)."
+ },
+ {
+  "id": "C109",
+  "key": "herbsleb2001",
+  "page": 6,
+  "quote": "It appears that splitting work across sites slows the work down primarily because it requires the involvement of more people than comparable work accomplished all at one site",
+  "verdict": "didukung",
+  "note": "Herbsleb dkk. menemukan bahwa pekerjaan lintas situs melambat terutama karena melibatkan lebih banyak orang. Jalur mekanisme lebih banyak orang didukung; pemakaian jumlah assignee sebagai ukurannya adalah operasionalisasi penulis, sedangkan sumber menghitung orang yang membuka MR atau membuat delta.",
+  "sentence": "Jumlah assignee mewakili jalur mekanisme kandidat lebih banyak orang (Herbsleb dkk., 2001)."
+ },
+ {
+  "id": "C110",
+  "key": "pasuksmit2022",
+  "page": 10,
+  "quote": "Therefore, a work item is considered as having SP change if its SP were changed later than one hour after the work item was assigned to a sprint.",
+  "verdict": "didukung",
+  "note": "Pasuksmit dkk. memakai ambang satu jam yang dihitung sejak work item ditetapkan ke sprint. Naskah kini menyatakan bahwa ambang itu diadaptasi dan titik acuannya sejak item kerja dimasukkan ke sprint, sesuai sumber.",
+  "sentence": "Ambang satu jam itu diadaptasi dari Pasuksmit dkk. (2022), yang menghitungnya sejak item kerja dimasukkan ke sprint."
+ },
+ {
+  "id": "C111",
+  "key": "tawosi2022",
+  "page": 3,
+  "quote": "To answer this question we use three widely known correlation statistics to verify the relationship between the SP and each of the three proxies",
+  "verdict": "sebagian",
+  "note": "Tawosi dkk. mengorelasikan story point dengan tiga proksi waktu pengembangan, termasuk In-Progress Time. Mereka tidak memisahkan nilai awal dan nilai akhir estimasi, sehingga pemisahan itu adalah rancangan penulis.",
+  "sentence": "Nilai awal dan nilai akhir estimasi Epic juga dikorelasikan dengan lama pengerjaannya, yaitu In-Progress Time (Tawosi dkk., 2022)."
+ },
+ {
+  "id": "C112",
+  "key": "ernst2004",
+  "page": 4,
+  "quote": "We could, of course, choose a test statistic other than T = ¯Y −¯X to measure the effectiveness of the new treatment, such as the difference in group medians or trimmed means.",
+  "verdict": "didukung",
+  "note": "Ernst menjelaskan uji permutasi dengan selisih rerata atau median antarkelompok. Naskah kini hanya menyitir Ernst untuk uji permutasi; pengacakan di dalam tim dinyatakan sebagai penyesuaian penelitian ini.",
+  "sentence": "Selisih korelasi dan selisih median antara kedua kelompok diuji dengan uji permutasi (Ernst, 2004)."
+ },
+ {
+  "id": "C113",
+  "key": "wasserstein2016",
+  "page": 5,
+  "quote": "Likewise, a relatively large p-value does not imply evidence in favor of the null hypothesis; many other hypotheses may be equally or more consistent with the observed data.",
+  "verdict": "didukung",
+  "note": "Pernyataan ASA menegaskan bahwa nilai p yang besar tidak berarti bukti untuk hipotesis nol, sehingga hasil tidak signifikan belum membuktikan ketiadaan perbedaan.",
+  "sentence": "Putusan Tidak didukung dibaca dengan hati-hati karena hasil yang tidak signifikan belum membuktikan ketiadaan perbedaan (Wasserstein dan Lazar, 2016)."
+ },
+ {
+  "id": "C114",
+  "key": "jorgensen2004",
+  "page": 18,
+  "quote": "To improve the estimation accuracy, several studies from various domains suggest that ‘‘task relation oriented feedback’’, i.e., feedback on how diﬀerent events and variables were related to the actual use of eﬀort, are required",
+  "verdict": "didukung",
+  "note": "Jørgensen menyatakan bahwa umpan balik berorientasi hubungan tugas, yaitu bagaimana berbagai kejadian dan variabel berkaitan dengan penggunaan effort, diperlukan untuk memperbaiki akurasi estimasi. Sumber menyebutnya dukungan dari beberapa studi lintas bidang, bukan studi rekayasa perangkat lunak.",
+  "sentence": "Bentuk ini dipilih karena akurasi estimasi membaik bila umpan balik menjelaskan kaitan berbagai faktor dengan effort (Jørgensen, 2004)."
+ },
+ {
+  "id": "C117",
+  "key": "hsieh2005",
+  "page": 1,
+  "quote": "With a directed approach, analysis starts with a theory or relevant research findings as guidance for initial codes.",
+  "verdict": "didukung",
+  "note": "Hsieh dan Shannon menyatakan bahwa pada pendekatan terarah analisis berangkat dari teori atau temuan penelitian sebagai pedoman kode awal, sesuai dengan klaim naskah.",
+  "sentence": "Pengodean memakai analisis konten kualitatif terarah, yaitu analisis yang berangkat dari kode awal yang diturunkan dari teori (Hsieh dan Shannon, 2005)."
+ },
+ {
+  "id": "C120",
+  "key": "saldana2021",
+  "page": 490,
+  "quote": "Provisional Coding establishes a predetermined start list of codes prior to fieldwork.",
+  "verdict": "didukung",
+  "note": "Saldaña menyebut Provisional Coding sebagai daftar kode awal yang ditetapkan sebelum pengumpulan data, antara lain dari tinjauan pustaka, kerangka konseptual, dan temuan penelitian sebelumnya. Bagian kedua kalimat naskah bersandar pada profil Magnitude Coding (halaman berkas 244): kode tambahan pada data yang sudah berkode untuk menandai intensitas, frekuensi, arah, keberadaan, atau isi evaluatif. Nomor halaman adalah halaman berkas PDF, bukan halaman cetak.",
+  "sentence": "Menurut penggolongan Saldaña (2021), kode topik termasuk provisional coding, yaitu daftar kode awal yang ditetapkan sebelum data dikumpulkan, sedangkan kode hasil termasuk magnitude coding, yaitu kode tambahan yang menandai arah tanggapan."
+ },
+ {
+  "id": "C121",
+  "key": "hsieh2005",
+  "page": 7,
+  "quote": "Hence, researchers might be more likely to find evidence that is supportive rather than nonsupportive of a theory.",
+  "verdict": "didukung",
+  "note": "Hsieh dan Shannon menyebut keterbatasan pendekatan terarah: peneliti lebih mungkin menemukan bukti yang mendukung daripada yang tidak mendukung teori. Halaman adalah halaman berkas PDF.",
+  "sentence": "Analisis terarah cenderung menemukan bukti yang mendukung daripada yang tidak mendukung (Hsieh dan Shannon, 2005)."
+ }
+]

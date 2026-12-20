@@ -1,15 +1,15 @@
 # Analisis akar masalah (Gambar 1.1, Subbab 1.2) -- source of assets/diagrams/analisis-akar-masalah.tex.
-# Setiap kotak cabang menyebut rujukannya, misalnya "Kualitas Informasi (Pasuksmit dkk., 2024)" (permintaan penulis);
-# teks Bab 1 juga menyitirnya. Cabang tingkat pertama mengikuti empat dari lima tema alasan estimasi tidak akurat dari Pasuksmit dkk. (2024):
-# R1 kualitas informasi, R2 faktor tim, R4 manajemen proyek, R3 praktik estimasi. R5 (pengaruh bisnis) tidak
-# dipakai karena transkrip tidak memuat bukti tekanan tender atau tenggat (DECISIONS.md §2).
-# Rantai sebab: inti -> cabang -> kelompok -> daun. Akar masalah hanya satu dan menjadi daun terakhir (style: key).
-# Setiap daun bersandar pada bukti: kode N1-xx (transkrip Lampiran 1), data PMP, atau sitasi (kunci references.bib
-# yang juga disitir di teks Bab 1).
+# Cabang tingkat pertama mengikuti empat dari lima tema penyebab estimasi tidak akurat menurut Pasuksmit dkk. (2024):
+# R1 kualitas informasi, R2 faktor tim, R3 praktik estimasi, R4 manajemen proyek. R5 (pengaruh bisnis) tidak
+# dipakai karena wawancara tidak memuat bukti tekanan tender atau tenggat. Setiap kotak cabang menyebut rujukannya.
+# Di bawah cabang, setiap kotak adalah masalah yang teramati di XYZ, bernada negatif, dan bersandar pada bukti:
+# kode N1-xx (transkrip Lampiran 1) atau data PMP. Rantai sebab dibaca dari inti ke kanan (makin ke kanan makin
+# mendasar). Akar masalah hanya satu (style: key), di ujung cabang Manajemen Proyek.
 # Edit, then run (repo root):
 #   .venv/bin/python karya-akhir/diagrams/build_diagrams.py analisis-akar-masalah --preview
-# Layout is automatic (layout: mindmap): list branches and items; the script stacks and connects them.
-# The page is landscape (UIlandscape): about 23 cm wide and 13.5 cm tall for the drawing.
+# Layout is automatic (layout: mindmap): list branches and items to any depth; the script stacks and connects them.
+# All branches sit on the right of the root so the four levels under Manajemen Proyek fit the landscape page
+# (about 23 cm wide and 13.5 cm tall for the drawing).
 # Every item must match the Subbab 1.2 text it summarises (checked by gates/check_consistency.py).
 
 layout: mindmap
@@ -17,61 +17,60 @@ width: 23
 font: \scriptsize
 
 mindmap:
-  widths: {root: 2.4, branch: 2.9, group: 1.7, leaf: 4.1}
+  widths: {root: 2.2, branch: 2.9, levels: [3.7, 3.7, 3.7, 3.7]}
   gap: 0.28
   line_height: 0.33
-  char_width: 0.148
-  row_gap: 0.05
-  group_gap: 0.12
-  branch_gap: 0.3
+  char_width: 0.136
+  row_gap: 0.12
+  group_gap: 0.08
+  branch_gap: 0.35
   root:
     title: "Estimasi proyek OKR tidak akurat"
     font: \footnotesize
   branches:
-    # ---------------------------------------------------------------- left
-    - title: Kualitas Informasi          # Pasuksmit R1 (R1.1 tidak jelas, R1.2 berubah setelah estimasi)
+    - title: Kualitas Informasi          # Pasuksmit R1 (R1.1 informasi tidak jelas, R1.2 informasi tidak stabil)
       cite: [pasuksmit2024]
       inline_cite: line
-      side: left
       children:
         - text: Proyek belum matang saat masuk triwulan (N1-15)
         - text: Perubahan dokumen kebutuhan tidak selalu dikabarkan (N1-10)
-    - title: Faktor Tim                  # Pasuksmit R2 (R2.3 masalah berbagi pengetahuan)
+    - title: Faktor Tim                  # Pasuksmit R2 (R2.3 berbagi pengetahuan, kebersamaan tim)
       cite: [pasuksmit2024]
       inline_cite: line
-      side: left
       children:
         - text: Pengetahuan hanya ada pada satu tim atau satu orang (N1-11)
-    - title: Manajemen Proyek            # Pasuksmit R4 (R4.3 beban komunikasi tim lintas situs)
+        - text: Jarak antarsitus mengurangi kebersamaan tim (N1-13)
+    - title: Praktik Estimasi            # Pasuksmit R3
       cite: [pasuksmit2024]
       inline_cite: line
-      side: left
       children:
-        - text: Pekerjaan satu proyek dibagi antarsitus (N1-09)
-        - text: Komunikasi antarsitus terkendala sehingga proyek mundur (N1-08)
-    # ---------------------------------------------------------------- right
-    # Pasuksmit R3. Rantai sebab dibaca dari inti ke luar: proyek yang meleset tidak terlihat <- pemantauan berupa
-    # rata-rata <- akar masalah (daun terakhir, style: key); Jørgensen (2004) bagian 6: umpan balik akurasi estimasi.
-    - title: Praktik Estimasi
-      cite: [pasuksmit2024]
-      inline_cite: line
-      side: right
-      children:
-        - text: Angka optimis dikunci saat perencanaan (N1-22)
-        - text: Estimasi berupa penilaian ahli
-          cite: [jorgensen2004]
-          inline_cite: true
-        - title: Proyek yang meleset tidak terlihat (data PMP)
+        - text: Angka yang dikunci saat perencanaan terlalu optimistis (N1-22)
           children:
-            - text: Pemantauan berupa rata-rata penggunaan tenaga kerja tim (N1-19)
-            - text: Tidak ada langkah yang membandingkan estimasi proyek OKR dengan realisasinya, sehingga efek seperti komposisi tim lintas situs tidak pernah terlihat
-              style: key
+            - text: Proyek yang meleset tidak terlihat (data PMP)
+              children:
+                - text: Pemantauan hanya memakai rata-rata penggunaan tenaga kerja tim (N1-19)
+    - title: Manajemen Proyek            # Pasuksmit R4 (R4.3 beban komunikasi dalam tim terdistribusi)
+      cite: [pasuksmit2024]
+      inline_cite: line
+      children:
+        - text: Kebutuhan tenaga kerja proyek lintas situs sulit dihitung (N1-15)
+          children:
+            - text: Pekerjaan satu proyek terpecah di beberapa situs (N1-09)
+              children:
+                - text: Komunikasi antarsitus terkendala sehingga proyek mundur beberapa hari (N1-08)
+                  children:
+                    - text: Diskusi teknis didominasi bahasa Mandarin sehingga sebagian konteks tidak tertangkap (N1-06)
+            - text: Beban koordinasi lintas situs tidak diperhitungkan saat estimasi dikunci
+              children:
+                - title: Akar masalah
+                  text: Deviasi realisasi terhadap estimasi pada proyek lintas situs tidak pernah diukur
+                  style: key
 
-# Every box is white: no colour coding, so no colour needs explaining (author's request). The akar masalah
-# (style: key) is marked only by a darker grey border.
+# Every box is white: no colour coding, so no colour needs explaining. The akar masalah (style: key) is marked
+# by its bold title and a darker border.
 styles:
   root:   {fill: white, draw: black!60, line width: 1pt}
   branch: {fill: white, draw: black!45}
-  group:  {fill: white, draw: black!35}
+  group:  {fill: white, draw: black!25, align: left}
   leaf:   {fill: white, draw: black!25, align: left}
-  key:    {fill: white, draw: black!60, line width: 0.8pt, align: left}
+  key:    {fill: white, draw: black!70, line width: 0.9pt, align: left}

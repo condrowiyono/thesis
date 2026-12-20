@@ -34,6 +34,8 @@
   \Hy@addcontentsline@addbookmark{#1}{#2}{#3}%
   \UI@kernel@addcontentsline{#1}{#2}{#3}}
 \pdfstringdefDisableCommands{\let\uppercase\@firstofone}
+% Kelas hanya mendaftarkan ABSTRAK ke daftar isi; halaman ABSTRACT (bahasa Inggris) ditambahkan di sini.
+\patchcmd{\UI@typeset@abstract}{\chapter*{ABSTRACT}}{\chapter*{ABSTRACT}\addChapter{Abstract}}{}{\PackageWarning{thesis}{Entri daftar isi ABSTRACT gagal ditambahkan}}
 \makeatother
 
 % Pustaka TikZ untuk diagram yang dibangkitkan dari diagrams/*.yaml (lihat diagrams/build_diagrams.py).
@@ -50,14 +52,42 @@
 
 % Abstrak Bahasa Indonesia (wajib).
 \begin{abstrakID}
-\todo{Abstrak.}
+Perusahaan XYZ adalah perusahaan dompet digital yang mengerjakan sebagian proyek \f{Objectives and Key Results} (OKR) dengan tim lintas situs.
+Pada triwulan kedua 2025, tim-tim yang dikelola seorang \f{Project Manager} hanya merilis sekitar separuh fitur yang direncanakan sesuai jadwal.
+Penelitian ini bertujuan menganalisis keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi proyek OKR serta menyusun rekomendasi perbaikan estimasi \f{effort}.
+Penelitian ini menggunakan metode campuran dengan rancangan sekuensial eksplanatori.
+Tahap kuantitatif menganalisis 1.398 proyek OKR dari data pengelolaan proyek perusahaan, yaitu 953 proyek satu situs dan 445 proyek lintas situs.
+Analisisnya memakai korelasi peringkat Spearman, rasio realisasi terhadap estimasi, dan uji permutasi di dalam tim.
+Pada tahap kualitatif, empat narasumber menanggapi dan menjelaskan temuan serta menilai rancangan rekomendasi melalui wawancara.
+Hasil penelitian menunjukkan bahwa korelasi estimasi dengan realisasi tergolong kuat pada proyek satu situs ($\rho$ = 0,558) dan proyek lintas situs ($\rho$ = 0,591).
+Dengan demikian, keterkaitan komposisi tim lintas situs dengan korelasi tidak didukung data.
+Sebaliknya, median rasio realisasi terhadap estimasi sebesar 1,237 pada proyek lintas situs dan 1,023 pada proyek satu situs, dan selisih itu signifikan (nilai \f{p} = 0,0001).
+Selisih itu makin besar bila makin banyak orang terlibat dan baru muncul sesudah pengembangan dimulai.
+Selisih itu tetap ada pada proyek dengan tim, jumlah orang, dan ukuran yang sama.
+Lima dari enam temuan yang diperlihatkan kepada narasumber terkonfirmasi.
+Penelitian ini merekomendasikan umpan balik estimasi--realisasi per proyek yang terdiri atas tiga tindakan.
+Ketiga tindakan itu adalah peninjauan proyek triwulan sebelumnya sebelum \f{OKR Alignment}, pemisahan umpan balik menurut komposisi tim lintas situs dan jumlah orang, serta pencatatan rentang ketidakpastian estimasi proyek lintas situs.
 \end{abstrakID}
-\katakunci{\f{effort estimation}, komposisi tim lintas situs, studi kasus, metode campuran}
+\katakunci{estimasi \f{effort}, komposisi tim lintas situs, studi kasus, metode campuran}
 
 
 % Abstract in English (wajib).
 \begin{abstractEN}
-\todo{Abstract.}
+Company XYZ is a digital wallet company that carries out part of its Objectives and Key Results (OKR) projects with cross-site teams.
+In the second quarter of 2025, the teams managed by one Project Manager released only about half of the planned features on schedule.
+This study aims to analyse the association of cross-site team composition with the correlation and consistency of OKR project estimates and to formulate recommendations for improving effort estimation.
+The study used mixed methods with an explanatory sequential design.
+The quantitative stage analysed 1,398 OKR projects from the company's project management data, namely 953 single-site projects and 445 cross-site projects.
+The analysis used Spearman's rank correlation, the ratio of actual to estimated effort, and a within-team permutation test.
+In the qualitative stage, four interviewees responded to and explained the findings and assessed the draft recommendations in interviews.
+The results show that the correlation between estimates and actuals is strong for single-site projects ($\rho$ = 0.558) and cross-site projects ($\rho$ = 0.591).
+Therefore, the association of cross-site team composition with correlation is not supported by the data.
+In contrast, the median ratio of actual to estimated effort is 1.237 for cross-site projects and 1.023 for single-site projects, and the difference is significant (p = 0.0001).
+The difference grows as more people are involved and appears only after development has started.
+It remains among projects with the same team, number of people, and size.
+Five of the six findings shown to the interviewees are confirmed.
+This study recommends per-project estimate--actual feedback consisting of three actions.
+The three actions are a review of the previous quarter's projects before OKR Alignment, feedback separated by cross-site team composition and number of people, and a recorded uncertainty range for the estimates of cross-site projects.
 \end{abstractEN}
 \keywords{effort estimation, cross-site team composition, case study, mixed methods}
 
@@ -71,7 +101,7 @@ Peneliti menyadari bahwa penelitian ini tidak akan berjalan dengan lancar tanpa 
 \begin{enumerate}[topsep=0pt,itemsep=-1ex,partopsep=1ex,parsep=1ex]
 	\item Ibu Betty yang telah membimbing selama penelitian dengan penuh kesabaran.
 	\item Orang tua yang telah selalu tulus memberikan doa dan selalu sabar dalam memberikan dorongan untuk menyelesaikan penyusunan Karya Akhir ini.
-	\item Istri yang selalu mendukung dan memahami kesibukan peneliti dan selalu mendoakan untuk kelancaran selama penelitian Karya Akhir ini.
+	\item Keluarga dan teman-teman lain yang selalu mendukung, memahami kesibukan peneliti, dan mendoakan kelancaran penelitian Karya Akhir ini.
 	\item Seluruh teman-teman selama perkuliahan di Program Studi Magister Teknologi Informasi di Universitas Indonesia yang memberi dukungan dalam penyelesaian Karya Akhir ini.
 \end{enumerate}
 

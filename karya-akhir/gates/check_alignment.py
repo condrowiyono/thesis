@@ -302,7 +302,10 @@ def main():
         for k in items[t].get("keys", []):
             if k not in bab_cites.get("bab3", set()):
                 add("warn", "T-kunci-Bab3", t, f"\"{k}\" dipaparkan di Bab 2 tetapi tidak dikutip di Bab 3")
-        if not users(t, "resolved_by", ["masalah"]) and not users(t, "uses", ["proposisi"]):
+        # grounded when it resolves a problem, underlies P1/P2 directly or through a candidate mechanism, or (for a
+        # source marked method_basis) underlies a Bab 3 measure with text evidence
+        if not (users(t, "resolved_by", ["masalah"]) or users(t, "uses", ["proposisi", "mekanisme"])
+                or (items[t].get("method_basis") and good)):
             add("warn", "T-M", t, "tidak menyelesaikan masalah Bab 1 dan tidak mendasari P1/P2 (hanya latar?)")
 
     # 4. method elements and probes: PP, theory, keys introduced in Bab 2 ----------------------------------

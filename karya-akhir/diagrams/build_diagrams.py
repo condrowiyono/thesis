@@ -136,11 +136,15 @@ def text_cm(n: dict, labels: dict, char_w: float) -> float:
 
 
 def expand_mindmap(spec: dict) -> dict:
-    """layout: mindmap -> nodes/edges. Branches go left or right of the root; a branch's children are either
-    leaves or groups with leaves. Rows are stacked top-down per side; parents sit at the mean height of their
-    children; boxes are joined by horizontal S-curves. All sizes come from `mindmap:` in the spec."""
+    """layout: mindmap -> nodes/edges. Branches go left or right of the root (`side`, default right); every item
+    may have `children` to any depth. Depth 1 (items of a branch) uses widths.levels[0], depth 2 levels[1], and so
+    on (the last width repeats); without `levels`, [group, leaf] is used. Rows are stacked top-down per side;
+    parents sit at the mean height of their children; boxes are joined by horizontal S-curves. Items without
+    children use style `leaf`, items with children style `group`, unless they set `style`. All sizes come from
+    `mindmap:` in the spec."""
     m = spec["mindmap"]
-    W = m["widths"]                       # text widths: root, branch, group, leaf
+    W = m["widths"]
+    levels = W.get("levels") or [W.get("group", 1.7), W.get("leaf", 4.1)]
     gap, pad = m.get("gap", 0.3), 0.21    # gap between columns; 2 x inner sep (3pt)
     line_h, char_w = m.get("line_height", 0.34), m.get("char_width", 0.135)
     row_gap, group_gap, branch_gap = m.get("row_gap", 0.06), m.get("group_gap", 0.14), m.get("branch_gap", 0.32)
@@ -151,14 +155,15 @@ def expand_mindmap(spec: dict) -> dict:
         lines += 1 if (n.get("title") and n.get("text")) else 0
         return lines * line_h + pad
 
-    xb = W["root"] / 2 + gap + W["branch"] / 2 + pad
-    xg = xb + W["branch"] / 2 + gap + W["group"] / 2 + pad
-    xl = xg + W["group"] / 2 + gap + W["leaf"] / 2 + pad
-    wide = W["group"] + gap + W["leaf"] + pad      # a leaf hanging directly from a branch spans both columns
-    xw = xg - W["group"] / 2 + wide / 2
+    def col_w(depth):                     # depth 0 = branch, 1.. = items
+        return W["branch"] if depth == 0 else levels[min(depth - 1, len(levels) - 1)]
+
+    xs = [W["root"] / 2 + gap + W["branch"] / 2 + pad]
+    for d in range(1, 12):
+        xs.append(xs[-1] + col_w(d - 1) / 2 + gap + col_w(d) / 2 + pad)
 
     nodes = [{"style": "root", **m["root"], "id": "root", "at": [0, 0], "width": W["root"]}]
-    edges, uid = [], [0]
+    edges, uid, extent = [], [0], {}
 
     def new_id(prefix):
         uid[0] += 1
@@ -169,45 +174,36 @@ def expand_mindmap(spec: dict) -> dict:
         out_a, in_a = (180, 0) if side == "left" else (0, 180)
         anc_out, anc_in = ("west", "east") if side == "left" else ("east", "west")
         placed = []                                         # (node, y_top, height) before centring
-        y = 0.0
+        y = [0.0]
+
+        def place(item, depth, parent_id):
+            """Place `item` (and its subtree) at `depth`; return the y of its centre."""
+            kids = item.get("children") or []
+            w = col_w(depth)
+            nid = new_id("b" if depth == 0 else ("g" if kids else "l"))
+            hh = h(item, w)
+            if kids:
+                top = y[0]
+                ys = [place(k, depth + 1, nid) for k in kids]
+                cy = (ys[0] + ys[-1]) / 2
+                if cy + hh / 2 > top:                       # taller than its rows: move it (and room) down
+                    cy = top - hh / 2
+                y[0] = min(y[0], cy - hh / 2 - row_gap)
+                y[0] -= group_gap if depth else 0
+            else:
+                cy = y[0] - hh / 2
+                y[0] -= hh + row_gap
+            style = "branch" if depth == 0 else ("group" if kids else "leaf")
+            body = {k: v for k, v in item.items() if k not in ("children", "side")}
+            placed.append(({"style": style, **body, "id": nid, "x": sgn * xs[depth], "width": w}, cy + hh / 2, hh))
+            extent[side] = max(extent.get(side, 0), xs[depth] + w / 2 + pad / 2)
+            edges.append(dict(src=parent_id, dst=nid))
+            return cy
+
         for b in [b for b in m["branches"] if b.get("side", "right") == side]:
-            bid = new_id("b")
-            child_ys = []
-            for c in b.get("children", []):
-                if c.get("children"):
-                    gid = new_id("g")
-                    leaf_ys = []
-                    for leaf in c["children"]:
-                        lid = new_id("l")
-                        hh = h(leaf, W["leaf"])
-                        placed.append(({"style": "leaf", **leaf, "id": lid, "x": sgn * xl, "width": W["leaf"]}, y, hh))
-                        leaf_ys.append(y - hh / 2)
-                        edges.append(dict(src=gid, dst=lid))
-                        y -= hh + row_gap
-                    gh = h(c, W["group"])
-                    span = leaf_ys[0] - leaf_ys[-1]
-                    if gh > span + h(c["children"][-1], W["leaf"]):   # group taller than its rows: add room
-                        y -= gh - span
-                    gy = (leaf_ys[0] + leaf_ys[-1]) / 2
-                    placed.append(({"style": "group", **{k: v for k, v in c.items() if k != "children"},
-                                    "id": gid, "x": sgn * xg, "width": W["group"]}, gy + gh / 2, gh))
-                    child_ys.append(gy)
-                    edges.append(dict(src=bid, dst=gid))
-                    y -= group_gap
-                else:
-                    lid = new_id("l")
-                    hh = h(c, wide)
-                    placed.append(({"style": "leaf", **c, "id": lid, "x": sgn * xw, "width": wide}, y, hh))
-                    child_ys.append(y - hh / 2)
-                    edges.append(dict(src=bid, dst=lid))
-                    y -= hh + row_gap + group_gap / 2
-            bh = h(b, W["branch"])
-            by = (child_ys[0] + child_ys[-1]) / 2 if child_ys else y - bh / 2
-            placed.append(({"style": "branch", **{k: v for k, v in b.items() if k not in ("children", "side")},
-                            "id": bid, "x": sgn * xb, "width": W["branch"]}, by + bh / 2, bh))
-            edges.append(dict(src="root", dst=bid))
-            y -= branch_gap
-        total = -y - branch_gap
+            place(b, 0, "root")
+            y[0] -= branch_gap
+        total = -y[0] - branch_gap if placed else 0
         for node, top, hh in placed:
             node["at"] = [round(node.pop("x"), 3), round(top - hh / 2 + total / 2, 3)]
             nodes.append(node)
@@ -220,7 +216,8 @@ def expand_mindmap(spec: dict) -> dict:
     spec["edges"] = [dict(**{"from": f"{e['src']}.{e['side_out']}", "to": f"{e['dst']}.{e['side_in']}",
                              "out": e["o"], "in": e["i"], "style": "mm"}) for e in edges]
     spec.setdefault("edge_styles", {}).setdefault("mm", {"draw": "black!55", "line width": "0.5pt", "-": True})
-    spec["_size"] = (2 * (xl + W["leaf"] / 2 + pad / 2), max(spec["_height"].values()))
+    half = W["root"] / 2 + pad / 2
+    spec["_size"] = (extent.get("left", half) + extent.get("right", half), max(spec["_height"].values()))
     return spec
 
 

@@ -1,6 +1,6 @@
 # Gate 3: keselarasan (2026-12-05, skenario campuran)
 
-Peta: `karya-akhir/gates/alignment.yaml`. Butir: 4 M, 2 PP, 13 T, 4 C, 2 P, 13 E, 7 K. Hasil: **0 error**, 8 warn, 8 info.
+Peta: `karya-akhir/gates/alignment.yaml`. Butir: 4 M, 2 PP, 13 T, 4 C, 2 P, 13 E, 7 K. Hasil: **0 error**, 3 warn, 8 info.
 
 Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks elemen Bab 3 mengutip kunci, memakai istilah, atau merujuk subbab teori itu; ◐ = teks hanya menyebut keluarga "mekanisme kandidat"; ○ = tautan dinyatakan tetapi teksnya tidak menunjukkannya.
 
@@ -10,7 +10,7 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 |---|---|---|---|---|
 | M1 | Estimasi proyek OKR tidak akurat (masalah inti) | PP1, PP2 | T-akurasi, T-alasan | E8, E9 |
 | M2 | Praktik estimasi (cabang Gambar 1.1) | PP2 | T-penilaianAhli, T-umpanBalik | E12, K7 |
-| M3 | Manajemen proyek, beban komunikasi lintas situs (cabang Gambar 1.1) | PP1 | T-alasan, T-lintasSitus | K4, K5 |
+| M3 | Manajemen proyek, beban komunikasi antarsitus (cabang Gambar 1.1) | PP1 | T-alasan, T-lintasSitus | K4, K5 |
 | M4 | Akar masalah (tidak ada perbandingan estimasi dengan realisasi), ujung cabang praktik estimasi | PP1, PP2 | T-korkon, T-PS1 | E7, E8, E9, E12, K1, K7 |
 
 ## 2. PP ⇄ Tujuan
@@ -18,7 +18,7 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 | PP | Konsep wajib | Masalah | Elemen metode / probe |
 |---|---|---|---|
 | PP1 | keterkaitan (PP, T); komposisi tim lintas situs (PP, T); korelasi (PP, T); konsistensi (PP, T); proyek OKR (PP, T) | M1, M3, M4 | E1, E2, E3, E13, E4, E5, E6, E7, E8, E9, E10, E11, K1, K2, K3, K4, K5, K6 |
-| PP2 | rekomendasi (PP, T); effort estimation (PP, T); berdasarkan (keterkaitan tersebut|temuan tujuan pertama) (PP, T) | M1, M2, M4 | E1, E2, E3, E6, E11, E12, K7 |
+| PP2 | rekomendasi (PP, T); estimasi effort (PP, T); berdasarkan (keterkaitan tersebut|temuan tujuan pertama) (PP, T) | M1, M2, M4 | E1, E2, E3, E6, E11, E12, K7 |
 
 ## 3. Teori dan mekanisme Bab 2: dipakai di Bab 3?
 
@@ -27,12 +27,12 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 | T-penilaianAhli | Estimasi effort dengan penilaian ahli, yang dominan dan cenderung terlalu optimis | E4 (kunci) | – | M2 | – | dipakai |
 | T-umpanBalik | Umpan balik akurasi; perbandingan estimasi-realisasi saja belum cukup, perlu kaitan faktor dengan effort | E2 (istilah), E12 (kunci), K7 (kunci) | – | M2 | – | dipakai |
 | T-akurasi | Akurasi estimasi dan batas kesalahan 25 persen; statistik akurasi mengukur aspek berbeda | E13 (kunci) | – | M1 | P2 | dipakai |
-| T-alasan | Lima tema alasan estimasi tidak akurat, termasuk perubahan lingkup dan beban komunikasi lintas situs | K3 (kunci) | – | M1, M3 | P2 | dipakai |
+| T-alasan | Lima tema alasan estimasi tidak akurat, termasuk perubahan lingkup dan beban komunikasi antarsitus | K3 (kunci) | – | M1, M3 | P2 | dipakai |
 | T-korkon | Korelasi dan konsistensi estimasi, setelah kecocokan proksi realisasi diperiksa | E2 (istilah), E13 (kunci), E7 (istilah), E8 (kunci), E9 (kunci), E10 (istilah) | – | M4 | P1, P2 | dipakai |
 | T-lintasSitus | Pekerjaan lintas situs dan komposisi tim lintas situs; lebih lama karena lebih banyak orang | E4 (kunci), E5 (kunci) | – | M3 | – | dipakai |
 | T-PS1 | Membandingkan estimasi dengan realisasi melalui proksi, korelasi, dan konsistensi terhadap garis ideal | E3 (kunci), E13 (kunci), E4 (istilah), E5 (kunci), E7 (istilah), E8 (kunci), E9 (kunci), K2 (kunci) | – | M4 | – | dipakai |
 | T-PS2 | Estimasi ulang setelah perencanaan berkaitan dengan perubahan lingkup | E9 (kunci), K6 (kunci) | – | – | – | dipakai |
-| T-PS3 | Korelasi estimasi dengan realisasi berbeda antarkelompok pekerjaan | **–** | – | – | P1 | peta kurang |
+| T-PS3 | Korelasi estimasi dengan realisasi berbeda antarkelompok pekerjaan | E10 (istilah) | – | – | P1 | dipakai |
 | T-PS4 | MMRE hanya tepat untuk jenis estimasi tertentu | E9 (kunci) | – | – | – | dipakai |
 | T-PS5 | Ukuran bias dan arah kesalahan relatif terhadap estimasi | E9 (kunci) | – | – | – | dipakai |
 | T-PS6 | Kesalahan teramati mencampur beberapa sumber, termasuk hukum Parkinson | K1 (kunci) | – | – | – | dipakai |
@@ -54,7 +54,7 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 | T-lintasSitus |  |  |  |  | ● | ● |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |
 | T-PS1 |  |  | ● | ● | ● | ● |  | ● | ● | ● |  |  |  |  | ● |  |  |  |  |  | 8 |
 | T-PS2 |  |  |  |  |  |  |  |  |  | ● |  |  |  |  |  |  |  |  | ● |  | 2 |
-| T-PS3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | **0** |
+| T-PS3 |  |  |  |  |  |  |  |  |  |  | ● |  |  |  |  |  |  |  |  |  | 1 |
 | T-PS4 |  |  |  |  |  |  |  |  |  | ● |  |  |  |  |  |  |  |  |  |  | 1 |
 | T-PS5 |  |  |  |  |  |  |  |  |  | ● |  |  |  |  |  |  |  |  |  |  | 1 |
 | T-PS6 |  |  |  |  |  |  |  |  |  |  |  |  |  | ● |  |  |  |  |  |  | 1 |
@@ -85,8 +85,8 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 | E7 | Langkah 1, pemeriksaan proksi realisasi | `sec:pemeriksaanProksi` | PP1 | T-PS1, T-korkon | – | M4 | K1 |  |
 | E8 | Langkah 2, analisis korelasi Spearman per kelompok untuk P1 | `sec:analisisKorelasi` | PP1 | T-korkon, T-PS1 | P1 | M1, M4 | K2 |  |
 | E9 | Langkah 3, analisis konsistensi terhadap garis ideal untuk P2, dengan deskripsi arah, kelas, dan estimasi ulang | `sec:analisisKonsistensi` | PP1 | T-korkon, T-PS1, T-PS5, T-PS4, C2, C3, T-PS2 | P2 | M1, M4 | K3, K4, K5, K6 |  |
-| E10 | Aturan keputusan, uji permutasi di dalam tim dan putusan P1/P2 | `sec:aturanKeputusan` | PP1 | T-korkon | P1, P2 | – | – |  |
-| E11 | Analisis wawancara, pengodean manual dengan kode awal dari mekanisme kandidat | `sec:analisisWawancara` | PP1, PP2 | C1, C2, C3, C4 | – | – | – | mixed_only |
+| E10 | Aturan keputusan, uji permutasi di dalam tim dan putusan P1/P2 | `sec:aturanKeputusan` | PP1 | T-korkon, T-PS3 | P1, P2 | – | – |  |
+| E11 | Analisis wawancara, pengodean manual dengan kode awal K1-K7 yang memuat mekanisme kandidat | `sec:analisisWawancara` | PP1, PP2 | C1, C2, C3, C4 | – | – | – | mixed_only |
 | E12 | Penyusunan rekomendasi, umpan balik estimasi-realisasi per proyek untuk OKR Alignment, dikonfirmasi lewat K7 | `sec:penyusunanRekomendasi` | PP2 | T-umpanBalik | – | M2, M4 | K7 |  |
 
 ## 7. Probe wawancara K1–K10
@@ -105,11 +105,6 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 
 | Tingkat | Aturan | Butir | Temuan |
 |---|---|---|---|
-| warn | T-E-peta | T-PS3 | Bab 3 memakai T-PS3 (istilah), tetapi tidak ada elemen metode yang dipetakan dengan bukti; perbaiki peta |
-| warn | T-M | T-PS2 | tidak menyelesaikan masalah Bab 1 dan tidak mendasari P1/P2 (hanya latar?) |
-| warn | T-M | T-PS4 | tidak menyelesaikan masalah Bab 1 dan tidak mendasari P1/P2 (hanya latar?) |
-| warn | T-M | T-PS5 | tidak menyelesaikan masalah Bab 1 dan tidak mendasari P1/P2 (hanya latar?) |
-| warn | T-M | T-PS6 | tidak menyelesaikan masalah Bab 1 dan tidak mendasari P1/P2 (hanya latar?) |
 | warn | T-kunci-Bab3 | T-PS3 | "ahmed2026" dipaparkan di Bab 2 tetapi tidak dikutip di Bab 3 |
 | warn | T-kunci-Bab3 | T-akurasi | "usman2015" dipaparkan di Bab 2 tetapi tidak dikutip di Bab 3 |
 | warn | T-kunci-Bab3 | T-penilaianAhli | "jorgensen2007" dipaparkan di Bab 2 tetapi tidak dikutip di Bab 3 |
@@ -129,9 +124,9 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 - **M3**: bab2:55-58 (beban komunikasi in the theme manajemen proyek) and bab2:89-110 (lintas situs, why it takes longer) are the theory behind this branch. bab1:98-101 lists the cross-site communication burden, which Pasuksmit et al. (2024) say must be counted in the estimate; bab1:111-112 says the causes were never measured and the study measures one factor, komposisi tim lintas situs, which PP1 (bab1:123) relates to korelasi and konsistensi.
 - **M4**: bab1:106-110: monitoring by team averages hides the per-project gap and no step compares estimate with realisasi (the akar masalah); bab1:112 runs that comparison (PP1) and bab1:113 turns its result into the recommendation (PP2). bab2:67-82 define how estimate and realisasi are compared (proksi, korelasi, konsistensi); bab2:367 names PS1 as the order of analysis for that comparison.
 - **PP1**: bab1:123 (PP1) and bab1:135 (Tujuan 1) name the same five concepts.
-- **PP2**: bab1:124 (PP2) asks for a recommendation on effort estimation based on the PP1 keterkaitan; bab1:136 (Tujuan 2) formulates it for the practice at OKR Alignment, based on the findings of Tujuan 1 and the interviews.
+- **PP2**: bab1:124 (PP2) asks for a recommendation on estimasi effort based on the PP1 keterkaitan; bab1:136 (Tujuan 2) formulates it for the practice at OKR Alignment, based on the findings of Tujuan 1 and the interviews.
 - **T-penilaianAhli**: bab2:20-24 estimation as the basis of planning and its two approaches; bab2:26-30 why expert judgement dominates, the cost/effort equivalence (jorgensen2007) and its optimism.
-- **T-umpanBalik**: bab2:32-37: outcome feedback helps judge uncertainty but does not improve accuracy; feedback that relates factors and events to the effort used does; estimates can steer the work toward the estimate. The luaran of the kerangka (bab2:538-541) applies it: feedback that states how komposisi tim lintas situs relates to korelasi and konsistensi, the basis for improving effort estimation (PP2).
+- **T-umpanBalik**: bab2:32-37: outcome feedback helps judge uncertainty but does not improve accuracy; feedback that relates factors and events to the effort used does; estimates can steer the work toward the estimate. The luaran of the kerangka (bab2:538-541) applies it: feedback that states how komposisi tim lintas situs relates to korelasi and konsistensi, the basis for improving estimasi effort (PP2).
 - **T-akurasi**: bab2:43-47 the 25% grouping of the Usman survey; bab2:60-61 accuracy statistics measure different things.
 - **T-alasan**: bab2:49-53 the five themes; bab2:55-56 manajemen proyek: perubahan lingkup and beban komunikasi; bab2:57-58 usman2018 (primary study): larger underestimation in cross-site work, six of 60 pieces of work, not significant.
 - **T-korkon**: bab2:67-71 realisasi as proksi, checked first; bab2:73-76 korelasi (kesearahan, Bab 1 wording); bab2:78-82 konsistensi against the garis ideal and the direction of error relative to the estimate (jorgensen2023).
@@ -159,8 +154,8 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 - **E7**: sec:pemeriksaanProksi checks how far realisasi stands for effort spent (proksi, T-PS1) in three ways before estimate and realisasi are compared (M4): konsistensi internal through S3 (T-korkon), whether realisasi was changed after the Epic started (Jira changelog), and K1.
 - **E8**: bab3:315-320 korelasi per group and the difference satu minus lintas, tested against P1 (tawosi2022); compares estimate with realisasi per project (M4) for the core problem (M1).
 - **E9**: bab3:324-330 ratio with the estimate as divisor (jorgensen2023, T-korkon, T-PS5) against the garis ideal (tawosi2022); bab3:326 MMRE not used (jorgensen2022mmre, T-PS4); bab3:332-336 arah kesalahan (T-PS5); bab3:338-344 jumlah orang as the path of lebih banyak orang (herbsleb2001, C2), with the repeat inside team, jumlah orang and ukuran together (K5); bab3:346-358 estimasi ulang Epic (pasuksmit2022, C3, T-PS2).
-- **E10**: bab3:362-372 tests the difference in korelasi and in median (T-korkon) with a team-stratified permutation test (ernst2004); bab3:374-391 verdict table for P1 and P2 (wasserstein2016).
-- **E11**: bab3:395-402 directed content analysis (hsieh2005); initial codes are the four mekanisme kandidat of the kerangka (collective reference) and the guide topics that are not mechanisms: K1 pencatatan realisasi, K7 rancangan rekomendasi.
+- **E10**: bab3:362-372 tests the difference in korelasi and in median (T-korkon) between the groups, since korelasi can differ between groups of work (ahmed2026, T-PS3); permutation test within team (ernst2004); bab3:374-391 verdict table for P1 and P2 (wasserstein2016).
+- **E11**: sec:analisisWawancara directed content analysis (hsieh2005); initial codes are the guide topics K1-K7, of which K1 and K4-K6 hold the four mekanisme kandidat of the kerangka (collective reference); a unit is coded by content, not by the question it was said in.
 - **E12**: bab3:406-413 the recommendation targets the practice at OKR Alignment where the estimate is made and locked (M2) and adds a per-project estimate-actual comparison (M4), as feedback that relates factors to effort (jorgensen2004, T-umpanBalik).
 - **K1**: Row K1 cites jorgensen2025 (T-PS6: kesalahan ukur realisasi; C4: realisasi mendekati estimasi); how the Actual Effort field is filled and updated, the interview half of step 1, proksi (E7, sec:pemeriksaanProksi). A per-project comparison (M4) needs a realisasi that is updated.
 - **K2**: Row K2 cites tawosi2022 (T-PS1); confirms the P1 finding of E8 without leading.

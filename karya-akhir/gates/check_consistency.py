@@ -118,12 +118,18 @@ def section_items(key: str, label: str) -> list[str]:
     return items
 
 
+TRANSCRIPT_FROM = next((n for _, n, t in DOC.get("lampiran", []) if "appendix:transkripN1" in t), 10**9)
+
+
 # --- 1. term rules -----------------------------------------------------------------------------------------
 def check_terms():
     for r in CFG["terms"]:
         pat = re.compile(r["find"])
         allow = [re.compile(a) for a in r.get("allow", [])]
-        for _, rel, n, t in lines(r.get("in", "all")):
+        for key, rel, n, t in lines(r.get("in", "all")):
+            # Transkrip wawancara konfirmasi (Lampiran 4-7) memuat ucapan narasumber apa adanya (DECISIONS.md §6).
+            if key == "lampiran" and n >= TRANSCRIPT_FROM:
+                continue
             if pat.search(t) and not any(a.search(t) for a in allow):
                 add(r.get("severity", "warn"), f"istilah:{r['id']}", f"{rel}:{n}",
                     f"pakai \"{r['use']}\" — {r['why']}", plain(t))

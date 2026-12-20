@@ -1,0 +1,110 @@
+[
+ {
+  "id": "C013",
+  "key": "jorgensen2004",
+  "page": 1,
+  "quote": "there are sit- uations where we can expect expert estimates to be more accurate than formal estimation models",
+  "verdict": "didukung",
+  "note": "Sumber membandingkan estimasi pakar dengan model estimasi formal sebagai dua pendekatan.",
+  "sentence": "Estimasi tersebut dapat disusun dengan dua pendekatan, yaitu model formal dan penilaian ahli (Jørgensen, 2004)."
+ },
+ {
+  "id": "C016",
+  "key": "jorgensen2004",
+  "page": 1,
+  "quote": "The review results suggest that expert estimation is the most frequently applied estimation strategy for software projects, that there is no substantial evidence in favour of use of estimation models",
+  "verdict": "didukung",
+  "note": "Penilaian ahli paling sering dipakai dan tidak ada bukti kuat yang mendukung model.",
+  "sentence": "Penilaian ahli tetap dominan di industri, antara lain karena belum ada bukti kuat bahwa model formal menghasilkan estimasi yang lebih akurat (Jørgensen, 2004)."
+ },
+ {
+  "id": "C018",
+  "key": "jorgensen2004",
+  "page": 8,
+  "quote": "people’s tendency to provide too optimistic prediction of own performance in spite of knowledge about their previous over-optimism",
+  "verdict": "didukung",
+  "note": "Planning fallacy: prediksi terlalu optimis atas kinerja sendiri.",
+  "sentence": "Akan tetapi, penilaian ahli cenderung terlalu optimis, terutama ketika seseorang mengestimasi pekerjaannya sendiri (Jørgensen, 2004)."
+ },
+ {
+  "id": "C019",
+  "key": "jorgensen2004",
+  "page": 17,
+  "quote": "It is hard to improve estimation skills without feedback and training. Lack of estimation feedback and training may, however, be a common situation in software organizations (Hughes, 1996; Jørgensen and Sjøberg, 2002b).",
+  "verdict": "didukung",
+  "note": "Umpan balik menjadi pedoman (11) pada abstrak sumber.",
+  "sentence": "Kecenderungan optimis itu sulit diperbaiki tanpa umpan balik, sehingga Jørgensen (2004) menjadikan umpan balik tentang akurasi estimasi sebagai salah satu prinsip penilaian ahli."
+ },
+ {
+  "id": "C021",
+  "key": "pasuksmit2024",
+  "page": 10,
+  "quote": "We identified eight studies that investigated the reasons for inaccurate estimations (see Section 3.3.1). Based on our card sorting process, we identified five themes of the reasons for inaccurate estimations",
+  "verdict": "didukung",
+  "note": "Lima tema dari delapan studi.",
+  "sentence": "Alasan estimasi tidak akurat dikelompokkan oleh Pasuksmit dkk. (2024) ke dalam lima tema berdasarkan delapan studi."
+ },
+ {
+  "id": "C026",
+  "key": "tawosi2022",
+  "page": 4,
+  "quote": "Unlike the Pearson’s r which considers the value of the data points, the Spearman’s ρ and Kendall’s τ work with ranks of data points which makes them less sensitive to strong outliers that lie in the tails of both samples [13].",
+  "verdict": "didukung",
+  "note": "Korelasi peringkat bekerja dengan urutan dan kurang peka terhadap pencilan.",
+  "sentence": "Kesearahan itu diukur dengan korelasi peringkat, yang membandingkan urutan nilai dan kurang peka terhadap nilai ekstrem (Tawosi dkk., 2022)."
+ },
+ {
+  "id": "C027",
+  "key": "tawosi2022",
+  "page": 8,
+  "quote": "The ideal projection of median development time per each SP class is depicted by a line connecting the diamonds in Figure 2. This projection is computed by multiplying the SP value with the median development time for all issues estimated to have one story point.",
+  "verdict": "didukung",
+  "note": "Garis ideal: proyeksi median yang sebanding dengan nilai estimasi.",
+  "sentence": "Konsistensi dibaca terhadap garis ideal, yaitu garis yang menunjukkan realisasi yang sebanding dengan estimasinya (Tawosi dkk., 2022)."
+ },
+ {
+  "id": "C030",
+  "key": "herbsleb2001",
+  "page": 4,
+  "quote": "We have two different measures of delay that allow us to compare single-site work with cross-site work",
+  "verdict": "didukung",
+  "note": "Sumber membandingkan pekerjaan satu situs dengan lintas situs.",
+  "sentence": "Herbsleb dkk. (2001) memakai batasan ini untuk membedakan pekerjaan yang semua pelakunya berada di satu situs dari pekerjaan yang melibatkan sedikitnya dua situs."
+ },
+ {
+  "id": "C032",
+  "key": "herbsleb2001",
+  "page": 5,
+  "quote": "In contrast, MRs which involved more than one site took 12.7 days, more than 2.5 times as long, to complete.",
+  "verdict": "didukung",
+  "note": "Pekerjaan lintas situs lebih lama; sumber lalu menelusuri alasannya.",
+  "sentence": "Dengan ukuran dikotomis itu, Herbsleb dkk. (2001) menelusuri alasan pekerjaan lintas situs memerlukan waktu lebih lama."
+ },
+ {
+  "id": "C035",
+  "key": "kitchenham2007",
+  "page": 14,
+  "quote": "This document summarises the stages in a systematic review into three main phases: Planning the Review, Conducting the Review, Reporting the Review",
+  "verdict": "didukung",
+  "note": "Pedoman SLR Kitchenham dan Charters.",
+  "sentence": "Literatur pada penelitian ini dipilih dengan tinjauan literatur sistematis atau systematic literature review (SLR) yang mengikuti pedoman Kitchenham dan Charters (2007)."
+ },
+ {
+  "id": "C067",
+  "key": "nguyenduc2015",
+  "page": 8,
+  "quote": "Interestingly, many studies use a dichotomous variable to distinguish collocated tasks and distributed ones. This measure is a proxy for all other dispersion dimensions, so it would not sufﬁcient to conclude about the impact of any speciﬁc aspects of global context setting.",
+  "verdict": "didukung",
+  "note": "Ukuran dikotomis lazim dipakai.",
+  "sentence": "Ukuran dikotomis seperti itu lazim dipakai, tetapi mewakili semua perbedaan antarsitus sekaligus (Nguyen-Duc dkk., 2015)."
+ },
+ {
+  "id": "C084",
+  "key": "jorgensen2004",
+  "page": 18,
+  "quote": "To improve the estimation accuracy, several studies from various domains suggest that ‘‘task relation oriented feedback’’, i.e., feedback on how diﬀerent events and variables were related to the actual use of eﬀort, are required",
+  "verdict": "didukung",
+  "note": "Umpan balik berorientasi relasi tugas, bukan hanya umpan balik hasil.",
+  "sentence": "Menurut Jørgensen (2004), akurasi estimasi membaik bila umpan balik menjelaskan kaitan berbagai faktor dengan effort, tidak cukup dengan perbandingan realisasi dan estimasi."
+ }
+]

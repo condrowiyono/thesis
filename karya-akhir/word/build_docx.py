@@ -248,7 +248,7 @@ class Flattener:
         # first token of a cell under >{\raggedleft}, so E becomes p and right_columns() aligns it in Word
         # afterwards; Pandoc does not know U and would drop the whole table.
         s = re.sub(r"(?<![A-Za-z\\])[PEU]\{", "p{", s)
-        # Cell colours (the Gantt bars of Tabel Jadwal) are lost by Pandoc, so they travel as a text token that
+        # Cell colours are lost by Pandoc, so they travel as a text token that
         # frontmatter.shade_cells() turns back into cell shading; \cline and \multirow are dropped.
         colours = dict(re.findall(r"\\definecolor\{(\w+)\}\{HTML\}\{([0-9A-Fa-f]{6})\}", s))
         s = re.sub(r"\\(cell|row)color\{(\w+)\}",

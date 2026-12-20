@@ -397,7 +397,7 @@ Bila tim, jumlah orang, dan ukuran disamakan sekaligus, selisih tersisa sebesar 
 %-----------------------------------------------------------------------------%
 % Deskripsi ketiga Subbab 3.5 (sec:analisisKonsistensi): estimasi ulang Epic pada tingkat Epic dan proyek, serta rasio yang dipecah menjadi penjadwalan, pengembangan, dan sisa; tidak mengubah putusan (notebook 02 bagian 7).
 Subbab ini mendeskripsikan estimasi ulang \f{Epic} untuk menunjukkan kapan selisih pada P2 muncul.
-Sebuah \f{Epic} dihitung diestimasi ulang bila estimasinya berubah lebih dari satu jam setelah \f{Epic} itu mulai dikerjakan \parencite{pasuksmit2022}.
+Sebuah \f{Epic} dihitung diestimasi ulang bila estimasinya berubah lebih dari satu jam setelah \f{Epic} itu mulai dikerjakan, dengan ambang yang diadaptasi dari \textcite{pasuksmit2022}.
 Tabel~\ref{tab:estimasiUlangEpic} memuat hasilnya pada tingkat \f{Epic} untuk kedua ruas estimasi \f{Epic}.
 
 \begin{table}[htbp]
@@ -414,12 +414,13 @@ Tabel~\ref{tab:estimasiUlangEpic} memuat hasilnya pada tingkat \f{Epic} untuk ke
 		Estimasi akhir lebih tinggi daripada estimasi awal (median kenaikan) & 88,9\% (median +50\%) & 65,0\% (median +36\%) \\ \hline
 		Estimasi akhir lebih rendah daripada estimasi awal (median penurunan) & 8,0\% (median $-$31\%) & 24,8\% (median $-$40\%) \\ \hline
 		Hari hingga perubahan pertama, median (Q1--Q3) & 6,6 (2,6--14,0) & 11,4 (5,2--20,3) \\ \hline
-		Estimasi ulang yang mengubah realisasi pada saat yang sama & 94,2\% & 99,4\% \\ \hline
+		Estimasi ulang yang tercatat bersama perubahan realisasi & 94,2\% & 99,4\% \\ \hline
 	\end{tabular}
 \end{table}
 
 Menurut Tabel~\ref{tab:estimasiUlangEpic}, empat sampai lima dari sepuluh \f{Epic} diestimasi ulang, dan estimasi sebagian besar \f{Epic} itu naik.
-Hampir semua estimasi ulang mengubah realisasi pada saat yang sama.
+Hampir semua estimasi ulang tercatat bersama perubahan realisasi.
+Dengan demikian, estimasi ulang pada data ini tidak dapat dipisahkan dari pembaruan jadwal pengerjaan.
 
 Estimasi \f{Epic} juga dikorelasikan dengan \f{In-Progress Time} untuk ruas Estimate Dev Effort.
 Pada 591 \f{Epic} yang diestimasi ulang, korelasinya sebesar $\rho$ = 0,582 untuk nilai awal dan $\rho$ = 0,741 untuk nilai akhir.
@@ -451,17 +452,19 @@ Selisih pada tabel itu adalah median lintas situs dikurangi median satu situs.
 
 Menurut Tabel~\ref{tab:pecahanRasio}, bagian penjadwalan tidak berbeda signifikan antara kedua kelompok.
 Selisih tampak pada bagian pengembangan dan bagian sisa, yaitu sesudah pengembangan dimulai.
-Karena hampir semua estimasi ulang mengubah realisasi pada saat yang sama, hasil ini menunjukkan waktu munculnya selisih dan tidak menjadi bukti tersendiri bagi P2.
+Karena hampir semua estimasi ulang tercatat bersama perubahan realisasi, hasil ini menunjukkan waktu munculnya selisih dan tidak menjadi bukti tersendiri bagi P2.
 
 
 %-----------------------------------------------------------------------------%
 \section{Rangkuman Simpulan Proposisi}
 \label{sec:simpulanProposisi}
 %-----------------------------------------------------------------------------%
-% Angka: putusan P1 dan P2 beserta analisis sensitivitas 1/20--20 (notebook 02 bagian 8).
-Subbab ini merangkum putusan atas P1 dan P2 beserta analisis sensitivitasnya.
-Analisis sensitivitas mengulang kedua uji tanpa 19 dari 1.398 proyek sampel, yaitu proyek yang rasionya berada di luar rentang 1/20 sampai 20.
-Tabel~\ref{tab:simpulanProposisi} memuat hasil analisis utama dan analisis sensitivitas.
+% Angka: putusan P1 dan P2 beserta analisis sensitivitas 1/20--20 dan realisasi diubah (notebook 02 bagian 8).
+Subbab ini merangkum putusan atas P1 dan P2 beserta dua analisis sensitivitasnya.
+Analisis sensitivitas pertama mengulang kedua uji tanpa 19 dari 1.398 proyek sampel, yaitu proyek yang rasionya berada di luar rentang 1/20 sampai 20.
+Analisis sensitivitas kedua mengulang kedua uji hanya pada 1.081 proyek yang realisasinya diubah sesudah pengembangan dimulai, yaitu 702 proyek satu situs dan 379 proyek lintas situs.
+Analisis kedua dilakukan karena proyek yang realisasinya tidak diubah umumnya berasio di bawah satu dan lebih sering dijumpai pada proyek satu situs (Tabel~\ref{tab:realisasiTidakDiubah}).
+Tabel~\ref{tab:simpulanProposisi} memuat hasil analisis utama dan kedua analisis sensitivitas.
 
 \begin{table}[htbp]
 	\centering
@@ -478,15 +481,20 @@ Tabel~\ref{tab:simpulanProposisi} memuat hasil analisis utama dan analisis sensi
 		Nilai \f{p} & 0,8528 & 0,0001 \\ \hline
 		Tim yang searah dengan proposisi & 4 dari 9 & 10 dari 13 \\ \hline
 		Putusan & Tidak didukung & Didukung \\ \hline
-		\multicolumn{3}{|l|}{\bo{Analisis sensitivitas (1.379 proyek)}} \\ \hline
+		\multicolumn{3}{|l|}{\bo{Analisis sensitivitas pertama (1.379 proyek)}} \\ \hline
 		Selisih & $-$0,022 & 0,205 \\ \hline
 		Nilai \f{p} & 0,6301 & $<$ 0,0001 \\ \hline
 		Tim yang searah dengan proposisi & 4 dari 9 & 9 dari 12 \\ \hline
 		Putusan dengan aturan yang sama & Tidak didukung & Didukung \\ \hline
+		\multicolumn{3}{|l|}{\bo{Analisis sensitivitas kedua (1.081 proyek)}} \\ \hline
+		Selisih & $-$0,027 & 0,171 \\ \hline
+		Nilai \f{p} & 0,7804 & 0,0210 \\ \hline
+		Tim yang searah dengan proposisi & 5 dari 9 & 11 dari 13 \\ \hline
+		Putusan dengan aturan yang sama & Tidak didukung & Didukung \\ \hline
 	\end{tabular}
 \end{table}
 
-Menurut Tabel~\ref{tab:simpulanProposisi}, analisis sensitivitas menghasilkan putusan yang sama dengan analisis utama.
+Menurut Tabel~\ref{tab:simpulanProposisi}, kedua analisis sensitivitas menghasilkan putusan yang sama dengan analisis utama.
 Ketiga deskripsi pada subbab-subbab sebelumnya juga tidak mengubah putusan (Subbab~\ref{sec:analisisKonsistensi}).
 Dengan demikian, P1 Tidak didukung dan P2 Didukung.
 Korelasi estimasi dengan realisasi tidak lebih rendah pada proyek lintas situs, tetapi realisasinya lebih sering dan lebih jauh berada di atas estimasi.
@@ -499,7 +507,7 @@ Korelasi estimasi dengan realisasi tidak lebih rendah pada proyek lintas situs, 
 % Tahap 6 (Subbab 3.2.6 dan 3.5): rancangan dari putusan P1 dan P2 dengan rantai temuan → kesenjangan → tindakan; disusun satu kali (gaya-ka-mti bab4 bagian 5).
 % Angka: proyek yang meleset per kelompok dan contoh umpan balik tim T11 (notebook 02 bagian 9).
 Rancangan rekomendasi disusun dari putusan P1 dan P2 dengan urutan temuan, kesenjangan, dan tindakan.
-Rancangan ini ditujukan untuk praktik \f{effort estimation} pada \f{OKR Alignment}.
+Rancangan ini ditujukan untuk praktik estimasi \f{effort} pada \f{OKR Alignment}.
 
 Lima temuan menjadi dasar rancangan.
 Pertama, realisasi proyek lintas situs lebih sering dan lebih jauh berada di atas estimasi (P2 Didukung).
@@ -517,7 +525,7 @@ Tidak ada langkah yang membandingkan estimasi proyek OKR dengan realisasinya, da
 Kesenjangan inilah yang dituju oleh rancangan.
 
 Rancangan berbentuk umpan balik estimasi--realisasi per proyek yang memuat kaitan komposisi tim lintas situs dan jumlah orang dengan realisasi \parencite{jorgensen2004}.
-Tabel~\ref{tab:rancanganRekomendasi} memuat satu prasyarat dan tiga tindakan (R1 sampai R3) beserta temuan yang mendasarinya, dengan urutan temuan seperti di atas.
+Tabel~\ref{tab:rancanganRekomendasi} memuat empat tindakan (R1 sampai R4) beserta temuan yang mendasarinya.
 
 \begin{table}[htbp]
 	\centering
@@ -527,14 +535,14 @@ Tabel~\ref{tab:rancanganRekomendasi} memuat satu prasyarat dan tiga tindakan (R1
 	\begin{tabular}{|P{0.12\linewidth}|P{0.54\linewidth}|P{0.24\linewidth}|}
 		\hline
 		\bo{Kode} & \bo{Tindakan} & \bo{Temuan dasar} \\ \hline
-		Prasyarat & Realisasi diperbarui saat proyek ditutup. & Temuan kelima \\ \hline
 		R1 & Sebelum \f{OKR Alignment}, setiap tim melihat proyek triwulan sebelumnya beserta rasio realisasi terhadap estimasinya. Proyek yang meleset ditandai. & Temuan pertama \\ \hline
 		R2 & Umpan balik pada R1 dipisahkan menurut proyek satu situs dan proyek lintas situs serta menurut jumlah orang. Umpan balik itu memuat \f{Epic} yang estimasinya dinaikkan setelah pengembangan dimulai beserta alasannya. & Temuan ketiga dan keempat \\ \hline
 		R3 & Saat estimasi dikunci, \f{Tech Lead} dan \f{QA Lead} mencatat apakah proyek dikerjakan lintas situs dan berapa orang yang terlibat. Proyek seperti itu diberi rentang ketidakpastian. & Temuan ketiga \\ \hline
+		R4 & Realisasi diperbarui saat proyek ditutup. & Temuan kelima \\ \hline
 	\end{tabular}
 \end{table}
 
-Tindakan pada Tabel~\ref{tab:rancanganRekomendasi} tidak mengubah cara estimasi disusun, tetapi menambahkan umpan balik sebelum estimasi dikunci.
+Tindakan pada Tabel~\ref{tab:rancanganRekomendasi} tidak mengubah cara estimasi disusun.
 Batas penandaan pada R1 adalah batas proyek yang meleset, yaitu 25\% atau lebih \parencite{usman2015}.
 R3 mengikuti dua prinsip penilaian ahli yang lain, yaitu pemakaian daftar periksa estimasi dan penilaian ketidakpastian estimasi \parencite{jorgensen2004}.
 
@@ -595,20 +603,30 @@ Hasil konfirmasinya dilaporkan pada Subbab~\ref{sec:konfirmasiRancangan}.
 \section{Hasil Uji Keterbacaan Panduan Wawancara}
 \label{sec:hasilUjiKeterbacaan}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
-% Tahap 7 (Subbab 3.2.7, simpul keputusan Gambar 3.1): masukan UK-1 dan UK-2 (Tabel tab:pembacaUji di Bab 3), butir yang diperbaiki, dan perulangan sampai panduan mudah dipahami (gaya-ka-mti bab4 bagian 1, pola Chandra dan Wahyu).
+% Tahap 7 (Subbab 3.2.7, simpul keputusan Gambar 3.1): penilaian UK-1 dan UK-2 (Tabel tab:pembacaUji di Bab 3) per butir dan putusan bahwa panduan mudah dipahami; tidak ada butir yang diperbaiki (gaya-ka-mti bab4 bagian 1, pola Chandra dan Wahyu).
+Panduan wawancara konfirmasi beserta temuan yang diperlihatkan diuji keterbacaannya oleh dua pembaca uji, yaitu UK-1 dan UK-2 (Tabel~\ref{tab:pembacaUji}).
+Versi yang diuji dijelaskan pada Subbab~\ref{sec:wawancara}.
+Kedua pembaca uji menilai ketujuh butir jelas.
+Tidak ada kata atau kalimat yang ditandai tidak jelas, dan tidak ada usulan perubahan ataupun komentar umum.
+Borang dan penilaian per butir dimuat pada Lampiran~\ref{appendix:ujiKeterbacaan}.
+Dengan demikian, panduan dinyatakan mudah dipahami pada putaran pertama, sesuai simpul keputusan pada Gambar~\ref{fig:alurPenelitian}.
+Tidak ada butir yang diperbaiki, sehingga wawancara konfirmasi memakai panduan seperti yang dimuat pada Tabel~\ref{tab:panduanKonfirmasi}.
 
 
 %-----------------------------------------------------------------------------%
 \section{Hasil Wawancara Konfirmasi}
 \label{sec:hasilWawancara}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
 % Tahap 8 (Subbab 3.2.8 dan 3.5): pembuka berisi cakupan, yaitu empat narasumber dan tujuh pertanyaan; kode wawancara dalam kurung tanpa kutipan verbatim (gaya-ka-mti bab4 bagian 3).
+Wawancara konfirmasi melibatkan empat narasumber, yaitu N1 sampai N4 (Tabel~\ref{tab:narasumber}).
+Wawancara memakai tujuh pertanyaan, yaitu K1 sampai K7, yang terbagi dalam empat kelompok (Tabel~\ref{tab:panduanKonfirmasi}).
+Transkrip keempat wawancara dimuat pada Lampiran~\ref{appendix:transkripN1} sampai Lampiran~\ref{appendix:transkripN4}.
+Subbab ini melaporkan konfirmasi temuan kuantitatif melalui K1 sampai K6, lalu konfirmasi rancangan rekomendasi melalui K7.
 
 \subsection{Konfirmasi Temuan Kuantitatif}
 \label{sec:konfirmasiTemuan}
 Tabel~\ref{tab:kartuTemuan} memuat temuan yang diperlihatkan kepada narasumber sebelum pertanyaan K1 sampai K6.
+Tabel ini memuat rumusan bahasa Indonesianya, sedangkan versi yang diperlihatkan berbahasa Inggris (Subbab~\ref{sec:wawancara}).
 
 \begin{table}[htbp]
 	\centering
@@ -627,12 +645,143 @@ Tabel~\ref{tab:kartuTemuan} memuat temuan yang diperlihatkan kepada narasumber s
 	\end{tabular}
 \end{table}
 
-\todo{Isi subbab ini.}
-% K1–K6 (kelompok A–C): isi kartu temuan, tanggapan atas temuan, dan penjelasannya per mekanisme kandidat; temuan terkonfirmasi bila didukung sedikitnya satu dari N2–N4 (Subbab 3.5).
+Tanggapan narasumber dirujuk dengan kode narasumber dan kode pertanyaan, misalnya (N2, K3) untuk jawaban N2 pada pertanyaan K3.
+Setiap tanggapan atas temuan diberi satu dari tiga kode hasil, dan temuan dinyatakan terkonfirmasi menurut syarat pada Subbab~\ref{sec:analisisWawancara}.
+
+Temuan K1 tidak terkonfirmasi.
+Menurut N1, realisasi adalah jumlah \f{effort} yang dijadwalkan untuk setiap orang pada \f{Gantt chart} proyek (N1, K1).
+N3 dan N4 menyebut cara yang sama, yaitu setiap pengembang mengisi jadwalnya sendiri (N3, K1).
+N4 menambahkan bahwa ruas realisasi tidak diisi dengan tangan dan ia menduga PMP menghitungnya dari jadwal itu (N4, K1).
+N1 menguatkan temuan ini: angka jarang diturunkan bila pekerjaan ternyata lebih ringan, dan manajer cenderung melebihkan estimasi (N1, K1).
+N2 dan N3 tidak menanggapi temuan ini, sedangkan N4 hanya mengoreksi cara pengisiannya.
+Dengan demikian, cara ketiga pemeriksaan proksi menunjukkan bahwa realisasi berupa \f{effort} terjadwal yang diperbarui selama pengerjaan (Subbab~\ref{sec:pemeriksaanProksi}).
+
+Temuan K2 terkonfirmasi melalui N2.
+N1 membenarkan temuan ini untuk sebagian besar proyek (N1, K2).
+N2 menilainya masuk akal setelah arti korelasi dijelaskan oleh peneliti (N2, K2).
+N3 tidak menanggapi temuan ini secara langsung.
+Ia membedakan proyek kecil yang berulang, yang estimasinya biasanya tepat, dari proyek besar, yang estimasinya kurang ia yakini (N3, K2).
+N4 menyatakan setuju, tetapi ia membaca korelasi itu sebagai tanda bahwa deviasi terjadi secara acak (N4, K2).
+Bacaan itu tidak sesuai dengan temuan, sehingga tanggapan N4 tidak dihitung.
+
+Temuan K3 dikuatkan oleh keempat narasumber.
+N1 menilai proyek lintas situs wajar lebih sering melampaui estimasi karena masalah komunikasi dan penyelarasan solusi (N1, K3).
+Menurut N2, proyek yang melibatkan tim lain memuat lebih banyak hal yang belum dapat ditebak saat estimasi dibuat (N2, K3).
+N3 mencontohkan proyek besar yang realisasinya melampaui estimasi karena banyak hal belum diketahui dan karena bergantung pada pihak ketiga (N3, K3).
+N4 mengaitkan temuan ini dengan alih konteks dan kolaborasi antarsitus (N4, K3).
+N2 dan N4 menduga selisih kedua kelompok lebih besar daripada yang ditemukan.
+
+Temuan K4 juga dikuatkan oleh keempat narasumber.
+Menurut N1, biaya komunikasi naik tajam seiring jumlah orang (N1, K4).
+N2 menyebut bahwa lebih banyak orang menandakan lingkup yang lebih besar, dan kebutuhan yang terlewat menambah \f{effort} di beberapa tim sekaligus (N2, K4).
+Menurut N3, makin banyak tim yang terlibat, makin besar kemungkinan estimasi meleset dan makin sempit kelonggaran jadwalnya (N3, K4).
+N4 menyebut bahwa setiap orang memiliki prioritas sendiri dan sebagian masih mengerjakan proyek sebelumnya (N4, K4).
+
+Temuan K5 terkonfirmasi dengan catatan.
+Temuan ini tidak ditanyakan kepada N3, sedangkan N2 dan N4 menanggapinya melalui grafik median rasio per kelas ukuran estimasi (Gambar~\ref{fig:kelasUkuran}).
+N1 menyebut komunikasi dan koordinasi sebagai pekerjaan tambahan pada proyek lintas situs (N1, K5).
+N2 menyebut pekerjaan integrasi antartim dan menilai grafik itu sesuai dengan pengalamannya (N2, K5).
+N4 membenarkan masalah koordinasi dan komunikasi, tetapi meragukan bagian grafik tentang proyek berestimasi kecil (N4, K5).
+Pada N2 dan N4, masalah koordinasi ditanyakan langsung oleh peneliti.
+N3 memberi penjelasan lain: tim penanggung jawab proyek tidak mengetahui rincian sistem tim lain yang ikut mengerjakannya (N3, K4).
+
+Temuan K6 terkonfirmasi melalui N2 dan N3, tetapi dibantah oleh N4 untuk timnya.
+N1 menyebut empat sebab kenaikan estimasi, yaitu perubahan solusi, lingkup yang melebar, estimasi awal yang terlalu rendah, dan anggota baru (N1, K6).
+Menurut N2, estimasi sering dinaikkan karena kebutuhan yang terlewat baru terlihat saat pengujian menjelang rilis (N2, K6).
+Menurut N3, estimasi berubah pada \f{PD review} karena pekerjaan baru dirinci menjadi tugas pada tahap itu (N3, K6).
+N4 menyatakan bahwa timnya tidak pernah mengubah estimasi \f{Epic} dan ia tidak mengetahui praktik tim lain (N4, K6).
+Ia menduga PMP mengubah angka itu dari \f{Gantt chart}.
+Dugaan ini searah dengan data: 94,2\% perubahan estimasi pengembangan \f{Epic} sesudah pengembangan dimulai tercatat bersama perubahan realisasinya (Tabel~\ref{tab:estimasiUlangEpic}).
+Catatan perubahan \f{Epic} tidak memuat pelakunya, sehingga dugaan itu belum dapat dipastikan.
+
+Tabel~\ref{tab:statusTemuan} merangkum kode hasil setiap narasumber dan status setiap temuan.
+Tanda -- berarti narasumber tidak menanggapi temuan atau temuan itu tidak ditanyakan kepadanya.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Status Konfirmasi Temuan Kuantitatif}
+	\label{tab:statusTemuan}
+	\small
+	\setlength{\tabcolsep}{4pt}
+	\begin{tabular}{|P{0.09\linewidth}|P{0.14\linewidth}|P{0.14\linewidth}|P{0.14\linewidth}|P{0.17\linewidth}|P{0.19\linewidth}|}
+		\hline
+		\bo{Temuan} & \bo{N1} & \bo{N2} & \bo{N3} & \bo{N4} & \bo{Status} \\ \hline
+		K1 & Menguatkan & -- & -- & Mengoreksi & Tidak terkonfirmasi \\ \hline
+		K2 & Menguatkan & Menguatkan & -- & Tidak dihitung & Terkonfirmasi \\ \hline
+		K3 & Menguatkan & Menguatkan & Menguatkan & Menguatkan & Terkonfirmasi \\ \hline
+		K4 & Menguatkan & Menguatkan & Menguatkan & Menguatkan & Terkonfirmasi \\ \hline
+		K5 & Menguatkan & Menguatkan & -- & Menguatkan dan membantah & Terkonfirmasi dengan catatan \\ \hline
+		K6 & Menguatkan & Menguatkan & Menguatkan & Membantah & Terkonfirmasi \\ \hline
+	\end{tabular}
+\end{table}
+
+Menurut Tabel~\ref{tab:statusTemuan}, lima dari enam temuan terkonfirmasi.
+Pendapat N1 berbeda dari narasumber lain pada dua hal.
+Pertama, N1 menguatkan K6, sedangkan N4 membantahnya untuk timnya.
+Kedua, N1 menjelaskan K5 dengan komunikasi dan koordinasi, sedangkan N3 menjelaskannya dengan pengetahuan tentang sistem tim lain.
+
+Sebagian keterangan narasumber berada di luar ketujuh topik panduan.
+Keterangan itu dikelompokkan menurut tema penyebab estimasi tidak akurat, yaitu tema yang menjadi cabang Gambar~\ref{fig:akarMasalah} (Subbab~\ref{sec:analisisWawancara}).
+Tabel~\ref{tab:keteranganTambahan} memuat hasilnya.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Keterangan Narasumber di Luar Topik Panduan menurut Tema}
+	\label{tab:keteranganTambahan}
+	\small
+	\begin{tabular}{|P{0.20\linewidth}|P{0.46\linewidth}|P{0.22\linewidth}|}
+		\hline
+		\bo{Tema} & \bo{Keterangan narasumber} & \bo{Narasumber} \\ \hline
+		Kualitas informasi & Kebutuhan belum rinci saat estimasi dikunci & N1, N2, N3, N4 \\ \hline
+		Faktor tim & Tim penanggung jawab proyek tidak mengetahui rincian sistem tim pendukung & N3, N4 \\ \hline
+		Praktik estimasi & Estimasi dilebihkan sebagai penyangga; logika sistem lama terlewat saat estimasi dibuat & N1, N2, N3, N4 \\ \hline
+		Manajemen proyek & Estimasi tidak dikunci sesudah proyek berjalan; pekerjaan bergantung pada pihak ketiga & N2, N3, N4 \\ \hline
+	\end{tabular}
+\end{table}
+
+Keempat tema pada Tabel~\ref{tab:keteranganTambahan} sudah tercatat sebagai penyebab pada Gambar~\ref{fig:akarMasalah}, dan sebagian berada di luar lingkup penelitian ini (Subbab~\ref{sec:rumusanMasalah}).
+Dengan demikian, keterangan ini tidak mengubah akar masalah.
+Satu keterangan berbeda arah dari wawancara identifikasi masalah, yaitu estimasi yang dilebihkan sebagai penyangga, sedangkan angka yang dikunci sebelumnya disebut optimistis (N1-22).
+Menurut N4, keduanya terjadi di tim yang sama: proyek besar melampaui estimasi, sedangkan estimasi proyek lain dilebihkan (N4, K2).
 
 \subsection{Konfirmasi Rancangan Rekomendasi}
 \label{sec:konfirmasiRancangan}
-\todo{Isi subbab ini.}
+Keempat tindakan pada Tabel~\ref{tab:rancanganRekomendasi} diperlihatkan kepada narasumber melalui K7.
+N1 menanggapi rancangan secara umum, sedangkan N2, N3, dan N4 menanggapi setiap tindakan.
+
+Menurut N1, rancangan sulit dijalankan di dalam rapat \f{OKR Alignment} (N1, K7).
+Ia mengusulkan rapat terpisah yang diatur oleh \f{Project Manager}, dengan alat yang mudah dipakai dan data yang dapat diandalkan.
+
+R1 disetujui oleh N2 dan N4.
+Menurut N2, perusahaan belum memiliki proses resmi untuk menilai kembali estimasi triwulan sebelumnya (N2, K7).
+Menurut N3, tindakan ini secara tidak langsung sudah dijalankan, dan penandaan proyek yang meleset sudah dilakukan oleh \f{Project Manager} (N3, K7).
+
+R2 disetujui oleh N2 dan N4.
+N3 menilai tindakan ini rapi, tetapi menurutnya hal serupa sudah dijalankan: \f{Tech Lead} memberi penyangga untuk proyek yang melibatkan tim lain berdasarkan penilaiannya sendiri (N3, K7).
+N4 memberi satu syarat, yaitu \f{Epic} tim penanggung jawab proyek dan \f{Epic} tim pendukung harus tertaut (N4, K7).
+Saat ini setiap tim membuat \f{Epic} sendiri, sehingga data proyek yang melibatkan beberapa tim tidak lengkap.
+
+R3 mendapat tanggapan yang beragam.
+Saat wawancara, tindakan ini dijelaskan sebagai penyangga estimasi.
+N2 setuju bila yang dicatat adalah orang-hari, karena jumlah orang sulit dipastikan saat OKR disusun (N2, K7).
+N3 tidak memberi penilaian yang jelas.
+N4 tidak memilih R3 untuk \f{OKR Alignment} karena penandaan setiap proyek terlalu berat (N4, K7).
+Menurut N4, tindakan ini layak untuk proyek tertentu saja, dan timnya memakai penyangga per tim per triwulan.
+
+R4 belum dijalankan menurut N3.
+Saat wawancara, tindakan ini dijelaskan sebagai pembuatan \f{Epic} baru untuk pekerjaan tambahan.
+Menurut N3, pekerjaan masih dapat ditambahkan ke \f{Epic} yang proyeknya sudah selesai, sehingga \f{Epic} tidak pernah benar-benar ditutup (N3, K7).
+N2 lebih memilih menambahkan tugas baru ke \f{Epic} yang sama karena satu siklus rilis memakai satu \f{Epic} (N2, K7).
+R4 tidak dibahas dengan N4.
+
+Dengan demikian, R1 dan R2 diterima dengan penyesuaian cara menjalankannya, sedangkan R3 dan R4 tidak diterima seperti rumusannya.
+Penyesuaian rancangan dimuat pada Subbab~\ref{sec:rekomendasiAkhir}.
+
+Hasil konfirmasi pada subbab ini dibaca dengan tiga keterbatasan.
+Pertama, tidak semua temuan ditanggapi oleh semua narasumber: K1 hanya ditanggapi oleh N1 dan N4, sedangkan K5 tidak ditanyakan kepada N3.
+Kedua, sebagian tanggapan diperoleh melalui pertanyaan langsung dari peneliti atau melalui grafik, bukan melalui rumusan temuan pada Tabel~\ref{tab:kartuTemuan}.
+Ketiga, R3 dan R4 dijelaskan secara berbeda dari rumusannya, dan R4 tidak dibahas dengan N4.
+Oleh karena itu, status pada Tabel~\ref{tab:statusTemuan} menunjukkan dukungan narasumber dan bukan pengujian atas temuan.
 % K7 (kelompok D): tanggapan atas rancangan dan bagian yang perlu diubah agar dapat dijalankan pada OKR Alignment menurut narasumber (Subbab 3.5).
 
 
@@ -640,7 +789,42 @@ Tabel~\ref{tab:kartuTemuan} memuat temuan yang diperlihatkan kepada narasumber s
 \section{Rekomendasi Akhir}
 \label{sec:rekomendasiAkhir}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
+Rekomendasi akhir menyesuaikan rancangan pada Tabel~\ref{tab:rancanganRekomendasi} dengan hasil konfirmasi pada Subbab~\ref{sec:hasilWawancara}.
+Satu tindakan dihapus, tiga tindakan diubah, dan tidak ada tindakan baru.
+
+R4 dihapus karena temuan dasarnya, yaitu K1, tidak terkonfirmasi (Tabel~\ref{tab:statusTemuan}).
+Narasumber juga tidak menanggapi R4 seperti rumusannya (Subbab~\ref{sec:konfirmasiRancangan}).
+\f{Epic} yang tidak pernah ditutup tidak dijadikan tindakan baru dan dimuat sebagai saran pada Subbab~\ref{sec:saran}.
+
+R1 dipertahankan dengan dua perubahan.
+Pertama, umpan balik dibaca pada rapat tersendiri sebelum \f{OKR Alignment} karena rapat \f{OKR Alignment} tidak memberi ruang untuk itu (N1, K7).
+Kedua, penandaan proyek yang meleset memakai penandaan yang sudah dilakukan \f{Project Manager} (N3, K7).
+
+R2 dipertahankan dengan satu prasyarat.
+\f{Epic} tim penanggung jawab proyek dan \f{Epic} tim pendukung harus tertaut agar umpan balik proyek lintas situs lengkap (N4, K7).
+
+R3 dipersempit.
+Pencatatan hanya dilakukan untuk proyek lintas situs yang dipilih tim, karena pencatatan untuk setiap proyek dinilai terlalu berat (N4, K7).
+Yang dicatat adalah estimasi dalam orang-hari, karena jumlah orang sulit dipastikan saat OKR disusun (N2, K7).
+
+Tabel~\ref{tab:rekomendasiAkhir} memuat rekomendasi akhir dengan urutan temuan, kesenjangan, dan tindakan.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Rekomendasi Akhir}
+	\label{tab:rekomendasiAkhir}
+	\small
+	\begin{tabular}{|P{0.07\linewidth}|P{0.23\linewidth}|P{0.23\linewidth}|P{0.33\linewidth}|}
+		\hline
+		\bo{Kode} & \bo{Temuan} & \bo{Kesenjangan} & \bo{Tindakan} \\ \hline
+		R1 & Realisasi proyek lintas situs lebih sering dan lebih jauh berada di atas estimasi (K3) & Perusahaan belum memiliki proses resmi untuk menilai kembali estimasi triwulan sebelumnya & Sebelum \f{OKR Alignment}, pada rapat tersendiri, setiap tim melihat proyek triwulan sebelumnya beserta rasio realisasi terhadap estimasinya. Proyek yang meleset ditandai oleh \f{Project Manager}. \\ \hline
+		R2 & Selisih melebar seiring jumlah orang, tersisa bila tim, jumlah orang, dan ukuran disamakan, dan muncul sesudah pengembangan dimulai (K4, K5, K6) & \f{Epic} setiap tim dibuat terpisah, sehingga data proyek yang melibatkan beberapa tim tidak lengkap & Umpan balik pada R1 dipisahkan menurut proyek satu situs dan proyek lintas situs serta menurut jumlah orang, dan memuat \f{Epic} yang estimasinya dinaikkan beserta alasannya. Untuk itu, \f{Epic} tim penanggung jawab proyek ditautkan dengan \f{Epic} tim pendukung. \\ \hline
+		R3 & Selisih paling lebar pada proyek lintas situs yang melibatkan banyak orang (K4) & Penyangga estimasi diberikan menurut penilaian \f{Tech Lead} atau per tim per triwulan, bukan per proyek & Saat estimasi dikunci, \f{Tech Lead} dan \f{QA Lead} memilih proyek lintas situs yang perlu dicatat. Untuk proyek itu dicatat estimasi dalam orang-hari beserta rentang ketidakpastiannya. \\ \hline
+	\end{tabular}
+\end{table}
+
+Dua hal yang tidak direkomendasikan pada rancangan tidak berubah (Subbab~\ref{sec:rancanganRekomendasi}).
+Rekomendasi akhir pada Tabel~\ref{tab:rekomendasiAkhir} menjawab PP2.
 % Penyesuaian rancangan, bukan penyusunan ulang: bagian yang dihapus (temuan tidak terkonfirmasi) dan yang diubah sesudah K7; rantai temuan → kesenjangan → tindakan; menjawab PP2 (Subbab 3.5, gaya-ka-mti bab4 bagian 5).
 
 
@@ -648,24 +832,154 @@ Tabel~\ref{tab:kartuTemuan} memuat temuan yang diperlihatkan kepada narasumber s
 \section{Pembahasan}
 \label{sec:pembahasan}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
-% Per proposisi P1 dan P2 beserta mekanisme kandidat, tanpa sub-subbab; pola hasil → tafsir → literatur Bab 2 → kasus (kode wawancara dalam kurung) → akibat (gaya-ka-mti bab4 bagian 4); ditutup kalimat bahwa PP1 dan PP2 telah terjawab (bagian 7).
+% Per proposisi P1 lalu P2 beserta mekanisme kandidat, tanpa sub-subbab; pola hasil → tafsir → literatur Bab 2 → kasus (kode wawancara dalam kurung) → akibat (gaya-ka-mti bab4 bagian 4); ditutup kalimat bahwa PP1 terjawab dan PP2 dirujuk ke sec:rekomendasiAkhir (bagian 7).
+% Angka hanya disalin dari subbab hasil di atas.
+Subbab ini membahas putusan atas P1 dan P2 dengan literatur pada Bab 2.
+Pembahasan dimulai dari korelasi, lalu berlanjut ke konsistensi beserta keempat mekanisme kandidat pada Subbab~\ref{sec:kerangkaTeoretis}.
+
+Korelasi antara estimasi dan realisasi menunjukkan kekuatan yang tinggi pada proyek satu situs ($\rho$ = 0,558) maupun proyek lintas situs ($\rho$ = 0,591).
+Nilai korelasi pada proyek lintas situs tidak lebih rendah dibandingkan dengan proyek satu situs, sehingga proposisi P1 Tidak didukung.
+Dengan demikian, proyek yang diestimasi lebih besar umumnya terealisasi lebih besar pada kedua kelompok.
+Tingkat korelasi ini berada di atas yang umum dijumpai \textcite{tawosi2022}, yaitu korelasi sedang pada 21 dari 32 proyek sumber terbuka.
+Perbedaan korelasi antarkelompok pekerjaan yang dilaporkan \textcite{ahmed2026} tidak tampak pada pengelompokan menurut komposisi tim lintas situs.
+N2 menilai temuan ini masuk akal (N2, K2).
+Menurut N3, estimasi proyek kecil yang berulang biasanya tepat, sedangkan estimasi proyek besar kurang ia yakini (N3, K2).
+
+Kerangka teoretis menduga bahwa \f{effort} tambahan pada pekerjaan lintas situs melemahkan kesearahan estimasi dengan realisasi (Subbab~\ref{sec:kerangkaTeoretis}).
+Dugaan itu tidak didukung data.
+Median rasio proyek lintas situs lebih tinggi pada keempat kelas ukuran estimasi (Tabel~\ref{tab:kelasUkuran}).
+Dengan demikian, deviasi pada proyek lintas situs menyangkut besar estimasi, sedangkan urutan proyeknya tetap terjaga.
+Korelasi peringkat hanya menilai urutan itu.
+Dugaan pada kerangka teoretis mensyaratkan \f{effort} tambahan yang besarnya berbeda antarproyek, sedangkan hasil ini sesuai dengan tambahan yang relatif merata pada semua kelas ukuran.
+Putusan ini dibaca dengan hati-hati karena arah per tim terbelah, yaitu empat dari sembilan tim searah dengan P1.
+Hasil yang tidak signifikan juga belum membuktikan ketiadaan perbedaan \parencite{wasserstein2016}.
+
+Berbeda dengan korelasi, konsistensi estimasi berkaitan dengan komposisi tim lintas situs.
+Median rasio proyek lintas situs sebesar 1,237, sedangkan median rasio proyek satu situs sebesar 1,023 dan berada di dekat garis ideal.
+Selisih keduanya signifikan, sehingga P2 Didukung.
+Hasil ini sejalan dengan temuan \textcite{usman2018} tentang kesalahan ke arah estimasi terlalu rendah yang lebih besar pada pekerjaan lintas situs.
+Studi itu hanya memuat enam pekerjaan lintas situs dan perbedaannya tidak signifikan, sedangkan sampel penelitian ini memuat 445 proyek lintas situs.
+Keempat narasumber menguatkan temuan ini (Tabel~\ref{tab:statusTemuan}).
+N2 dan N4 menduga selisih yang lebih besar, dan N2 tidak menduga bahwa proyek satu situs juga sering melampaui estimasi (N2, K3).
+
+Selisih pada P2 dapat dibaca dengan dua cara.
+Menurut bacaan pertama, realisasi proyek lintas situs melampaui estimasinya karena \f{effort} tambahan.
+Menurut bacaan kedua, estimasi proyek satu situs lebih longgar sehingga realisasinya tampak lebih dekat dengan estimasi.
+Bacaan kedua berasal dari wawancara konfirmasi: keempat narasumber menyebut estimasi yang dilebihkan sebagai penyangga (Tabel~\ref{tab:keteranganTambahan}).
+Menurut N2, estimasi proyek besar satu situs dilebihkan untuk mengamankan tenaga kerja (N2, K5).
+Akan tetapi, menurut N3, \f{Tech Lead} juga memberi penyangga pada proyek yang melibatkan tim lain (N3, K7).
+Estimasi yang dilebihkan berlawanan arah dengan kecenderungan optimis pada penilaian ahli \parencite{jorgensen2004}.
+Data PMP/Jira tidak memuat besar penyangga per proyek, sehingga kedua bacaan itu tidak dapat dipisahkan.
+Oleh karena itu, P2 tetap Didukung sebagai keterkaitan, sedangkan bagian selisih yang berasal dari \f{effort} tambahan belum dapat dipastikan.
+
+Ukuran pekerjaan tidak menjelaskan selisih pada P2.
+Pekerjaan lintas situs pada studi \textcite{usman2018} umumnya berukuran besar, sehingga ukuran dan status lintas situs sulit dipisahkan.
+Pada penelitian ini, selisih tersisa hampir tidak berubah bila kelas ukuran estimasi disamakan (Tabel~\ref{tab:pengacakanUkuran}).
+
+Sebagian selisih pada P2 berjalan melalui jumlah orang, searah dengan mekanisme kandidat lebih banyak orang.
+Median rasio naik seiring jumlah \f{assignee} pada kedua kelompok.
+Selisih kedua kelompok juga melebar, dari 0,019 pada kelas terkecil menjadi 0,617 pada kelas terbesar.
+Bila jumlah orang disamakan, selisih tersisa turun dari 0,262 menjadi 0,162.
+Hasil ini sejalan dengan \textcite{herbsleb2001}, yang menemukan jumlah orang sebagai faktor yang berkaitan paling kuat dengan lama pengerjaan.
+Keempat narasumber menguatkan kaitan ini.
+Mereka menjelaskannya dengan biaya komunikasi, lingkup yang lebih besar, dan kelonggaran jadwal yang makin sempit bila lebih banyak tim terlibat (Subbab~\ref{sec:konfirmasiTemuan}).
+
+Selisih pada P2 tidak seluruhnya berjalan melalui jumlah orang.
+Bila tim, jumlah orang, dan ukuran disamakan sekaligus, selisih tersisa sebesar 0,143 tetap signifikan.
+Pada studi \textcite{herbsleb2001}, status lintas situs tidak lagi berkaitan langsung dengan lama pengerjaan setelah jumlah orang, ukuran perubahan, dan jumlah modul diperhitungkan.
+Selisih tersisa pada penelitian ini searah dengan mekanisme beban komunikasi antarsitus \parencite{pasuksmit2024}.
+Akan tetapi, beban komunikasi tidak diukur per proyek, dan indikator dikotomis mewakili semua perbedaan antarsitus sekaligus \parencite{nguyenduc2015}.
+Narasumber memberi dua penjelasan atas selisih tersisa ini.
+N1 dan N4 menyebut komunikasi dan koordinasi antarsitus (N4, K5).
+N3 menyebut pengetahuan: tim penanggung jawab proyek tidak mengetahui rincian sistem tim pendukung, sehingga kekurangan estimasi muncul pada tim pendukung (N3, K4).
+Penjelasan kedua tidak termasuk dalam keempat mekanisme kandidat.
+Temuan ini terkonfirmasi dengan catatan karena tidak ditanyakan kepada semua narasumber (Subbab~\ref{sec:konfirmasiTemuan}).
+
+Selisih pada P2 muncul sesudah pengembangan dimulai, searah dengan mekanisme perubahan lingkup setelah perencanaan.
+\f{Epic} yang diestimasi ulang dijumpai pada 60,2\% proyek lintas situs dan 49,1\% proyek satu situs, dan estimasi sebagian besar \f{Epic} itu naik.
+Bagian penjadwalan pada rasio tidak berbeda signifikan antara kedua kelompok, sedangkan bagian pengembangan dan bagian sisa berbeda (Tabel~\ref{tab:pecahanRasio}).
+Menurut \textcite{pasuksmit2022}, estimasi ulang setelah perencanaan sering disertai perubahan lingkup pekerjaan.
+Akan tetapi, estimasi ulang hanya menjadi tanda perubahan lingkup, dan ekspor PMP/Jira tidak memuat alasan perubahannya.
+Estimasi ulang pada data ini juga tidak dapat dipisahkan dari pembaruan jadwal pengerjaan (Tabel~\ref{tab:estimasiUlangEpic}).
+N1, N2, dan N3 menguatkan temuan ini dan mengaitkannya dengan perubahan solusi, lingkup yang melebar, dan kebutuhan yang terlewat (Subbab~\ref{sec:konfirmasiTemuan}).
+Menurut N3, estimasi proyek OKR dibuat sebelum pekerjaan dirinci (N3, K6).
+Dengan demikian, sebagian kenaikan dapat berasal dari perincian pekerjaan dan tidak hanya dari perubahan lingkup.
+N4 membantah temuan ini untuk timnya dan menduga PMP mengubah angka itu dari \f{Gantt chart} (N4, K6).
+
+Mekanisme keempat, yaitu estimasi yang menjadi acuan pengerjaan, berlawanan arah karena menarik realisasi mendekati estimasi \parencite{jorgensen2025}.
+Realisasi 22,7\% proyek sampel tidak diubah sesudah pengembangan dimulai, dan proyek seperti itu lebih jarang dijumpai pada kelompok lintas situs.
+Data PMP/Jira tidak dapat membedakan pekerjaan yang mengikuti rencana dari realisasi yang tidak diperbarui.
+Temuan ini tidak terkonfirmasi karena hanya N1 yang menguatkannya (Tabel~\ref{tab:statusTemuan}).
+Menurut N1, angka jarang diturunkan bila pekerjaan ternyata lebih ringan (N1, K1).
+Keempat narasumber juga menyebut estimasi yang dilebihkan sebagai penyangga (Tabel~\ref{tab:keteranganTambahan}).
+Kedua keterangan itu belum cukup untuk membedakan pekerjaan yang mengikuti rencana dari realisasi yang tidak diperbarui.
+Putusan atas P1 dan P2 tetap sama bila analisis hanya memakai proyek yang realisasinya diubah (Tabel~\ref{tab:simpulanProposisi}).
+
+Keterangan narasumber di luar topik panduan sejalan dengan tema penyebab estimasi tidak akurat pada \textcite{pasuksmit2024}.
+Keempat narasumber menyebut kebutuhan yang belum rinci saat estimasi dikunci, yang termasuk tema kualitas informasi.
+N2, N3, dan N4 menyebut estimasi yang tidak dikunci sesudah proyek berjalan, yang dekat dengan pengendalian perubahan yang lemah pada tema manajemen proyek.
+Kedua keterangan itu searah dengan estimasi ulang \f{Epic} sesudah pengembangan dimulai.
+Penjelasan N3 tentang pengetahuan searah dengan wawancara identifikasi masalah, yaitu sebagian pengetahuan hanya ada pada satu tim (N1-11).
+Ketiga keterangan itu berlaku bagi semua proyek.
+Akan tetapi, menurut N2, hal yang belum diketahui saat estimasi dibuat lebih banyak pada proyek yang melibatkan tim lain (N2, K3).
+
+Rekomendasi akhir bertumpu pada prinsip umpan balik \textcite{jorgensen2004}.
+Menurut prinsip itu, akurasi estimasi membaik bila umpan balik menjelaskan kaitan berbagai faktor dengan \f{effort}, tidak cukup dengan perbandingan realisasi dan estimasi.
+R1 menyediakan perbandingan itu per proyek, sedangkan R2 menambahkan dua faktor yang berkaitan dengan selisih pada P2, yaitu komposisi tim lintas situs dan jumlah orang.
+Narasumber menerima kedua tindakan itu, tetapi tidak menerima R3 dan R4 seperti rumusannya (Subbab~\ref{sec:konfirmasiRancangan}).
+R1 dan R2 memakai data yang sudah tercatat di PMP/Jira, sedangkan R3 menambah pencatatan saat estimasi dikunci, yang dinilai terlalu berat bila dilakukan untuk setiap proyek (N4, K7).
+Rekomendasi akhir belum diterapkan, sehingga kaitannya dengan akurasi estimasi proyek OKR belum diketahui.
+
+Keempat mekanisme tersebut tetap berstatus kandidat karena temuan penelitian ini berupa keterkaitan.
+Dengan demikian, PP1 terjawab: komposisi tim lintas situs berkaitan dengan konsistensi estimasi proyek OKR, sedangkan keterkaitannya dengan korelasi tidak didukung data.
+PP2 dijawab oleh rekomendasi akhir pada Subbab~\ref{sec:rekomendasiAkhir}.
 
 
 %-----------------------------------------------------------------------------%
 \section{Implikasi Penelitian}
 \label{sec:implikasi}
 %-----------------------------------------------------------------------------%
-\todo{Isi subbab ini.}
 % Subbab penutup bab: implikasi akademis lalu praktis, seperti Chandra 4.6, Amanda 4.5, dan Wahyu 4.7 (gaya-ka-mti bab4 bagian 4).
+Subbab ini menguraikan implikasi akademis dan implikasi praktis dari temuan penelitian.
 
 \subsection{Implikasi Akademis}
 \label{sec:implikasiAkademis}
-\todo{Isi subbab ini.}
 % Sumbangan temuan P1 dan P2 bagi literatur Bab 2, tanpa data baru (gaya-ka-mti bab4 bagian 4).
+Implikasi akademis penelitian ini menyangkut celah penelitian pada Subbab~\ref{sec:sintesis} dan kerangka teoretis pada Subbab~\ref{sec:kerangkaTeoretis}.
+
+Pertama, penelitian ini memberi bukti empiris atas keterkaitan yang belum diukur oleh studi yang ditinjau.
+Tinjauan literatur tidak menemukan studi 2021--2026 yang mengukur keterkaitan komposisi tim lintas situs dengan deviasi realisasi terhadap estimasi.
+Temuan P2 menguatkan arah yang dilaporkan \textcite{usman2018} dengan sampel proyek lintas situs yang lebih besar.
+
+Kedua, korelasi dan konsistensi memberi putusan yang berbeda.
+Komposisi tim lintas situs berkaitan dengan konsistensi, sedangkan dugaan tentang korelasi yang lebih rendah tidak didukung.
+Temuan ini mendukung pengukuran kedua sifat estimasi secara terpisah \parencite{kitchenham2001}.
+
+Ketiga, temuan tentang jumlah orang memperluas temuan \textcite{herbsleb2001} dari lama pengerjaan ke deviasi realisasi terhadap estimasi.
+Jalur melalui jumlah orang, yang pada kerangka teoretis masih berupa dugaan, tampak pada data.
+Estimasi ulang juga lebih sering dijumpai pada proyek lintas situs, tetapi pada data ini estimasi ulang tidak dapat dipisahkan dari pembaruan jadwal pengerjaan.
+
+Keempat, urutan analisis \textcite{tawosi2022} dapat diterapkan pada data proyek industri yang estimasinya dinyatakan dalam orang-hari.
+
+Kelima, wawancara konfirmasi memunculkan satu penjelasan di luar keempat mekanisme kandidat, yaitu pengetahuan antartim.
+Tim penanggung jawab proyek tidak mengetahui rincian sistem tim pendukung, sehingga kekurangan estimasi muncul pada tim pendukung (N3, K4).
+Penjelasan ini dekat dengan tema faktor tim, yang pada \textcite{pasuksmit2024} menyangkut pengetahuan yang tidak dibagikan di dalam satu tim.
+Penjelasan ini terutama berasal dari satu narasumber dan belum diuji dengan data.
 
 \subsection{Implikasi Praktis}
 \label{sec:implikasiPraktis}
-\todo{Isi subbab ini.}
-% Akibat temuan dan rekomendasi akhir bagi praktik effort estimation pada OKR Alignment (gaya-ka-mti bab4 bagian 4).
+% Akibat temuan dan rekomendasi akhir bagi praktik estimasi effort pada OKR Alignment (gaya-ka-mti bab4 bagian 4).
+Implikasi praktis penelitian ini menyangkut praktik estimasi \f{effort} pada \f{OKR Alignment} di perusahaan XYZ.
+
+Pertama, estimasi tetap dapat dipakai untuk mengurutkan dan memprioritaskan proyek, termasuk proyek lintas situs, karena korelasinya kuat pada kedua kelompok.
+Kedua, estimasi proyek lintas situs kurang dapat diandalkan untuk mengalokasikan kapasitas karena realisasinya lebih sering dan lebih jauh berada di atas estimasi.
+Perhatian terbesar diperlukan pada proyek lintas situs yang melibatkan banyak orang karena selisih kedua kelompok paling lebar pada proyek seperti itu.
+Ketiga, deviasi tersebut baru terlihat bila estimasi dibandingkan dengan realisasi per proyek dan per kelompok.
+Pemantauan dengan rata-rata penggunaan tenaga kerja tim tidak memperlihatkannya.
+
+Keempat, rekomendasi akhir menambahkan tiga hal pada praktik estimasi tanpa mengubah cara estimasi disusun (Tabel~\ref{tab:rekomendasiAkhir}).
+\f{Project Manager} mengatur rapat peninjauan estimasi triwulan sebelumnya sebelum \f{OKR Alignment} dan menandai proyek yang meleset.
+Tim penanggung jawab proyek menautkan \f{Epic}-nya dengan \f{Epic} tim pendukung agar umpan balik proyek lintas situs lengkap.
+\f{Tech Lead} dan \f{QA Lead} mencatat estimasi beserta rentang ketidakpastiannya hanya untuk proyek lintas situs yang mereka pilih.
+Pembaruan realisasi saat proyek ditutup tidak lagi direkomendasikan karena temuan dasarnya tidak terkonfirmasi.
 

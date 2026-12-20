@@ -28,3 +28,12 @@ __pycache__/
 # Standalone previews from karya-akhir/diagrams/build_diagrams.py --preview
 /karya-akhir/diagrams/preview/
 
+
+# SHP progress videos: slides, source PDFs, case figures, recordings (not for a public repo)
+/presentasi-shp/
+
+# Hand-over folder: built from git-ignored material (transcripts, audio, videos)
+/serahan/
+
+# Teks lengkap buku berhak cipta: dipakai gerbang telusur secara lokal, tidak masuk repositori publik.
+/references/md/classified/Saldaña - 2021 - *

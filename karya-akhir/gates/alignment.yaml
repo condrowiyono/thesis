@@ -31,14 +31,13 @@ bab2_structural_labels: [sec:teoriTerkait, sec:penelitianSebelumnya, sec:slr, se
 # Bab 2 citations that belong to the SLR procedure, not to a theory (guideline, QGS papers, excluded papers, kappa).
 bab2_background_keys: [kitchenham2007, cohen1960, khan2021, iqbal2022, ghatak2025, ersoy2024, kula2023]
 # Bab 3 units that are administrative, not method elements answering a PP.
-bab3_structural_labels: [sec:metodePengumpulanData, sec:metodePengolahanData, sec:etikaPenelitian,
-                         sec:jadwalPenelitian]
+bab3_structural_labels: [sec:metodePengumpulanData, sec:metodePengolahanData, sec:etikaPenelitian]
 # A Bab 3 text that refers to the mechanisms only as a family ("mekanisme kandidat pada kerangka teoretis") is
 # weaker evidence than naming one: it counts as use, is marked (kolektif) in the report and listed as info.
 group_terms:
   mekanisme: ['mekanisme kandidat']
 # Pure method / statistics references that Bab 3 may cite without Bab 2 introducing them.
-method_keys: [runeson2009, creswell2018, ernst2004, wasserstein2016, hsieh2005, wilson1927]
+method_keys: [runeson2009, creswell2018, ernst2004, wasserstein2016, hsieh2005, wilson1927, oliver2005, dolan2023, saldana2021]
 # The six studies synthesised by the SLR (Bab 2 Tabel Ringkasan Studi): each must be cited in Bab 2 and belong to a T.
 slr_included: [tawosi2022, pasuksmit2022, ahmed2026, jorgensen2022mmre, jorgensen2023, jorgensen2025]
 # The other three full-text studies (jorgensen2021, sami2025, alghamdi2025) are in the appendix only.
@@ -46,75 +45,77 @@ slr_included: [tawosi2022, pasuksmit2022, ahmed2026, jorgensen2022mmre, jorgense
 # ============================================================================================================
 # Items are added as the chapters are written. Each section maps one kind of element; see the field list above.
 masalah:         # Bab 1: rumusan masalah, Tabel perumusan masalah, Gambar 1.1
-  # Gambar 1.1 has four branches (themes of Pasuksmit et al. 2024, bab1:77). Kualitas informasi (bab1:91-93) and
-  # faktor tim (bab1:95-96) are causes the study does not address, so they are deliberately not M items: an M item
-  # must map to a PP. The study takes up manajemen proyek (cross-site communication), praktik estimasi and the akar
-  # masalah.
+  # Gambar 1.1 has four branches (themes of Pasuksmit et al. 2024, bab1:118-124). Kualitas informasi (bab1:138-141)
+  # and faktor tim (bab1:143-145) are causes the study does not address, so they are deliberately not M items: an
+  # M item must map to a PP. The study takes up praktik estimasi, manajemen proyek (cross-site coordination) and
+  # the single akar masalah at the end of the manajemen proyek branch.
   M1:
     title: Estimasi proyek OKR tidak akurat (masalah inti)
     where: [sec:rumusanMasalah]
-    para: ['bermuara pada masalah yang sama', 'Estimasi proyek OKR tidak akurat']
-    anchor: '[Ee]stimasi proyek OKR tidak akurat'
+    para: ['Estimasi proyek OKR di XYZ tidak akurat', 'Estimasi proyek OKR tidak akurat']
+    anchor: '[Ee]stimasi proyek OKR (di XYZ )?tidak akurat'
     fig: {file: analisis-akar-masalah, anchor: 'Estimasi proyek OKR tidak akurat'}
     terms: ['tingkat proyek', 'realisasi .*estimasi|estimasi .*realisasi', 'meleset']
     pp: [PP1, PP2]
     resolved_by: [T-akurasi, T-alasan]
     why: >-
-      bab1:75 names the core problem every row of Tabel 1.1 ends in (bab1:69-71); bab1:112 runs the estimate-actual
-      comparison for one factor (PP1) and bab1:113 makes its result the basis of the recommendation (PP2).
+      Tabel 1.1 (bab1:101-114) ends in the core problem; the problem statement (bab1:204-206) restates it with the
+      akar masalah. PP1 measures the akar masalah and PP2 turns its result into the recommendation (bab1:210-220).
       bab2:43-47 give the source of the 25% boundary Bab 1 uses (usman2015); bab2:49-53 give the five themes that
       are the branches of Gambar 1.1 (pasuksmit2024).
   M2:
     title: Praktik estimasi (cabang Gambar 1.1)
     where: [sec:rumusanMasalah]
-    para: ['Cabang keempat adalah praktik estimasi']
-    anchor: 'Cabang keempat adalah praktik estimasi'
+    para: ['Cabang ketiga, praktik estimasi']
+    anchor: 'Cabang ketiga, praktik estimasi'
     fig: {file: analisis-akar-masalah, anchor: 'Praktik Estimasi'}
     terms: ['penilaian ahli', 'umpan balik', 'dikunci']
     pp: [PP2]
     resolved_by: [T-penilaianAhli, T-umpanBalik]
     why: >-
-      bab1:103-105: the number locked at planning is optimistic and expert judgement does not improve without
-      feedback (bab2:26-30 optimism of expert judgement, bab2:32-37 the kinds of feedback, both jorgensen2004); Tujuan 2 (bab1:136) aims the recommendation at the practice at OKR Alignment, where the estimate is
-      made and locked.
+      bab1:147-152: the number locked at planning is too optimistic, missed projects stay hidden in team averages,
+      and expert judgement does not improve without feedback (bab2:26-30 optimism of expert judgement, bab2:32-37
+      the kinds of feedback, both jorgensen2004); Tujuan 2 aims the recommendation at the practice at OKR
+      Alignment, where the estimate is made and locked.
   M3:
-    title: Manajemen proyek, beban komunikasi lintas situs (cabang Gambar 1.1)
+    title: Manajemen proyek, beban koordinasi antarsitus (cabang Gambar 1.1)
     where: [sec:rumusanMasalah]
-    para: ['Cabang ketiga adalah manajemen proyek']
-    anchor: 'Cabang ketiga adalah manajemen proyek'
+    para: ['Cabang keempat, manajemen proyek']
+    anchor: 'Cabang keempat, manajemen proyek'
     fig: {file: analisis-akar-masalah, anchor: 'Manajemen Proyek'}
     terms: ['lintas situs', 'antarsitus', 'beban komunikasi']
     pp: [PP1]
     resolved_by: [T-alasan, T-lintasSitus]
     why: >-
       bab2:55-58 (beban komunikasi in the theme manajemen proyek) and bab2:89-110 (lintas situs, why it takes
-      longer) are the theory behind this branch. bab1:98-101 lists the cross-site communication burden, which Pasuksmit et al. (2024) say must be counted in the
-      estimate; bab1:111-112 says the causes were never measured and the study measures one factor, komposisi tim
-      lintas situs, which PP1 (bab1:123) relates to korelasi and konsistensi.
+      longer) are the theory behind this branch. bab1:154-161 lists the cross-site communication burden, which
+      Pasuksmit et al. (2024) say must be counted in the estimate; PP1 relates komposisi tim lintas situs to
+      korelasi and konsistensi.
   M4:
-    title: Akar masalah (tidak ada perbandingan estimasi dengan realisasi), ujung cabang praktik estimasi
+    title: Akar masalah (deviasi proyek lintas situs tidak pernah diukur), ujung cabang manajemen proyek
     where: [sec:rumusanMasalah]
-    para: ['Cabang keempat adalah praktik estimasi', 'Keempat cabang itu bertemu']
-    anchor: 'tidak ada langkah yang membandingkan estimasi proyek OKR dengan realisasinya'
-    fig: {file: analisis-akar-masalah, anchor: 'Tidak ada langkah yang membandingkan estimasi proyek OKR dengan realisasinya'}
-    terms: ['membandingkan estimasi', 'umpan balik', 'proyek yang meleset']
+    para: ['Beban koordinasi ini tidak diperhitungkan saat estimasi dikunci', 'sampai pada akar masalah yang sama']
+    anchor: 'deviasi realisasi terhadap estimasi pada proyek lintas situs tidak pernah diukur'
+    fig: {file: analisis-akar-masalah, anchor: 'Deviasi realisasi terhadap estimasi pada proyek lintas situs tidak pernah diukur'}
+    terms: ['deviasi|meleset', 'rata-rata', 'realisasi']
     pp: [PP1, PP2]
     resolved_by: [T-korkon, T-PS1]
     why: >-
-      bab1:106-110: monitoring by team averages hides the per-project gap and no step compares estimate with
-      realisasi (the akar masalah); bab1:112 runs that comparison (PP1) and bab1:113 turns its result into the
-      recommendation (PP2). bab2:67-82 define how estimate and realisasi are compared (proksi, korelasi, konsistensi); bab2:367 names PS1 as
-      the order of analysis for that comparison.
+      bab1:163-167: the coordination burden is not counted when the estimate is locked because the deviation of
+      cross-site projects was never measured, and team-average monitoring keeps it hidden; Tabel 1.2 (5 Whys,
+      bab1:178-198) reaches the same akar masalah. PP1 measures that deviation and PP2 turns the result into the
+      recommendation. bab2:67-82 define how estimate and realisasi are compared (proksi, korelasi, konsistensi);
+      bab2:367 names PS1 as the order of analysis for that comparison.
 pp:              # Bab 1: PP1, PP2 and their tujuan
   PP1:
     title: Keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi proyek OKR
     concepts: ['keterkaitan', 'komposisi tim lintas situs', 'korelasi', 'konsistensi', 'proyek OKR']
     why: 'bab1:123 (PP1) and bab1:135 (Tujuan 1) name the same five concepts.'
   PP2:
-    title: Rekomendasi perbaikan effort estimation berdasarkan keterkaitan itu
-    concepts: ['rekomendasi', 'effort estimation', 'berdasarkan (keterkaitan tersebut|temuan tujuan pertama)']
+    title: Rekomendasi perbaikan estimasi effort berdasarkan keterkaitan itu
+    concepts: ['rekomendasi', 'estimasi effort', 'berdasarkan (keterkaitan tersebut|temuan tujuan pertama)']
     why: >-
-      bab1:124 (PP2) asks for a recommendation on effort estimation based on the PP1 keterkaitan; bab1:136
+      bab1:124 (PP2) asks for a recommendation on estimasi effort based on the PP1 keterkaitan; bab1:136
       (Tujuan 2) formulates it for the practice at OKR Alignment, based on the findings of Tujuan 1 and the
       interviews.
 teori:           # Bab 2: one item per concept
@@ -140,7 +141,7 @@ teori:           # Bab 2: one item per concept
       bab2:32-37: outcome feedback helps judge uncertainty but does not improve accuracy; feedback that relates
       factors and events to the effort used does; estimates can steer the work toward the estimate. The luaran of the
       kerangka (bab2:538-541) applies it: feedback that states how komposisi tim lintas situs relates to korelasi and
-      konsistensi, the basis for improving effort estimation (PP2).
+      konsistensi, the basis for improving estimasi effort (PP2).
   T-akurasi:
     title: Akurasi estimasi dan batas kesalahan 25 persen; statistik akurasi mengukur aspek berbeda
     where: sec:ketidakakuratanEstimasi
@@ -150,10 +151,10 @@ teori:           # Bab 2: one item per concept
     terms: ['batas kesalahan', 'statistik akurasi']
     why: 'bab2:43-47 the 25% grouping of the Usman survey; bab2:60-61 accuracy statistics measure different things.'
   T-alasan:
-    title: Lima tema alasan estimasi tidak akurat, termasuk perubahan lingkup dan beban komunikasi lintas situs
+    title: Lima tema alasan estimasi tidak akurat, termasuk perubahan lingkup dan beban komunikasi antarsitus
     where: sec:ketidakakuratanEstimasi
     para: ['lima tema', 'Tema manajemen proyek']
-    anchor: 'beban komunikasi pada tim lintas situs'
+    anchor: 'beban komunikasi antarsitus'
     keys: [pasuksmit2024, usman2018]
     terms: ['lima tema', 'beban komunikasi']
     why: >-
@@ -211,6 +212,7 @@ teori:           # Bab 2: one item per concept
     where: sec:psJorgensen
     para: 'jorgensen2022mmre'
     anchor: 'ukuran kesalahan harus sesuai dengan jenis estimasi'
+    method_basis: true   # grounds the konsistensi measure of Bab 3 (E9), not P2 itself
     keys: [jorgensen2022mmre]
     terms: ['MMRE']
     why: 'bab2:408-412: when MMRE fits (modus, log-normal) and why it favours estimates that are too low.'
@@ -219,6 +221,7 @@ teori:           # Bab 2: one item per concept
     where: sec:psJorgensen
     para: 'jorgensen2023'
     anchor: 'arah kesalahan relatif terhadap estimasi'
+    method_basis: true   # grounds the konsistensi measure of Bab 3 (E9), not P2 itself
     keys: [jorgensen2023]
     terms: ['ukuran bias', 'arah kesalahan']
     why: 'bab2:414-419: a bias measure divided by realisasi is not zero for a perfect estimate; divide by estimasi.'
@@ -233,10 +236,10 @@ teori:           # Bab 2: one item per concept
       bab2:421-425: observed error mixes estimating skill with other sources (scope change, work steered toward the
       estimate, measurement error); a small gap is not proof of a good estimate.
   T-celah:
-    title: Celah penelitian, keterkaitan komposisi tim lintas situs dengan selisih estimasi-realisasi belum diukur
+    title: Celah penelitian, keterkaitan komposisi tim lintas situs dengan deviasi realisasi terhadap estimasi belum diukur
     where: sec:sintesis
     para: 'Yang belum diketahui'
-    anchor: 'keterkaitan komposisi tim lintas situs dengan selisih estimasi'
+    anchor: 'keterkaitan komposisi tim lintas situs dengan deviasi'
     keys: [herbsleb2001, britto2014]
     terms: ['celah penelitian']
     why: >-
@@ -406,16 +409,16 @@ metode:          # Bab 3: method elements
     anchor: 'uji permutasi di dalam tim'
     pp: [PP1]
     tests: [P1, P2]
-    uses: [T-korkon]
-    why: "bab3:362-372 tests the difference in korelasi and in median (T-korkon) with a team-stratified permutation test (ernst2004); bab3:374-391 verdict table for P1 and P2 (wasserstein2016)."
+    uses: [T-korkon, T-PS3]
+    why: "bab3:362-372 tests the difference in korelasi and in median (T-korkon) between the groups, since korelasi can differ between groups of work (ahmed2026, T-PS3); permutation test within team (ernst2004); bab3:374-391 verdict table for P1 and P2 (wasserstein2016)."
   E11:
-    title: Analisis wawancara, pengodean manual dengan kode awal dari mekanisme kandidat
+    title: Analisis wawancara, pengodean manual dengan kode awal K1-K7 yang memuat mekanisme kandidat
     where: sec:analisisWawancara
     anchor: 'analisis konten kualitatif terarah'
     pp: [PP1, PP2]
     uses: [C1, C2, C3, C4]
     mixed_only: true
-    why: "bab3:395-402 directed content analysis (hsieh2005); initial codes are the four mekanisme kandidat of the kerangka (collective reference) and the guide topics that are not mechanisms: K1 pencatatan realisasi, K7 rancangan rekomendasi."
+    why: "sec:analisisWawancara directed content analysis (hsieh2005); initial codes are the guide topics K1-K7, of which K1 and K4-K6 hold the four mekanisme kandidat of the kerangka (collective reference); a unit is coded by content, not by the question it was said in."
   E12:
     title: Penyusunan rekomendasi, umpan balik estimasi-realisasi per proyek untuk OKR Alignment, dikonfirmasi lewat K7
     where: sec:penyusunanRekomendasi
