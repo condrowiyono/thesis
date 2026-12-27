@@ -30,10 +30,13 @@ __pycache__/
 
 
 # SHP progress videos: slides, source PDFs, case figures, recordings (not for a public repo)
-/presentasi-shp/
+/presentasi-akhir/
 
 # Hand-over folder: built from git-ignored material (transcripts, audio, videos)
 /serahan/
 
 # Teks lengkap buku berhak cipta: dipakai gerbang telusur secara lokal, tidak masuk repositori publik.
 /references/md/classified/Saldaña - 2021 - *
+
+# Berkas kiriman (PDF, Word, Excel, slide); tidak di-commit karena repo publik
+/deliverables/

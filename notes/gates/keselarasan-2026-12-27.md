@@ -1,6 +1,6 @@
-# Gate 3: keselarasan (2026-12-11, skenario campuran)
+# Gate 3: keselarasan (2026-12-27, skenario campuran)
 
-Peta: `karya-akhir/gates/alignment.yaml`. Butir: 4 M, 2 PP, 13 T, 4 C, 2 P, 13 E, 7 K. Hasil: **0 error**, 3 warn, 7 info.
+Peta: `karya-akhir/gates/alignment.yaml`. Butir: 4 M, 2 PP, 13 T, 4 C, 2 P, 13 E, 7 K. Hasil: **0 error**, 4 warn, 3 info.
 
 Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks elemen Bab 3 mengutip kunci, memakai istilah, atau merujuk subbab teori itu; ◐ = teks hanya menyebut keluarga "mekanisme kandidat"; ○ = tautan dinyatakan tetapi teksnya tidak menunjukkannya.
 
@@ -37,10 +37,10 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 | T-PS5 | Ukuran bias dan arah kesalahan relatif terhadap estimasi | E9 (kunci) | – | – | – | dipakai |
 | T-PS6 | Kesalahan teramati mencampur beberapa sumber, termasuk hukum Parkinson | K1 (kunci) | – | – | – | dipakai |
 | T-celah | Celah penelitian, keterkaitan komposisi tim lintas situs dengan deviasi realisasi terhadap estimasi belum diukur | E2 (istilah) | – | – | P1 | dipakai |
-| C1 | Beban komunikasi antarsitus | E3 (kunci), E11 (kolektif), K5 (kunci) | – | – | P1, P2 | dipakai |
-| C2 | Lebih banyak orang (jalur keterkaitan melalui jumlah orang) | E3 (kunci), E9 (kunci), E11 (kolektif), K4 (kunci) | – | – | P2 | dipakai |
-| C3 | Perubahan lingkup setelah perencanaan (estimasi ulang sebagai tandanya) | E3 (kunci), E9 (kunci), E11 (kolektif), K6 (kunci) | – | – | P1, P2 | dipakai |
-| C4 | Estimasi menjadi acuan pengerjaan (arah berlawanan) | E3 (kunci), E11 (kolektif), K1 (kunci) | – | – | P2 | dipakai |
+| C1 | Beban komunikasi antarsitus | E3 (kunci), E11 (kunci), K5 (kunci) | – | – | P1, P2 | dipakai |
+| C2 | Lebih banyak orang (jalur keterkaitan melalui jumlah orang) | E3 (kunci), E9 (kunci), E11 (rujukan), K4 (kunci) | – | – | P2 | dipakai |
+| C3 | Perubahan lingkup setelah perencanaan (estimasi ulang sebagai tandanya) | E3 (kunci), E9 (kunci), E11 (kunci), K6 (kunci) | – | – | P1, P2 | dipakai |
+| C4 | Estimasi menjadi acuan pengerjaan (arah berlawanan) | E3 (kunci), E11 (rujukan), K1 (kunci) | – | – | P2 | dipakai |
 
 ## 4. Matriks teori × elemen metode dan probe
 
@@ -59,10 +59,10 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 | T-PS5 |  |  |  |  |  |  |  |  |  | ● |  |  |  |  |  |  |  |  |  |  | 1 |
 | T-PS6 |  |  |  |  |  |  |  |  |  |  |  |  |  | ● |  |  |  |  |  |  | 1 |
 | T-celah |  | ● |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |
-| C1 |  |  | ● |  |  |  |  |  |  |  |  | ◐ |  |  |  |  |  | ● |  |  | 2 |
-| C2 |  |  | ● |  |  |  |  |  |  | ● |  | ◐ |  |  |  |  | ● |  |  |  | 3 |
-| C3 |  |  | ● |  |  |  |  |  |  | ● |  | ◐ |  |  |  |  |  |  | ● |  | 3 |
-| C4 |  |  | ● |  |  |  |  |  |  |  |  | ◐ |  | ● |  |  |  |  |  |  | 2 |
+| C1 |  |  | ● |  |  |  |  |  |  |  |  | ● |  |  |  |  |  | ● |  |  | 3 |
+| C2 |  |  | ● |  |  |  |  |  |  | ● |  | ● |  |  |  |  | ● |  |  |  | 4 |
+| C3 |  |  | ● |  |  |  |  |  |  | ● |  | ● |  |  |  |  |  |  | ● |  | 4 |
+| C4 |  |  | ● |  |  |  |  |  |  |  |  | ● |  | ● |  |  |  |  |  |  | 3 |
 
 ## 5. Proposisi
 
@@ -76,7 +76,7 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 | E | Elemen | Label | PP | Teori | Menguji | Menangani M | Diperiksa probe | Catatan |
 |---|---|---|---|---|---|---|---|---|
 | E1 | Desain, metode campuran dan studi kasus; unit analisis proyek OKR; keterkaitan, bukan sebab-akibat | `sec:desainPenelitian` | PP1, PP2 | – | – | – | – | no_theory_ok |
-| E2 | Alur penelitian, sembilan tahap dengan PP per tahap (Gambar 3.1) | `sec:alurPenelitian` | PP1, PP2 | T-korkon, T-umpanBalik, T-celah | – | – | – |  |
+| E2 | Alur penelitian, sepuluh tahap dengan PP per tahap (Gambar 3.1) | `sec:alurPenelitian` | PP1, PP2 | T-korkon, T-umpanBalik, T-celah | – | – | – |  |
 | E3 | Instrumen, panduan wawancara konfirmasi K1-K7 dari sumber Bab 2, dengan uji keterbacaan | `sec:instrumenPenelitian` | PP1, PP2 | C1, C2, C3, C4, T-PS1 | – | – | – | mixed_only |
 | E13 | Pengantar pengolahan data, tiga langkah Tawosi; korelasi dan konsistensi diukur terpisah | `sec:metodePengolahanData` | PP1 | T-akurasi, T-PS1, T-korkon | – | – | – |  |
 | E4 | Studi dokumen, ukuran estimasi, realisasi sebagai proksi, dan indikator komposisi tim lintas situs | `sec:studiDokumen` | PP1 | T-lintasSitus, T-PS1, T-penilaianAhli | – | – | – |  |
@@ -105,13 +105,10 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 
 | Tingkat | Aturan | Butir | Temuan |
 |---|---|---|---|
+| warn | Bab1-kunci-luar-Bab2 | kuhrmann2017 | dikutip di Bab 1 tetapi tidak dipaparkan di Bab 2 |
 | warn | T-kunci-Bab3 | T-PS3 | "ahmed2026" dipaparkan di Bab 2 tetapi tidak dikutip di Bab 3 |
 | warn | T-kunci-Bab3 | T-akurasi | "usman2015" dipaparkan di Bab 2 tetapi tidak dikutip di Bab 3 |
 | warn | T-kunci-Bab3 | T-penilaianAhli | "jorgensen2007" dipaparkan di Bab 2 tetapi tidak dikutip di Bab 3 |
-| info | E-T-kolektif | E11 | memakai C1 hanya sebagai bagian dari keluarga "mekanisme kandidat", tanpa menyebutnya |
-| info | E-T-kolektif | E11 | memakai C2 hanya sebagai bagian dari keluarga "mekanisme kandidat", tanpa menyebutnya |
-| info | E-T-kolektif | E11 | memakai C3 hanya sebagai bagian dari keluarga "mekanisme kandidat", tanpa menyebutnya |
-| info | E-T-kolektif | E11 | memakai C4 hanya sebagai bagian dari keluarga "mekanisme kandidat", tanpa menyebutnya |
 | info | M-E-bukti | M2 | teks K7 tidak memuat istilah masalah M2 |
 | info | M-E-bukti | M4 | teks K7 tidak memuat istilah masalah M4 |
 | info | M-T-bukti | M1 | teks T-alasan tidak memuat istilah masalah M1 |
@@ -144,12 +141,12 @@ Bukti dibaca dari teks naskah, bukan dari peta: ● = tautan dinyatakan dan teks
 - **P1**: bab2:517-524: korelasi (T-korkon) can differ between groups of work on the same data (ahmed2026, T-PS3); beban komunikasi (C1) and perubahan lingkup (C3) add effort the estimate does not anticipate, varying per piece of work; no study has measured korelasi by komposisi tim lintas situs (bab2:521 refers to Subbab 2.3.6, T-celah). P1 is the korelasi half of PP1.
 - **P2**: bab2:526-533: konsistensi and its direction (T-korkon); underestimation is reported more often (usman2015, T-akurasi); larger underestimation in cross-site work, from few pieces of work and not significant (usman2018, T-alasan, bab2:57-58); beban komunikasi (C1), more people (C2) and scope change (C3) point the same way, the estimate as the reference for the work (C4) the other way. P2 is the konsistensi half of PP1. bab2:535-536: both are tentative, propositions not hypotheses.
 - **E1**: bab3:13-15 quantitative strand for PP1, interviews for PP2 (creswell2018); bab3:18-21 case study (runeson2009), unit proyek OKR; method references only.
-- **E2**: bab3:60-63 and 3.2.1-3.2.9 (bab3:73-141) name the PP of every stage; bab3:85 the SLR stage yields the celah penelitian (T-celah); bab3:107 korelasi and konsistensi against the garis ideal (T-korkon); bab3:114-115 umpan balik on the kerangka as input of the recommendation (T-umpanBalik).
+- **E2**: bab3:60-63 and 3.2.1-3.2.10 name the PP of every stage (stage 8 PP1, stage 9 PP2, the output of stage 8 an input of stage 9); bab3:85 the SLR stage yields the celah penelitian (T-celah); bab3:107 korelasi and konsistensi against the garis ideal (T-korkon); bab3:114-115 umpan balik on the kerangka as input of the recommendation (T-umpanBalik).
 - **E3**: bab3:150-154 seven open questions derived from Bab 2, each preceded by one finding or the draft; the table rows cite the sources of C1-C4 (britto2014, pasuksmit2024, herbsleb2001, pasuksmit2022, jorgensen2025) and tawosi2022 (T-PS1); bab3:181-189 groups and readability check.
 - **E13**: bab3:299 three steps after tawosi2022 (T-PS1); bab3:300 korelasi and konsistensi measured separately because accuracy statistics measure different aspects (kitchenham2001, T-akurasi, T-korkon).
 - **E4**: bab3:203-215 estimate and realisasi; bab3:205 the estimate is made by expert judgement (jorgensen2004, T-penilaianAhli); realisasi as proksi checked first (T-PS1 term proksi); bab3:217-228 cross-site indicator, dichotomous and coarse (nguyenduc2015, T-lintasSitus).
 - **E5**: bab3:255 S2 follows tawosi2022 (T-PS1); S5 two or more assignees, herbsleb2001 (T-lintasSitus).
-- **E6**: bab3:268-290 N1-N4 and their roles; the findings and the draft recommendation are shown in the interview (PP1 confirmation, PP2).
+- **E6**: bab3:268-290 N1-N4 and their roles; the findings (stage 8, PP1) and the draft recommendation (stage 9, PP2) are shown in the same interview session.
 - **E7**: sec:pemeriksaanProksi checks how far realisasi stands for effort spent (proksi, T-PS1) in three ways before estimate and realisasi are compared (M4): konsistensi internal through S3 (T-korkon), whether realisasi was changed after the Epic started (Jira changelog), and K1.
 - **E8**: bab3:315-320 korelasi per group and the difference satu minus lintas, tested against P1 (tawosi2022); compares estimate with realisasi per project (M4) for the core problem (M1).
 - **E9**: bab3:324-330 ratio with the estimate as divisor (jorgensen2023, T-korkon, T-PS5) against the garis ideal (tawosi2022); bab3:326 MMRE not used (jorgensen2022mmre, T-PS4); bab3:332-336 arah kesalahan (T-PS5); bab3:338-344 jumlah orang as the path of lebih banyak orang (herbsleb2001, C2), with the repeat inside team, jumlah orang and ukuran together (K5); bab3:346-358 estimasi ulang Epic (pasuksmit2022, C3, T-PS2).
