@@ -20,7 +20,7 @@ Baca sekali di awal sesi, lalu pakai sebagai dasar setiap jawaban. Jangan menjaw
 | Metode, alasan pilihan metode | `karya-akhir/src/01-body/bab3.tex` |
 | Latar belakang, akar masalah | `karya-akhir/src/01-body/bab1.tex` |
 | Teori, SLR, kerangka teoretis, celah penelitian | `karya-akhir/src/01-body/bab2.tex`, `karya-akhir/config/references.bib` |
-| Nomor slide dan nomor subbab beserta halamannya | `presentasi-shp/peta-slide-subbab.md` (deck `presentasi-shp/presentasi-shp-17-dec.pdf`); daftar isi lengkap di `karya-akhir/thesis.toc` |
+| Nomor slide dan nomor subbab beserta halamannya | `presentasi-akhir/peta-slide-subbab.md` (deck `presentasi-akhir/presentasi-shp-17-dec.pdf`); daftar isi lengkap di `karya-akhir/thesis.toc` |
 
 Angka, nama rujukan, dan kode narasumber (N1–N4, K1–K7) hanya boleh diambil dari file di atas. Jangan mengarang
 angka atau rujukan. Bila sebuah fakta tidak ada di naskah, katakan "datanya tidak saya ukur" atau semacamnya, jangan
@@ -70,7 +70,7 @@ Untuk setiap pertanyaan:
 
 Baris "Tunjuk" dan "Dasar" untuk penulis saja (tidak diucapkan), supaya penulis tahu slide mana yang dibuka dan
 halaman naskah mana yang ditunjuk bila ditanya lanjut. Nomor slide, nomor subbab, dan halaman hanya diambil dari
-`presentasi-shp/peta-slide-subbab.md` atau `karya-akhir/thesis.toc`, jangan ditebak. Sebut slide lampiran (27–31)
+`presentasi-akhir/peta-slide-subbab.md` atau `karya-akhir/thesis.toc`, jangan ditebak. Sebut slide lampiran (27–31)
 bila isinya lebih tepat daripada slide utama. Bila tidak ada slide yang cocok, tulis "Slide: tidak ada" dan sebut
 subbabnya saja. Di dalam paragraf jawaban, boleh menyebut "seperti di slide 16" bila itu membantu audiens. Bila pertanyaannya memancing, tambahkan satu baris *Awas:* berisi jebakan yang perlu dihindari
 (mis. "jangan bilang lintas situs menyebabkan meleset").

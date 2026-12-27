@@ -2,7 +2,8 @@
 # Edit, then run (repo root):
 #   .venv/bin/python karya-akhir/diagrams/build_diagrams.py alur-penelitian --preview
 # Three columns (Masukan, Proses, Luaran), one row per stage; each stage title names the PP it answers. Row texts
-# follow the stage list in DECISIONS.md §3.
+# follow the stage list in DECISIONS.md §3. Stage 8 (PP1) comes before stage 9 (PP2): the output of stage 8 is an
+# input of stage 9, so the figure shows PP1 feeding PP2 in sequence.
 
 width: 15
 font: \scriptsize
@@ -33,7 +34,7 @@ nodes:
     at: [7.5, 0.0]
     width: 6.2
     style: process
-    title: 1. Identifikasi Masalah (PP1, PP2)
+    title: 1. Identifikasi Masalah
     text: Wawancara identifikasi masalah dengan narasumber N1 dan studi dokumen
   - id: out1
     at: [13.25, 0.0]
@@ -42,143 +43,160 @@ nodes:
     text: Masalah inti, akar masalah, dan pertanyaan penelitian
   # ---------------------------------------------------------------- tahap 2
   - id: in2
-    at: [1.75, -1.95]
+    at: [1.75, -1.9]
     width: 3.2
     style: io
     text: Pertanyaan penelitian dan artikel dari lima basis data
   - id: p2
-    at: [7.5, -1.95]
+    at: [7.5, -1.9]
     width: 6.2
     style: process
-    title: 2. Tinjauan Literatur Sistematis (PP1, PP2)
+    title: 2. Tinjauan Literatur Sistematis
     text: Penelusuran, penyaringan, penilaian kualitas, dan sintesis artikel
   - id: out2
-    at: [13.25, -1.95]
+    at: [13.25, -1.9]
     width: 3.2
     style: io
     text: Sintesis penelitian sebelumnya dan celah penelitian
   # ---------------------------------------------------------------- tahap 3
   - id: in3
-    at: [1.75, -3.9]
+    at: [1.75, -3.8]
     width: 3.2
     style: io
     text: Sintesis penelitian sebelumnya dan landasan teori
   - id: p3
-    at: [7.5, -3.9]
+    at: [7.5, -3.8]
     width: 6.2
     style: process
-    title: 3. Penyusunan Kerangka Teoretis (PP1, PP2)
+    title: 3. Penyusunan Kerangka Teoretis
     text: Perumusan konstruk, proposisi, dan mekanisme kandidat dari literatur
   - id: out3
-    at: [13.25, -3.9]
+    at: [13.25, -3.8]
     width: 3.2
     style: io
     text: Kerangka teoretis dengan proposisi P1 dan P2
   # ---------------------------------------------------------------- tahap 4
   - id: in4
-    at: [1.75, -5.85]
+    at: [1.75, -5.7]
     width: 3.2
     style: io
-    text: Ekspor data proyek OKR dari PMP/Jira dan data keanggotaan tim
+    text: Data historis proyek OKR dari PMP/Jira dan data keanggotaan tim
   - id: p4
-    at: [7.5, -5.85]
+    at: [7.5, -5.7]
     width: 6.2
     style: process
-    title: 4. Pengumpulan dan Penyiapan Data PMP/Jira (PP1)
+    title: 4. Pengumpulan dan Penyiapan Data Historis Proyek OKR (PP1)
     text: Penyaringan proyek OKR dengan kriteria S1--S5 dan penentuan komposisi tim dari situs \f{assignee}
   - id: out4
-    at: [13.25, -5.85]
+    at: [13.25, -5.7]
     width: 3.2
     style: io
     text: Sampel
   # ---------------------------------------------------------------- tahap 5
   - id: in5
-    at: [1.75, -7.8]
+    at: [1.75, -7.6]
     width: 3.2
     style: io
     text: Sampel serta proposisi P1 dan P2
   - id: p5
-    at: [7.5, -7.8]
+    at: [7.5, -7.6]
     width: 6.2
     style: process
     title: 5. Analisis Korelasi dan Konsistensi (PP1)
     text: Pemeriksaan proksi realisasi, lalu perbandingan korelasi dan konsistensi terhadap garis ideal antara proyek satu situs dan lintas situs
   - id: out5
-    at: [13.25, -7.8]
+    at: [13.25, -7.6]
     width: 3.2
     style: io
     text: Temuan kuantitatif serta putusan P1 dan P2
   # ---------------------------------------------------------------- tahap 6
   - id: in6
-    at: [1.75, -9.75]
+    at: [1.75, -9.5]
     width: 3.2
     style: io
     text: Putusan P1 dan P2 serta umpan balik pada kerangka teoretis
   - id: p6
-    at: [7.5, -9.75]
+    at: [7.5, -9.5]
     width: 6.2
     style: process
     title: 6. Penyusunan Rancangan Rekomendasi (PP2)
     text: Perumusan umpan balik estimasi--realisasi per proyek untuk praktik estimasi \f{effort} pada \f{OKR Alignment}
   - id: out6
-    at: [13.25, -9.75]
+    at: [13.25, -9.5]
     width: 3.2
     style: io
     text: Rancangan rekomendasi untuk \f{OKR Alignment}
   # ---------------------------------------------------------------- tahap 7
   - id: in7
-    at: [1.75, -11.7]
+    at: [1.75, -11.4]
     width: 3.2
     style: io
     text: Sumber literatur Bab 2, temuan kuantitatif, dan rancangan rekomendasi
   - id: p7
-    at: [7.5, -11.7]
+    at: [7.5, -11.4]
     width: 6.2
     style: process
-    title: 7. Penyusunan dan Uji Keterbacaan Panduan Wawancara (PP1, PP2)
+    title: 7. Penyusunan dan Uji Keterbacaan Panduan Wawancara
     text: Penurunan butir pertanyaan dari sumber literatur dan uji keterbacaan panduan
   - id: out7
-    at: [13.25, -11.7]
+    at: [13.25, -11.4]
     width: 3.2
     style: io
     text: Panduan wawancara yang telah diuji keterbacaannya
   # ---------------------------------------------------------------- keputusan sesudah tahap 7
   - id: kp7
-    at: [7.5, -13.7]
+    at: [7.5, -13.35]
     width: 2.3
     style: keputusan
     text: Panduan mudah dipahami?
   # ---------------------------------------------------------------- tahap 8
   - id: in8
-    at: [1.75, -15.7]
+    at: [1.75, -15.3]
     width: 3.2
     style: io
-    text: Panduan wawancara, temuan kuantitatif, dan rancangan rekomendasi
+    text: Panduan wawancara dan temuan kuantitatif
   - id: p8
-    at: [7.5, -15.7]
+    at: [7.5, -15.3]
     width: 6.2
     style: process
-    title: 8. Wawancara Konfirmasi (PP1, PP2)
-    text: Wawancara dengan narasumber N1--N4, pengodean manual, lalu penyesuaian rancangan rekomendasi sesudah keempat wawancara
+    title: 8. Wawancara Konfirmasi Temuan (PP1)
+    text: Wawancara dengan narasumber N1--N4 melalui K1--K6, lalu pengodean manual tanggapan mereka
   - id: out8
-    at: [13.25, -15.7]
+    at: [13.25, -15.3]
     width: 3.2
     style: io
-    text: Hasil konfirmasi temuan kuantitatif dan rekomendasi akhir
+    text: Hasil konfirmasi temuan kuantitatif
   # ---------------------------------------------------------------- tahap 9
   - id: in9
-    at: [1.75, -17.65]
+    at: [1.75, -17.2]
+    width: 3.2
+    style: io
+    text: Hasil konfirmasi temuan kuantitatif dan rancangan rekomendasi
+  - id: p9
+    at: [7.5, -17.2]
+    width: 6.2
+    style: process
+    title: 9. Wawancara Konfirmasi Rancangan Rekomendasi (PP2)
+    text: Wawancara dengan narasumber N1--N4 melalui K7 pada sesi yang sama, lalu penyesuaian rancangan sesudah keempat wawancara
+  - id: out9
+    at: [13.25, -17.2]
+    width: 3.2
+    style: io
+    text: Rekomendasi akhir
+  # ---------------------------------------------------------------- tahap 10
+  - id: in10
+    at: [1.75, -19.1]
     width: 3.2
     style: io
     text: Putusan P1 dan P2, hasil konfirmasi, dan rekomendasi akhir
-  - id: p9
-    at: [7.5, -17.65]
+  - id: p10
+    at: [7.5, -19.1]
     width: 6.2
     style: process
-    title: 9. Penarikan Kesimpulan dan Saran (PP1, PP2)
+    title: 10. Penarikan Kesimpulan dan Saran
     text: Penggabungan hasil kuantitatif dan hasil wawancara untuk menjawab pertanyaan penelitian
-  - id: out9
-    at: [13.25, -17.65]
+  - id: out10
+    at: [13.25, -19.1]
     width: 3.2
     style: io
     text: Jawaban PP1 dan PP2 serta saran
@@ -206,9 +224,12 @@ edges:
   - {from: p7.east, to: out7.west, style: flow}
   - {from: p7.south, to: kp7.north, style: flow}
   - {from: kp7.south, to: p8.north, style: flow, label: Ya, label_pos: right}
-  - {from: kp7.east, to: "[yshift=-5mm]p7.east", style: flow, via: [[11.1, -13.7], [11.1, -12.2]], label: Tidak, label_seg: 0}
+  - {from: kp7.east, to: "[yshift=-5mm]p7.east", style: flow, via: [[11.1, -13.35], [11.1, -11.9]], label: Tidak, label_seg: 0}
   - {from: in8.east, to: p8.west, style: flow}
   - {from: p8.east, to: out8.west, style: flow}
   - {from: p8.south, to: p9.north, style: flow}
   - {from: in9.east, to: p9.west, style: flow}
   - {from: p9.east, to: out9.west, style: flow}
+  - {from: p9.south, to: p10.north, style: flow}
+  - {from: in10.east, to: p10.west, style: flow}
+  - {from: p10.east, to: out10.west, style: flow}

@@ -19,10 +19,19 @@ on opening (answer Yes).
 
 Usage (from the repo root):
     .venv/bin/python karya-akhir/word/build_docx.py          # -> karya-akhir/thesis.docx
+    .venv/bin/python karya-akhir/word/build_docx.py --revisi # -> karya-akhir/thesis-revisi.docx
+
+With ``--revisi`` the text inside ``\\rev{R-xx}{...}`` is highlighted yellow and gets a Word comment (once per
+paragraph and code); ``\\revtanda{R-xx}`` becomes a highlighted "[Revisi R-xx]" line. The comment text comes from
+``word/build/revisi-komentar.json`` (``{"R-02": "..."}``, written by the tabel-revisi script) when it exists.
+Without the flag both macros leave only their text. The Daftar Istilah is rebuilt from ``config/glossary.tex``.
 """
 
 from __future__ import annotations
 
+import argparse
+import copy
+import json
 import re
 import subprocess
 import sys
@@ -30,9 +39,10 @@ from pathlib import Path
 
 from docx import Document
 from docx.enum.style import WD_STYLE_TYPE
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_COLOR_INDEX
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
+from docx.text.run import Run
 from lxml import etree
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -89,6 +99,97 @@ def macro_arg(s: str, name: str) -> str:
     return read_group(s, m.end())[0] if m else ""
 
 
+# --------------------------------------------------------------------------- revision markers
+REV_TOKEN = re.compile(r"ZZREV(R\d+)ZZ|ZZVERZZ")
+
+
+def rev_markers(s: str, revisi: bool) -> str:
+    """Replace \rev{R-xx}{text} and \revtanda{R-xx} by text tokens (revisi) or by the bare text (final)."""
+    out, pos = [], 0
+    for m in re.finditer(r"\\(rev|revtanda)(?![A-Za-z])", s):
+        if m.start() < pos:
+            continue
+        code, i = read_group(s, m.end())
+        tag = re.sub(r"\W", "", code)
+        out.append(s[pos:m.start()])
+        if m.group(1) == "revtanda":
+            out.append(f"\n\nZZREV{tag}ZZ[Revisi {code}]ZZVERZZ\n\n" if revisi else "")
+            pos = i
+        else:
+            text, pos = read_group(s, i)
+            text = rev_markers(text, revisi)
+            out.append(f"ZZREV{tag}ZZ{text}ZZVERZZ" if revisi else text)
+    out.append(s[pos:])
+    return "".join(out)
+
+
+def mark_revisions(path: Path) -> None:
+    """Highlight the runs between the revision tokens and attach one comment per paragraph and code."""
+    notes_file = BUILD / "revisi-komentar.json"
+    notes = json.loads(notes_file.read_text()) if notes_file.exists() else {}
+    doc = Document(path)
+    n_spans = n_comments = 0
+
+    def comment(runs, tag, seen):
+        nonlocal n_comments
+        if not runs or tag in seen:
+            return
+        seen.add(tag)
+        code = f"{tag[0]}-{tag[1:]}"
+        doc.add_comment(runs=[Run(runs[0], None), Run(runs[-1], None)],
+                        text=notes.get(code, f"Revisi {code}"), author="Condro Wiyono", initials="CW")
+        n_comments += 1
+
+    for par in doc.element.body.iter(qn("w:p")):
+        active, span, seen = None, [], set()
+        for r in list(par.iter(qn("w:r"))):
+            texts = r.findall(qn("w:t"))
+            text = "".join(t.text or "" for t in texts)
+            if not REV_TOKEN.search(text):
+                if active and (texts or r.find(qn("w:drawing")) is None):
+                    Run(r, None).font.highlight_color = WD_COLOR_INDEX.YELLOW
+                    span.append(r)
+                continue
+            anchor, pos = r, 0
+            pieces = []
+            for m in REV_TOKEN.finditer(text):
+                if m.start() > pos:
+                    pieces.append(("text", text[pos:m.start()]))
+                pieces.append(("start", m.group(1)) if m.group(1) else ("end", ""))
+                pos = m.end()
+            if pos < len(text):
+                pieces.append(("text", text[pos:]))
+            for kind, val in pieces:
+                if kind == "start":
+                    active, span = val, []
+                    n_spans += 1
+                elif kind == "end":
+                    comment(span, active, seen)
+                    active, span = None, []
+                else:
+                    new = copy.deepcopy(r)
+                    keep = new.findall(qn("w:t"))
+                    for t in keep[1:]:
+                        new.remove(t)
+                    keep[0].text = val
+                    keep[0].set("{http://www.w3.org/XML/1998/namespace}space", "preserve")
+                    anchor.addnext(new)
+                    anchor = new
+                    if active:
+                        Run(new, None).font.highlight_color = WD_COLOR_INDEX.YELLOW
+                        span.append(new)
+            r.getparent().remove(r)
+        if active:
+            print(f"  warning: revision span {active} not closed in its paragraph", file=sys.stderr)
+            comment(span, active, seen)
+    left = [t.text for t in doc.element.body.iter(qn("w:t")) if t.text and "ZZREV" in t.text or t.text and "ZZVERZZ" in t.text]
+    if left:
+        print(f"  warning: {len(left)} revision tokens left in the text: {left[:3]}", file=sys.stderr)
+    doc.save(path)
+    print(f"  revisions: {n_spans} spans highlighted, {n_comments} comments")
+
+
+
 # --------------------------------------------------------------------------- numbers from the PDF build
 def load_labels() -> dict[str, str]:
     labels = {}
@@ -115,7 +216,8 @@ def load_bab_titles() -> dict[str, str]:
 
 # --------------------------------------------------------------------------- source transformations
 class Flattener:
-    def __init__(self) -> None:
+    def __init__(self, revisi: bool = False) -> None:
+        self.revisi = revisi
         self.labels = load_labels()
         self.tables = load_list("lot")
         self.figures = load_list("lof")
@@ -288,6 +390,9 @@ class Flattener:
 
     def chapter_file(self, path: Path) -> str:
         s = strip_comments(path.read_text())
+        # A block marker inside a float (so it travels with the figure in the PDF) goes before the float in Word.
+        s = re.sub(r"(\\begin\{(?:figure|table)\}(?:\[[^\]]*\])?\s*)(\\revtanda\{[^}]*\})", r"\2\n\n\1", s)
+        s = rev_markers(s, self.revisi)
         s = self.longtables(s)
         s = self.captions(s)
         s = self.headings(s)
@@ -298,9 +403,27 @@ class Flattener:
         return self.plumbing(s)
 
 
-def flatten() -> tuple[str, list[str], list[list[int]]]:
-    fl = Flattener()
+def glossary_tex(revisi: bool) -> str:
+    r"""Daftar Istilah as a two-column table, from the \istilah entries of config/glossary.tex (sorted by sort=)."""
+    src = strip_comments((KA / "config/glossary.tex").read_text())
+    rows = []
+    for m in re.finditer(r"\\istilah\[sort=\{([^}]*)\}\]", src):
+        _, i = read_group(src, m.end())
+        name, i = read_group(src, i)
+        desc, _ = read_group(src, i)
+        rows.append((m.group(1).lower(), name, desc))
+    if not rows:
+        return ""
+    body = "\n".join(f"{name} & {desc} \\\\ \\hline" for _, name, desc in sorted(rows))
+    mark = "ZZREVR01ZZ[Revisi R-01]ZZVERZZ\n\n" if revisi else ""
+    return ("\\chapter*{DAFTAR ISTILAH}\n" + mark + "\\begin{tabular}{|p{0.27\\linewidth}|p{0.63\\linewidth}|}\n\\hline\n"
+            "\\textbf{Istilah} & \\textbf{Keterangan} \\\\ \\hline\n" + body + "\n\\end{tabular}\n")
+
+
+def flatten(revisi: bool = False) -> tuple[str, list[str], list[list[int]]]:
+    fl = Flattener(revisi)
     thesis = strip_comments((KA / "thesis.tex").read_text())
+    thesis = rev_markers(thesis[thesis.index(r"\begin{document}"):], revisi)
     settings = strip_comments((KA / "config/settings.tex").read_text())
     judul = macro_arg(settings, "judul")
 
@@ -320,6 +443,10 @@ def flatten() -> tuple[str, list[str], list[list[int]]]:
         env_body(thesis, "abstractEN"),
         r"\noindent\textbf{Keywords:} " + macro_arg(thesis, "keywords"),
     ]
+    glossary = glossary_tex(revisi)
+    if glossary:
+        fl.right_columns(glossary)
+        parts.append(fl.plumbing(fl.refs(glossary)))
     for name in CHAPTERS:
         parts.append(fl.chapter_file(KA / f"src/01-body/{name}.tex"))
     parts.append(fl.chapter_file(KA / "src/99-backMatter/acknowledgement.tex"))
@@ -458,9 +585,13 @@ def refresh_previews(flat: str) -> None:
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--revisi", action="store_true", help="highlight \\rev text and add comments -> thesis-revisi.docx")
+    args = ap.parse_args()
+    out = KA / ("thesis-revisi.docx" if args.revisi else "thesis.docx")
     BUILD.mkdir(parents=True, exist_ok=True)
     print("flattening LaTeX ...")
-    flat, landscape, right_cols = flatten()
+    flat, landscape, right_cols = flatten(args.revisi)
     (BUILD / "thesis-flat.tex").write_text(flat)
     (BUILD / "metadata.yaml").write_text(metadata())
     (BUILD / "refs.lua").write_text(LUA_FILTER)
@@ -477,8 +608,10 @@ def main() -> None:
         "--bibliography=config/references.bib", "--csl=word/apa.csl", "--resource-path=.",
     ], check=True)
     print("adding front matter, page numbers and landscape pages ...")
-    frontmatter.finish(BUILD / "body.docx", KA / "thesis.docx", landscape, right_cols)
-    print(f"done: {KA / 'thesis.docx'}")
+    frontmatter.finish(BUILD / "body.docx", out, landscape, right_cols)
+    if args.revisi:
+        mark_revisions(out)
+    print(f"done: {out}")
 
 
 if __name__ == "__main__":

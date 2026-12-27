@@ -85,9 +85,15 @@ terms:
   - id: proses-hybrid
     find: '[Ss]crum \(\\f\{hybrid\}\)|berbasis proyek dan (\\f\{)?Scrum'
     in: [bab1, bab2, bab3]
-    use: 'proses hybrid tanpa sprint (non-Scrum)'
+    use: 'pendekatan pengembangan hibrida (non-Scrum)'
     why: 'Proses di XYZ adalah proses hybrid non-Scrum (DECISIONS.md).'
     severity: warn
+  - id: data-historis-proyek-okr
+    find: '[Dd]ata [Hh]istoris [Pp]royek(?! OKR)'
+    in: [thesis, bab1, bab2, bab3, bab4, bab5, diagrams]
+    use: 'data historis proyek OKR'
+    why: 'Istilah data selalu ditulis lengkap: data historis proyek OKR (DECISIONS.md).'
+    severity: error
   - id: fokus-estimasi
     find: '[Ee]stimation\}? kapasitas|estimasi kapasitas'
     in: all
@@ -151,8 +157,9 @@ terms:
   - id: lintas-situs-bukan-global
     find: '[Pp]erangkat lunak global|[Pp]engembangan global|secara global|[Gg]lobal [Ss]oftware [Dd]evelopment|\bGSD\b'
     in: [settings, thesis, bab1, bab3, bab4, bab5, diagrams]
+    allow: ['newglossaryentry|newacronym', '[Dd]alam literatur']
     use: '"lintas situs" (pekerjaan, tim, atau komposisi tim lintas situs)'
-    why: 'Kasus dan masalah dibingkai sebagai pekerjaan lintas situs, bukan pengembangan perangkat lunak global (DECISIONS.md §9). Transkrip di lampiran verbatim; Bab 2 boleh menyebut bidang itu saat memaparkan sumber. Kata kunci abstrak juga tidak memuatnya.'
+    why: 'Kasus dan masalah dibingkai sebagai pekerjaan lintas situs, bukan pengembangan perangkat lunak global (DECISIONS.md §9). Dua pengecualian: satu kalimat Bab 1 di definisi lintas situs yang menyebut GSD sebagai nama di literatur (kalimatnya memuat "dalam literatur"), dan entri Daftar Istilah. Transkrip di lampiran verbatim; Bab 2 boleh menyebut bidang itu saat memaparkan sumber. Kata kunci abstrak juga tidak memuatnya.'
     severity: error
   - id: lintas-situs-tidak-melebar
     find: '[Ss]ebaran tim|[Ll]intas tim|[Tt]ersebar|[Zz]ona waktu'

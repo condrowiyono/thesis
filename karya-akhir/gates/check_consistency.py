@@ -82,6 +82,7 @@ def lines(keys):
 def plain(s: str) -> str:
     for _ in range(3):
         s = re.sub(r"\\(?:f|bo|textit|textbf|emph|textcolor\{[^}]*\})\{([^{}]*)\}", r"\1", s)
+        s = re.sub(r"\\rev\{[^{}]*\}\{([^{}]*)\}", r"\1", s)  # penanda revisi: \rev{R-xx}{teks}
     s = s.replace("~", " ").replace("\\%", "%").replace("--", "–")
     return re.sub(r"\s+", " ", s).strip()
 
@@ -103,7 +104,7 @@ def braced(text: str, macro: str) -> str | None:
 
 
 def section_items(key: str, label: str) -> list[str]:
-    """\\item texts of the first enumerate after \\label{label}, up to the next \\section."""
+    """\\item texts after \\label{label}, up to the next \\section; the sentences when the section has no list."""
     rows = DOC[key]
     idx = next((i for i, (_, _, t) in enumerate(rows) if f"\\label{{{label}}}" in t), None)
     if idx is None:
@@ -115,6 +116,12 @@ def section_items(key: str, label: str) -> list[str]:
         m = re.match(r"\s*\\item\s+(.*)", t)
         if m:
             items.append(plain(m.group(1)))
+    if not items:  # subbab berbentuk narasi (tanpa daftar butir): kalimat-kalimatnya menjadi butir
+        for _, _, t in rows[idx + 1:]:
+            if re.match(r"\s*\\section\{", t):
+                break
+            if t.strip() and not t.lstrip().startswith(("%", "\\begin", "\\end")):
+                items.append(plain(t))
     return items
 
 

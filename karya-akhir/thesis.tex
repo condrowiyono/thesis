@@ -41,8 +41,43 @@
 % Pustaka TikZ untuk diagram yang dibangkitkan dari diagrams/*.yaml (lihat diagrams/build_diagrams.py).
 \usetikzlibrary{arrows.meta,fit,backgrounds,positioning,calc,shapes.geometric}
 
-% Entri glossary/akronim (opsional; saat ini kosong).
+% Penanda revisi seminar hasil. \rev{R-xx}{teks} menandai teks yang direvisi; R-xx adalah nomor baris tabel revisi.
+% Naskah final (./build.sh) mencetak teksnya biasa; naskah revisi (./build.sh revisi) menyorotnya dengan warna kuning.
+% \revtanda{R-xx} menandai blok baru yang tidak dapat disorot (tabel, gambar, daftar istilah).
+% Batas soul: \rev tidak boleh melintasi paragraf, \item, sel tabel, atau lingkungan; bungkus per kalimat atau per paragraf.
+\usepackage{soul}
+\newif\ifmodeRevisi
+\ifdefined\ModeRevisi\modeRevisitrue\fi
+\sethlcolor{yellow}
+\soulregister\f1
+\soulregister\bo1
+\soulregister\parencite7
+\soulregister\textcite7
+\soulregister\ref7
+% Setiap penanda mencatat halamannya ke .aux (\revpage{R-xx}{halaman}); tabel revisi membaca catatan ini.
+\makeatletter
+\newcommand{\revcatat}[1]{\protected@write\@auxout{}{\string\revpage{#1}{\thepage}}}
+\makeatother
+\providecommand{\revpage}[2]{}
+\newcommand{\rev}[2]{\revcatat{#1}\ifmodeRevisi\hl{#2}\else#2\fi}
+\newcommand{\revtanda}[1]{\revcatat{#1}\ifmodeRevisi\par\noindent\colorbox{yellow}{\footnotesize\textbf{Revisi #1}}\par\fi}
+
+% Naskah untuk cek kemiripan (./build.sh turnitin): footer "Universitas Indonesia" dikosongkan; build.sh lalu
+% mengambil halaman Bab 1 sampai Bab 5 saja (tanpa halaman depan, daftar referensi, dan lampiran).
+\makeatletter
+\ifdefined\ModeTurnitin\renewcommand{\UI@footerText}{}\fi
+\makeatother
+
+% Entri glossary/akronim (Daftar Istilah).
 \input{config/glossary}
+% Halaman Daftar Istilah dicetak di halaman depan, sesudah Daftar Lampiran (kelas hanya menyediakannya sesudah
+% daftar pustaka). \glsaddall mencetak semua entri tanpa \gls di teks.
+\makeatletter
+\patchcmd{\makefrontmatter}{\UI@renderFrontmatterLists}{\UI@renderFrontmatterLists
+  \glsaddall
+  \renewcommand{\glossarypreamble}{\revtanda{R-01}}%
+  \singlespacing\printglossaries\thispagestyle{first-pages}\UI@restoreMainSpacing}{}{\PackageWarning{thesis}{Daftar Istilah gagal ditambahkan ke halaman depan}}
+\makeatother
 
 % Berkas .bib (tanpa ekstensi).
 \bibliography{config/references}

@@ -12,11 +12,17 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   the quantitative analysis comes first and is the main study (QUAN -> qual); the interviews are the supporting
   study. Interviewees judge whether the findings match practice in their teams and explain the cross-site deviation
   (their responses may support, contradict or correct a finding), and they assess the draft recommendation. The two
-  kinds of data are integrated in the Pembahasan. The stage keeps the name Wawancara Konfirmasi; the manuscript does
+  kinds of data are integrated in the Pembahasan. The two interview stages (8 and 9) keep the name Wawancara
+  Konfirmasi; the manuscript does
   not say the interviews "mengonfirmasi jawaban PP1". Directed content analysis leans towards supporting evidence
   (Hsieh and Shannon 2005), which Subbab 3.5 states. Named in Subbab 3.1 and Tabel 3.1.
 - Teams work across three sites: Indonesia, Singapura and Tiongkok (one-hour time-zone gap), under a hybrid,
-  non-Scrum process.
+  non-Scrum process. Subbab 1.1 (only there) first describes the practice with sourced facts only (work runs per
+  project from planning to release, N1-01; quarterly planning and the estimate locked up front as the plan-driven
+  elements; daily stand-up, Lampiran 1 butir 2, as the agile element), then classifies it as a hybrid development
+  approach with Kuhrmann et al. (2017, ICSSP, DOI 10.1145/3084100.3084104, Crossref-checked; the citation sits on the
+  definition only). Facts without a source in the appendices or documents are not written: who proposes and selects
+  projects, one *Tech Lead* and one *Product Manager* per project, no sprints. Not "waterfall", not "Agile".
 - At the start of each triwulan, every OKR project is estimated in **orang-hari** by expert judgement
   (*Tech Lead* and *QA Lead*) at the *OKR Alignment*, and the estimate is locked before tasks are
   allocated. The process documentation estimates three times (*OKR Alignment*, feasibility study, task
@@ -93,17 +99,19 @@ dates or superseded versions. Terms that the manuscript must or must not use are
 - P2 (konsistensi): in cross-site projects, actual effort lies above the estimate more often and further than in
   single-site projects.
 - Both propositions are tentative; they are propositions, not hypotheses.
-- Alur Penelitian (Subbab 3.2, Gambar 3.1): nine stages, one subbab 3.2.n each, each naming the PP it answers.
-  1. Identifikasi Masalah (PP1, PP2): interview with N1 and document study → core problem, akar masalah, PP. It is
+- Alur Penelitian (Subbab 3.2, Gambar 3.1): ten stages, one subbab 3.2.n each, a stage that answers one PP names it in its title (stages 4, 5, 8: PP1; 6, 9: PP2); stages 1, 2, 3, 7 and 10 carry no PP label. The
+  figure shows that the answer to PP1 feeds PP2: stages 4, 5 and 8 belong to PP1, stages 6 and 9 to PP2, and the
+  confirmed findings of stage 8 are an input of stage 9. The label "(PP1, PP2)" is not used.
+  1. Identifikasi Masalah: interview with N1 and document study → core problem, akar masalah, PP. It is
      a stage of the Alur, not part of Subbab 3.4, as in all five example theses.
-  2. Tinjauan Literatur Sistematis (PP1, PP2): the SLR of §7.
-  3. Penyusunan Kerangka Teoretis (PP1, PP2): P1, P2 and the candidate mechanisms.
-  4. Pengumpulan dan Penyiapan Data PMP/Jira (PP1): §4 → the sampel.
+  2. Tinjauan Literatur Sistematis: the SLR of §7.
+  3. Penyusunan Kerangka Teoretis: P1, P2 and the candidate mechanisms.
+  4. Pengumpulan dan Penyiapan Data Historis Proyek OKR (PP1): §4 → the sampel.
   5. Analisis Korelasi dan Konsistensi (PP1): the three steps above and the decision rule (§5) as one stage; each
      step is set out in Subbab 3.5.
   6. Penyusunan Rancangan Rekomendasi (PP2): from the P1/P2 verdicts and the umpan balik of the kerangka. This is
      the only stage that drafts the recommendation.
-  7. Penyusunan dan Uji Keterbacaan Panduan Wawancara (PP1, PP2): guide items from Bab 2 sources; the readability
+  7. Penyusunan dan Uji Keterbacaan Panduan Wawancara: guide items from Bab 2 sources; the readability
      check is part of this stage. Gambar 3.1 shows it as the one decision of the figure, "Panduan mudah
      dipahami?": tidak → back to stage 7, ya → stage 8 (as Amanda and Wahyu). Two readers, listed in Bab 3
      (`tab:pembacaUji`): UK-1, an academic at a private university who has also worked more than 10 years at a
@@ -111,12 +119,20 @@ dates or superseded versions. Terms that the manuscript must or must not use are
      Manager* at XYZ with 5 years of experience, mainly in cross-site development, who is not one of N1–N4.
      The example theses used 5 readers (Chandra, Wahyu) or did not state a number (Amanda); two suffice here
      because the instrument is a seven-question interview guide, not a distributed questionnaire.
-  8. Wawancara Konfirmasi (PP1, PP2): one round, at the end of data collection, after stages 5 and 6. N1–N4
-     confirm the quantitative findings and the draft recommendation (§6). After all four interviews the draft is
-     adjusted, not drafted again: parts resting on unconfirmed findings are removed and the K7 changes applied. The
-     output is the confirmed findings and the final recommendation (as Wahyu's Konfirmasi Rekomendasi). In Subbab 3.5
-     Penyusunan Rekomendasi (the draft) comes before Analisis Wawancara (which ends with the adjustment).
-  9. Penarikan Kesimpulan dan Saran (PP1, PP2): from the P1/P2 verdicts, the confirmation results and the final
+  8. Wawancara Konfirmasi Temuan (PP1): N1–N4 respond to the quantitative findings (K1–K6, §6). Output: the
+     confirmed findings, which complete the answer to PP1.
+  9. Wawancara Konfirmasi Rancangan Rekomendasi (PP2): N1–N4 assess the draft recommendation (K7). After all four
+     interviews the draft is adjusted, not drafted again: parts resting on findings not confirmed in stage 8 are
+     removed and the K7 changes applied. Output: the final recommendation (as Wahyu's Konfirmasi Rekomendasi).
+     Stages 8 and 9 are held in the same interview session, one round at the end of data collection, after stages
+     5 and 6; the figure separates them by what each answers. In Subbab 3.5 Penyusunan Rekomendasi (the draft) comes
+     before Analisis Wawancara (which ends with the adjustment). Subbab 3.5.5 carries one plain flowchart (diagram alir, not an activity diagram) of how
+     the recommendation is formed (`fig:penyusunanRekomendasi`, from `diagrams/penyusunan-rekomendasi.yaml`): verdicts
+     and findings, the gap at *OKR Alignment*, the draft, K7, one decision per part of the draft (its finding
+     confirmed?), the final recommendation. Bab 4 gets no such figure. Basis of each step: the form of the draft from Jørgensen (2004); the confirmation with the
+     narasumber from Runeson and Höst (2009: results reviewed by case subjects raise validity); the remove-or-adjust
+     rule is the researcher's own and is not attributed to a source.
+  10. Penarikan Kesimpulan dan Saran: from the P1/P2 verdicts, the confirmation results and the final
      recommendation.
 
 ## 4. Data and measures
@@ -284,8 +300,9 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   Indonesian mixed with English); the codes (K1–K7 and the theme subcategories) are Indonesian for all four. Bab 4 cites
   interview codes as (N2, K3), narasumber and guide question, without verbatim quotes; the masked, cleaned
   transcripts of the four confirmation interviews are Lampiran 4–7 (`appendix:transkripN1`–`N4`, generated from
-  the masked docx, sectioned by K1–K7) and the readability form with the per-item ratings is Lampiran 3
-  (`appendix:ujiKeterbacaan`); if a quote from N1 or N4 is ever added, the researcher translates it
+  the masked docx, sectioned by K1–K7) and the readability form is Lampiran 3
+  (`appendix:ujiKeterbacaan`); the per-item ratings table (`tab:hasilUjiKeterbacaan`) is in Subbab 4.10, where the
+  text cites it; if a quote from N1 or N4 is ever added, the researcher translates it
   into Indonesian and Bab 3 then says so. Bab 3 states this with Dolan et al. (2023).
 - The author codes manually in ATLAS.ti Web (project "Correlation and Consistency of Effort Estimation"); its AI
   features (AI Coding, Intentional AI Coding, AI Summaries) are not used. Only masked transcripts are uploaded
@@ -310,8 +327,8 @@ dates or superseded versions. Terms that the manuscript must or must not use are
   (`sec:hasilEstimasiUlang`, the third description) and Rangkuman Simpulan Proposisi with the two sensitivity analyses.
   After the quantitative results (up to Rangkuman Simpulan Proposisi) come the draft
   recommendation (stage 6, `sec:rancanganRekomendasi`), the readability check of the guide (stage 7,
-  `sec:hasilUjiKeterbacaan`), the confirmation interview results (stage 8, `sec:hasilWawancara`: findings with
-  K1–K6 in `sec:konfirmasiTemuan`, the draft with K7 in `sec:konfirmasiRancangan`) and the final recommendation,
+  `sec:hasilUjiKeterbacaan`), the confirmation interview results (`sec:hasilWawancara`: stage 8, findings with
+  K1–K6 in `sec:konfirmasiTemuan`; stage 9, the draft with K7 in `sec:konfirmasiRancangan`) and the final recommendation,
   the adjusted draft (`sec:rekomendasiAkhir`). The chapter closes with Pembahasan (`sec:pembahasan`, per P1 and P2,
   ending with which PP is answered) and implikasi akademis then praktis (`sec:implikasi`), as Chandra, Amanda and
   Wahyu.
@@ -365,6 +382,15 @@ dates or superseded versions. Terms that the manuscript must or must not use are
 - Bab 1 never cites or links to Subbab 2.2 (Metode Pemilihan Literatur): no `\ref` to it or to anything in it,
   and no key cited there. Bab 1 rests on the case and general theory; the literature search is read later, so a
   link to it breaks the order of the argument. Gate 2 checks this (`section_scope` in `consistency.yaml`).
+- The front matter has a Daftar Istilah (the `uithesis` glossary support): every term, role, system and code a
+  reader outside XYZ may not know (lintas situs, tim lintas situs and the literature name GSD, OKR, *OKR Alignment*, the five roles,
+  PMP, Jira, *Epic*, *assignee*, orang-hari, estimasi *effort*, realisasi, deviasi, korelasi, konsistensi (not meleset),
+  garis ideal, estimasi ulang, but no codes: K, N, P, PP, R and S are left out). Entries live in `config/glossary.tex` (`\istilah`);
+  the page is printed in the front matter after Daftar Lampiran. Each entry gives the general meaning first, then "Dalam penelitian ini, …" (internal terms such as PMP and *OKR Alignment*: one sentence). Text keeps its own first-use definitions.
+- Bab 5 is at most two pages (the pembimbing's requirement): each recommendation gets one or two sentences (finding,
+  action, confirmation), the saran are compact narrative.
+- A list under a subbab needs at least one introductory sentence; a sentence plus bullets is fine (Subbab 1.5–1.7). Only
+  Subbab 1.3 and 1.4 open with a narrative that ties them to the pernyataan masalah of Subbab 1.2; Subbab 5.2 is narrative.
 
 ## 9. Terms
 
@@ -379,16 +405,23 @@ dates or superseded versions. Terms that the manuscript must or must not use are
 - *effort*: italic English. Estimasi *effort* is the one term for estimation in general and for the practice
   (title, literature, PP2, Tujuan 2, recommendation, Indonesian keywords); *effort estimation* appears only in
   English text (English keywords) and in the SLR search strings. Estimasi proyek OKR = the estimate of one OKR
-  project at XYZ. "Estimasi usaha" is not used.
+  project at XYZ. "Estimasi usaha" is not used. Bab 1 says once what is estimated: the number of orang-hari needed
+  to complete the work, not its duration and not the number of people.
 - Effort only: biaya (cost) is not an element of the estimate, the SLR (PICOC, criteria) or the discussion of its
   studies. The English search terms in Bab 2 and Lampiran 2 ("cost estimation", "cost overrun") stay as they were run.
 - Uji permutasi di dalam tim, never strata or berstrata in the manuscript; the P2 repeat is pengacakan label di dalam
   setiap gabungan tim dan kelas.
 - orang-hari; lintas situs; triwulan; proyek OKR; PMP/Jira (in that order);
   kerangka teoretis; proposisi; garis ideal; estimasi *Epic*; estimasi ulang; Tiongkok.
+- Data by content, tool as source: the term is always "data historis proyek OKR" in full (title of stage 4, Tujuan 1, Subbab 1.1, 1.2, 3.2.4, 3.4.1, Gambar 3.1), never "data historis proyek" alone and never PMP/Jira as the name of the data ("proyek" = proyek OKR: defined once in Subbab 1.1 and in Daftar Istilah; "proyek OKR" stays in full for the unit of analysis, Ruang Lingkup, Tabel 3.1 and the PP).
+  Its first description (Studi Dokumen) lists what the data hold (estimate per role, realisasi per *Epic*,
+  *assignee* per *Epic*, project status, change history) and names PMP and Jira as where they come from. Technical
+  sentences in Bab 3–4 may still name PMP/Jira.
 - Lintas situs, not global: the case and the problem are framed as pekerjaan or tim lintas situs, never as
   pengembangan perangkat lunak global or GSD, also not in the abstract keywords (estimasi effort, komposisi tim
-  lintas situs, studi kasus, metode campuran). The interview transcript stays verbatim; Bab 2 may name the field
+  lintas situs, studi kasus, metode campuran). Two exceptions name GSD as the literature's name for this kind of
+  work: one sentence in Bab 1 where lintas situs is first defined (orang dari dua situs atau lebih), and its
+  Daftar Istilah entry. The interview transcript stays verbatim; Bab 2 may name the field
   only when describing a source that uses it (for example the title of Britto et al. 2014). The prose also does not
   widen lintas situs into sebaran tim, tim tersebar, lintas tim or zona waktu, including the SLR review questions,
   PICOC and criteria; the English search terms stay as they were run.

@@ -15,17 +15,27 @@ Banyak proyek berprioritas tertinggi tidak selesai, ``walaupun pada perencanaan 
 Pekerjaan yang belum selesai menjadi \f{carry-over} ke triwulan berikutnya dan menambah \f{backlog} (N1-18).
 Tim pun bekerja melebihi kapasitas yang dianggarkan untuk mengejar ketertinggalan (N1-19).
 Keterangan ini hanya mencakup tim seorang \f{Project Manager} pada satu triwulan sehingga baru menjadi tanda adanya masalah.
-Gambaran yang lebih luas diperoleh dari data PMP yang diuraikan di bawah ini.
+\rev{R-05}{Gambaran yang lebih luas diperoleh dari data historis proyek OKR yang diuraikan di bawah ini.}
 
 XYZ mengelola pekerjaan pengembangan dalam proyek OKR (\f{objectives and key results}) per triwulan.
+\rev{R-05}{Selanjutnya, kata ``proyek'' dalam naskah ini berarti proyek OKR, kecuali pada uraian literatur.}
 Sebelum triwulan dimulai, \f{Tech Lead} dan \f{QA Lead} mengestimasi setiap proyek OKR dalam orang-hari melalui penilaian ahli \parencite{jorgensen2004}.
+\rev{R-03}{Estimasi \f{effort} ini menyatakan jumlah orang-hari yang dibutuhkan untuk menyelesaikan pekerjaan sebuah proyek, bukan lama pengerjaan (durasi) dan bukan jumlah orang.}
 Estimasi itu kemudian dikunci dalam rapat \f{OKR Alignment}.
 Estimasi yang dikunci ini, yang selanjutnya disebut estimasi proyek OKR, menjadi dasar alokasi tenaga kerja pada triwulan tersebut.
 Perusahaan mengharapkan estimasi itu sesuai dengan kebutuhan proyek yang sebenarnya (N1-20).
 Revisi di tengah triwulan juga diharapkan tidak diperlukan (N1-21).
 Dokumen proses memuat dua estimasi lanjutan, yaitu pada studi kelayakan dan pada penjadwalan tugas, tetapi hanya estimasi pertama yang dikunci untuk alokasi.
-Tim XYZ bekerja di Indonesia, Singapura, dan Tiongkok, dan pekerjaan satu proyek dapat terbagi di beberapa situs.
+
+\rev{R-04}{Proses kerja di XYZ berjalan per proyek, dari perencanaan hingga rilis (N1-01).}
+\rev{R-04}{Perencanaan per triwulan dan estimasi yang dikunci di awal merupakan unsur pendekatan tradisional yang berbasis rencana (\f{plan-driven}).}
+\rev{R-04}{Praktik \f{agile} juga dijalankan, misalnya \f{stand-up} harian, yaitu rapat singkat tim setiap hari (Lampiran~\ref{appendix:wawancara}, butir 2).}
+\rev{R-04}{Perpaduan ini tergolong pendekatan pengembangan hibrida (\f{hybrid development approach}), yaitu kombinasi pendekatan \f{agile} dan tradisional yang disesuaikan suatu organisasi dengan kebutuhannya \parencite{kuhrmann2017}.}
+
+\rev{R-02}{Tim XYZ bekerja di tiga situs, yaitu Indonesia, Singapura, dan Tiongkok.}
+\rev{R-02}{Proyek yang dikerjakan orang dari dua situs atau lebih disebut proyek lintas situs.}
 Sebagai contoh, \f{back end} dikerjakan di Tiongkok dan \f{front end} dikerjakan di Indonesia (N1-09).
+\rev{R-02}{Dalam literatur, pekerjaan seperti ini dikenal sebagai \f{Global Software Development} (GSD).}
 Pekerjaan proyek dan \f{assignee} (orang yang ditugaskan) dicatat di Jira.
 PMP, sistem manajemen proyek internal yang dibangun di atas Jira, mencatat estimasi dan realisasi \f{effort} setiap proyek.
 
@@ -49,7 +59,7 @@ Temuan ini selaras dengan rencana yang tampak dapat diselesaikan pada saat peren
 Akan tetapi, penelitian ini tidak menguji hubungan antara proyek yang meleset dan \f{release rate}.
 
 Data belum menunjukkan proyek mana yang meleset dan penyebabnya karena estimasi belum pernah dibandingkan dengan realisasi pada tingkat proyek.
-Dalam konteks ini, satu faktor menonjol, yaitu komposisi tim lintas situs: sebuah proyek dikerjakan oleh orang dari dua situs atau lebih.
+\rev{R-02}{Dalam konteks ini, satu faktor menonjol, yaitu komposisi tim lintas situs (proyek dikerjakan di satu situs atau lintas situs).}
 \f{Project Manager} tersebut berpengalaman sekitar lima tahun mengelola proyek lintas situs (N1-01, N1-03).
 Menurutnya, kebutuhan tenaga kerja sulit dihitung antara lain karena pekerjaan berlangsung lintas negara (N1-15).
 Ia juga mengingat sebuah proyek yang mundur beberapa hari karena kendala komunikasi (N1-08).
@@ -72,7 +82,7 @@ Temuan penelitian kemudian diolah menjadi umpan balik bagi \f{OKR Alignment}, te
 \section{Rumusan Masalah}
 \label{sec:rumusanMasalah}
 %-----------------------------------------------------------------------------%
-Masalah dirumuskan dari data PMP dan wawancara identifikasi masalah dengan seorang \f{Project Manager} (N1).
+\rev{R-05}{Masalah dirumuskan dari data historis proyek OKR di PMP dan wawancara identifikasi masalah dengan seorang \f{Project Manager} (N1).}
 Transkrip wawancara tersebut disajikan pada Lampiran~\ref{appendix:wawancara}.
 Perumusan dilakukan dalam tiga langkah: masalah inti, akar masalah, dan pernyataan masalah.
 
@@ -145,7 +155,7 @@ Penyebab lain pada Gambar~\ref{fig:akarMasalah} turut menimbulkan masalah inti, 
 Penyebab tersebut menyangkut kematangan kebutuhan, komunikasi kebutuhan, dan pengetahuan tim, sedangkan penelitian ini menyoroti cara \f{effort} diperhitungkan dalam estimasi.
 Akar masalah dipilih karena tiga alasan.
 Pertama, akar masalah didukung bukti wawancara dan data (N1-15, N1-19, data PMP).
-Kedua, akar masalah dapat diukur dengan data PMP/Jira yang sudah dimiliki perusahaan.
+\rev{R-05}{Kedua, akar masalah dapat diukur dengan data historis proyek OKR yang sudah dimiliki perusahaan di PMP/Jira.}
 Ketiga, akar masalah dapat ditindaklanjuti pada \f{OKR Alignment}, tempat estimasi dikunci.
 
 Analisis \f{5 Whys} dipakai untuk memeriksa bahwa akar masalah tidak bergantung pada cara peta pikiran digambar.
@@ -182,7 +192,10 @@ Proyek yang kemudian meleset pun tetap tersembunyi dalam rata-rata tingkat tim.
 \section{Pertanyaan Penelitian}
 \label{sec:pertanyaanPenelitian}
 %-----------------------------------------------------------------------------%
-Pertanyaan penelitian (PP) yang diajukan adalah sebagai berikut.
+\rev{R-08}{Mengacu pada pernyataan masalah pada Subbab~\ref{sec:rumusanMasalah}, penelitian ini mengajukan dua pertanyaan penelitian (PP).}
+\rev{R-08}{Pertanyaan pertama (PP1) berangkat dari deviasi pada proyek lintas situs yang tidak pernah diukur.}
+\rev{R-08}{Pertanyaan kedua (PP2) berangkat dari akibatnya, yaitu beban koordinasi lintas situs yang tidak dapat diperhitungkan saat estimasi dikunci.}
+\rev{R-08}{Jawaban PP1 menjadi dasar jawaban PP2, dan kedua pertanyaan itu dirumuskan sebagai berikut.}
 
 \begin{enumerate}
 	\item Bagaimana keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi proyek OKR di perusahaan XYZ?
@@ -194,10 +207,13 @@ Pertanyaan penelitian (PP) yang diajukan adalah sebagai berikut.
 \section{Tujuan Penelitian}
 \label{sec:tujuanPenelitian}
 %-----------------------------------------------------------------------------%
-Tujuan penelitian ini adalah sebagai berikut.
+\rev{R-08}{Kedua pertanyaan penelitian diturunkan dari pernyataan masalah pada Subbab~\ref{sec:rumusanMasalah}, dan setiap pertanyaan dijawab melalui satu tujuan penelitian.}
+\rev{R-08}{Tujuan pertama menjawab PP1 dengan menganalisis deviasi proyek lintas situs yang selama ini tidak pernah diukur.}
+\rev{R-08}{Tujuan kedua menjawab PP2 dengan mengolah hasil analisis itu menjadi rekomendasi bagi \f{OKR Alignment}, tempat estimasi dikunci.}
+\rev{R-08}{Kedua tujuan tersebut dirumuskan sebagai berikut.}
 
 \begin{enumerate}
-	\item Menganalisis keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi proyek OKR berdasarkan data historis dari PMP/Jira.
+	\item \rev{R-05}{Menganalisis keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi estimasi proyek OKR berdasarkan data historis proyek OKR.}
 	\item Merumuskan rekomendasi perbaikan praktik estimasi \f{effort} pada \f{OKR Alignment} berdasarkan temuan tujuan pertama dan hasil wawancara.
 \end{enumerate}
 

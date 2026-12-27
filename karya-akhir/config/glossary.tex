@@ -1,9 +1,41 @@
 %
-% Daftar istilah dan akronim (opsional).
+% Daftar Istilah (DECISIONS.md bagian 8).
 %
-% Contoh istilah:
-%   \newglossaryentry{gsd}{name={GSD}, description={\f{Global Software Development}}}
-% Contoh akronim:
-%   \newacronym{pmp}{PMP}{\f{Project Management Platform}}
+% Kelas uithesis memuat glossaries-extra dengan opsi nomain, sehingga setiap entri
+% didaftarkan ke daftar akronim (type=\acronymtype), yang dicetak \makeglossarypage
+% dengan judul "Daftar Istilah". Kunci sort mengatur urutan abjad.
+% Agar semua entri tercetak tanpa \gls di teks, thesis.tex memanggil \glsaddall
+% sebelum \makeglossarypage.
 %
-% Saat ini belum ada entri; halaman daftar istilah tidak dicetak.
+% Definisi mengikuti definisi pada Bab 1--4; teks bab tetap memuat definisinya sendiri.
+%
+\newcommand{\istilah}[4][]{%
+	\newglossaryentry{#2}{type=\acronymtype, name={#3}, description={#4}, #1}%
+}
+
+% Istilah
+\istilah[sort={assignee}]{assignee}{\f{assignee}}{Orang yang ditugaskan pada suatu item kerja di alat pelacak isu. Dalam penelitian ini, \f{assignee} adalah orang yang ditugaskan pada pekerjaan proyek dan dicatat di Jira.}
+\istilah[sort={deviasi}]{deviasi}{deviasi}{Penyimpangan dari suatu acuan. Dalam penelitian ini, deviasi adalah realisasi suatu proyek relatif terhadap estimasinya; deviasi positif berarti realisasi melebihi estimasi.}
+\istilah[sort={engineering manager}]{engineeringManager}{\f{Engineering Manager}}{Peran manajerial yang memimpin tim pengembang perangkat lunak.}
+\istilah[sort={epic}]{epic}{\f{Epic}}{Item kerja berukuran besar yang menggambarkan sebuah fitur secara garis besar dan dipecah menjadi item kerja yang lebih kecil. Dalam penelitian ini, \f{Epic} adalah bagian pekerjaan sebuah proyek OKR.}
+\istilah[sort={estimasi effort}]{estimasiEffort}{estimasi \f{effort}}{Perkiraan \f{effort} yang dibutuhkan untuk menyelesaikan suatu pekerjaan pengembangan perangkat lunak. Dalam penelitian ini, estimasi \f{effort} menyatakan jumlah orang-hari untuk menyelesaikan pekerjaan proyek, bukan durasi atau jumlah orang.}
+\istilah[sort={estimasi ulang}]{estimasiUlang}{estimasi ulang}{Perubahan estimasi suatu pekerjaan setelah perencanaan selesai. Dalam penelitian ini, estimasi ulang adalah perubahan estimasi sebuah \f{Epic} lebih dari satu jam setelah \f{Epic} itu mulai dikerjakan.}
+\istilah[sort={garis ideal}]{garisIdeal}{garis ideal}{Garis yang menunjukkan realisasi yang sebanding dengan estimasinya. Dalam penelitian ini, garis ideal adalah rasio realisasi terhadap estimasi sebesar satu.}
+\istilah[sort={gsd}]{gsd}{GSD}{\f{Global software development}, yaitu bidang yang menelaah pengembangan perangkat lunak yang dibagi ke beberapa lokasi kerja yang terpisah secara geografis. Dalam penelitian ini, GSD hanya disebut sebagai nama dalam literatur untuk pengembangan perangkat lunak lintas situs.}
+\istilah[sort={jira}]{jira}{Jira}{Alat pelacak isu, yaitu alat pencatat pekerjaan pengembangan perangkat lunak. Dalam penelitian ini, Jira adalah sistem tempat pekerjaan proyek dan \f{assignee} dicatat.}
+\istilah[sort={konsistensi}]{konsistensi}{konsistensi}{Kesebandingan realisasi dengan estimasi yang diberikan. Dalam penelitian ini, konsistensi adalah kedekatan realisasi dengan estimasinya terhadap garis ideal, termasuk arah penyimpangannya.}
+\istilah[sort={korelasi}]{korelasi}{korelasi}{Ukuran statistik hubungan antara dua variabel. Dalam penelitian ini, korelasi adalah kesearahan estimasi dengan realisasi.}
+\istilah[sort={lintas situs}]{lintasSitus}{lintas situs}{Sifat pekerjaan pengembangan perangkat lunak yang dibagi ke beberapa situs, yaitu lokasi kerja yang terpisah secara geografis. Dalam penelitian ini, proyek lintas situs adalah proyek yang dikerjakan oleh orang dari dua situs atau lebih.}
+\istilah[sort={okr}]{okr}{OKR}{\f{Objectives and key results}, yaitu kerangka penetapan sasaran beserta hasil kunci yang terukur. Dalam penelitian ini, pekerjaan pengembangan di perusahaan XYZ dikelola dalam proyek OKR per triwulan.}
+\istilah[sort={okr alignment}]{okrAlignment}{\f{OKR Alignment}}{Rapat internal perusahaan XYZ sebelum triwulan dimulai, tempat estimasi proyek OKR dibuat dan dikunci.}
+\istilah[sort={orang-hari}]{orangHari}{orang-hari}{Satuan \f{effort} (\f{man-day}), yaitu pekerjaan satu orang selama satu hari kerja. Dalam penelitian ini, estimasi dan realisasi proyek OKR dinyatakan dalam orang-hari.}
+\istilah[sort={pmp}]{pmp}{PMP}{Sistem manajemen proyek internal perusahaan XYZ yang dibangun di atas Jira dan mencatat estimasi serta realisasi \f{effort} setiap proyek.}
+\istilah[sort={product manager}]{productManager}{\f{Product Manager}}{Peran yang bertanggung jawab atas arah dan kebutuhan suatu produk. Dalam penelitian ini, \f{Product Manager} menetapkan kebutuhan dan lingkup produk.}
+\istilah[sort={project manager}]{projectManager}{\f{Project Manager}}{Peran yang bertanggung jawab atas perencanaan dan pelaksanaan proyek. Dalam penelitian ini, \f{Project Manager} mengelola proyek dari perencanaan hingga rilis.}
+\istilah[sort={proyek}]{proyek}{proyek}{Rencana pekerjaan dengan sasaran khusus dan saat penyelesaian yang tegas. Dalam penelitian ini, proyek berarti proyek OKR, yaitu pekerjaan pengembangan perusahaan XYZ yang dikelola per triwulan dalam kerangka OKR dan diestimasi dalam orang-hari.}
+\istilah[sort={qa lead}]{qaLead}{\f{QA Lead}}{Pemimpin tim penguji atau penjaminan mutu (\f{quality assurance}) perangkat lunak. Dalam penelitian ini, \f{QA Lead} menyusun estimasi proyek OKR bersama \f{Tech Lead}.}
+\istilah[sort={realisasi}]{realisasi}{realisasi}{\f{Effort} yang benar-benar terpakai untuk menyelesaikan suatu pekerjaan. Dalam penelitian ini, realisasi adalah \f{effort} yang dijadwalkan pada semua \f{Epic} sebuah proyek, diambil dari ruas Actual Effort di PMP.}
+\istilah[sort={satu situs}]{satuSitus}{satu situs}{Sifat pekerjaan yang semua pelakunya berada di satu situs. Dalam penelitian ini, proyek satu situs adalah proyek yang semua \f{assignee}-nya berasal dari satu situs.}
+\istilah[sort={tech lead}]{techLead}{\f{Tech Lead}}{Pemimpin teknis tim pengembang perangkat lunak. Dalam penelitian ini, \f{Tech Lead} menyusun estimasi proyek OKR bersama \f{QA Lead}.}
+
+\istilah[sort={tim lintas situs}]{timLintasSitus}{tim lintas situs}{Tim pengembang perangkat lunak yang anggotanya bekerja di dua situs atau lebih. Dalam penelitian ini, komposisi tim lintas situs ditentukan per proyek dari situs para \f{assignee}-nya: proyek tergolong lintas situs bila \f{assignee}-nya berasal dari dua situs atau lebih.}

@@ -52,3 +52,11 @@ ringkasan-wawancara/formulir-*.tex
 ringkasan-wawancara/lampiran-*.tex
 ringkasan-wawancara/borang-k-*.tex
 ringkasan-wawancara/daftar-k-*.tex
+
+# Naskah revisi (./build.sh revisi dan word/build_docx.py --revisi)
+thesis-revisi.pdf
+thesis-revisi.docx
+thesis-revisi.*
+
+# Naskah cek kemiripan (./build.sh turnitin)
+thesis-turnitin*

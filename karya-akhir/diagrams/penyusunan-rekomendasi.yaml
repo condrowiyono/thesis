@@ -1,0 +1,86 @@
+# Penyusunan rekomendasi (Subbab 3.5.5, fig:penyusunanRekomendasi) -- source of
+# assets/diagrams/penyusunan-rekomendasi.tex.
+# Edit, then run (repo root):
+#   .venv/bin/python karya-akhir/diagrams/build_diagrams.py penyusunan-rekomendasi --preview
+# A plain flowchart with a loop over the parts of the draft. The steps follow Subbab 3.2, 3.5.5 and 3.5.6 (bab3.tex)
+# and Subbab 4.9, 4.11 and 4.12 (bab4.tex): findings from the P1/P2 verdicts -> gap at the OKR Alignment -> draft
+# as per-project feedback (Jorgensen 2004) -> findings confirmed through K1-K6 and draft through K7 (one box) ->
+# each part of the draft in turn: removed when its finding is not confirmed, otherwise adjusted to the K7 answers
+# -> final recommendation once every part has been checked. Do not add steps the text lacks.
+
+width: 15
+font: \footnotesize
+
+# White boxes only, as in the other figures.
+styles:
+  langkah:   {fill: white, draw: black!80, line width: 0.8pt, inner sep: 5pt}
+  ujung:     {fill: white, draw: black!80, line width: 0.8pt, rounded corners: 9pt, inner sep: 4pt}
+  keputusan: {shape: diamond, aspect: 3.2, fill: white, draw: black!80, line width: 0.8pt, inner sep: 0pt}
+
+edge_styles:
+  flow: {draw: black!70}
+
+nodes:
+  - {id: mulai, at: [5.5, 0.0], width: 2.2, style: ujung, text: Mulai}
+  - id: a1
+    at: [5.5, -1.25]
+    width: 8.0
+    style: langkah
+    text: Perangkuman temuan dari putusan P1 dan P2 serta penentuan kesenjangan
+  - id: a3
+    at: [5.5, -2.65]
+    width: 8.0
+    style: langkah
+    text: Penyusunan rancangan rekomendasi berbentuk umpan balik estimasi--realisasi per proyek
+    cite: [jorgensen2004]
+    inline_cite: true
+  - id: a4
+    at: [5.5, -4.05]
+    width: 8.0
+    style: langkah
+    text: Konfirmasi temuan (K1 sampai K6) dan rancangan (K7) kepada narasumber
+  - id: periksa
+    at: [5.5, -5.45]
+    width: 8.0
+    style: langkah
+    text: Pemeriksaan satu bagian rancangan menurut temuan dasarnya
+  - id: kp
+    at: [5.5, -7.15]
+    width: 4.3
+    style: keputusan
+    text: Temuan dasarnya terkonfirmasi?
+  - id: hapus
+    at: [12.6, -7.15]
+    width: 3.8
+    style: langkah
+    text: Penghapusan bagian rancangan itu
+  - id: ubah
+    at: [5.5, -8.9]
+    width: 8.0
+    style: langkah
+    text: Penyesuaian bagian rancangan itu menurut jawaban K7
+  - id: kp2
+    at: [5.5, -10.6]
+    width: 4.3
+    style: keputusan
+    text: Semua bagian rancangan sudah diperiksa?
+  - id: a5
+    at: [5.5, -12.35]
+    width: 8.0
+    style: langkah
+    text: Penetapan rekomendasi akhir
+  - {id: selesai, at: [5.5, -13.45], width: 2.2, style: ujung, text: Selesai}
+
+edges:
+  - {from: mulai, to: a1, style: flow}
+  - {from: a1, to: a3, style: flow}
+  - {from: a3, to: a4, style: flow}
+  - {from: a4, to: periksa, style: flow}
+  - {from: periksa, to: kp, style: flow}
+  - {from: kp, to: ubah, style: flow, label: "Ya", label_pos: right}
+  - {from: kp.east, to: hapus.west, style: flow, label: "Tidak"}
+  - {from: hapus.south, to: kp2.east, style: flow, via: [[12.6, -10.6]]}
+  - {from: ubah, to: kp2, style: flow}
+  - {from: kp2.west, to: periksa.west, style: flow, via: [[0.6, -10.6], [0.6, -5.45]], label: "Belum"}
+  - {from: kp2, to: a5, style: flow, label: "Sudah", label_pos: right}
+  - {from: a5, to: selesai, style: flow}

@@ -54,6 +54,11 @@ grep -a 'Overfull' thesis.log         # table/figure width problems
 grep -iE 'WARN|ERROR' thesis.blg      # biber (bibliography) problems
 ```
 
+**Revision copy** (seminar-hasil revisions): changed sentences are wrapped in `\rev{R-xx}{…}` and new blocks marked
+with `\revtanda{R-xx}` (macros in `thesis.tex`; `\rev` holds one sentence, never a `\label`, an environment or a
+blank line). `./build.sh revisi` gives `thesis-revisi.pdf` with yellow highlight; `build_docx.py --revisi` gives
+`thesis-revisi.docx` with highlight and one Word comment per change. The normal build prints the same text plain.
+
 A build takes about a minute. Run it in the background or with a long timeout, then read
 `thesis.log` rather than streaming output.
 
@@ -75,8 +80,8 @@ details in the docstring of `karya-akhir/word/build_docx.py`):
 
 Gate 3 reads the map in `karya-akhir/gates/alignment.yaml`; add its items as Bab 1–3 are written.
 
-**Edit a manuscript diagram** (Gambar 1.1 analisis akar masalah, Gambar 2.1 kerangka teoretis and Gambar 3.1
-alur penelitian are TikZ generated from YAML; never edit the generated `.tex` or swap in an image):
+**Edit a manuscript diagram** (Gambar 1.1 analisis akar masalah, Gambar 2.1 kerangka teoretis, Gambar 3.1
+alur penelitian and Gambar 3.2 penyusunan rekomendasi are TikZ generated from YAML; never edit the generated `.tex` or swap in an image):
 
 ```sh
 .venv/bin/python karya-akhir/diagrams/build_diagrams.py kerangka-teoretis --preview   # ~10 s, PNG in diagrams/preview/

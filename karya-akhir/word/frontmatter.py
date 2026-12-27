@@ -60,6 +60,8 @@ class Settings:
         self.pembimbing = self.arg("pembimbing")
         self.penguji = [self.arg_at(m.end()) for m in re.finditer(r"\\penguji(?![A-Za-z])", text)]
         self.bulan_tahun = self.arg("bulanTahun")
+        self.tanggal_siap_sidang = self.arg("tanggalSiapSidang")
+        self.tanggal_lulus = self.arg("tanggalLulus")
         self.tahun_akademik = self.arg("tahunAkademik")
         self.kota = self.arg("kota")
         self.tipe, _ = self.args("namaTipeTesis", 2)
@@ -191,7 +193,7 @@ def signature_block(b: Builder, st: Settings, before: float) -> None:
     b.kv("Nama", st.penulis, x, bold="lv", before=before)
     b.kv("NPM", st.npm, x, bold="lv")
     b.kv("Tanda Tangan", "", x, bold="l")
-    b.kv("Tanggal", st.bulan_tahun, x, bold="lv", before=36)
+    b.kv("Tanggal", st.tanggal_siap_sidang, x, bold="lv", before=36)
 
 
 def orisinalitas(b: Builder, st: Settings) -> None:
@@ -222,7 +224,7 @@ def pengesahan(b: Builder, st: Settings) -> None:
         b.p(f"{role}\t:\t{name}\t(\t)", indent=6, tabs=tabs, after=16)
     x = (6, 83, 98)
     b.kv("Ditetapkan di", st.kota, x, before=100)
-    b.kv("Tanggal", st.bulan_tahun, x)
+    b.kv("Tanggal", st.tanggal_lulus, x)
 
 
 def pernyataan_ai(b: Builder, st: Settings) -> None:
@@ -250,12 +252,12 @@ def surat_pernyataan(b: Builder, st: Settings) -> None:
     b.p("Apabila suatu saat nanti terbukti saya melakukan plagiat, maka saya akan menerima sanksi yang telah "
         "ditetapkan.", align=J, before=14)
     b.p("Demikian pernyataan ini saya buat dengan sebenarnya.", before=14)
-    b.p(f"{st.kota}, {st.bulan_tahun}", before=30)
+    b.p(f"{st.kota}, {st.tanggal_siap_sidang}", before=30)
     b.p(f"({st.penulis})", before=50)
 
 
 def penutup_kata_pengantar(b: Builder, st: Settings) -> None:
-    b.p(f"{st.kota}, {st.bulan_tahun}", align=R, before=18)
+    b.p(f"{st.kota}, {st.tanggal_siap_sidang}", align=R, before=18)
     b.p(st.penulis, align=R, before=48)
 
 
@@ -279,7 +281,7 @@ def persetujuan_publikasi(b: Builder, st: Settings) -> None:
     b.p("Demikian pernyataan ini saya buat dengan sebenarnya.", before=10)
     x = (131, 204, 219)
     b.kv("Dibuat di", st.kota, x, before=30)
-    b.kv("Pada tanggal", st.bulan_tahun, x)
+    b.kv("Pada tanggal", st.tanggal_siap_sidang, x)
     b.p("Yang menyatakan", indent=170)
     b.p(f"({st.penulis})", indent=170, before=56)
 
@@ -453,12 +455,19 @@ def fit_widths(doc: Document, landscape_ids: set[int]) -> None:
             tblw = el.find(f"{qn('w:tblPr')}/{qn('w:tblW')}")
             cols = el.findall(f"{qn('w:tblGrid')}/{qn('w:gridCol')}")
             if tblw is not None and tblw.get(qn("w:type")) == "pct" and cols:
-                target = int(tblw.get(qn("w:w"))) / 5000 * text_twips[land]
+                # The PDF adds the cell padding to the column widths, so a spec of 0.86-0.92\linewidth fills
+                # the text block there; in Word the padding is inside the column, so such a table is stretched.
+                share = int(tblw.get(qn("w:w"))) / 5000
+                target = (1.0 if share >= 0.75 else share) * text_twips[land]
                 factor = target / sum(int(c.get(qn("w:w"))) for c in cols)
                 for c in cols:
                     c.set(qn("w:w"), str(round(int(c.get(qn("w:w"))) * factor)))
                 tblw.set(qn("w:type"), "dxa")
                 tblw.set(qn("w:w"), str(round(target)))
+            if el.find(f"{qn('w:tblPr')}/{qn('w:jc')}") is None:  # tables are centred in the PDF
+                tblw_any = el.find(f"{qn('w:tblPr')}/{qn('w:tblW')}")
+                jc = _el("w:jc", **{"w:val": "center"})
+                tblw_any.addnext(jc) if tblw_any is not None else el.find(qn("w:tblPr")).append(jc)
         elif land:
             for extent in el.iter(qn("wp:extent")):
                 cx, cy = int(extent.get("cx")), int(extent.get("cy"))
@@ -594,13 +603,18 @@ def finish(src: Path, dst: Path, landscape: list[str], right_cols: list[list[int
     abstract = _find(doc, "Heading 1", "ABSTRACT")._p
     abstrak_header(Builder(doc, abstract.getnext()), st, english=True)
 
-    b = Builder(doc, _find(doc, "Heading 1", "BAB 1")._p)
+    # The lists go before Daftar Istilah when the manuscript has one, so the order matches the PDF.
+    try:
+        first = _find(doc, "Heading 1", "DAFTAR ISTILAH")._p
+    except LookupError:
+        first = _find(doc, "Heading 1", "BAB 1")._p
+    b = Builder(doc, first)
     daftar(b, "DAFTAR ISI", 'TOC \\o "1-3" \\h \\z \\u')
     marks = Bookmarks(doc)
     daftar_entries(b, "DAFTAR GAMBAR", collect(doc, ("Image Caption",), marks), 70)
     daftar_entries(b, "DAFTAR TABEL", collect(doc, ("Table Caption",), marks), 60)
     daftar_entries(b, "DAFTAR LAMPIRAN", collect(doc, ("Judul Lampiran",), marks), 75)
-    b.section_break(body_sect)
+    Builder(doc, _find(doc, "Heading 1", "BAB 1")._p).section_break(body_sect)
 
     ids = landscape_blocks(doc, landscape, body_sect)
     setup_sections(doc, ids)

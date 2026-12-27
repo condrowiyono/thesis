@@ -63,13 +63,15 @@ Urutan pemakaiannya diuraikan pada Subbab~\ref{sec:alurPenelitian}.
 \section{Alur Penelitian}
 \label{sec:alurPenelitian}
 %-----------------------------------------------------------------------------%
-Penelitian ini dijalankan dalam sembilan tahap yang dimuat pada Gambar~\ref{fig:alurPenelitian}.
-Setiap tahap pada gambar itu memiliki masukan, proses, dan luaran.
-Judul setiap tahap menyebut PP yang dijawab.
-Satu-satunya simpul keputusan terletak sesudah tahap ketujuh, yaitu pemeriksaan apakah panduan wawancara mudah dipahami.
-Kesembilan tahap diuraikan berurutan sesudah gambar.
+\rev{R-07}{Penelitian ini terdiri atas sepuluh tahap (Gambar~\ref{fig:alurPenelitian}).}
+\rev{R-07}{Pada gambar tersebut, setiap tahap ditampilkan bersama masukan, proses, dan luarannya.}
+\rev{R-07}{Tahap yang menjawab satu pertanyaan penelitian mencantumkan PP tersebut pada judulnya.}
+\rev{R-07}{Jawaban PP1 menjadi dasar PP2 melalui dua jalur: putusan pada tahap kelima dipakai pada tahap keenam, dan hasil konfirmasi temuan pada tahap kedelapan dipakai pada tahap kesembilan.}
+\rev{R-07}{Alur ini memiliki satu simpul keputusan sesudah tahap ketujuh, yaitu pemeriksaan apakah panduan wawancara mudah dipahami.}
+\rev{R-07}{Setiap tahap diuraikan sesudah gambar.}
 
 \begin{figure}[htbp]
+	\revtanda{R-07}
 	\centering
 	% Dibangkitkan dari diagrams/alur-penelitian.yaml oleh diagrams/build_diagrams.py; sunting berkas YAML-nya.
 	\input{assets/diagrams/alur-penelitian.tex}
@@ -96,12 +98,14 @@ Tahap ini memberi dasar literatur bagi jawaban PP1 dan PP2.
 \label{sec:tahapKerangkaTeoretis}
 Masukan pada tahap ini adalah sintesis penelitian sebelumnya dan landasan teori.
 Dari kedua masukan itu dirumuskan konstruk, proposisi, dan mekanisme kandidat.
-Luaran tahap ini adalah kerangka teoretis dengan proposisi P1 dan P2 pada Subbab~\ref{sec:kerangkaTeoretis}.
+\rev{R-17}{Luaran tahap ini adalah kerangka teoretis dengan proposisi P1 dan P2, yang dituangkan pada Subbab~\ref{sec:kerangkaTeoretis}.}
+\rev{R-17}{Bab ini hanya merujuk kerangka tersebut dan tidak merumuskannya ulang.}
 Kerangka tersebut mengarahkan analisis untuk PP1 dan menyediakan dasar rekomendasi untuk PP2.
 
-\subsection{Pengumpulan dan Penyiapan Data PMP/Jira}
+\subsection{Pengumpulan dan Penyiapan Data Historis Proyek OKR}
 \label{sec:tahapPenyiapanData}
-Masukan pada tahap ini adalah ekspor data proyek OKR dari PMP/Jira dan data keanggotaan tim.
+\revtanda{R-05}
+\rev{R-05}{Masukan pada tahap ini adalah data historis proyek OKR dari PMP/Jira dan data keanggotaan tim.}
 Proyek OKR disaring dengan kriteria S1--S5, lalu komposisi timnya ditentukan dari situs orang yang mengerjakannya.
 Cara memperoleh setiap ukuran diuraikan pada Subbab~\ref{sec:studiDokumen}, sedangkan kriteria penyaringan diuraikan pada Subbab~\ref{sec:populasiSampel}.
 Luaran tahap ini adalah sampel.
@@ -133,15 +137,23 @@ Perulangan ini digambarkan oleh simpul keputusan pada Gambar~\ref{fig:alurPeneli
 Luaran tahap ini adalah panduan wawancara yang telah diuji keterbacaannya, yang dimuat pada Subbab~\ref{sec:instrumenPenelitian}.
 Tahap ini menyiapkan instrumen wawancara untuk PP1 dan PP2.
 
-\subsection{Wawancara Konfirmasi}
-\label{sec:tahapWawancaraKonfirmasi}
-Masukan pada tahap ini adalah panduan wawancara, temuan kuantitatif, dan rancangan rekomendasi.
-Oleh karena itu, tahap ini dilakukan sesudah temuan kuantitatif dan rancangan rekomendasi tersedia.
-Narasumber N1--N4 diwawancarai tentang keduanya (Subbab~\ref{sec:wawancara}).
+\subsection{Wawancara Konfirmasi Temuan}
+\label{sec:tahapKonfirmasiTemuan}
+\revtanda{R-07}
+\rev{R-07}{Masukan pada tahap ini adalah panduan wawancara dan temuan kuantitatif.}
+\rev{R-07}{Narasumber N1--N4 menanggapi dan menjelaskan temuan tersebut melalui K1 sampai K6 (Subbab~\ref{sec:wawancara}).}
 Jawaban mereka kemudian dikodekan dengan cara pada Subbab~\ref{sec:analisisWawancara}.
-Sesudah keempat wawancara selesai, rancangan rekomendasi disesuaikan dengan hasil konfirmasi.
-Luaran tahap ini adalah hasil konfirmasi temuan kuantitatif dan rekomendasi akhir.
-Pada tahap ini, temuan kuantitatif untuk PP1 ditanggapi dan dijelaskan oleh narasumber, sedangkan rancangan rekomendasi untuk PP2 dinilai dan disesuaikan.
+\rev{R-07}{Luaran tahap ini adalah hasil konfirmasi temuan kuantitatif.}
+\rev{R-07}{Tahap ini melengkapi jawaban PP1 dengan tanggapan dan penjelasan narasumber.}
+
+\subsection{Wawancara Konfirmasi Rancangan Rekomendasi}
+\label{sec:tahapKonfirmasiRancangan}
+\revtanda{R-07}
+\rev{R-07}{Masukan pada tahap ini adalah hasil konfirmasi temuan kuantitatif dari tahap kedelapan dan rancangan rekomendasi.}
+\rev{R-07}{Narasumber N1--N4 menilai rancangan tersebut melalui K7, dalam sesi wawancara yang sama dengan tahap kedelapan.}
+\rev{R-07}{Sesudah keempat wawancara selesai, rancangan disesuaikan dengan hasil konfirmasi temuan dan jawaban K7 (Subbab~\ref{sec:analisisWawancara}).}
+\rev{R-07}{Luaran tahap ini adalah rekomendasi akhir.}
+\rev{R-07}{Tahap ini menjawab PP2.}
 
 \subsection{Penarikan Kesimpulan dan Saran}
 \label{sec:tahapKesimpulan}
@@ -155,7 +167,7 @@ Luaran tahap ini adalah jawaban PP1 dan PP2 serta saran.
 \label{sec:instrumenPenelitian}
 %-----------------------------------------------------------------------------%
 Instrumen penelitian ini adalah panduan wawancara konfirmasi yang terdiri atas tujuh pertanyaan terbuka (K1 sampai K7) dalam empat kelompok.
-Panduan ini dipakai pada tahap wawancara konfirmasi (Subbab~\ref{sec:tahapWawancaraKonfirmasi}).
+\rev{R-07}{Panduan ini dipakai pada kedua tahap wawancara konfirmasi (Subbab~\ref{sec:tahapKonfirmasiTemuan} dan Subbab~\ref{sec:tahapKonfirmasiRancangan}).}
 Setiap pertanyaan diturunkan dari sumber literatur pada Bab 2, sehingga jawaban narasumber dapat dibandingkan dengan literatur tersebut.
 Sebelum setiap pertanyaan, narasumber diperlihatkan satu temuan singkat dari tahap analisis (K1 sampai K6) atau isi rancangan rekomendasi dari tahap penyusunan rancangan (K7).
 Tabel~\ref{tab:panduanKonfirmasi} memuat pertanyaan, topik, dan referensi setiap butir.
@@ -225,8 +237,9 @@ Wawancara menghasilkan tanggapan dan penjelasan narasumber atas temuan dari samp
 
 \subsection{Studi Dokumen}
 \label{sec:studiDokumen}
-Studi dokumen mencakup data proyek OKR dari PMP/Jira dan dokumen proses estimasi perusahaan XYZ.
-Data proyek berasal dari ekspor PMP/Jira bulan Desember 2026 dan mencakup triwulan ketiga 2024 hingga triwulan kedua 2026.
+\rev{R-05}{Studi dokumen mencakup data historis proyek OKR dan dokumen proses estimasi perusahaan XYZ.}
+\rev{R-05}{Data historis itu memuat estimasi \f{effort} per peran, realisasi \f{effort} terjadwal per \f{Epic}, \f{assignee} per \f{Epic}, status proyek, dan riwayat perubahan.}
+\rev{R-05}{Sumbernya adalah ekspor PMP/Jira bulan Desember 2026, yang mencakup triwulan ketiga 2024 hingga triwulan kedua 2026.}
 Proyek yang terbawa ke triwulan berikutnya dihitung pada triwulan tempat proyek itu kini tercatat.
 Dua ruas data berasal dari sumber lain dan dicocokkan dengan kunci Jira setiap proyek.
 Ruas pertama adalah status proyek, yang diambil dari kueri status PMP bulan Desember 2026 atau, bila tidak tersedia, dari ekspor bulan Juli 2026.
@@ -303,7 +316,7 @@ Narasumber dipilih berdasarkan perannya melalui penyampelan purposif atau \f{pur
 Pada studi kasus, narasumber dipilih dengan sengaja dan dianjurkan berasal dari peran yang berbeda \parencite{runeson2009}.
 Oleh karena itu, keempat narasumber mewakili sisi pengelolaan proyek, produk, dan pengembangan.
 
-Setiap narasumber diwawancarai satu kali pada tahap kedelapan, yaitu di akhir pengumpulan data.
+\rev{R-07}{Setiap narasumber diwawancarai satu kali di akhir pengumpulan data, dan sesi itu mencakup tahap kedelapan dan kesembilan.}
 Tabel~\ref{tab:narasumber} memuat kode, peran, situs kerja, dan alasan pemilihan setiap narasumber.
 
 \begin{table}[htbp]
@@ -449,6 +462,22 @@ Rancangannya disusun dari putusan P1 dan P2 dalam bentuk umpan balik estimasi--r
 Umpan balik itu memuat keterkaitan komposisi tim lintas situs dengan korelasi dan konsistensi.
 Bentuk ini dipilih karena akurasi estimasi membaik bila umpan balik menjelaskan kaitan berbagai faktor dengan \f{effort} \parencite{jorgensen2004}.
 Rancangan ini dikonfirmasi kepada narasumber melalui K7.
+\rev{R-06}{Konfirmasi dilakukan karena peninjauan hasil oleh subjek kasus menaikkan validitas studi kasus \parencite{runeson2009}.}
+
+\rev{R-06}{Gambar~\ref{fig:penyusunanRekomendasi} memuat langkah penyusunan rekomendasi, dari putusan P1 dan P2 sampai rekomendasi akhir.}
+\rev{R-06}{Temuan kuantitatif dirangkum dari putusan P1 dan P2, lalu kesenjangan pada \f{OKR Alignment} ditentukan dan rancangan disusun.}
+\rev{R-06}{Sesudah temuan dikonfirmasi melalui K1 sampai K6 dan rancangan dikonfirmasi melalui K7, setiap bagian rancangan diperiksa satu per satu menurut temuan dasarnya.}
+\rev{R-06}{Bagian yang temuan dasarnya tidak terkonfirmasi dihapus, sedangkan bagian yang lain disesuaikan menurut jawaban K7 (Subbab~\ref{sec:analisisWawancara}).}
+\rev{R-06}{Rekomendasi akhir ditetapkan sesudah semua bagian rancangan diperiksa.}
+
+\begin{figure}[htbp]
+	\revtanda{R-06}
+	\centering
+	% Dibangkitkan dari diagrams/penyusunan-rekomendasi.yaml oleh diagrams/build_diagrams.py; sunting berkas YAML-nya.
+	\input{assets/diagrams/penyusunan-rekomendasi.tex}
+	\caption{Diagram Alir Penyusunan Rekomendasi}
+	\label{fig:penyusunanRekomendasi}
+\end{figure}
 
 \subsection{Analisis Wawancara}
 \label{sec:analisisWawancara}

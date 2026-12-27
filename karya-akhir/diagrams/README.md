@@ -10,7 +10,9 @@ and always match the thesis font and bibliography.
 | `../assets/diagrams/<name>.tex` | Generated `tikzpicture` (do not edit by hand), pulled in with `\input{...}` |
 | `preview/` | Standalone PDF/PNG previews (git-ignored) |
 
-Current diagrams: `kerangka-teoretis.yaml` → Gambar 2.x (Subbab 2.4, `fig:kerangkaTeoretis`).
+Current diagrams: `analisis-akar-masalah.yaml` → Gambar 1.1 (`fig:akarMasalah`); `kerangka-teoretis.yaml` → Gambar 2.x
+(Subbab 2.4, `fig:kerangkaTeoretis`); `alur-penelitian.yaml` → Gambar 3.1 (Subbab 3.2, `fig:alurPenelitian`);
+`penyusunan-rekomendasi.yaml` → diagram alir di Subbab 3.5.5 (`fig:penyusunanRekomendasi`).
 
 ## Edit loop
 
