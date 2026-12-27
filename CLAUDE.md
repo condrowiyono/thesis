@@ -157,7 +157,3 @@ documents.
   preloaded, builds and reports sebelum → sesudah). For a long interactive writing session the user can run
   `/model fable` instead.
 - **Interviews** are transcribed and coded by the author by hand; do not offer AI transcription or coding.
-
-## Pending inputs (facts the author will supply later)
-
-Penguji names (cover shows placeholders, `config/settings.tex`).
